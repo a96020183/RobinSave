@@ -1,0 +1,11 @@
+{
+  "AudioCaptureAllowedUrls": ["http://127.0.0.1:8873"],
+  "AutoplayAllowed": true,
+  "TranslateEnabled": false,
+  "PasswordManagerEnabled": false,
+  "BrowserSignin": 0,
+  "SyncDisabled": true,
+  "MetricsReportingEnabled": false,
+  "URLAllowlist": ["http://127.0.0.1:8873"],
+  "URLBlocklist": ["*"]
+}

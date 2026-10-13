@@ -1,0 +1,33 @@
+AI-assisted development disclosure — RobinSave
+
+The entrant supplied the RobinSave concept, the ASUS competition objective, the
+privacy and platform concerns, and the direction toward disclosed practice at fixed
+community sites.
+
+AI coding assistants did substantial work:
+  v1 (2026-10-03): an OpenAI Codex assistant drafted and implemented the first
+     prototype, scenario variants, deck, narration and packaging.
+  v2 (2026-10-07): Anthropic Claude (Claude Code) redesigned the product as a scam-call
+     simulator (scripts, UI, scenario engine), wrote the backend layer including the
+     Hailo-10H adapter and its tests, authored the evaluation sets, ran the benchmarks,
+     researched public sources, and rebuilt the deck, video and documentation.
+  v3 (2026-10-07): after an entrant-requested feasibility review, Claude added the
+     group-session mode, the LINE-call scenario, the portable-kit plan and files, the
+     per-session business model and pilot plan, and hardened the Hailo adapter. The
+     pricing, kit costs and venue assumptions are AI-drafted hypotheses for the team
+     to test with real venues and sponsors.
+
+This project must not be represented as wholly hand-written by the registered team.
+Team members are responsible for reviewing the code and content, understanding and
+explaining it, verifying rights and citations, and taking responsibility for the entry.
+
+All measured figures come from executed code in this repository; none are AI estimates.
+Evaluation replies were authored with AI assistance and are labelled as such. Demo
+speech is synthetic. The demo narration is ElevenLabs text-to-speech in a team member's
+cloned voice, made with that member's consent from the team's own paid account and played
+at 1.25x speed; caller voices are Windows and Piper synthetic voices. No participant outcome, accelerator measurement,
+customer, partner or contract is claimed.
+
+The official authorization form includes personal-creation and originality
+statements. Whether AI-assisted development fits them is for the organizer to
+interpret; ask before signing anything you cannot affirm.

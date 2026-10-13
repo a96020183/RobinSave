@@ -1,0 +1,130 @@
+{
+  "host": "Intel i5-12400 desktop, CPU only, other applications running (not controlled)",
+  "clips": "held-out set #1 Mandarin replies, 3 synthetic zh-TW Windows voices (not older adults)",
+  "settings": "faster-whisper INT8, VAD; \"domain prompt, beam 3\" is our CPU setting; \"no prompt, beam 1\" approximates the HEF path, which takes no initial prompt",
+  "runs": [
+    {
+      "label": "lighter background load",
+      "date": "2026-10-07 14:26",
+      "results": [
+        {
+          "model": "whisper-base",
+          "threads": 4,
+          "setting": "domain prompt, beam 3",
+          "clips": 71,
+          "cer": 0.0748,
+          "median_ms": 541,
+          "p95_ms": 620,
+          "median_rtf": 0.164,
+          "system_cpu_percent_mean": 48.6
+        },
+        {
+          "model": "whisper-base",
+          "threads": 2,
+          "setting": "domain prompt, beam 3",
+          "clips": 71,
+          "cer": 0.0748,
+          "median_ms": 724,
+          "p95_ms": 793,
+          "median_rtf": 0.217,
+          "system_cpu_percent_mean": 29.9
+        },
+        {
+          "model": "whisper-small",
+          "threads": 4,
+          "setting": "domain prompt, beam 3",
+          "clips": 71,
+          "cer": 0.0481,
+          "median_ms": 1633,
+          "p95_ms": 1831,
+          "median_rtf": 0.487,
+          "system_cpu_percent_mean": 46.2
+        },
+        {
+          "model": "whisper-small",
+          "threads": 2,
+          "setting": "domain prompt, beam 3",
+          "clips": 71,
+          "cer": 0.0481,
+          "median_ms": 2318,
+          "p95_ms": 2632,
+          "median_rtf": 0.711,
+          "system_cpu_percent_mean": 33.3
+        }
+      ]
+    },
+    {
+      "label": "heavy background load (86-97% system CPU from other applications)",
+      "date": "2026-10-07 15:11",
+      "results": [
+        {
+          "model": "whisper-base",
+          "threads": 4,
+          "setting": "domain prompt, beam 3",
+          "clips": 71,
+          "cer": 0.0748,
+          "median_ms": 1445,
+          "p95_ms": 2260,
+          "median_rtf": 0.465,
+          "system_cpu_percent_mean": 97.2
+        },
+        {
+          "model": "whisper-base",
+          "threads": 2,
+          "setting": "domain prompt, beam 3",
+          "clips": 71,
+          "cer": 0.0748,
+          "median_ms": 1984,
+          "p95_ms": 2790,
+          "median_rtf": 0.621,
+          "system_cpu_percent_mean": 92.9
+        },
+        {
+          "model": "whisper-base",
+          "threads": 4,
+          "setting": "no prompt, beam 1 (like the HEF path)",
+          "clips": 71,
+          "cer": 0.0921,
+          "median_ms": 963,
+          "p95_ms": 1526,
+          "median_rtf": 0.276,
+          "system_cpu_percent_mean": 93.4
+        },
+        {
+          "model": "whisper-small",
+          "threads": 4,
+          "setting": "domain prompt, beam 3",
+          "clips": 71,
+          "cer": 0.0481,
+          "median_ms": 3821,
+          "p95_ms": 8466,
+          "median_rtf": 1.165,
+          "system_cpu_percent_mean": 96.6
+        },
+        {
+          "model": "whisper-small",
+          "threads": 2,
+          "setting": "domain prompt, beam 3",
+          "clips": 71,
+          "cer": 0.0481,
+          "median_ms": 4027,
+          "p95_ms": 5615,
+          "median_rtf": 1.23,
+          "system_cpu_percent_mean": 86.0
+        },
+        {
+          "model": "whisper-small",
+          "threads": 4,
+          "setting": "no prompt, beam 1 (like the HEF path)",
+          "clips": 71,
+          "cer": 0.0441,
+          "median_ms": 2606,
+          "p95_ms": 3458,
+          "median_rtf": 0.798,
+          "system_cpu_percent_mean": 92.7
+        }
+      ]
+    }
+  ],
+  "reference": "SeniorTalk (arXiv 2503.16578, Table 6): Whisper-Base CER 64.02% zero-shot / 38.17% fine-tuned; Whisper-Small 55.83% / 28.69% on speakers aged 75-85; Paraformer-large 14.91% zero-shot / 14.41% fine-tuned (not available for Hailo-10H)"
+}

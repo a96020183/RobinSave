@@ -1,0 +1,149 @@
+{
+  "checks": [
+    {
+      "name": "Consent is required before the first call",
+      "passed": true
+    },
+    {
+      "name": "Guided mode shows red-flag chips on caller lines",
+      "passed": true
+    },
+    {
+      "name": "Free reply is interpreted and the caller escalates with an authored line",
+      "passed": true
+    },
+    {
+      "name": "Engine HUD shows measured on-device intent latency",
+      "passed": true
+    },
+    {
+      "name": "Final money ask raises pressure to level 3 and shows a guided hint",
+      "passed": true
+    },
+    {
+      "name": "Agreeing to pay pauses the call before the money moment",
+      "passed": true
+    },
+    {
+      "name": "Rewind removes the compliant reply and resumes the call",
+      "passed": true
+    },
+    {
+      "name": "Calling the caller-supplied channel reaches the same scammer",
+      "passed": true
+    },
+    {
+      "name": "Independent call-back reaches a genuine verifier",
+      "passed": true
+    },
+    {
+      "name": "Debrief credits hang-up and verification but not holding firm after a rewind",
+      "passed": true
+    },
+    {
+      "name": "Red-flag X-ray lists every turn with tactics and coaching",
+      "passed": true
+    },
+    {
+      "name": "Declining an unknown call then verifying earns all three moves",
+      "passed": true
+    },
+    {
+      "name": "Legitimate reminder: a normal yes is not treated as falling for a scam",
+      "passed": true
+    },
+    {
+      "name": "Over-suspicion is measured: the real reminder can be judged correctly",
+      "passed": true
+    },
+    {
+      "name": "The police call opens with a content note",
+      "passed": true
+    },
+    {
+      "name": "An ambiguous reply to the money ask triggers an explicit checkpoint instead of a guess",
+      "passed": true
+    },
+    {
+      "name": "After the final push only the hang-up action remains",
+      "passed": true
+    },
+    {
+      "name": "Stop clears the conversation",
+      "passed": true
+    },
+    {
+      "name": "Possible personal identifiers are blocked before submission",
+      "passed": true
+    },
+    {
+      "name": "Free input is rendered as text, never HTML",
+      "passed": true
+    },
+    {
+      "name": "No persistent participant storage in the browser",
+      "passed": true
+    },
+    {
+      "name": "Chinese interface addresses older adults politely (您)",
+      "passed": true
+    },
+    {
+      "name": "Investment scam arrives as a LINE voice call, its most common channel",
+      "passed": true
+    },
+    {
+      "name": "\"Huh? What did you say?\" replays the caller instead of moving the call on",
+      "passed": true
+    },
+    {
+      "name": "Facilitator tally receives anonymous per-session counts",
+      "passed": true
+    },
+    {
+      "name": "Rule fallback keeps practice usable if the local model is unreachable",
+      "passed": true
+    },
+    {
+      "name": "A bare yes before any money ask is coached, not treated as paying",
+      "passed": true
+    },
+    {
+      "name": "Group session: the room answers by card, gets host prompts, and the red card hangs up",
+      "passed": true
+    },
+    {
+      "name": "Volunteer logs a head count; console reports attendance and scam-call rates only",
+      "passed": true
+    },
+    {
+      "name": "Seven calls; the code-request call runs end to end: refuse, hang up, call the card number",
+      "passed": true
+    },
+    {
+      "name": "Mobile layout has no horizontal overflow",
+      "passed": true
+    },
+    {
+      "name": "All requests stay on this device; no JavaScript errors",
+      "passed": true
+    }
+  ],
+  "external_requests": [],
+  "console_errors": [],
+  "backend": {
+    "engine": "local-ai",
+    "llm": true,
+    "stt": true,
+    "device": "CPU",
+    "stt_model": "Whisper-Base · INT8",
+    "llm_model": "Qwen2.5-1.5B · Q4_K_M",
+    "fell_back_to_cpu": false,
+    "loading": false,
+    "load_error": null,
+    "stt_compare": false,
+    "threads": 4
+  },
+  "date": "2026-10-09",
+  "kind": "automated functional acceptance (Playwright); not a participant study"
+}

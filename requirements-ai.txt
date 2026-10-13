@@ -1,0 +1,7 @@
+faster-whisper==1.2.1
+llama-cpp-python==0.3.19
+huggingface-hub>=0.24,<1.0
+numpy>=1.24,<2.1
+# benchmark only
+psutil>=5.9
+opencc-python-reimplemented==0.1.7

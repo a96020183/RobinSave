@@ -1,0 +1,11 @@
+{
+  "input": "synthetic English reply (Windows SAPI); no participant",
+  "checks": [
+    "Speech is transcribed on the device into editable, unsent text",
+    "Confirmed text is interpreted and the caller answers with an authored line",
+    "Stop while recording closes the microphone and clears the session"
+  ],
+  "transcription": "I will call the number on the back of my card myself.",
+  "passed": true,
+  "date": "2026-10-07"
+}

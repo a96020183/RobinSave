@@ -1,0 +1,71 @@
+RobinSave proposed pilot — NOT a completed study
+Prepared 2026-10-03; updated 2026-10-07 for the group-session format.
+Confirm ethics requirements before recruitment.
+
+Stage A: usability, 6-8 consenting target users
+Check comprehension of simulation, ability to stop, font/audio comfort,
+microphone/transcript confirmation and independent-contact-card navigation.
+Record facilitator interventions and accessibility barriers, not diagnoses.
+Also observe one disclosed group session at a care point (room votes, volunteer
+reads the HOST prompts): time per call, whether the volunteer needed help,
+audibility at the back of the room, and any embarrassment or distress.
+Iterate the product. Do not report these users as an effectiveness trial.
+
+Stage B: exploratory comparison, approximately 30 adults aged 60+
+School ethics unit determines applicable review/exemption. All sessions and
+assessments are disclosed simulations. Capacity to consent and recruitment
+criteria must be approved. Participation is unrelated to access to supplies
+or community services; declining has no penalty. No surprise calls/messages.
+
+Allocation: randomize 15 to equal-duration standard educational material and
+15 to RobinSave practice. Use the same themes, 10-minute duration, exposure to
+core safety advice and facilitator-contact time. Counterbalance equivalent
+pre/post test forms; do not repeat training scripts in the assessment.
+
+Primary descriptive outcome: proportion completing the authored safe-response
+sequence on held-out suspicious cases: end conversation + select an independent
+verification source before any simulated commitment. Assess actual actions.
+Additional outcomes: sensitive-data/payment refusal; correct classification;
+false alarms on legitimate reminders; uncertainty handling; distress/discomfort;
+completion and requests to stop. Hanging up a legitimate reminder is not itself
+an unsafe act; report over-rejection separately, without punishing caution.
+
+Assessment: 4 held-out cases per assessment (2 suspicious, 2 legitimate).
+Use an assessor unaware of allocation where feasible. Provide the same action
+interface and fixed authored wording to both groups. Document deviations and
+facilitator help. Scenario authoring/labeling by two independent reviewers.
+Do not let a generative role-play engine be the sole assessor.
+
+Follow-up: optional day-7 equivalent held-out set; explicitly disclosed again.
+Separate permission for any follow-up contact; contact file stored separately
+from coded scores. Coded/linkable data is still treated as personal data.
+Report denominators, missing follow-ups, individual case counts, difference
+estimates and uncertainty. n=30 is exploratory, not a powered efficacy study.
+No lifetime-immunity, medical-vaccine or reduced-real-loss claims.
+
+Data: no real bank details, OTPs or financial information. Prefer action scores
+without raw audio. Any necessary recording requires a separate approved basis,
+notice, purpose, access and deletion schedule. No family report by default.
+The deployment operator must finalize notice, contact channel, retention,
+withdrawal and incident procedure. Do not place participant data on GitHub.
+
+Stop: visible control ends capture/playback and the exercise; facilitator can
+stop immediately. Explain what happened calmly. If distressed, discontinue;
+do not escalate pressure to obtain a failure. No public rankings or shaming.
+
+Stage C: venue pilot (after Stages A-B and the ethics determination)
+30 care points, each visited 3 times (baseline, +1 month, +3 months) in group
+format; comparison venues receive the usual talk only. At +3 months, a sample
+of consenting attendees at both kinds of venue takes one unseen scam script and
+one legitimate reminder individually; actions scored as in Stage B by an
+assessor unaware of venue type where feasible. Venue-level counts only in the
+sponsor report (sessions, head count, calls practised, hang-up and verify rates).
+Operability: share of sessions run by venue volunteers after a 1-hour briefing,
+sessions finishing within 40 minutes, help requests, stops.
+
+Planning endpoints, not achieved results
+Usability: participants can explain the simulation and demonstrate stopping.
+Engineering: maintain source/negation correctness and responsive local operation.
+Pilot: estimate transfer to held-out cases and monitor false alarms/discomfort.
+Commercial: one willing pilot site, operator time per session, repeat-use intent,
+and a named potential budget owner. No pilot partner or paid contract exists yet.

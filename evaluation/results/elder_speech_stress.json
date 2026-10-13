@@ -1,0 +1,66 @@
+{
+  "date": "2026-10-07 16:52",
+  "kind": "synthetic stress test: AI-written older-adult phrasings read by slowed, lower-pitched Windows voices with background talk (≈7 dB SNR room mic, ≈17 dB handset) and noise; NOT older adults; Hokkien words are read with Mandarin pronunciation",
+  "results": [
+    {
+      "condition": "room_mic",
+      "model": "base",
+      "setting": "station",
+      "clips": 36,
+      "cer": 0.76,
+      "station_action_acceptable": 18,
+      "false_money_moments": 0,
+      "missed_money_moments": 3
+    },
+    {
+      "condition": "room_mic",
+      "model": "base",
+      "setting": "hef_like",
+      "clips": 36,
+      "cer": 0.6833,
+      "station_action_acceptable": 19,
+      "false_money_moments": 0,
+      "missed_money_moments": 4
+    },
+    {
+      "condition": "room_mic",
+      "model": "small",
+      "setting": "hef_like",
+      "clips": 36,
+      "cer": 0.4667,
+      "station_action_acceptable": 21,
+      "false_money_moments": 1,
+      "missed_money_moments": 3
+    },
+    {
+      "condition": "handset",
+      "model": "base",
+      "setting": "station",
+      "clips": 36,
+      "cer": 0.37,
+      "station_action_acceptable": 23,
+      "false_money_moments": 0,
+      "missed_money_moments": 1
+    },
+    {
+      "condition": "handset",
+      "model": "base",
+      "setting": "hef_like",
+      "clips": 36,
+      "cer": 0.2933,
+      "station_action_acceptable": 25,
+      "false_money_moments": 1,
+      "missed_money_moments": 2
+    },
+    {
+      "condition": "handset",
+      "model": "small",
+      "setting": "hef_like",
+      "clips": 36,
+      "cer": 0.14,
+      "station_action_acceptable": 28,
+      "false_money_moments": 0,
+      "missed_money_moments": 2
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "kind": "Synthetic speech generated on this PC; fictional authored scripts",
+  "zh_voices": "Microsoft Hanhan / Yating / Zhiwei (Windows OneCore)",
+  "en_voices": "Piper neural TTS voices trained on public-domain LibriVox data (norman, john, bryce, cori); Microsoft Zira (SAPI) for two roles",
+  "post_processing": "telephone-band EQ, compression, loudness normalisation",
+  "participant_audio": false,
+  "voice_cloning": false,
+  "cloud_tts": false,
+  "clips": 152
+}

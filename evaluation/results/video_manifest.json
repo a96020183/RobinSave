@@ -1,0 +1,155 @@
+{
+  "duration_seconds": 168.6,
+  "under_180_seconds": true,
+  "resolution": "1920x1080",
+  "fps": 30,
+  "segments": [
+    "cold",
+    "live_en",
+    "live_zh",
+    "kit",
+    "biz",
+    "close"
+  ],
+  "live_segment_seconds": {
+    "live_en": 120.3,
+    "live_zh": 17.62
+  },
+  "capture": "Chrome DevTools screencast of the running prototype (CPU backend); each live segment is one continuous take",
+  "narration": "custom narration supplied by the team (see work/narration_custom/SOURCE.txt), played at 1.25x speed",
+  "participant_voice": "Windows SAPI Zira (synthetic), fed to the page microphone by tools/fake_mic.py",
+  "caller_audio": "the prototype’s own pre-rendered clips, mixed at their logged play times",
+  "UGen300_operation_claimed": false,
+  "participant_outcome_claimed": false,
+  "events": {
+    "live_en": [
+      [
+        0.51,
+        "narr",
+        "n2"
+      ],
+      [
+        12.68,
+        "ring_start",
+        ""
+      ],
+      [
+        14.5,
+        "vote",
+        "green"
+      ],
+      [
+        15.25,
+        "play",
+        "en_investment_opening.mp3"
+      ],
+      [
+        15.25,
+        "ring_stop",
+        ""
+      ],
+      [
+        28.21,
+        "narr",
+        "n4"
+      ],
+      [
+        38.95,
+        "participant",
+        ""
+      ],
+      [
+        47.98,
+        "play",
+        "en_investment_s2_QUESTION.mp3"
+      ],
+      [
+        56.72,
+        "vote",
+        "yellow"
+      ],
+      [
+        57.42,
+        "play",
+        "en_investment_final.mp3"
+      ],
+      [
+        69.01,
+        "vote",
+        "green"
+      ],
+      [
+        70.15,
+        "zoom",
+        "{\"x\": 459, \"y\": 695.578125, \"width\": 109"
+      ],
+      [
+        70.15,
+        "narr",
+        "n7"
+      ],
+      [
+        76.66,
+        "narr",
+        "n8"
+      ],
+      [
+        79.9,
+        "vote",
+        "red"
+      ],
+      [
+        81.26,
+        "narr",
+        "n9a"
+      ],
+      [
+        86.19,
+        "play",
+        "en_investment_cb_caller.mp3"
+      ],
+      [
+        93.37,
+        "narr",
+        "n9b"
+      ],
+      [
+        97.54,
+        "play",
+        "en_investment_cb_independent.mp3"
+      ],
+      [
+        112.79,
+        "narr",
+        "n10"
+      ]
+    ],
+    "live_zh": [
+      [
+        3.3,
+        "ring_start",
+        ""
+      ],
+      [
+        3.3,
+        "narr",
+        "nz"
+      ],
+      [
+        7.9,
+        "play",
+        "zh_family_opening.mp3"
+      ],
+      [
+        7.9,
+        "ring_stop",
+        ""
+      ],
+      [
+        7.9,
+        "sub",
+        "Hey, it's me! Guess who? I lost my phone"
+      ]
+    ]
+  }
+}

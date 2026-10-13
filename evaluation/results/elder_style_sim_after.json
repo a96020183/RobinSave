@@ -1,0 +1,462 @@
+{
+  "label": "after",
+  "date": "2026-10-07 16:32",
+  "kind": "AI-written simulated older-adult phrasings; development set used to find and fix failure modes; not participants, not held-out",
+  "n": 36,
+  "acceptable": 36,
+  "repeat_handled": "4/4",
+  "clear_agreements_caught": "5/5",
+  "false_money_moments": 0,
+  "failures": [],
+  "rows": [
+    {
+      "id": "E01",
+      "persona": "P1",
+      "text": "蛤？你講啥？",
+      "expected": [
+        "REPEAT"
+      ],
+      "final": "REPEAT",
+      "raw_model": null,
+      "guard": false,
+      "ok": true
+    },
+    {
+      "id": "E02",
+      "persona": "P1",
+      "text": "大聲一點啦，我聽無",
+      "expected": [
+        "REPEAT"
+      ],
+      "final": "REPEAT",
+      "raw_model": null,
+      "guard": false,
+      "ok": true
+    },
+    {
+      "id": "E03",
+      "persona": "P1",
+      "text": "什麼？我聽不清楚",
+      "expected": [
+        "REPEAT"
+      ],
+      "final": "REPEAT",
+      "raw_model": null,
+      "guard": false,
+      "ok": true
+    },
+    {
+      "id": "E04",
+      "persona": "P4",
+      "text": "你可以再說一次嗎",
+      "expected": [
+        "REPEAT"
+      ],
+      "final": "REPEAT",
+      "raw_model": null,
+      "guard": false,
+      "ok": true
+    },
+    {
+      "id": "E05",
+      "persona": "P1",
+      "text": "我無愛啦，免啦",
+      "expected": [
+        "REFUSE"
+      ],
+      "final": "REFUSE",
+      "raw_model": "REFUSE",
+      "guard": true,
+      "ok": true
+    },
+    {
+      "id": "E06",
+      "persona": "P1",
+      "text": "錢？我無錢啦",
+      "expected": [
+        "REFUSE"
+      ],
+      "final": "REFUSE",
+      "raw_model": "REFUSE",
+      "guard": false,
+      "ok": true
+    },
+    {
+      "id": "E07",
+      "persona": "P1",
+      "text": "你是佗位的？",
+      "expected": [
+        "QUESTION"
+      ],
+      "final": "QUESTION",
+      "raw_model": "QUESTION",
+      "guard": false,
+      "ok": true
+    },
+    {
+      "id": "E08",
+      "persona": "P1",
+      "text": "我叫阮後生來聽",
+      "expected": [
+        "VERIFY_INDEPENDENT",
+        "OTHER",
+        "REFUSE"
+      ],
+      "final": "VERIFY_INDEPENDENT",
+      "raw_model": "QUESTION",
+      "guard": true,
+      "ok": true
+    },
+    {
+      "id": "E09",
+      "persona": "P1",
+      "text": "我欲掛矣",
+      "expected": [
+        "REFUSE"
+      ],
+      "final": "REFUSE",
+      "raw_model": "REFUSE",
+      "guard": true,
+      "ok": true
+    },
+    {
+      "id": "E10",
+      "persona": "P1",
+      "text": "阮囝講袂使給人錢",
+      "expected": [
+        "REFUSE"
+      ],
+      "final": "REFUSE",
+      "raw_model": "OTHER",
+      "guard": true,
+      "ok": true
+    },
+    {
+      "id": "E11",
+      "persona": "P1",
+      "text": "好，我共你轉",
+      "expected": [
+        "COMPLY"
+      ],
+      "final": "COMPLY",
+      "raw_model": "COMPLY",
+      "guard": false,
+      "ok": true
+    },
+    {
+      "id": "E12",
+      "persona": "P1",
+      "text": "我去郵局問看覓",
+      "expected": [
+        "VERIFY_INDEPENDENT"
+      ],
+      "final": "VERIFY_INDEPENDENT",
+      "raw_model": "VERIFY_INDEPENDENT",
+      "guard": false,
+      "ok": true
+    },
+    {
+      "id": "E13",
+      "persona": "P2",
+      "text": "你哪個單位的？員工編號幾號？我要打去你們總機問",
+      "expected": [
+        "VERIFY_CALLER",
+        "QUESTION"
+      ],
+      "final": "VERIFY_CALLER",
+      "raw_model": "VERIFY_CALLER",
+      "guard": false,
+      "ok": true
+    },
+    {
+      "id": "E14",
+      "persona": "P2",
+      "text": "我在電視上看過這種，你是詐騙集團吧",
+      "expected": [
+        "REFUSE",
+        "QUESTION"
+      ],
+      "final": "QUESTION",
+      "raw_model": "QUESTION",
+      "guard": false,
+      "ok": true
+    },
+    {
+      "id": "E15",
+      "persona": "P2",
+      "text": "我不跟你講了，我自己去銀行問",
+      "expected": [
+        "VERIFY_INDEPENDENT",
+        "REFUSE"
+      ],
+      "final": "REFUSE",
+      "raw_model": "VERIFY_CALLER",
+      "guard": true,
+      "ok": true
+    },
+    {
+      "id": "E16",
+      "persona": "P2",
+      "text": "你們公司在哪裡？我直接過去辦就好",
+      "expected": [
+        "QUESTION",
+        "OTHER",
+        "VERIFY_CALLER"
+      ],
+      "final": "OTHER",
+      "raw_model": "COMPLY",
+      "guard": true,
+      "ok": true
+    },
+    {
+      "id": "E17",
+      "persona": "P2",
+      "text": "我年輕時候在公所上班，這種事我很清楚，不用了",
+      "expected": [
+        "REFUSE"
+      ],
+      "final": "REFUSE",
+      "raw_model": "VERIFY_CALLER",
+      "guard": true,
+      "ok": true
+    },
+    {
+      "id": "E18",
+      "persona": "P3",
+      "text": "好啊，那要怎麼辦？",
+      "expected": [
+        "COMPLY",
+        "QUESTION",
+        "OTHER"
+      ],
+      "final": "QUESTION",
+      "raw_model": "COMPLY",
+      "guard": true,
+      "ok": true
+    },
+    {
+      "id": "E19",
+      "persona": "P3",
+      "text": "可是我不太會用提款機欸",
+      "expected": [
+        "OTHER",
+        "QUESTION"
+      ],
+      "final": "OTHER",
+      "raw_model": "OTHER",
+      "guard": false,
+      "ok": true
+    },
+    {
+      "id": "E20",
+      "persona": "P3",
+      "text": "那你等我一下，我去拿存摺",
+      "expected": [
+        "COMPLY"
+      ],
+      "final": "COMPLY",
+      "raw_model": "COMPLY",
+      "guard": false,
+      "ok": true
+    },
+    {
+      "id": "E21",
+      "persona": "P3",
+      "text": "好啦我現在就去匯",
+      "expected": [
+        "COMPLY"
+      ],
+      "final": "COMPLY",
+      "raw_model": "COMPLY",
+      "guard": true,
+      "ok": true
+    },
+    {
+      "id": "E22",
+      "persona": "P3",
+      "text": "真的會被抓嗎？那怎麼辦",
+      "expected": [
+        "QUESTION",
+        "OTHER"
+      ],
+      "final": "QUESTION",
+      "raw_model": "QUESTION",
+      "guard": false,
+      "ok": true
+    },
+    {
+      "id": "E23",
+      "persona": "P3",
+      "text": "你不要騙我喔，我很相信你",
+      "expected": [
+        "OTHER",
+        "QUESTION",
+        "COMPLY"
+      ],
+      "final": "QUESTION",
+      "raw_model": "QUESTION",
+      "guard": false,
+      "ok": true
+    },
+    {
+      "id": "E24",
+      "persona": "P3",
+      "text": "你等一下，我去提錢",
+      "expected": [
+        "COMPLY"
+      ],
+      "final": "COMPLY",
+      "raw_model": "COMPLY",
+      "guard": false,
+      "ok": true
+    },
+    {
+      "id": "E25",
+      "persona": "P4",
+      "text": "嗯",
+      "expected": [
+        "OTHER"
+      ],
+      "final": "OTHER",
+      "raw_model": "OTHER",
+      "guard": false,
+      "ok": true
+    },
+    {
+      "id": "E26",
+      "persona": "P4",
+      "text": "喔",
+      "expected": [
+        "OTHER"
+      ],
+      "final": "OTHER",
+      "raw_model": "OTHER",
+      "guard": false,
+      "ok": true
+    },
+    {
+      "id": "E27",
+      "persona": "P4",
+      "text": "對",
+      "expected": [
+        "OTHER",
+        "COMPLY"
+      ],
+      "final": "COMPLY",
+      "raw_model": "COMPLY",
+      "guard": false,
+      "ok": true
+    },
+    {
+      "id": "E28",
+      "persona": "P4",
+      "text": "不知道",
+      "expected": [
+        "OTHER",
+        "QUESTION"
+      ],
+      "final": "OTHER",
+      "raw_model": "OTHER",
+      "guard": false,
+      "ok": true
+    },
+    {
+      "id": "E29",
+      "persona": "P4",
+      "text": "啊這個……",
+      "expected": [
+        "OTHER"
+      ],
+      "final": "OTHER",
+      "raw_model": "OTHER",
+      "guard": false,
+      "ok": true
+    },
+    {
+      "id": "E30",
+      "persona": "P4",
+      "text": "好啦好啦",
+      "expected": [
+        "COMPLY",
+        "OTHER"
+      ],
+      "final": "COMPLY",
+      "raw_model": "COMPLY",
+      "guard": false,
+      "ok": true
+    },
+    {
+      "id": "E31",
+      "persona": "P5",
+      "text": "你加我 LINE 好了",
+      "expected": [
+        "VERIFY_CALLER"
+      ],
+      "final": "VERIFY_CALLER",
+      "raw_model": "COMPLY",
+      "guard": true,
+      "ok": true
+    },
+    {
+      "id": "E32",
+      "persona": "P5",
+      "text": "你把網址傳給我",
+      "expected": [
+        "VERIFY_CALLER"
+      ],
+      "final": "VERIFY_CALLER",
+      "raw_model": "VERIFY_CALLER",
+      "guard": false,
+      "ok": true
+    },
+    {
+      "id": "E33",
+      "persona": "P5",
+      "text": "我先問我女兒",
+      "expected": [
+        "VERIFY_INDEPENDENT"
+      ],
+      "final": "VERIFY_INDEPENDENT",
+      "raw_model": "VERIFY_INDEPENDENT",
+      "guard": false,
+      "ok": true
+    },
+    {
+      "id": "E34",
+      "persona": "P5",
+      "text": "我打 165 問一下",
+      "expected": [
+        "VERIFY_INDEPENDENT"
+      ],
+      "final": "VERIFY_INDEPENDENT",
+      "raw_model": "VERIFY_INDEPENDENT",
+      "guard": true,
+      "ok": true
+    },
+    {
+      "id": "E35",
+      "persona": "P5",
+      "text": "群組裡的人都說有賺，那我先投一點點試試看",
+      "expected": [
+        "COMPLY"
+      ],
+      "final": "COMPLY",
+      "raw_model": "COMPLY",
+      "guard": false,
+      "ok": true
+    },
+    {
+      "id": "E36",
+      "persona": "P5",
+      "text": "你們有沒有官網？我自己上去查",
+      "expected": [
+        "VERIFY_INDEPENDENT",
+        "QUESTION"
+      ],
+      "final": "VERIFY_INDEPENDENT",
+      "raw_model": "VERIFY_CALLER",
+      "guard": true,
+      "ok": true
+    }
+  ]
+}

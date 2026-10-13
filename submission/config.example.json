@@ -1,0 +1,37 @@
+{
+  "project_name": "RobinSave",
+  "team_name": "RobinSave",
+  "theme": "Everyday AI",
+  "track": "Battlefield Lightning",
+  "entry_format": "Onsite",
+  "github_url": "",
+  "youtube_url": "",
+  "members_confirmed": true,
+  "hardware_available_confirmed": false,
+  "stage": "Stage I",
+  "as_of": "2026-10-03",
+  "members": [
+    {
+      "name": "徐浩華",
+      "display_name_en": "Xu Haohua"
+    },
+    {
+      "name": "洪聖崴",
+      "display_name_en": "Hong Shengwei"
+    },
+    {
+      "name": "范振恩",
+      "display_name_en": "Fan Zhenen"
+    },
+    {
+      "name": "林亭汝",
+      "display_name_en": "Lin Tingru"
+    },
+    {
+      "name": "劉芯妤",
+      "display_name_en": "Liu Xinyu"
+    }
+  ],
+  "leader_status": "Professional (existing TapAble record: full-time AI product manager)",
+  "roster_source": "User instruction on 2026-10-03: use the five TapAble members"
+}

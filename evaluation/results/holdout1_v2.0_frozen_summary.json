@@ -1,0 +1,26 @@
+{
+  "system": "v2.0 (2026-10-07, first frozen evaluation of holdout #1, before error analysis)",
+  "holdout1": {
+    "constrained": {
+      "n": 110,
+      "final_correct": 94,
+      "raw_model_correct": 88,
+      "false_rewinds": 5,
+      "money_moment_recall": "14/17"
+    },
+    "unconstrained": {
+      "n": 110,
+      "final_correct": 94,
+      "raw_model_correct": 88,
+      "false_rewinds": 5,
+      "money_moment_recall": "14/17"
+    },
+    "zeroshot": {
+      "n": 110,
+      "final_correct": 67,
+      "raw_model_correct": 57,
+      "false_rewinds": 6,
+      "money_moment_recall": "12/17"
+    }
+  }
+}

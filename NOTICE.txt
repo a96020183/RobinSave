@@ -1,0 +1,30 @@
+RobinSave — third-party components and provenance
+
+Original code, fictional scripts, interface and diagrams: Team RobinSave, all rights
+reserved; competition terms apply. Development was substantially AI-assisted; see
+AI_Assistance_Disclosure_EN.txt.
+
+Models (downloaded at setup; not in the source archive)
+  Qwen2.5-1.5B-Instruct GGUF Q4_K_M — Qwen, Apache-2.0
+    https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct-GGUF
+  Whisper-Base (CTranslate2 by SYSTRAN) — OpenAI, MIT
+    https://huggingface.co/Systran/faster-whisper-base
+  Stage II: Whisper-Base.hef, Qwen2.5-1.5B-Instruct.hef — Hailo model zoo GenAI;
+    check Hailo's licence terms before redistribution.
+    https://github.com/hailo-ai/hailo_model_zoo_genai
+Revisions and file hashes: evaluation/results/model_manifest.json
+
+Libraries
+  faster-whisper (MIT), CTranslate2 (MIT), llama-cpp-python (MIT), PyAV (BSD-3-Clause;
+  check bundled FFmpeg licences), HailoRT / hailo-apps (Hailo licence, Stage II).
+
+Synthetic voices (generated locally; engines not redistributed)
+  zh-TW caller clips: Microsoft Hanhan, Yating, Zhiwei (Windows OneCore voices).
+  en-US caller clips and video narration: Piper TTS (piper-tts, GPL-3.0 tool, used
+    offline as a separate program) with voices kristin, norman, john, bryce (US) and
+    cori (UK), trained on public-domain LibriVox recordings per their model cards;
+    Microsoft Zira (Windows SAPI) for two roles and the demo participant voice.
+  No voice cloning, no real-person voices, no participant recordings.
+
+Statistics, laws, product specifications and research are cited in the deck and in
+submission/sources.json; their findings are not RobinSave results.

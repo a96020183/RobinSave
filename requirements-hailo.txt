@@ -1,0 +1,10 @@
+# Stage II kit environment (.venv-hailo, Python >= 3.10, Linux x86_64).
+# HailoRT 5.4 and its Python wheel (hailo_platform) come from Hailo's Developer Zone,
+# not PyPI; install them first, then: pip install -r requirements-hailo.txt
+numpy>=1.24,<2.1
+opencc-python-reimplemented==0.1.7
+av>=12
+# CPU spare for --backend auto (used if the UGen300 is missing or fails twice in a row)
+faster-whisper==1.2.1
+llama-cpp-python==0.3.19
+huggingface-hub>=0.24,<1.0

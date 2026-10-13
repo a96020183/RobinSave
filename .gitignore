@@ -1,0 +1,11 @@
+.venv/
+models/
+__pycache__/
+*.pyc
+work/
+private/
+build/
+*.log
+.env
+*.zip
+submission/config.json
