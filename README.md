@@ -182,6 +182,8 @@ The Windows driver for the stick is the one the HailoRT 5.3.2 installer from ASU
 
 ## Tests
 
+[![tests](https://github.com/a96020183/RobinSave/actions/workflows/tests.yml/badge.svg)](https://github.com/a96020183/RobinSave/actions/workflows/tests.yml)
+
 `python -m unittest discover -s tests` needs no stick and no model files. It covers the rules and guards, the chip child process and watchdog against a fake chip, the Hailo adapter against stubs, the room camera, and the FACTS check. A test that needs something the PC lacks is skipped with the reason, not failed. `.github/workflows/tests.yml` runs the same command on Ubuntu and Windows. Browser checks: `python tools/test_judge.py` (Playwright, about 15 minutes). With the UGen300: the measurement scripts in `tools/`; each writes a JSON file. What is skipped and why, and every script: [docs/MEASUREMENTS.md](docs/MEASUREMENTS.md#how-to-run-them-again).
 
 ## Models
