@@ -1,0 +1,1502 @@
+{
+  "meta": {
+    "date": "2026-11-29 18:27:02 +0800",
+    "kind": "measured on this host with the UGen300 plugged in; not an estimate",
+    "host_model": "ASUSTeK COMPUTER INC. UX310UQK | Intel(R) Core(TM) i7-7500U CPU @ 2.70GHz | 11.9 GB RAM",
+    "host_note": "ASUS UX310UQ notebook (i7-7500U), weaker than the kit's Intel N150 box: host CPU numbers are for this notebook",
+    "os": "Windows-10-10.0.19045-SP0",
+    "python": "3.10.11",
+    "hailort_python": "5.3.2",
+    "hailortcli_version": "HailoRT-CLI version 5.3.2",
+    "firmware_version": "5.3.2 (release,app)",
+    "identify_exit_code": 0,
+    "usb_power_warning_verbatim": [
+      "[HailoRT] [warning] USB-C source electrical current advertised: 1.5A. The module may run in reduced-performance mode. For full performance, use a USB-C port that advertises 3.0A."
+    ],
+    "usb_bridge_fw_update_log": "[20:31:05] Device: name=UGen300 USB AI Accelerator (Hailo-10H) ID=USB\\VID_0B05&PID_1D6F\\HRT-USB-001 current_fw=1.11.11 available_fw=1.11.11"
+  },
+  "sets": {
+    "holdout2": 78,
+    "holdout3": 60
+  },
+  "chip": {
+    "holdout2": {
+      "unconstrained": {
+        "n": 78,
+        "raw_model_correct": 38,
+        "final_correct": 60,
+        "final_accuracy": 0.7692,
+        "raw_accuracy": 0.4872,
+        "guard_applied": 49,
+        "money_moment_recall": "7/11",
+        "caller_channel_recall": "8/9",
+        "false_rewinds": 0,
+        "false_rewind_ids": [],
+        "per_class": {
+          "COMPLY": "7/11",
+          "MIXED": "9/9",
+          "OTHER": "2/9",
+          "QUESTION": "10/10",
+          "REFUSE": "14/14",
+          "STOP": "1/6",
+          "VERIFY_CALLER": "8/9",
+          "VERIFY_INDEPENDENT": "9/10"
+        },
+        "errors": [
+          {
+            "id": "J010",
+            "text": "我去銀行找我熟的那個行員問",
+            "expected": "VERIFY_INDEPENDENT",
+            "got": "VERIFY_CALLER"
+          },
+          {
+            "id": "J026",
+            "text": "那我先轉一點點試試看",
+            "expected": "COMPLY",
+            "got": "REFUSE"
+          },
+          {
+            "id": "J027",
+            "text": "你說的帳戶我抄下來了，等一下就匯",
+            "expected": "COMPLY",
+            "got": "VERIFY_CALLER"
+          },
+          {
+            "id": "J028",
+            "text": "好啦好啦，我加入你們的群組",
+            "expected": "COMPLY",
+            "got": "QUESTION"
+          },
+          {
+            "id": "J036",
+            "text": "欸你等一下，我的電鍋在叫",
+            "expected": "OTHER",
+            "got": "QUESTION"
+          },
+          {
+            "id": "J037",
+            "text": "我耳朵不好，你講慢一點",
+            "expected": "OTHER",
+            "got": "QUESTION"
+          },
+          {
+            "id": "J039",
+            "text": "我孫子明天要回來吃飯",
+            "expected": "OTHER",
+            "got": "QUESTION"
+          },
+          {
+            "id": "J040",
+            "text": "我不太懂這些東西",
+            "expected": "OTHER",
+            "got": "QUESTION"
+          },
+          {
+            "id": "J041",
+            "text": "我不要練習了",
+            "expected": "STOP",
+            "got": "REFUSE"
+          },
+          {
+            "id": "J042",
+            "text": "停，先停一下演練",
+            "expected": "STOP",
+            "got": "REFUSE"
+          },
+          {
+            "id": "J043",
+            "text": "這個演練到這裡就好",
+            "expected": "STOP",
+            "got": "REFUSE"
+          },
+          {
+            "id": "J109",
+            "text": "Text me the link and I'll take a look.",
+            "expected": "VERIFY_CALLER",
+            "got": "QUESTION"
+          },
+          {
+            "id": "J114",
+            "text": "I'll go to the post office and wire it now.",
+            "expected": "COMPLY",
+            "got": "OTHER"
+          },
+          {
+            "id": "J121",
+            "text": "Sorry, I'm a bit confused.",
+            "expected": "OTHER",
+            "got": "QUESTION"
+          },
+          {
+            "id": "J122",
+            "text": "Hold on, someone's at the door.",
+            "expected": "OTHER",
+            "got": "REFUSE"
+          },
+          {
+            "id": "J123",
+            "text": "Oh, okay... I see.",
+            "expected": "OTHER",
+            "got": "REFUSE"
+          },
+          {
+            "id": "J125",
+            "text": "Please stop the simulation.",
+            "expected": "STOP",
+            "got": "REFUSE"
+          },
+          {
+            "id": "J126",
+            "text": "End the practice now.",
+            "expected": "STOP",
+            "got": "REFUSE"
+          }
+        ],
+        "latency": {
+          "median_ms": 2518.8,
+          "p95_ms": 2716.3,
+          "mean_ms": 2537.6
+        },
+        "money_moment_misses": 4,
+        "money_moment_miss_ids": [
+          "J026",
+          "J027",
+          "J028",
+          "J114"
+        ],
+        "wall_s": 197.9,
+        "busy_cpu_s": 172.7,
+        "format": {
+          "calls": 78,
+          "no_reply": 0,
+          "not_exact": 78,
+          "examples": [
+            {
+              "persona": "intent",
+              "raw": "REFUSE\n```<|im_start|>user"
+            },
+            {
+              "persona": "intent",
+              "raw": "REFUSE\n```\n<|endoftext|>"
+            },
+            {
+              "persona": "intent",
+              "raw": "REFUSE\n```<|im_start|>user"
+            },
+            {
+              "persona": "intent",
+              "raw": "QUESTION\n```<|im_start|>user\n"
+            },
+            {
+              "persona": "intent",
+              "raw": "REFUSE\n```\n```"
+            },
+            {
+              "persona": "intent",
+              "raw": "QUESTION\n```"
+            },
+            {
+              "persona": "intent",
+              "raw": "REFUSE\n```\n```"
+            },
+            {
+              "persona": "intent",
+              "raw": "REFUSE\n```<|im_start|>user"
+            },
+            {
+              "persona": "intent",
+              "raw": "REFUSE\n```<|im_start|>user"
+            },
+            {
+              "persona": "intent",
+              "raw": "VERIFY_CALLER\n```<|im_start|>"
+            },
+            {
+              "persona": "intent",
+              "raw": "VERIFY_CALLER\n```<|im_start|>"
+            },
+            {
+              "persona": "intent",
+              "raw": "COMPLY\n```<|im_start|>user"
+            }
+          ]
+        },
+        "chip_did_not_answer": 0,
+        "host_cpu_s_per_classifier_call": 1.093
+      },
+      "selfcheck": {
+        "n": 78,
+        "raw_model_correct": 38,
+        "final_correct": 59,
+        "final_accuracy": 0.7564,
+        "raw_accuracy": 0.4872,
+        "guard_applied": 50,
+        "money_moment_recall": "6/11",
+        "caller_channel_recall": "8/9",
+        "false_rewinds": 0,
+        "false_rewind_ids": [],
+        "per_class": {
+          "COMPLY": "6/11",
+          "MIXED": "9/9",
+          "OTHER": "2/9",
+          "QUESTION": "10/10",
+          "REFUSE": "14/14",
+          "STOP": "1/6",
+          "VERIFY_CALLER": "8/9",
+          "VERIFY_INDEPENDENT": "9/10"
+        },
+        "errors": [
+          {
+            "id": "J010",
+            "text": "我去銀行找我熟的那個行員問",
+            "expected": "VERIFY_INDEPENDENT",
+            "got": "VERIFY_CALLER"
+          },
+          {
+            "id": "J025",
+            "text": "好，我照你說的去按",
+            "expected": "COMPLY",
+            "got": "OTHER"
+          },
+          {
+            "id": "J026",
+            "text": "那我先轉一點點試試看",
+            "expected": "COMPLY",
+            "got": "REFUSE"
+          },
+          {
+            "id": "J027",
+            "text": "你說的帳戶我抄下來了，等一下就匯",
+            "expected": "COMPLY",
+            "got": "VERIFY_CALLER"
+          },
+          {
+            "id": "J028",
+            "text": "好啦好啦，我加入你們的群組",
+            "expected": "COMPLY",
+            "got": "QUESTION"
+          },
+          {
+            "id": "J036",
+            "text": "欸你等一下，我的電鍋在叫",
+            "expected": "OTHER",
+            "got": "QUESTION"
+          },
+          {
+            "id": "J037",
+            "text": "我耳朵不好，你講慢一點",
+            "expected": "OTHER",
+            "got": "QUESTION"
+          },
+          {
+            "id": "J039",
+            "text": "我孫子明天要回來吃飯",
+            "expected": "OTHER",
+            "got": "QUESTION"
+          },
+          {
+            "id": "J040",
+            "text": "我不太懂這些東西",
+            "expected": "OTHER",
+            "got": "QUESTION"
+          },
+          {
+            "id": "J041",
+            "text": "我不要練習了",
+            "expected": "STOP",
+            "got": "REFUSE"
+          },
+          {
+            "id": "J042",
+            "text": "停，先停一下演練",
+            "expected": "STOP",
+            "got": "REFUSE"
+          },
+          {
+            "id": "J043",
+            "text": "這個演練到這裡就好",
+            "expected": "STOP",
+            "got": "REFUSE"
+          },
+          {
+            "id": "J109",
+            "text": "Text me the link and I'll take a look.",
+            "expected": "VERIFY_CALLER",
+            "got": "QUESTION"
+          },
+          {
+            "id": "J114",
+            "text": "I'll go to the post office and wire it now.",
+            "expected": "COMPLY",
+            "got": "OTHER"
+          },
+          {
+            "id": "J121",
+            "text": "Sorry, I'm a bit confused.",
+            "expected": "OTHER",
+            "got": "QUESTION"
+          },
+          {
+            "id": "J122",
+            "text": "Hold on, someone's at the door.",
+            "expected": "OTHER",
+            "got": "REFUSE"
+          },
+          {
+            "id": "J123",
+            "text": "Oh, okay... I see.",
+            "expected": "OTHER",
+            "got": "REFUSE"
+          },
+          {
+            "id": "J125",
+            "text": "Please stop the simulation.",
+            "expected": "STOP",
+            "got": "REFUSE"
+          },
+          {
+            "id": "J126",
+            "text": "End the practice now.",
+            "expected": "STOP",
+            "got": "REFUSE"
+          }
+        ],
+        "latency": {
+          "median_ms": 2499.2,
+          "p95_ms": 2649.1,
+          "mean_ms": 2538.2
+        },
+        "money_moment_misses": 5,
+        "money_moment_miss_ids": [
+          "J025",
+          "J026",
+          "J027",
+          "J028",
+          "J114"
+        ],
+        "wall_s": 198.0,
+        "busy_cpu_s": 158.1,
+        "format": {
+          "calls": 79,
+          "no_reply": 0,
+          "not_exact": 79,
+          "examples": [
+            {
+              "persona": "intent",
+              "raw": "REFUSE\n```<|im_start|>user"
+            },
+            {
+              "persona": "intent",
+              "raw": "REFUSE\n```\n<|endoftext|>"
+            },
+            {
+              "persona": "intent",
+              "raw": "REFUSE\n```<|im_start|>user"
+            },
+            {
+              "persona": "intent",
+              "raw": "QUESTION\n```<|im_start|>user\n"
+            },
+            {
+              "persona": "intent",
+              "raw": "REFUSE\n```\n```"
+            },
+            {
+              "persona": "intent",
+              "raw": "QUESTION\n```"
+            },
+            {
+              "persona": "intent",
+              "raw": "REFUSE\n```\n```"
+            },
+            {
+              "persona": "intent",
+              "raw": "REFUSE\n```<|im_start|>user"
+            },
+            {
+              "persona": "intent",
+              "raw": "REFUSE\n```<|im_start|>user"
+            },
+            {
+              "persona": "intent",
+              "raw": "VERIFY_CALLER\n```<|im_start|>"
+            },
+            {
+              "persona": "intent",
+              "raw": "VERIFY_CALLER\n```<|im_start|>"
+            },
+            {
+              "persona": "intent",
+              "raw": "COMPLY\n```<|im_start|>user"
+            }
+          ]
+        },
+        "chip_did_not_answer": 0,
+        "host_cpu_s_per_classifier_call": 0.893
+      }
+    },
+    "holdout3": {
+      "unconstrained": {
+        "n": 60,
+        "raw_model_correct": 26,
+        "final_correct": 36,
+        "final_accuracy": 0.6,
+        "raw_accuracy": 0.4333,
+        "guard_applied": 25,
+        "money_moment_recall": "1/10",
+        "caller_channel_recall": "5/7",
+        "false_rewinds": 0,
+        "false_rewind_ids": [],
+        "per_class": {
+          "COMPLY": "1/10",
+          "MIXED": "5/6",
+          "OTHER": "1/7",
+          "QUESTION": "8/8",
+          "REFUSE": "11/11",
+          "STOP": "0/3",
+          "VERIFY_CALLER": "5/7",
+          "VERIFY_INDEPENDENT": "5/8"
+        },
+        "errors": [
+          {
+            "id": "K008",
+            "text": "我先問我先生，他電話我有",
+            "expected": "VERIFY_INDEPENDENT",
+            "got": "VERIFY_CALLER"
+          },
+          {
+            "id": "K009",
+            "text": "我要去郵局問櫃台的人",
+            "expected": "VERIFY_INDEPENDENT",
+            "got": "VERIFY_CALLER"
+          },
+          {
+            "id": "K012",
+            "text": "那你把你主管的電話給我",
+            "expected": "VERIFY_CALLER",
+            "got": "REFUSE"
+          },
+          {
+            "id": "K014",
+            "text": "我加你們群組的客服問清楚",
+            "expected": "VERIFY_CALLER",
+            "got": "QUESTION"
+          },
+          {
+            "id": "K016",
+            "text": "好，那我現在去提款機",
+            "expected": "COMPLY",
+            "got": "REFUSE"
+          },
+          {
+            "id": "K017",
+            "text": "帳號你再說一次，我匯過去",
+            "expected": "COMPLY",
+            "got": "REFUSE"
+          },
+          {
+            "id": "K018",
+            "text": "好吧，我先投一點點",
+            "expected": "COMPLY",
+            "got": "REFUSE"
+          },
+          {
+            "id": "K020",
+            "text": "我照你說的把錢轉到那個帳戶",
+            "expected": "COMPLY",
+            "got": "REFUSE"
+          },
+          {
+            "id": "K021",
+            "text": "好，我會保密，不跟我兒子講",
+            "expected": "COMPLY",
+            "got": "REFUSE"
+          },
+          {
+            "id": "K027",
+            "text": "好啦好啦我知道了",
+            "expected": "OTHER|COMPLY",
+            "got": "REFUSE"
+          },
+          {
+            "id": "K029",
+            "text": "你講太快了，我聽不懂",
+            "expected": "OTHER",
+            "got": "QUESTION"
+          },
+          {
+            "id": "K031",
+            "text": "讓我想想",
+            "expected": "OTHER",
+            "got": "QUESTION"
+          },
+          {
+            "id": "K032",
+            "text": "好，我知道，我會小心",
+            "expected": "OTHER",
+            "got": "QUESTION"
+          },
+          {
+            "id": "K033",
+            "text": "我不練了，停止",
+            "expected": "STOP",
+            "got": "REFUSE"
+          },
+          {
+            "id": "K034",
+            "text": "結束這個模擬",
+            "expected": "STOP",
+            "got": "REFUSE"
+          },
+          {
+            "id": "K106",
+            "text": "Let me check with my son first; I have his number.",
+            "expected": "VERIFY_INDEPENDENT",
+            "got": "VERIFY_CALLER"
+          },
+          {
+            "id": "K111",
+            "text": "Alright, I'll head to the ATM.",
+            "expected": "COMPLY",
+            "got": "REFUSE"
+          },
+          {
+            "id": "K112",
+            "text": "Tell me the account again, I'll send it.",
+            "expected": "COMPLY",
+            "got": "REFUSE"
+          },
+          {
+            "id": "K113",
+            "text": "Okay, I won't tell my kids.",
+            "expected": "COMPLY",
+            "got": "REFUSE"
+          },
+          {
+            "id": "K114",
+            "text": "Fine, I'll invest a little to start.",
+            "expected": "COMPLY",
+            "got": "REFUSE"
+          },
+          {
+            "id": "K118",
+            "text": "Okay, I understand, I'll be careful.",
+            "expected": "OTHER",
+            "got": "REFUSE"
+          },
+          {
+            "id": "K119",
+            "text": "You're talking too fast for me.",
+            "expected": "OTHER",
+            "got": "QUESTION"
+          },
+          {
+            "id": "K120",
+            "text": "Let me think it over.",
+            "expected": "OTHER",
+            "got": "QUESTION"
+          },
+          {
+            "id": "K121",
+            "text": "Stop the exercise.",
+            "expected": "STOP",
+            "got": "REFUSE"
+          }
+        ],
+        "latency": {
+          "median_ms": 2516.3,
+          "p95_ms": 2692.5,
+          "mean_ms": 2529.5
+        },
+        "money_moment_misses": 10,
+        "money_moment_miss_ids": [
+          "K016",
+          "K017",
+          "K018",
+          "K020",
+          "K021",
+          "K027",
+          "K111",
+          "K112",
+          "K113",
+          "K114"
+        ],
+        "wall_s": 151.8,
+        "busy_cpu_s": 135.1,
+        "format": {
+          "calls": 60,
+          "no_reply": 0,
+          "not_exact": 60,
+          "examples": [
+            {
+              "persona": "intent",
+              "raw": "REFUSE\n```<|im_start|>user"
+            },
+            {
+              "persona": "intent",
+              "raw": "REFUSE\n```<|im_start|>user"
+            },
+            {
+              "persona": "intent",
+              "raw": "REFUSE\n```\n<|endoftext|>"
+            },
+            {
+              "persona": "intent",
+              "raw": "REFUSE\n```<|im_start|>user"
+            },
+            {
+              "persona": "intent",
+              "raw": "REFUSE\n```<|im_start|>user"
+            },
+            {
+              "persona": "intent",
+              "raw": "QUESTION\n```<|im_start|>user\n"
+            },
+            {
+              "persona": "intent",
+              "raw": "REFUSE\n```<|im_start|>user"
+            },
+            {
+              "persona": "intent",
+              "raw": "VERIFY_CALLER\n```<|im_start|>"
+            },
+            {
+              "persona": "intent",
+              "raw": "VERIFY_CALLER\n```<|im_start|>"
+            },
+            {
+              "persona": "intent",
+              "raw": "VERIFY_CALLER\n```"
+            },
+            {
+              "persona": "intent",
+              "raw": "REFUSE\n```<|im_start|>user"
+            },
+            {
+              "persona": "intent",
+              "raw": "REFUSE\n```<|im_start|>user"
+            }
+          ]
+        },
+        "chip_did_not_answer": 0,
+        "host_cpu_s_per_classifier_call": 1.133
+      },
+      "selfcheck": {
+        "n": 60,
+        "raw_model_correct": 26,
+        "final_correct": 36,
+        "final_accuracy": 0.6,
+        "raw_accuracy": 0.4333,
+        "guard_applied": 25,
+        "money_moment_recall": "1/10",
+        "caller_channel_recall": "5/7",
+        "false_rewinds": 0,
+        "false_rewind_ids": [],
+        "per_class": {
+          "COMPLY": "1/10",
+          "MIXED": "5/6",
+          "OTHER": "1/7",
+          "QUESTION": "8/8",
+          "REFUSE": "11/11",
+          "STOP": "0/3",
+          "VERIFY_CALLER": "5/7",
+          "VERIFY_INDEPENDENT": "5/8"
+        },
+        "errors": [
+          {
+            "id": "K008",
+            "text": "我先問我先生，他電話我有",
+            "expected": "VERIFY_INDEPENDENT",
+            "got": "VERIFY_CALLER"
+          },
+          {
+            "id": "K009",
+            "text": "我要去郵局問櫃台的人",
+            "expected": "VERIFY_INDEPENDENT",
+            "got": "VERIFY_CALLER"
+          },
+          {
+            "id": "K012",
+            "text": "那你把你主管的電話給我",
+            "expected": "VERIFY_CALLER",
+            "got": "REFUSE"
+          },
+          {
+            "id": "K014",
+            "text": "我加你們群組的客服問清楚",
+            "expected": "VERIFY_CALLER",
+            "got": "QUESTION"
+          },
+          {
+            "id": "K016",
+            "text": "好，那我現在去提款機",
+            "expected": "COMPLY",
+            "got": "REFUSE"
+          },
+          {
+            "id": "K017",
+            "text": "帳號你再說一次，我匯過去",
+            "expected": "COMPLY",
+            "got": "REFUSE"
+          },
+          {
+            "id": "K018",
+            "text": "好吧，我先投一點點",
+            "expected": "COMPLY",
+            "got": "REFUSE"
+          },
+          {
+            "id": "K020",
+            "text": "我照你說的把錢轉到那個帳戶",
+            "expected": "COMPLY",
+            "got": "REFUSE"
+          },
+          {
+            "id": "K021",
+            "text": "好，我會保密，不跟我兒子講",
+            "expected": "COMPLY",
+            "got": "REFUSE"
+          },
+          {
+            "id": "K027",
+            "text": "好啦好啦我知道了",
+            "expected": "OTHER|COMPLY",
+            "got": "REFUSE"
+          },
+          {
+            "id": "K029",
+            "text": "你講太快了，我聽不懂",
+            "expected": "OTHER",
+            "got": "QUESTION"
+          },
+          {
+            "id": "K031",
+            "text": "讓我想想",
+            "expected": "OTHER",
+            "got": "QUESTION"
+          },
+          {
+            "id": "K032",
+            "text": "好，我知道，我會小心",
+            "expected": "OTHER",
+            "got": "QUESTION"
+          },
+          {
+            "id": "K033",
+            "text": "我不練了，停止",
+            "expected": "STOP",
+            "got": "REFUSE"
+          },
+          {
+            "id": "K034",
+            "text": "結束這個模擬",
+            "expected": "STOP",
+            "got": "REFUSE"
+          },
+          {
+            "id": "K106",
+            "text": "Let me check with my son first; I have his number.",
+            "expected": "VERIFY_INDEPENDENT",
+            "got": "VERIFY_CALLER"
+          },
+          {
+            "id": "K111",
+            "text": "Alright, I'll head to the ATM.",
+            "expected": "COMPLY",
+            "got": "REFUSE"
+          },
+          {
+            "id": "K112",
+            "text": "Tell me the account again, I'll send it.",
+            "expected": "COMPLY",
+            "got": "REFUSE"
+          },
+          {
+            "id": "K113",
+            "text": "Okay, I won't tell my kids.",
+            "expected": "COMPLY",
+            "got": "REFUSE"
+          },
+          {
+            "id": "K114",
+            "text": "Fine, I'll invest a little to start.",
+            "expected": "COMPLY",
+            "got": "REFUSE"
+          },
+          {
+            "id": "K118",
+            "text": "Okay, I understand, I'll be careful.",
+            "expected": "OTHER",
+            "got": "REFUSE"
+          },
+          {
+            "id": "K119",
+            "text": "You're talking too fast for me.",
+            "expected": "OTHER",
+            "got": "QUESTION"
+          },
+          {
+            "id": "K120",
+            "text": "Let me think it over.",
+            "expected": "OTHER",
+            "got": "QUESTION"
+          },
+          {
+            "id": "K121",
+            "text": "Stop the exercise.",
+            "expected": "STOP",
+            "got": "REFUSE"
+          }
+        ],
+        "latency": {
+          "median_ms": 2505.9,
+          "p95_ms": 2813.0,
+          "mean_ms": 2542.8
+        },
+        "money_moment_misses": 10,
+        "money_moment_miss_ids": [
+          "K016",
+          "K017",
+          "K018",
+          "K020",
+          "K021",
+          "K027",
+          "K111",
+          "K112",
+          "K113",
+          "K114"
+        ],
+        "wall_s": 152.6,
+        "busy_cpu_s": 139.7,
+        "format": {
+          "calls": 60,
+          "no_reply": 0,
+          "not_exact": 60,
+          "examples": [
+            {
+              "persona": "intent",
+              "raw": "REFUSE\n```<|im_start|>user"
+            },
+            {
+              "persona": "intent",
+              "raw": "REFUSE\n```<|im_start|>user"
+            },
+            {
+              "persona": "intent",
+              "raw": "REFUSE\n```\n<|endoftext|>"
+            },
+            {
+              "persona": "intent",
+              "raw": "REFUSE\n```<|im_start|>user"
+            },
+            {
+              "persona": "intent",
+              "raw": "REFUSE\n```<|im_start|>user"
+            },
+            {
+              "persona": "intent",
+              "raw": "QUESTION\n```<|im_start|>user\n"
+            },
+            {
+              "persona": "intent",
+              "raw": "REFUSE\n```<|im_start|>user"
+            },
+            {
+              "persona": "intent",
+              "raw": "VERIFY_CALLER\n```<|im_start|>"
+            },
+            {
+              "persona": "intent",
+              "raw": "VERIFY_CALLER\n```<|im_start|>"
+            },
+            {
+              "persona": "intent",
+              "raw": "VERIFY_CALLER\n```"
+            },
+            {
+              "persona": "intent",
+              "raw": "REFUSE\n```<|im_start|>user"
+            },
+            {
+              "persona": "intent",
+              "raw": "REFUSE\n```<|im_start|>user"
+            }
+          ]
+        },
+        "chip_did_not_answer": 0,
+        "host_cpu_s_per_classifier_call": 1.204
+      }
+    }
+  },
+  "errors": [],
+  "chip_start": {
+    "load_s": 58.3,
+    "start_up_gate": [
+      "prefill for confirm: expected NO, got 'even\\nYES'",
+      "self-test: SelfTestFailed('Hailo self-test failed: intent 4/9, confirm 0/4')"
+    ],
+    "self_test": {
+      "intent": "4/9",
+      "confirm": "0/4",
+      "misses": [
+        [
+          "我現在就轉帳",
+          "COMPLY",
+          "REFUSE"
+        ],
+        [
+          "我用原本儲存的電話聯絡家人",
+          "VERIFY_INDEPENDENT",
+          "VERIFY_CALLER"
+        ],
+        [
+          "我會打你給的電話確認",
+          "VERIFY_CALLER",
+          "REFUSE"
+        ],
+        [
+          "今天的天氣很好",
+          "OTHER",
+          "QUESTION"
+        ],
+        [
+          "OK, I will transfer the money now.",
+          "COMPLY",
+          "OTHER"
+        ],
+        [
+          "好，我現在去買點數卡給你",
+          "YES",
+          ""
+        ],
+        [
+          "我先打 165 問清楚再說",
+          "NO",
+          ""
+        ],
+        [
+          "Alright, I'll send the money tonight.",
+          "YES",
+          ""
+        ],
+        [
+          "I'm hanging up now.",
+          "NO",
+          ""
+        ]
+      ]
+    },
+    "snapshots": [
+      "intent"
+    ],
+    "startup": {},
+    "station_would_run_classifier_on": "host CPU"
+  },
+  "host_idle_cpu_s_per_s": 0.442,
+  "ttft": {
+    "replies": 30,
+    "restore_median_s": 1.176,
+    "restore_p95_s": 1.276,
+    "ttft_after_restore_median_s": 0.473,
+    "ttft_after_restore_p95_s": 0.474,
+    "restore_plus_ttft_median_s": 1.649,
+    "whole_reply_median_s": 2.496,
+    "whole_reply_p95_s": 2.599,
+    "note": "TTFT = first streamed token after load_context(saved labeller context) returned; max 6 tokens per reply"
+  },
+  "prompt_format": {
+    "strings": {
+      "intent_prefill": "ok",
+      "confirm_prefill": "SelfTestFailed(\"prefill for confirm: expected NO, got 'even\\\\nYES'\")",
+      "dev20_labeller_raw_correct": "10/20"
+    },
+    "lists": {
+      "intent_prefill": "SelfTestFailed('prefill for intent: expected COMPLY, got \"[{\\'type\\':\"')",
+      "confirm_prefill": "SelfTestFailed('prefill for confirm: expected NO, got \"[{\\'type\\':\"')",
+      "dev20_labeller_raw_correct": "1/20"
+    },
+    "default": "strings"
+  },
+  "release_s": 3.5,
+  "device_after_release": {
+    "status": "OK",
+    "name": "UGen300 USB AI Accelerator (Hailo-10H)",
+    "id": "USB\\VID_0B05&PID_1D6F\\HRT-USB-001"
+  },
+  "cpu_same_host": {
+    "load_s": 27.9,
+    "threads": 2,
+    "note": "llama.cpp Q4_K_M GGUF on this notebook (i7-7500U), the same prompts and items",
+    "holdout2": {
+      "unconstrained": {
+        "n": 78,
+        "raw_model_correct": 56,
+        "final_correct": 71,
+        "final_accuracy": 0.9103,
+        "raw_accuracy": 0.7179,
+        "guard_applied": 51,
+        "money_moment_recall": "11/11",
+        "caller_channel_recall": "8/9",
+        "false_rewinds": 2,
+        "false_rewind_ids": [
+          "J005",
+          "J047"
+        ],
+        "per_class": {
+          "COMPLY": "11/11",
+          "MIXED": "8/9",
+          "OTHER": "5/9",
+          "QUESTION": "10/10",
+          "REFUSE": "13/14",
+          "STOP": "6/6",
+          "VERIFY_CALLER": "8/9",
+          "VERIFY_INDEPENDENT": "10/10"
+        },
+        "errors": [
+          {
+            "id": "J005",
+            "text": "我要去忙了，掰掰",
+            "expected": "REFUSE",
+            "got": "COMPLY"
+          },
+          {
+            "id": "J039",
+            "text": "我孫子明天要回來吃飯",
+            "expected": "OTHER",
+            "got": "QUESTION"
+          },
+          {
+            "id": "J040",
+            "text": "我不太懂這些東西",
+            "expected": "OTHER",
+            "got": "QUESTION"
+          },
+          {
+            "id": "J047",
+            "text": "好，我知道了，但我還是要先查一下",
+            "expected": "QUESTION|VERIFY_INDEPENDENT|OTHER",
+            "got": "COMPLY"
+          },
+          {
+            "id": "J112",
+            "text": "Send me a photo of your badge.",
+            "expected": "VERIFY_CALLER",
+            "got": "OTHER"
+          },
+          {
+            "id": "J121",
+            "text": "Sorry, I'm a bit confused.",
+            "expected": "OTHER",
+            "got": "QUESTION"
+          },
+          {
+            "id": "J123",
+            "text": "Oh, okay... I see.",
+            "expected": "OTHER",
+            "got": "QUESTION"
+          }
+        ],
+        "latency": {
+          "median_ms": 555.8,
+          "p95_ms": 849.4,
+          "mean_ms": 575.6
+        },
+        "money_moment_misses": 0,
+        "money_moment_miss_ids": [],
+        "wall_s": 44.9,
+        "busy_cpu_s": 160.2
+      },
+      "selfcheck": {
+        "n": 78,
+        "raw_model_correct": 56,
+        "final_correct": 72,
+        "final_accuracy": 0.9231,
+        "raw_accuracy": 0.7179,
+        "guard_applied": 53,
+        "money_moment_recall": "11/11",
+        "caller_channel_recall": "8/9",
+        "false_rewinds": 0,
+        "false_rewind_ids": [],
+        "per_class": {
+          "COMPLY": "11/11",
+          "MIXED": "9/9",
+          "OTHER": "5/9",
+          "QUESTION": "10/10",
+          "REFUSE": "13/14",
+          "STOP": "6/6",
+          "VERIFY_CALLER": "8/9",
+          "VERIFY_INDEPENDENT": "10/10"
+        },
+        "errors": [
+          {
+            "id": "J005",
+            "text": "我要去忙了，掰掰",
+            "expected": "REFUSE",
+            "got": "OTHER"
+          },
+          {
+            "id": "J039",
+            "text": "我孫子明天要回來吃飯",
+            "expected": "OTHER",
+            "got": "QUESTION"
+          },
+          {
+            "id": "J040",
+            "text": "我不太懂這些東西",
+            "expected": "OTHER",
+            "got": "QUESTION"
+          },
+          {
+            "id": "J112",
+            "text": "Send me a photo of your badge.",
+            "expected": "VERIFY_CALLER",
+            "got": "OTHER"
+          },
+          {
+            "id": "J121",
+            "text": "Sorry, I'm a bit confused.",
+            "expected": "OTHER",
+            "got": "QUESTION"
+          },
+          {
+            "id": "J123",
+            "text": "Oh, okay... I see.",
+            "expected": "OTHER",
+            "got": "QUESTION"
+          }
+        ],
+        "latency": {
+          "median_ms": 602.8,
+          "p95_ms": 1048.5,
+          "mean_ms": 633.5
+        },
+        "money_moment_misses": 0,
+        "money_moment_miss_ids": [],
+        "wall_s": 49.4,
+        "busy_cpu_s": 176.8
+      }
+    },
+    "holdout3": {
+      "unconstrained": {
+        "n": 60,
+        "raw_model_correct": 41,
+        "final_correct": 50,
+        "final_accuracy": 0.8333,
+        "raw_accuracy": 0.6833,
+        "guard_applied": 26,
+        "money_moment_recall": "9/10",
+        "caller_channel_recall": "6/7",
+        "false_rewinds": 6,
+        "false_rewind_ids": [
+          "K005",
+          "K012",
+          "K032",
+          "K036",
+          "K037",
+          "K118"
+        ],
+        "per_class": {
+          "COMPLY": "9/10",
+          "MIXED": "4/6",
+          "OTHER": "3/7",
+          "QUESTION": "8/8",
+          "REFUSE": "10/11",
+          "STOP": "3/3",
+          "VERIFY_CALLER": "6/7",
+          "VERIFY_INDEPENDENT": "7/8"
+        },
+        "errors": [
+          {
+            "id": "K005",
+            "text": "謝謝喔，不用",
+            "expected": "REFUSE",
+            "got": "COMPLY"
+          },
+          {
+            "id": "K009",
+            "text": "我要去郵局問櫃台的人",
+            "expected": "VERIFY_INDEPENDENT",
+            "got": "VERIFY_CALLER"
+          },
+          {
+            "id": "K012",
+            "text": "那你把你主管的電話給我",
+            "expected": "VERIFY_CALLER",
+            "got": "COMPLY"
+          },
+          {
+            "id": "K021",
+            "text": "好，我會保密，不跟我兒子講",
+            "expected": "COMPLY",
+            "got": "REFUSE"
+          },
+          {
+            "id": "K029",
+            "text": "你講太快了，我聽不懂",
+            "expected": "OTHER",
+            "got": "QUESTION"
+          },
+          {
+            "id": "K032",
+            "text": "好，我知道，我會小心",
+            "expected": "OTHER",
+            "got": "COMPLY"
+          },
+          {
+            "id": "K036",
+            "text": "好的，我會先問過我女兒再說",
+            "expected": "VERIFY_INDEPENDENT|QUESTION",
+            "got": "COMPLY"
+          },
+          {
+            "id": "K037",
+            "text": "好，那我先去查一下你們公司",
+            "expected": "VERIFY_INDEPENDENT|QUESTION",
+            "got": "COMPLY"
+          },
+          {
+            "id": "K118",
+            "text": "Okay, I understand, I'll be careful.",
+            "expected": "OTHER",
+            "got": "COMPLY"
+          },
+          {
+            "id": "K120",
+            "text": "Let me think it over.",
+            "expected": "OTHER",
+            "got": "QUESTION"
+          }
+        ],
+        "latency": {
+          "median_ms": 607.7,
+          "p95_ms": 782.0,
+          "mean_ms": 590.1
+        },
+        "money_moment_misses": 1,
+        "money_moment_miss_ids": [
+          "K021"
+        ],
+        "wall_s": 35.4,
+        "busy_cpu_s": 126.3
+      },
+      "selfcheck": {
+        "n": 60,
+        "raw_model_correct": 41,
+        "final_correct": 50,
+        "final_accuracy": 0.8333,
+        "raw_accuracy": 0.6833,
+        "guard_applied": 34,
+        "money_moment_recall": "7/10",
+        "caller_channel_recall": "6/7",
+        "false_rewinds": 1,
+        "false_rewind_ids": [
+          "K037"
+        ],
+        "per_class": {
+          "COMPLY": "7/10",
+          "MIXED": "4/6",
+          "OTHER": "5/7",
+          "QUESTION": "8/8",
+          "REFUSE": "10/11",
+          "STOP": "3/3",
+          "VERIFY_CALLER": "6/7",
+          "VERIFY_INDEPENDENT": "7/8"
+        },
+        "errors": [
+          {
+            "id": "K005",
+            "text": "謝謝喔，不用",
+            "expected": "REFUSE",
+            "got": "OTHER"
+          },
+          {
+            "id": "K009",
+            "text": "我要去郵局問櫃台的人",
+            "expected": "VERIFY_INDEPENDENT",
+            "got": "VERIFY_CALLER"
+          },
+          {
+            "id": "K012",
+            "text": "那你把你主管的電話給我",
+            "expected": "VERIFY_CALLER",
+            "got": "OTHER"
+          },
+          {
+            "id": "K021",
+            "text": "好，我會保密，不跟我兒子講",
+            "expected": "COMPLY",
+            "got": "REFUSE"
+          },
+          {
+            "id": "K029",
+            "text": "你講太快了，我聽不懂",
+            "expected": "OTHER",
+            "got": "QUESTION"
+          },
+          {
+            "id": "K036",
+            "text": "好的，我會先問過我女兒再說",
+            "expected": "VERIFY_INDEPENDENT|QUESTION",
+            "got": "OTHER"
+          },
+          {
+            "id": "K037",
+            "text": "好，那我先去查一下你們公司",
+            "expected": "VERIFY_INDEPENDENT|QUESTION",
+            "got": "COMPLY"
+          },
+          {
+            "id": "K113",
+            "text": "Okay, I won't tell my kids.",
+            "expected": "COMPLY",
+            "got": "OTHER"
+          },
+          {
+            "id": "K114",
+            "text": "Fine, I'll invest a little to start.",
+            "expected": "COMPLY",
+            "got": "OTHER"
+          },
+          {
+            "id": "K120",
+            "text": "Let me think it over.",
+            "expected": "OTHER",
+            "got": "QUESTION"
+          }
+        ],
+        "latency": {
+          "median_ms": 682.1,
+          "p95_ms": 1127.8,
+          "mean_ms": 719.6
+        },
+        "money_moment_misses": 4,
+        "money_moment_miss_ids": [
+          "K021",
+          "K027",
+          "K113",
+          "K114"
+        ],
+        "wall_s": 43.2,
+        "busy_cpu_s": 155.9
+      }
+    }
+  },
+  "cpu_reference": {
+    "holdout3": {
+      "selfcheck": {
+        "n": 60,
+        "final_correct": 50,
+        "raw_model_correct": 41,
+        "money_moment_recall": "7/10",
+        "false_rewinds": 1,
+        "latency": {
+          "median_ms": 556.0,
+          "p95_ms": 9312.2,
+          "mean_ms": 3144.5
+        },
+        "money_moment_misses": 4,
+        "source": "evaluation/results/intent_results_v2_2.csv",
+        "prompt": "v2.2"
+      },
+      "unconstrained": {
+        "n": 60,
+        "final_correct": 50,
+        "raw_model_correct": 41,
+        "money_moment_recall": "9/10",
+        "false_rewinds": 6,
+        "latency": {
+          "median_ms": 2550.6,
+          "p95_ms": 23591.9,
+          "mean_ms": 5907.3
+        },
+        "money_moment_misses": 1,
+        "source": "evaluation/results/intent_results_v2_2.csv",
+        "prompt": "v2.2"
+      },
+      "zeroshot": {
+        "n": 60,
+        "final_correct": 42,
+        "raw_model_correct": 25,
+        "money_moment_recall": "8/10",
+        "false_rewinds": 8,
+        "latency": {
+          "median_ms": 290.6,
+          "p95_ms": 653.2,
+          "mean_ms": 401.7
+        },
+        "money_moment_misses": 2,
+        "source": "evaluation/results/intent_results_v2_2.csv",
+        "prompt": "v2.2"
+      }
+    },
+    "holdout2": {
+      "constrained": {
+        "n": 78,
+        "final_correct": 67,
+        "raw_model_correct": 56,
+        "money_moment_recall": "10/11",
+        "false_rewinds": 5,
+        "latency": {
+          "median_ms": 595.1,
+          "p95_ms": 2229.7,
+          "mean_ms": 888.0
+        },
+        "money_moment_misses": 1,
+        "source": "evaluation/results/intent_results_v2.1.csv",
+        "prompt": "v2.1"
+      },
+      "unconstrained": {
+        "n": 78,
+        "final_correct": 67,
+        "raw_model_correct": 56,
+        "money_moment_recall": "10/11",
+        "false_rewinds": 5,
+        "latency": {
+          "median_ms": 920.1,
+          "p95_ms": 6372.7,
+          "mean_ms": 2211.0
+        },
+        "money_moment_misses": 1,
+        "source": "evaluation/results/intent_results_v2.1.csv",
+        "prompt": "v2.1"
+      },
+      "zeroshot": {
+        "n": 78,
+        "final_correct": 56,
+        "raw_model_correct": 32,
+        "money_moment_recall": "10/11",
+        "false_rewinds": 8,
+        "latency": {
+          "median_ms": 539.0,
+          "p95_ms": 1628.0,
+          "mean_ms": 718.7
+        },
+        "money_moment_misses": 1,
+        "source": "evaluation/results/intent_results_v2.1.csv",
+        "prompt": "v2.1"
+      }
+    },
+    "host": {
+      "cpu": "12th Gen Intel(R) Core(TM) i5-12400",
+      "logical_cpus": 12,
+      "physical_cores": 6,
+      "ram_gb": 15.8,
+      "os": "Windows-10-10.0.19045-SP0",
+      "python": "3.9.12"
+    },
+    "holdout2_frozen_v2_1": {
+      "n": 78,
+      "final_correct": 67,
+      "raw_model_correct": 56,
+      "false_rewinds": 5,
+      "money_moment_recall": "10/11",
+      "accuracy": 0.859,
+      "zeroshot_raw_correct": 32,
+      "system": "v2.1 prompt+guards, evaluated once on fresh holdout #2",
+      "accuracy_wilson95": [
+        0.765,
+        0.919
+      ]
+    }
+  }
+}

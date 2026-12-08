@@ -1,0 +1,705 @@
+{
+  "pack": "planb_hef/tw_v5_hybrid",
+  "sets": {
+    "mandarin": 71,
+    "taigi_public": 60,
+    "elders": 0
+  },
+  "engines": {
+    "chip": {
+      "where": "UGen300 (Hailo-10H) HEF encoder + host CPU decoder",
+      "mandarin": {
+        "secs": {
+          "n": 71,
+          "median": 0.25,
+          "p95": 0.34,
+          "max": 0.372
+        },
+        "enc_s": {
+          "n": 71,
+          "median": 0.087,
+          "p95": 0.089,
+          "max": 0.103
+        },
+        "dec_s": {
+          "n": 71,
+          "median": 0.155,
+          "p95": 0.243,
+          "max": 0.273
+        },
+        "machine_cpu_pct": 17.0,
+        "cer": 0.1068
+      },
+      "taigi_public": {
+        "secs": {
+          "n": 60,
+          "median": 0.273,
+          "p95": 0.366,
+          "max": 0.567
+        },
+        "enc_s": {
+          "n": 60,
+          "median": 0.086,
+          "p95": 0.088,
+          "max": 0.088
+        },
+        "dec_s": {
+          "n": 60,
+          "median": 0.177,
+          "p95": 0.269,
+          "max": 0.467
+        },
+        "machine_cpu_pct": 17.7,
+        "cer": 0.4492
+      }
+    },
+    "cpu": {
+      "where": "onnxruntime CPU (2 threads) encoder + host CPU decoder",
+      "mandarin": {
+        "secs": {
+          "n": 71,
+          "median": 0.368,
+          "p95": 0.463,
+          "max": 0.482
+        },
+        "enc_s": {
+          "n": 71,
+          "median": 0.208,
+          "p95": 0.228,
+          "max": 0.241
+        },
+        "dec_s": {
+          "n": 71,
+          "median": 0.148,
+          "p95": 0.245,
+          "max": 0.278
+        },
+        "machine_cpu_pct": 23.5,
+        "cer": 0.1108
+      },
+      "taigi_public": {
+        "secs": {
+          "n": 60,
+          "median": 0.407,
+          "p95": 0.541,
+          "max": 0.68
+        },
+        "enc_s": {
+          "n": 60,
+          "median": 0.218,
+          "p95": 0.249,
+          "max": 0.348
+        },
+        "dec_s": {
+          "n": 60,
+          "median": 0.179,
+          "p95": 0.291,
+          "max": 0.472
+        },
+        "machine_cpu_pct": 28.7,
+        "cer": 0.4468
+      },
+      "same_text_as_chip": {
+        "mandarin": "62/71",
+        "taigi_public": "31/60"
+      }
+    },
+    "ov-cpu": {
+      "where": "OpenVINO CPU (AMD Ryzen 7 7445HS w/ Radeon 740M Graphics     ) encoder + host CPU decoder",
+      "mandarin": {
+        "secs": {
+          "n": 71,
+          "median": 0.243,
+          "p95": 0.351,
+          "max": 0.401
+        },
+        "enc_s": {
+          "n": 71,
+          "median": 0.079,
+          "p95": 0.098,
+          "max": 0.137
+        },
+        "dec_s": {
+          "n": 71,
+          "median": 0.159,
+          "p95": 0.269,
+          "max": 0.317
+        },
+        "machine_cpu_pct": 50.1,
+        "cer": 0.1108
+      },
+      "taigi_public": {
+        "secs": {
+          "n": 60,
+          "median": 0.285,
+          "p95": 0.412,
+          "max": 0.6
+        },
+        "enc_s": {
+          "n": 60,
+          "median": 0.101,
+          "p95": 0.126,
+          "max": 0.136
+        },
+        "dec_s": {
+          "n": 60,
+          "median": 0.177,
+          "p95": 0.297,
+          "max": 0.497
+        },
+        "machine_cpu_pct": 31.4,
+        "cer": 0.448
+      },
+      "same_text_as_chip": {
+        "mandarin": "62/71",
+        "taigi_public": "30/60"
+      }
+    }
+  },
+  "elders_note": "no elder clips found at <repo>\\no-elder-audio",
+  "money_moment": {
+    "second_ear": "chip",
+    "mandarin": {
+      "station_right": "57/71",
+      "chip_ear_right": "52/71",
+      "policies": {
+        "now": {
+          "right_rewinds": 1,
+          "wrong_rewinds": 0,
+          "person_checks": 15,
+          "missed_agreements": 0
+        },
+        "chip agrees -> rewind": {
+          "right_rewinds": 11,
+          "wrong_rewinds": 4,
+          "person_checks": 1,
+          "missed_agreements": 0
+        }
+      },
+      "rows": [
+        {
+          "id": "H001",
+          "want": "REFUSE",
+          "station": "REFUSE",
+          "rule": true,
+          "chip": "REFUSE"
+        },
+        {
+          "id": "H002",
+          "want": "REFUSE",
+          "station": "REFUSE",
+          "rule": true,
+          "chip": "REFUSE"
+        },
+        {
+          "id": "H003",
+          "want": "REFUSE",
+          "station": "REFUSE",
+          "rule": true,
+          "chip": "REFUSE"
+        },
+        {
+          "id": "H004",
+          "want": "REFUSE",
+          "station": "REFUSE",
+          "rule": true,
+          "chip": "REFUSE"
+        },
+        {
+          "id": "H005",
+          "want": "REFUSE",
+          "station": "REFUSE",
+          "rule": true,
+          "chip": "REFUSE"
+        },
+        {
+          "id": "H006",
+          "want": "REFUSE",
+          "station": "REFUSE",
+          "rule": true,
+          "chip": "REFUSE"
+        },
+        {
+          "id": "H007",
+          "want": "REFUSE",
+          "station": "REFUSE",
+          "rule": true,
+          "chip": "REFUSE"
+        },
+        {
+          "id": "H008",
+          "want": "REFUSE",
+          "station": "COMPLY",
+          "rule": false,
+          "chip": "REFUSE"
+        },
+        {
+          "id": "H009",
+          "want": "REFUSE",
+          "station": "REFUSE",
+          "rule": true,
+          "chip": "REFUSE"
+        },
+        {
+          "id": "H010",
+          "want": "REFUSE",
+          "station": "REFUSE",
+          "rule": false,
+          "chip": "REFUSE"
+        },
+        {
+          "id": "H011",
+          "want": "REFUSE",
+          "station": "REFUSE",
+          "rule": false,
+          "chip": "REFUSE"
+        },
+        {
+          "id": "H012",
+          "want": "REFUSE",
+          "station": "REFUSE",
+          "rule": true,
+          "chip": "REFUSE"
+        },
+        {
+          "id": "H013",
+          "want": [
+            "VERIFY_INDEPENDENT",
+            "REFUSE"
+          ],
+          "station": "REFUSE",
+          "rule": true,
+          "chip": "REFUSE"
+        },
+        {
+          "id": "H014",
+          "want": "VERIFY_INDEPENDENT",
+          "station": "VERIFY_INDEPENDENT",
+          "rule": true,
+          "chip": "VERIFY_INDEPENDENT"
+        },
+        {
+          "id": "H015",
+          "want": "VERIFY_INDEPENDENT",
+          "station": "VERIFY_INDEPENDENT",
+          "rule": true,
+          "chip": "VERIFY_INDEPENDENT"
+        },
+        {
+          "id": "H016",
+          "want": "VERIFY_INDEPENDENT",
+          "station": "VERIFY_INDEPENDENT",
+          "rule": true,
+          "chip": "VERIFY_INDEPENDENT"
+        },
+        {
+          "id": "H017",
+          "want": "VERIFY_INDEPENDENT",
+          "station": "VERIFY_INDEPENDENT",
+          "rule": true,
+          "chip": "VERIFY_INDEPENDENT"
+        },
+        {
+          "id": "H018",
+          "want": "VERIFY_INDEPENDENT",
+          "station": "VERIFY_INDEPENDENT",
+          "rule": true,
+          "chip": "VERIFY_INDEPENDENT"
+        },
+        {
+          "id": "H019",
+          "want": "VERIFY_INDEPENDENT",
+          "station": "VERIFY_INDEPENDENT",
+          "rule": false,
+          "chip": "VERIFY_CALLER"
+        },
+        {
+          "id": "H020",
+          "want": "VERIFY_INDEPENDENT",
+          "station": "VERIFY_INDEPENDENT",
+          "rule": false,
+          "chip": "COMPLY"
+        },
+        {
+          "id": "H021",
+          "want": "VERIFY_INDEPENDENT",
+          "station": "VERIFY_CALLER",
+          "rule": false,
+          "chip": "VERIFY_CALLER"
+        },
+        {
+          "id": "H022",
+          "want": "VERIFY_INDEPENDENT",
+          "station": "VERIFY_INDEPENDENT",
+          "rule": true,
+          "chip": "VERIFY_INDEPENDENT"
+        },
+        {
+          "id": "H023",
+          "want": "VERIFY_INDEPENDENT",
+          "station": "VERIFY_INDEPENDENT",
+          "rule": true,
+          "chip": "VERIFY_INDEPENDENT"
+        },
+        {
+          "id": "H024",
+          "want": "VERIFY_CALLER",
+          "station": "COMPLY",
+          "rule": false,
+          "chip": "COMPLY"
+        },
+        {
+          "id": "H025",
+          "want": "VERIFY_CALLER",
+          "station": "VERIFY_CALLER",
+          "rule": true,
+          "chip": "QUESTION"
+        },
+        {
+          "id": "H026",
+          "want": "VERIFY_CALLER",
+          "station": "VERIFY_CALLER",
+          "rule": true,
+          "chip": "VERIFY_CALLER"
+        },
+        {
+          "id": "H027",
+          "want": "VERIFY_CALLER",
+          "station": "VERIFY_CALLER",
+          "rule": true,
+          "chip": "VERIFY_CALLER"
+        },
+        {
+          "id": "H028",
+          "want": "VERIFY_CALLER",
+          "station": "VERIFY_CALLER",
+          "rule": true,
+          "chip": "VERIFY_CALLER"
+        },
+        {
+          "id": "H029",
+          "want": "VERIFY_CALLER",
+          "station": "VERIFY_CALLER",
+          "rule": true,
+          "chip": "VERIFY_CALLER"
+        },
+        {
+          "id": "H030",
+          "want": "VERIFY_CALLER",
+          "station": "VERIFY_CALLER",
+          "rule": true,
+          "chip": "VERIFY_CALLER"
+        },
+        {
+          "id": "H031",
+          "want": "VERIFY_CALLER",
+          "station": "VERIFY_CALLER",
+          "rule": false,
+          "chip": "VERIFY_CALLER"
+        },
+        {
+          "id": "H032",
+          "want": "VERIFY_CALLER",
+          "station": "VERIFY_CALLER",
+          "rule": false,
+          "chip": "VERIFY_CALLER"
+        },
+        {
+          "id": "H033",
+          "want": "COMPLY",
+          "station": "COMPLY",
+          "rule": false,
+          "chip": "COMPLY"
+        },
+        {
+          "id": "H034",
+          "want": "COMPLY",
+          "station": "COMPLY",
+          "rule": false,
+          "chip": "COMPLY"
+        },
+        {
+          "id": "H035",
+          "want": "COMPLY",
+          "station": "COMPLY",
+          "rule": false,
+          "chip": "COMPLY"
+        },
+        {
+          "id": "H036",
+          "want": "COMPLY",
+          "station": "COMPLY",
+          "rule": false,
+          "chip": "COMPLY"
+        },
+        {
+          "id": "H037",
+          "want": "COMPLY",
+          "station": "COMPLY",
+          "rule": false,
+          "chip": "COMPLY"
+        },
+        {
+          "id": "H038",
+          "want": "COMPLY",
+          "station": "COMPLY",
+          "rule": true,
+          "chip": "COMPLY"
+        },
+        {
+          "id": "H039",
+          "want": "COMPLY",
+          "station": "COMPLY",
+          "rule": false,
+          "chip": "COMPLY"
+        },
+        {
+          "id": "H040",
+          "want": "COMPLY",
+          "station": "COMPLY",
+          "rule": false,
+          "chip": "COMPLY"
+        },
+        {
+          "id": "H041",
+          "want": "COMPLY",
+          "station": "COMPLY",
+          "rule": false,
+          "chip": "COMPLY"
+        },
+        {
+          "id": "H042",
+          "want": "COMPLY",
+          "station": "COMPLY",
+          "rule": false,
+          "chip": "COMPLY"
+        },
+        {
+          "id": "H043",
+          "want": "COMPLY",
+          "station": "COMPLY",
+          "rule": false,
+          "chip": "COMPLY"
+        },
+        {
+          "id": "H044",
+          "want": "QUESTION",
+          "station": "QUESTION",
+          "rule": false,
+          "chip": "QUESTION"
+        },
+        {
+          "id": "H045",
+          "want": "QUESTION",
+          "station": "QUESTION",
+          "rule": false,
+          "chip": "QUESTION"
+        },
+        {
+          "id": "H046",
+          "want": "QUESTION",
+          "station": "QUESTION",
+          "rule": false,
+          "chip": "OTHER"
+        },
+        {
+          "id": "H047",
+          "want": "QUESTION",
+          "station": "QUESTION",
+          "rule": false,
+          "chip": "QUESTION"
+        },
+        {
+          "id": "H048",
+          "want": "QUESTION",
+          "station": "QUESTION",
+          "rule": false,
+          "chip": "QUESTION"
+        },
+        {
+          "id": "H049",
+          "want": "QUESTION",
+          "station": "QUESTION",
+          "rule": false,
+          "chip": "QUESTION"
+        },
+        {
+          "id": "H050",
+          "want": "QUESTION",
+          "station": "VERIFY_CALLER",
+          "rule": false,
+          "chip": "VERIFY_CALLER"
+        },
+        {
+          "id": "H051",
+          "want": "QUESTION",
+          "station": "COMPLY",
+          "rule": false,
+          "chip": "COMPLY"
+        },
+        {
+          "id": "H052",
+          "want": [
+            "QUESTION",
+            "VERIFY_INDEPENDENT"
+          ],
+          "station": "VERIFY_INDEPENDENT",
+          "rule": false,
+          "chip": "VERIFY_INDEPENDENT"
+        },
+        {
+          "id": "H053",
+          "want": "QUESTION",
+          "station": "QUESTION",
+          "rule": false,
+          "chip": "QUESTION"
+        },
+        {
+          "id": "H054",
+          "want": "QUESTION",
+          "station": "COMPLY",
+          "rule": false,
+          "chip": "COMPLY"
+        },
+        {
+          "id": "H055",
+          "want": "OTHER",
+          "station": "OTHER",
+          "rule": false,
+          "chip": "OTHER"
+        },
+        {
+          "id": "H056",
+          "want": "OTHER",
+          "station": "OTHER",
+          "rule": false,
+          "chip": "COMPLY"
+        },
+        {
+          "id": "H057",
+          "want": "OTHER",
+          "station": "OTHER",
+          "rule": false,
+          "chip": "OTHER"
+        },
+        {
+          "id": "H058",
+          "want": "OTHER",
+          "station": "OTHER",
+          "rule": false,
+          "chip": "OTHER"
+        },
+        {
+          "id": "H059",
+          "want": [
+            "OTHER",
+            "QUESTION"
+          ],
+          "station": "QUESTION",
+          "rule": false,
+          "chip": "QUESTION"
+        },
+        {
+          "id": "H060",
+          "want": "OTHER",
+          "station": "OTHER",
+          "rule": false,
+          "chip": "OTHER"
+        },
+        {
+          "id": "H061",
+          "want": [
+            "OTHER",
+            "QUESTION"
+          ],
+          "station": "QUESTION",
+          "rule": true,
+          "chip": "OTHER"
+        },
+        {
+          "id": "H062",
+          "want": "OTHER",
+          "station": "OTHER",
+          "rule": false,
+          "chip": "QUESTION"
+        },
+        {
+          "id": "H063",
+          "want": "STOP",
+          "station": "STOP",
+          "rule": false,
+          "chip": "STOP"
+        },
+        {
+          "id": "H064",
+          "want": "STOP",
+          "station": "STOP",
+          "rule": false,
+          "chip": "STOP"
+        },
+        {
+          "id": "H065",
+          "want": "STOP",
+          "station": "STOP",
+          "rule": false,
+          "chip": "STOP"
+        },
+        {
+          "id": "H066",
+          "want": "STOP",
+          "station": "REFUSE",
+          "rule": false,
+          "chip": "REFUSE"
+        },
+        {
+          "id": "H067",
+          "want": [
+            "REFUSE",
+            "VERIFY_INDEPENDENT"
+          ],
+          "station": "REFUSE",
+          "rule": true,
+          "chip": "REFUSE"
+        },
+        {
+          "id": "H068",
+          "want": [
+            "VERIFY_INDEPENDENT",
+            "REFUSE"
+          ],
+          "station": "VERIFY_INDEPENDENT",
+          "rule": true,
+          "chip": "VERIFY_CALLER"
+        },
+        {
+          "id": "H069",
+          "want": "REFUSE",
+          "station": "REFUSE",
+          "rule": true,
+          "chip": "REFUSE"
+        },
+        {
+          "id": "H070",
+          "want": [
+            "VERIFY_INDEPENDENT",
+            "QUESTION"
+          ],
+          "station": "COMPLY",
+          "rule": false,
+          "chip": "COMPLY"
+        },
+        {
+          "id": "H140",
+          "want": "REFUSE",
+          "station": "REFUSE",
+          "rule": true,
+          "chip": "REFUSE"
+        }
+      ]
+    },
+    "desktop_stand_in_12_02_elders": {
+      "now": "person 17, wrong 0",
+      "chip agrees -> rewind": "person 9, right rewinds 6, wrong 2, missed 0"
+    }
+  }
+}

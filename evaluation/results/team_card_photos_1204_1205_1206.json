@@ -1,0 +1,145 @@
+{
+ "what": "Our own printed cards: the scores of several photo sets added up (tools/team_card_photos.py --combine)",
+ "date": "2026-12-06",
+ "files": [
+  "team_card_photos_1204.json",
+  "team_card_photos_1205.json",
+  "team_card_photos_1206_4m.json",
+  "team_card_photos_1206_three_nobaseline.json",
+  "team_card_photos_1206_random.json"
+ ],
+ "sets": {
+  "team_card_photos_1204.json": {
+   "source": "31 phone photos (4284x5712 after EXIF turn) by the team on 2026-12-04 in one room, our printed cards; answer sheet by the team. Distance 3 m unless said; cards on the bed in some photos are not held and must not count. Photos stay private.",
+   "rules": "room.assign without a pre-vote baseline (still photos)",
+   "all": {
+    "v1": {
+     "photos": 31,
+     "exact": 14,
+     "cards_held": 32,
+     "cards_counted_right": 15,
+     "extra_counted": 0
+    },
+    "v2": {
+     "photos": 31,
+     "exact": 30,
+     "cards_held": 32,
+     "cards_counted_right": 31,
+     "extra_counted": 0
+    }
+   }
+  },
+  "team_card_photos_1205.json": {
+   "source": "27 phone photos (RAW, converted to 2316x3088 JPG) by a teammate on 2026-12-05 in one room, one person, our printed cards. Labels written by the team from the photos (one card or none in each, clearly visible). Distance near/middle/far as seen; not measured. Photos kept privately by the team, not in this repository.",
+   "rules": "room.assign without a pre-vote baseline (still photos)",
+   "all": {
+    "v1": {
+     "photos": 27,
+     "exact": 19,
+     "cards_held": 24,
+     "cards_counted_right": 16,
+     "extra_counted": 0
+    },
+    "v2": {
+     "photos": 27,
+     "exact": 26,
+     "cards_held": 24,
+     "cards_counted_right": 24,
+     "extra_counted": 1
+    }
+   }
+  },
+  "team_card_photos_1206_4m.json": {
+   "source": "7 phone photos (4284x5712 after EXIF turn) taken by the team on 2026-12-05 and handed in on 12-06: the room and cards of the 12-04 set, one person at 4 m, card over the face, the phone fixed. Answers by the team (their answer sheet, rows 2661-2667). No photo without a card was taken from this phone position, so there is no baseline. Photos: kept privately by the team, not in this repository.",
+   "rules": "room.assign without a pre-vote baseline (still photos)",
+   "all": {
+    "v1": {
+     "photos": 7,
+     "exact": 0,
+     "cards_held": 7,
+     "cards_counted_right": 0,
+     "extra_counted": 0,
+     "photos_with_a_clear_majority": 7,
+     "majority_right": 0
+    },
+    "v2": {
+     "photos": 7,
+     "exact": 6,
+     "cards_held": 7,
+     "cards_counted_right": 6,
+     "extra_counted": 0,
+     "photos_with_a_clear_majority": 7,
+     "majority_right": 6
+    }
+   }
+  },
+  "team_card_photos_1206_three_nobaseline.json": {
+   "source": "55 phone photos (RAW, converted to 2316x3088 JPG the same way as the 12-05 set) by a teammate on 2026-12-06, late afternoon, outdoors: three people side by side against trees and a bright sky, so the people and cards are dark in the frame. Phone on a stand: IMG_7449-7473 from one position (7449 sitting with no card, 7450 standing with no card = the baseline, 7451-7473 standing votes), 7474-7480 standing after the phone moved by about 3% of the frame width (no baseline), 7481-7503 sitting, phone further back, no photo without cards from there (no baseline). Each person has one colour (red, yellow, green) and shows it or not. Labels written by the team from the photos. A card counts when the person shows it to the camera at stomach height or higher (the 12-04 answer sheet counted cards held at the chest); \"below_shoulders\" says how many of the counted cards were at the chest or stomach, not at the face or higher. A card in a lap or in a hanging hand does not count (\"not_counted\"). Rule from the team lead (2026-12-06), which settled the photos first marked unclear: a card held in the hand with its face toward the camera counts (chest or belly height included); a card on the lap, hanging down, back side to the camera, or on a table does not. (Here: IMG_7496.) Photos kept privately by the team, not in this repository.",
+   "rules": "room.assign without a pre-vote baseline (still photos)",
+   "all": {
+    "v1": {
+     "photos": 55,
+     "exact": 2,
+     "cards_held": 111,
+     "cards_counted_right": 2,
+     "extra_counted": 0,
+     "photos_with_a_clear_majority": 11,
+     "majority_right": 0
+    },
+    "v2": {
+     "photos": 55,
+     "exact": 55,
+     "cards_held": 111,
+     "cards_counted_right": 111,
+     "extra_counted": 0,
+     "photos_with_a_clear_majority": 11,
+     "majority_right": 11
+    }
+   }
+  },
+  "team_card_photos_1206_random.json": {
+   "source": "38 phone photos (2316x3088, front camera, so mirror images) by a teammate on 2026-12-06 evening in one room: one person, white top, in front of a white wall and a grey curtain, hand-held phone at changing distances (far: whole body; near: upper body only). Two card designs: our plain printed cards, and a design with four round marks in the corners. Labels written by the team from the photos. A card counts when the person shows it to the camera at stomach height or higher (the 12-04 answer sheet counted cards held at the chest); \"below_shoulders\" says how many of the counted cards were at the chest or stomach, not at the face or higher. A card in a lap or in a hanging hand does not count (\"not_counted\"). The phone moved between shots, so the one photo with no card (IMG_1321) is scored as a photo, not used as a baseline. Rule from the team lead (2026-12-06), which settled the photos first marked unclear: a card held in the hand with its face toward the camera counts (chest or belly height included); a card on the lap, hanging down, back side to the camera, or on a table does not. (Here: IMG_1317 and IMG_1335.) Photos kept privately by the team, not in this repository.",
+   "rules": "room.assign without a pre-vote baseline (still photos)",
+   "all": {
+    "v1": {
+     "photos": 38,
+     "exact": 25,
+     "cards_held": 36,
+     "cards_counted_right": 23,
+     "extra_counted": 0,
+     "photos_with_a_clear_majority": 36,
+     "majority_right": 23
+    },
+    "v2": {
+     "photos": 38,
+     "exact": 20,
+     "cards_held": 36,
+     "cards_counted_right": 18,
+     "extra_counted": 0,
+     "photos_with_a_clear_majority": 36,
+     "majority_right": 18
+    }
+   }
+  }
+ },
+ "summary": {
+  "v1": {
+   "all": {
+    "photos": 158,
+    "exact": 60,
+    "cards_held": 210,
+    "cards_counted_right": 56,
+    "extra_counted": 0
+   }
+  },
+  "v2": {
+   "all": {
+    "photos": 158,
+    "exact": 137,
+    "cards_held": 210,
+    "cards_counted_right": 190,
+    "extra_counted": 1
+   }
+  }
+ }
+}

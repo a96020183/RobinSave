@@ -1,0 +1,35 @@
+﻿12-04 03:55:37 start card batch (ux310uq): chunks 1,2,3,4,9, batch sizes 1,3, n 30, arms 5 min, python <repo>\.venv-hailo\Scripts\python.exe
+12-04 03:56:38 chip free; commit c2da93d
+12-04 03:56:40 hailortcli scan: Hailo Devices:
+[-] Device: usb/001:003
+12-04 03:56:53 tests: Ran 40 tests in 12.306s
+12-04 03:56:53 tests: System.Management.Automation.RemoteException
+12-04 03:56:53 tests: OK
+12-04 03:58:15   out: batch1_chunk1 {"batch_size": 1, "chunk": 1, "asked_chunk": 1, "runs_per_frame": 9, "frame_ms_median": 163.0, "frame_ms_p95": 165.3, "chunk_ms_median": 17.4, "chunk_ms_p95": 18.0, "chunk_ms_max": 19.0, "same_boxes_as_per_tile": true, "bit_identical": true, "chunk_error": null}
+12-04 03:58:15   out: batch1_chunk2 {"batch_size": 1, "chunk": 2, "asked_chunk": 2, "runs_per_frame": 5, "frame_ms_median": 118.8, "frame_ms_p95": 120.4, "chunk_ms_median": 23.5, "chunk_ms_p95": 24.4, "chunk_ms_max": 26.9, "same_boxes_as_per_tile": true, "bit_identical": true, "chunk_error": null}
+12-04 03:58:15   out: batch1_chunk3 {"batch_size": 1, "chunk": 3, "asked_chunk": 3, "runs_per_frame": 3, "frame_ms_median": 96.7, "frame_ms_p95": 98.8, "chunk_ms_median": 30.0, "chunk_ms_p95": 30.6, "chunk_ms_max": 31.7, "same_boxes_as_per_tile": true, "bit_identical": true, "chunk_error": null}
+12-04 03:58:15   out: batch1_chunk4 {"batch_size": 1, "chunk": 4, "asked_chunk": 4, "runs_per_frame": 3, "frame_ms_median": 96.1, "frame_ms_p95": 97.8, "chunk_ms_median": 35.8, "chunk_ms_p95": 36.9, "chunk_ms_max": 37.9, "same_boxes_as_per_tile": true, "bit_identical": true, "chunk_error": null}
+12-04 03:58:15   out: batch1_chunk9 {"batch_size": 1, "chunk": 9, "asked_chunk": 9, "runs_per_frame": 1, "frame_ms_median": 74.2, "frame_ms_p95": 74.8, "chunk_ms_median": 67.8, "chunk_ms_p95": 68.3, "chunk_ms_max": 68.5, "same_boxes_as_per_tile": true, "bit_identical": true, "chunk_error": null}
+12-04 03:58:15   out: batch3_chunk1 {"batch_size": 3, "chunk": 1, "asked_chunk": 1, "runs_per_frame": 9, "frame_ms_median": 163.3, "frame_ms_p95": 165.4, "chunk_ms_median": 17.4, "chunk_ms_p95": 18.0, "chunk_ms_max": 36.4, "same_boxes_as_per_tile": true, "bit_identical": true, "chunk_error": null}
+12-04 03:58:15   out: batch3_chunk2 {"batch_size": 3, "chunk": 2, "asked_chunk": 2, "runs_per_frame": 5, "frame_ms_median": 119.6, "frame_ms_p95": 121.7, "chunk_ms_median": 23.7, "chunk_ms_p95": 24.7, "chunk_ms_max": 25.9, "same_boxes_as_per_tile": true, "bit_identical": true, "chunk_error": null}
+12-04 03:58:15   out: batch3_chunk3 {"batch_size": 3, "chunk": 3, "asked_chunk": 3, "runs_per_frame": 3, "frame_ms_median": 98.5, "frame_ms_p95": 101.9, "chunk_ms_median": 30.6, "chunk_ms_p95": 32.0, "chunk_ms_max": 33.5, "same_boxes_as_per_tile": true, "bit_identical": true, "chunk_error": null}
+12-04 03:58:15   out: batch3_chunk4 {"batch_size": 3, "chunk": 4, "asked_chunk": 4, "runs_per_frame": 3, "frame_ms_median": 98.6, "frame_ms_p95": 100.2, "chunk_ms_median": 37.0, "chunk_ms_p95": 38.1, "chunk_ms_max": 39.6, "same_boxes_as_per_tile": true, "bit_identical": true, "chunk_error": null}
+12-04 03:58:15   out: batch3_chunk9 {"batch_size": 3, "chunk": 9, "asked_chunk": 9, "runs_per_frame": 1, "frame_ms_median": 70.8, "frame_ms_p95": 74.4, "chunk_ms_median": 63.8, "chunk_ms_p95": 66.8, "chunk_ms_max": 73.0, "same_boxes_as_per_tile": true, "bit_identical": true, "chunk_error": null}
+12-04 03:58:15   out: suggested {"chunk": 9, "batch_size": 3, "frame_ms": 70.8, "why": "nothing under 60 ms; fastest is 70.8 ms a frame", "station_frame_ms_estimate": 110.5, "env": {"ROBINSAVE_CARD_CHUNK": "9", "ROBINSAVE_CARD_BATCH": "3"}}
+12-04 03:58:15   out: wrote evaluation/results/card_batch_bench_ux310uq.json
+12-04 03:58:19 done: card v2 on the chip, one tile a run against chunks (bench)
+12-04 03:58:19 suggested: chunk 9, batch 3: nothing under 60 ms; fastest is 70.8 ms a frame
+12-04 03:58:19 arm chip-tw, cards v2, chunk 1, batch 1 (5 min)
+12-04 04:03:55   [HailoRT] [error] Operation 64 is not allowed when FW version in not supported. Host supported FW version is 5.3.2
+12-04 04:03:55   [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_UNSUPPORTED_FW_VERSION(16) - 
+12-04 04:03:55   chip-tw label {'n': 15, 'median': 1.051, 'p95': 1.8, 'max': 1.831} cpu {'mean_pct': 14.1, 'peak_pct': 100.0, 'speaking_mean_pct': 7.0, 'working_mean_pct': 78.4, 'idle_mean_pct': 10.9} cam 0.648 second in time 15/15
+12-04 04:03:55   Wrote <repo>\evaluation\results\tw_second_ear_arms_card_chunk1_ux310uq.json chip-tw
+12-04 04:03:59 done: station chip arm, card chunk 1 batch 1
+12-04 04:03:59 arm chip-tw, cards v2, chunk 9, batch 3 (5 min)
+12-04 04:09:32   [HailoRT] [error] Operation 64 is not allowed when FW version in not supported. Host supported FW version is 5.3.2
+12-04 04:09:32   [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_UNSUPPORTED_FW_VERSION(16) - 
+12-04 04:09:32   chip-tw label {'n': 15, 'median': 1.394, 'p95': 1.892, 'max': 2.359} cpu {'mean_pct': 23.5, 'peak_pct': 100.0, 'speaking_mean_pct': 15.8, 'working_mean_pct': 88.6, 'idle_mean_pct': 20.3} cam 0.604 second in time 15/15
+12-04 04:09:32   Wrote <repo>\evaluation\results\tw_second_ear_arms_card_chunk9_ux310uq.json chip-tw
+12-04 04:09:36 done: station chip arm, card chunk 9 batch 3
+12-04 04:09:36 done
+12-04 04:09:39 done: card batch done

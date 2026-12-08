@@ -1,0 +1,1077 @@
+{
+ "what": "Our own printed cards, photographed by the team: both card finders against the team's answer sheet, inside the",
+ "date": "2026-12-06",
+ "source": "27 phone photos (RAW, converted to 2316x3088 JPG) by a teammate on 2026-12-05 in one room, one person, our printed cards. Labels written by the team from the photos (one card or none in each, clearly visible). Distance near/middle/far as seen; not measured. Photos kept privately by the team, not in this repository.",
+ "rules": "room.assign without a pre-vote baseline (still photos)",
+ "person_detector": "YOLOX-Tiny float ONNX (CPU)",
+ "v2_cards": "card_yolox_tiny_640 final_free, float ONNX (CPU), score >= 0.40",
+ "v2_chip_cards": null,
+ "summary": {
+  "v1": {
+   "all": {
+    "photos": 27,
+    "exact": 19,
+    "cards_held": 24,
+    "cards_counted_right": 16,
+    "extra_counted": 0
+   },
+   "by_test": {
+    "distance": {
+     "photos": 9,
+     "exact": 7,
+     "cards_held": 9,
+     "cards_counted_right": 7,
+     "extra_counted": 0
+    },
+    "over the face": {
+     "photos": 8,
+     "exact": 5,
+     "cards_held": 8,
+     "cards_counted_right": 5,
+     "extra_counted": 0
+    },
+    "sideways": {
+     "photos": 4,
+     "exact": 4,
+     "cards_held": 4,
+     "cards_counted_right": 4,
+     "extra_counted": 0
+    },
+    "sitting": {
+     "photos": 3,
+     "exact": 0,
+     "cards_held": 3,
+     "cards_counted_right": 0,
+     "extra_counted": 0
+    },
+    "clothes": {
+     "photos": 3,
+     "exact": 3,
+     "cards_held": 0,
+     "cards_counted_right": 0,
+     "extra_counted": 0
+    }
+   }
+  },
+  "v2": {
+   "all": {
+    "photos": 27,
+    "exact": 26,
+    "cards_held": 24,
+    "cards_counted_right": 24,
+    "extra_counted": 1
+   },
+   "by_test": {
+    "distance": {
+     "photos": 9,
+     "exact": 8,
+     "cards_held": 9,
+     "cards_counted_right": 9,
+     "extra_counted": 1
+    },
+    "over the face": {
+     "photos": 8,
+     "exact": 8,
+     "cards_held": 8,
+     "cards_counted_right": 8,
+     "extra_counted": 0
+    },
+    "sideways": {
+     "photos": 4,
+     "exact": 4,
+     "cards_held": 4,
+     "cards_counted_right": 4,
+     "extra_counted": 0
+    },
+    "sitting": {
+     "photos": 3,
+     "exact": 3,
+     "cards_held": 3,
+     "cards_counted_right": 3,
+     "extra_counted": 0
+    },
+    "clothes": {
+     "photos": 3,
+     "exact": 3,
+     "cards_held": 0,
+     "cards_counted_right": 0,
+     "extra_counted": 0
+    }
+   }
+  }
+ },
+ "rows": [
+  {
+   "photo": "IMG_7375.jpg",
+   "truth": {
+    "red": 0,
+    "yellow": 0,
+    "green": 1
+   },
+   "situation": "near, standing, at the chest",
+   "test": "distance",
+   "people_found": 1,
+   "people_truth": 1,
+   "v1": {
+    "red": 0,
+    "yellow": 0,
+    "green": 0
+   },
+   "v1_ok": false,
+   "v1_seen_anywhere": {
+    "red": 0,
+    "yellow": 0,
+    "green": 0
+   },
+   "v1_ms": 137,
+   "v2": {
+    "red": 0,
+    "yellow": 0,
+    "green": 1
+   },
+   "v2_ok": true,
+   "v2_seen_anywhere": {
+    "red": 2,
+    "yellow": 0,
+    "green": 1
+   },
+   "v2_ms": 2206
+  },
+  {
+   "photo": "IMG_7376.jpg",
+   "truth": {
+    "red": 0,
+    "yellow": 0,
+    "green": 1
+   },
+   "situation": "middle, standing, at the chest",
+   "test": "distance",
+   "people_found": 1,
+   "people_truth": 1,
+   "v1": {
+    "red": 0,
+    "yellow": 0,
+    "green": 0
+   },
+   "v1_ok": false,
+   "v1_seen_anywhere": {
+    "red": 0,
+    "yellow": 0,
+    "green": 0
+   },
+   "v1_ms": 145,
+   "v2": {
+    "red": 0,
+    "yellow": 0,
+    "green": 1
+   },
+   "v2_ok": true,
+   "v2_seen_anywhere": {
+    "red": 2,
+    "yellow": 0,
+    "green": 1
+   },
+   "v2_ms": 2280
+  },
+  {
+   "photo": "IMG_7377.jpg",
+   "truth": {
+    "red": 0,
+    "yellow": 0,
+    "green": 1
+   },
+   "situation": "far, standing, at the chest",
+   "test": "distance",
+   "people_found": 2,
+   "people_truth": 1,
+   "v1": {
+    "red": 0,
+    "yellow": 0,
+    "green": 1
+   },
+   "v1_ok": true,
+   "v1_seen_anywhere": {
+    "red": 0,
+    "yellow": 0,
+    "green": 1
+   },
+   "v1_ms": 132,
+   "v2": {
+    "red": 1,
+    "yellow": 0,
+    "green": 1
+   },
+   "v2_ok": false,
+   "v2_seen_anywhere": {
+    "red": 3,
+    "yellow": 0,
+    "green": 1
+   },
+   "v2_ms": 2273
+  },
+  {
+   "photo": "IMG_7378.jpg",
+   "truth": {
+    "red": 0,
+    "yellow": 0,
+    "green": 1
+   },
+   "situation": "far, held over the face, turned sideways",
+   "test": "over the face",
+   "people_found": 1,
+   "people_truth": 1,
+   "v1": {
+    "red": 0,
+    "yellow": 0,
+    "green": 1
+   },
+   "v1_ok": true,
+   "v1_seen_anywhere": {
+    "red": 0,
+    "yellow": 0,
+    "green": 1
+   },
+   "v1_ms": 164,
+   "v2": {
+    "red": 0,
+    "yellow": 0,
+    "green": 1
+   },
+   "v2_ok": true,
+   "v2_seen_anywhere": {
+    "red": 1,
+    "yellow": 0,
+    "green": 1
+   },
+   "v2_ms": 2491
+  },
+  {
+   "photo": "IMG_7379.jpg",
+   "truth": {
+    "red": 0,
+    "yellow": 0,
+    "green": 1
+   },
+   "situation": "far, over the face",
+   "test": "over the face",
+   "people_found": 1,
+   "people_truth": 1,
+   "v1": {
+    "red": 0,
+    "yellow": 0,
+    "green": 1
+   },
+   "v1_ok": true,
+   "v1_seen_anywhere": {
+    "red": 0,
+    "yellow": 0,
+    "green": 1
+   },
+   "v1_ms": 156,
+   "v2": {
+    "red": 0,
+    "yellow": 0,
+    "green": 1
+   },
+   "v2_ok": true,
+   "v2_seen_anywhere": {
+    "red": 1,
+    "yellow": 0,
+    "green": 1
+   },
+   "v2_ms": 2351
+  },
+  {
+   "photo": "IMG_7380.jpg",
+   "truth": {
+    "red": 0,
+    "yellow": 0,
+    "green": 1
+   },
+   "situation": "far, over the face, small",
+   "test": "over the face",
+   "people_found": 1,
+   "people_truth": 1,
+   "v1": {
+    "red": 0,
+    "yellow": 0,
+    "green": 0
+   },
+   "v1_ok": false,
+   "v1_seen_anywhere": {
+    "red": 0,
+    "yellow": 0,
+    "green": 0
+   },
+   "v1_ms": 155,
+   "v2": {
+    "red": 0,
+    "yellow": 0,
+    "green": 1
+   },
+   "v2_ok": true,
+   "v2_seen_anywhere": {
+    "red": 1,
+    "yellow": 0,
+    "green": 1
+   },
+   "v2_ms": 2107
+  },
+  {
+   "photo": "IMG_7381.jpg",
+   "truth": {
+    "red": 0,
+    "yellow": 1,
+    "green": 0
+   },
+   "situation": "middle, at the chest",
+   "test": "distance",
+   "people_found": 1,
+   "people_truth": 1,
+   "v1": {
+    "red": 0,
+    "yellow": 1,
+    "green": 0
+   },
+   "v1_ok": true,
+   "v1_seen_anywhere": {
+    "red": 0,
+    "yellow": 1,
+    "green": 1
+   },
+   "v1_ms": 139,
+   "v2": {
+    "red": 0,
+    "yellow": 1,
+    "green": 0
+   },
+   "v2_ok": true,
+   "v2_seen_anywhere": {
+    "red": 3,
+    "yellow": 1,
+    "green": 0
+   },
+   "v2_ms": 2224
+  },
+  {
+   "photo": "IMG_7382.jpg",
+   "truth": {
+    "red": 0,
+    "yellow": 1,
+    "green": 0
+   },
+   "situation": "far, at the chest",
+   "test": "distance",
+   "people_found": 1,
+   "people_truth": 1,
+   "v1": {
+    "red": 0,
+    "yellow": 1,
+    "green": 0
+   },
+   "v1_ok": true,
+   "v1_seen_anywhere": {
+    "red": 0,
+    "yellow": 1,
+    "green": 0
+   },
+   "v1_ms": 163,
+   "v2": {
+    "red": 0,
+    "yellow": 1,
+    "green": 0
+   },
+   "v2_ok": true,
+   "v2_seen_anywhere": {
+    "red": 3,
+    "yellow": 1,
+    "green": 0
+   },
+   "v2_ms": 2597
+  },
+  {
+   "photo": "IMG_7383.jpg",
+   "truth": {
+    "red": 0,
+    "yellow": 1,
+    "green": 0
+   },
+   "situation": "near, at the chest",
+   "test": "distance",
+   "people_found": 1,
+   "people_truth": 1,
+   "v1": {
+    "red": 0,
+    "yellow": 1,
+    "green": 0
+   },
+   "v1_ok": true,
+   "v1_seen_anywhere": {
+    "red": 2,
+    "yellow": 1,
+    "green": 1
+   },
+   "v1_ms": 173,
+   "v2": {
+    "red": 0,
+    "yellow": 1,
+    "green": 0
+   },
+   "v2_ok": true,
+   "v2_seen_anywhere": {
+    "red": 3,
+    "yellow": 1,
+    "green": 0
+   },
+   "v2_ms": 3342
+  },
+  {
+   "photo": "IMG_7384.jpg",
+   "truth": {
+    "red": 0,
+    "yellow": 1,
+    "green": 0
+   },
+   "situation": "near, over the face",
+   "test": "over the face",
+   "people_found": 1,
+   "people_truth": 1,
+   "v1": {
+    "red": 0,
+    "yellow": 1,
+    "green": 0
+   },
+   "v1_ok": true,
+   "v1_seen_anywhere": {
+    "red": 0,
+    "yellow": 1,
+    "green": 0
+   },
+   "v1_ms": 156,
+   "v2": {
+    "red": 0,
+    "yellow": 1,
+    "green": 0
+   },
+   "v2_ok": true,
+   "v2_seen_anywhere": {
+    "red": 4,
+    "yellow": 1,
+    "green": 0
+   },
+   "v2_ms": 2489
+  },
+  {
+   "photo": "IMG_7385.jpg",
+   "truth": {
+    "red": 0,
+    "yellow": 1,
+    "green": 0
+   },
+   "situation": "near, landscape, at the chin",
+   "test": "sideways",
+   "people_found": 1,
+   "people_truth": 1,
+   "v1": {
+    "red": 0,
+    "yellow": 1,
+    "green": 0
+   },
+   "v1_ok": true,
+   "v1_seen_anywhere": {
+    "red": 0,
+    "yellow": 1,
+    "green": 0
+   },
+   "v1_ms": 163,
+   "v2": {
+    "red": 0,
+    "yellow": 1,
+    "green": 0
+   },
+   "v2_ok": true,
+   "v2_seen_anywhere": {
+    "red": 3,
+    "yellow": 1,
+    "green": 0
+   },
+   "v2_ms": 2623
+  },
+  {
+   "photo": "IMG_7386.jpg",
+   "truth": {
+    "red": 0,
+    "yellow": 1,
+    "green": 0
+   },
+   "situation": "middle, landscape, at the face",
+   "test": "sideways",
+   "people_found": 1,
+   "people_truth": 1,
+   "v1": {
+    "red": 0,
+    "yellow": 1,
+    "green": 0
+   },
+   "v1_ok": true,
+   "v1_seen_anywhere": {
+    "red": 0,
+    "yellow": 1,
+    "green": 0
+   },
+   "v1_ms": 149,
+   "v2": {
+    "red": 0,
+    "yellow": 1,
+    "green": 0
+   },
+   "v2_ok": true,
+   "v2_seen_anywhere": {
+    "red": 4,
+    "yellow": 1,
+    "green": 0
+   },
+   "v2_ms": 2679
+  },
+  {
+   "photo": "IMG_7387.jpg",
+   "truth": {
+    "red": 0,
+    "yellow": 1,
+    "green": 0
+   },
+   "situation": "far, over the face",
+   "test": "over the face",
+   "people_found": 1,
+   "people_truth": 1,
+   "v1": {
+    "red": 0,
+    "yellow": 1,
+    "green": 0
+   },
+   "v1_ok": true,
+   "v1_seen_anywhere": {
+    "red": 0,
+    "yellow": 1,
+    "green": 0
+   },
+   "v1_ms": 151,
+   "v2": {
+    "red": 0,
+    "yellow": 1,
+    "green": 0
+   },
+   "v2_ok": true,
+   "v2_seen_anywhere": {
+    "red": 3,
+    "yellow": 1,
+    "green": 0
+   },
+   "v2_ms": 2405
+  },
+  {
+   "photo": "IMG_7388.jpg",
+   "truth": {
+    "red": 0,
+    "yellow": 1,
+    "green": 0
+   },
+   "situation": "far, landscape, at the face",
+   "test": "sideways",
+   "people_found": 1,
+   "people_truth": 1,
+   "v1": {
+    "red": 0,
+    "yellow": 1,
+    "green": 0
+   },
+   "v1_ok": true,
+   "v1_seen_anywhere": {
+    "red": 0,
+    "yellow": 1,
+    "green": 1
+   },
+   "v1_ms": 145,
+   "v2": {
+    "red": 0,
+    "yellow": 1,
+    "green": 0
+   },
+   "v2_ok": true,
+   "v2_seen_anywhere": {
+    "red": 3,
+    "yellow": 1,
+    "green": 0
+   },
+   "v2_ms": 2407
+  },
+  {
+   "photo": "IMG_7389.jpg",
+   "truth": {
+    "red": 0,
+    "yellow": 1,
+    "green": 0
+   },
+   "situation": "far, over the face, small",
+   "test": "over the face",
+   "people_found": 1,
+   "people_truth": 1,
+   "v1": {
+    "red": 0,
+    "yellow": 0,
+    "green": 0
+   },
+   "v1_ok": false,
+   "v1_seen_anywhere": {
+    "red": 0,
+    "yellow": 0,
+    "green": 0
+   },
+   "v1_ms": 168,
+   "v2": {
+    "red": 0,
+    "yellow": 1,
+    "green": 0
+   },
+   "v2_ok": true,
+   "v2_seen_anywhere": {
+    "red": 4,
+    "yellow": 1,
+    "green": 0
+   },
+   "v2_ms": 3080
+  },
+  {
+   "photo": "IMG_7390.jpg",
+   "truth": {
+    "red": 1,
+    "yellow": 0,
+    "green": 0
+   },
+   "situation": "near, at the chest",
+   "test": "distance",
+   "people_found": 1,
+   "people_truth": 1,
+   "v1": {
+    "red": 1,
+    "yellow": 0,
+    "green": 0
+   },
+   "v1_ok": true,
+   "v1_seen_anywhere": {
+    "red": 1,
+    "yellow": 0,
+    "green": 0
+   },
+   "v1_ms": 176,
+   "v2": {
+    "red": 1,
+    "yellow": 0,
+    "green": 0
+   },
+   "v2_ok": true,
+   "v2_seen_anywhere": {
+    "red": 4,
+    "yellow": 0,
+    "green": 0
+   },
+   "v2_ms": 2192
+  },
+  {
+   "photo": "IMG_7391.jpg",
+   "truth": {
+    "red": 1,
+    "yellow": 0,
+    "green": 0
+   },
+   "situation": "middle, at the chest",
+   "test": "distance",
+   "people_found": 1,
+   "people_truth": 1,
+   "v1": {
+    "red": 1,
+    "yellow": 0,
+    "green": 0
+   },
+   "v1_ok": true,
+   "v1_seen_anywhere": {
+    "red": 2,
+    "yellow": 0,
+    "green": 1
+   },
+   "v1_ms": 136,
+   "v2": {
+    "red": 1,
+    "yellow": 0,
+    "green": 0
+   },
+   "v2_ok": true,
+   "v2_seen_anywhere": {
+    "red": 4,
+    "yellow": 0,
+    "green": 0
+   },
+   "v2_ms": 2278
+  },
+  {
+   "photo": "IMG_7392.jpg",
+   "truth": {
+    "red": 1,
+    "yellow": 0,
+    "green": 0
+   },
+   "situation": "far, at the chest",
+   "test": "distance",
+   "people_found": 1,
+   "people_truth": 1,
+   "v1": {
+    "red": 1,
+    "yellow": 0,
+    "green": 0
+   },
+   "v1_ok": true,
+   "v1_seen_anywhere": {
+    "red": 1,
+    "yellow": 0,
+    "green": 0
+   },
+   "v1_ms": 294,
+   "v2": {
+    "red": 1,
+    "yellow": 0,
+    "green": 0
+   },
+   "v2_ok": true,
+   "v2_seen_anywhere": {
+    "red": 5,
+    "yellow": 0,
+    "green": 0
+   },
+   "v2_ms": 3592
+  },
+  {
+   "photo": "IMG_7393.jpg",
+   "truth": {
+    "red": 1,
+    "yellow": 0,
+    "green": 0
+   },
+   "situation": "far, landscape, at the chest",
+   "test": "sideways",
+   "people_found": 1,
+   "people_truth": 1,
+   "v1": {
+    "red": 1,
+    "yellow": 0,
+    "green": 0
+   },
+   "v1_ok": true,
+   "v1_seen_anywhere": {
+    "red": 2,
+    "yellow": 0,
+    "green": 0
+   },
+   "v1_ms": 209,
+   "v2": {
+    "red": 1,
+    "yellow": 0,
+    "green": 0
+   },
+   "v2_ok": true,
+   "v2_seen_anywhere": {
+    "red": 4,
+    "yellow": 0,
+    "green": 0
+   },
+   "v2_ms": 3691
+  },
+  {
+   "photo": "IMG_7394.jpg",
+   "truth": {
+    "red": 1,
+    "yellow": 0,
+    "green": 0
+   },
+   "situation": "far, over the face",
+   "test": "over the face",
+   "people_found": 1,
+   "people_truth": 1,
+   "v1": {
+    "red": 0,
+    "yellow": 0,
+    "green": 0
+   },
+   "v1_ok": false,
+   "v1_seen_anywhere": {
+    "red": 1,
+    "yellow": 0,
+    "green": 0
+   },
+   "v1_ms": 184,
+   "v2": {
+    "red": 1,
+    "yellow": 0,
+    "green": 0
+   },
+   "v2_ok": true,
+   "v2_seen_anywhere": {
+    "red": 5,
+    "yellow": 0,
+    "green": 0
+   },
+   "v2_ms": 3295
+  },
+  {
+   "photo": "IMG_7395.jpg",
+   "truth": {
+    "red": 1,
+    "yellow": 0,
+    "green": 0
+   },
+   "situation": "far, over the face",
+   "test": "over the face",
+   "people_found": 1,
+   "people_truth": 1,
+   "v1": {
+    "red": 1,
+    "yellow": 0,
+    "green": 0
+   },
+   "v1_ok": true,
+   "v1_seen_anywhere": {
+    "red": 1,
+    "yellow": 0,
+    "green": 1
+   },
+   "v1_ms": 164,
+   "v2": {
+    "red": 1,
+    "yellow": 0,
+    "green": 0
+   },
+   "v2_ok": true,
+   "v2_seen_anywhere": {
+    "red": 4,
+    "yellow": 0,
+    "green": 0
+   },
+   "v2_ms": 2705
+  },
+  {
+   "photo": "IMG_7396.jpg",
+   "truth": {
+    "red": 0,
+    "yellow": 0,
+    "green": 1
+   },
+   "situation": "sitting, at the chest",
+   "test": "sitting",
+   "people_found": 1,
+   "people_truth": 1,
+   "v1": {
+    "red": 0,
+    "yellow": 0,
+    "green": 0
+   },
+   "v1_ok": false,
+   "v1_seen_anywhere": {
+    "red": 0,
+    "yellow": 0,
+    "green": 1
+   },
+   "v1_ms": 200,
+   "v2": {
+    "red": 0,
+    "yellow": 0,
+    "green": 1
+   },
+   "v2_ok": true,
+   "v2_seen_anywhere": {
+    "red": 3,
+    "yellow": 0,
+    "green": 1
+   },
+   "v2_ms": 2727
+  },
+  {
+   "photo": "IMG_7397.jpg",
+   "truth": {
+    "red": 0,
+    "yellow": 0,
+    "green": 1
+   },
+   "situation": "sitting, landscape, at the face",
+   "test": "sitting",
+   "people_found": 1,
+   "people_truth": 1,
+   "v1": {
+    "red": 0,
+    "yellow": 0,
+    "green": 0
+   },
+   "v1_ok": false,
+   "v1_seen_anywhere": {
+    "red": 0,
+    "yellow": 0,
+    "green": 0
+   },
+   "v1_ms": 161,
+   "v2": {
+    "red": 0,
+    "yellow": 0,
+    "green": 1
+   },
+   "v2_ok": true,
+   "v2_seen_anywhere": {
+    "red": 4,
+    "yellow": 0,
+    "green": 1
+   },
+   "v2_ms": 3055
+  },
+  {
+   "photo": "IMG_7398.jpg",
+   "truth": {
+    "red": 0,
+    "yellow": 0,
+    "green": 1
+   },
+   "situation": "sitting, over the face",
+   "test": "sitting",
+   "people_found": 1,
+   "people_truth": 1,
+   "v1": {
+    "red": 0,
+    "yellow": 0,
+    "green": 0
+   },
+   "v1_ok": false,
+   "v1_seen_anywhere": {
+    "red": 0,
+    "yellow": 0,
+    "green": 1
+   },
+   "v1_ms": 167,
+   "v2": {
+    "red": 0,
+    "yellow": 0,
+    "green": 1
+   },
+   "v2_ok": true,
+   "v2_seen_anywhere": {
+    "red": 3,
+    "yellow": 0,
+    "green": 1
+   },
+   "v2_ms": 2903
+  },
+  {
+   "photo": "IMG_7399.jpg",
+   "truth": {
+    "red": 0,
+    "yellow": 0,
+    "green": 0
+   },
+   "situation": "no card, dark red shirt, thumbs up",
+   "test": "clothes",
+   "people_found": 1,
+   "people_truth": 1,
+   "v1": {
+    "red": 0,
+    "yellow": 0,
+    "green": 0
+   },
+   "v1_ok": true,
+   "v1_seen_anywhere": {
+    "red": 0,
+    "yellow": 0,
+    "green": 0
+   },
+   "v1_ms": 153,
+   "v2": {
+    "red": 0,
+    "yellow": 0,
+    "green": 0
+   },
+   "v2_ok": true,
+   "v2_seen_anywhere": {
+    "red": 3,
+    "yellow": 0,
+    "green": 0
+   },
+   "v2_ms": 2483
+  },
+  {
+   "photo": "IMG_7400.jpg",
+   "truth": {
+    "red": 0,
+    "yellow": 0,
+    "green": 0
+   },
+   "situation": "no card, dark red shirt",
+   "test": "clothes",
+   "people_found": 1,
+   "people_truth": 1,
+   "v1": {
+    "red": 0,
+    "yellow": 0,
+    "green": 0
+   },
+   "v1_ok": true,
+   "v1_seen_anywhere": {
+    "red": 0,
+    "yellow": 0,
+    "green": 0
+   },
+   "v1_ms": 157,
+   "v2": {
+    "red": 0,
+    "yellow": 0,
+    "green": 0
+   },
+   "v2_ok": true,
+   "v2_seen_anywhere": {
+    "red": 2,
+    "yellow": 0,
+    "green": 0
+   },
+   "v2_ms": 2696
+  },
+  {
+   "photo": "IMG_7401.jpg",
+   "truth": {
+    "red": 0,
+    "yellow": 0,
+    "green": 0
+   },
+   "situation": "no card, pale green shirt",
+   "test": "clothes",
+   "people_found": 1,
+   "people_truth": 1,
+   "v1": {
+    "red": 0,
+    "yellow": 0,
+    "green": 0
+   },
+   "v1_ok": true,
+   "v1_seen_anywhere": {
+    "red": 0,
+    "yellow": 0,
+    "green": 1
+   },
+   "v1_ms": 160,
+   "v2": {
+    "red": 0,
+    "yellow": 0,
+    "green": 0
+   },
+   "v2_ok": true,
+   "v2_seen_anywhere": {
+    "red": 2,
+    "yellow": 0,
+    "green": 0
+   },
+   "v2_ms": 2559
+  }
+ ]
+}

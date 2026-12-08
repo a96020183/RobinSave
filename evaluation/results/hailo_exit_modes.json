@@ -1,0 +1,889 @@
+{
+  "release": {
+    "meta": {
+      "date": "2026-11-29 19:26:10 +0800",
+      "kind": "measured on this host with the UGen300 plugged in; not an estimate",
+      "host_model": "ASUSTeK COMPUTER INC. UX310UQK | Intel(R) Core(TM) i7-7500U CPU @ 2.70GHz | 11.9 GB RAM",
+      "host_note": "ASUS UX310UQ notebook (i7-7500U), weaker than the kit's Intel N150 box: host CPU numbers are for this notebook",
+      "os": "Windows-10-10.0.19045-SP0",
+      "python": "3.10.11",
+      "hailort_python": "5.3.2",
+      "hailortcli_version": "HailoRT-CLI version 5.3.2",
+      "firmware_version": "5.3.2 (release,app)",
+      "identify_exit_code": 0,
+      "usb_power_warning_verbatim": [
+        "[HailoRT] [warning] USB-C source electrical current advertised: 1.5A. The module may run in reduced-performance mode. For full performance, use a USB-C port that advertises 3.0A."
+      ],
+      "usb_bridge_fw_update_log": "[20:31:05] Device: name=UGen300 USB AI Accelerator (Hailo-10H) ID=USB\\VID_0B05&PID_1D6F\\HRT-USB-001 current_fw=1.11.11 available_fw=1.11.11"
+    },
+    "runs": [
+      {
+        "run": 1,
+        "time": "19:26:31",
+        "start_after_previous_ending": {
+          "vdevice_s": 0.1,
+          "llm_load_s": 14.6,
+          "reply": "你好！有什么我可以<|im_end|>",
+          "generate_s": 1.0,
+          "ok": true
+        },
+        "ending": {
+          "released": true,
+          "release_s": 2.92,
+          "how": "release",
+          "exit_code": 0,
+          "ended_s": 2.9
+        },
+        "device_after": {
+          "status": "OK",
+          "name": "UGen300 USB AI Accelerator (Hailo-10H)",
+          "id": "USB\\VID_0B05&PID_1D6F\\HRT-USB-001"
+        },
+        "next_start_ok_without_unplug": true,
+        "llm_loaded_again": true
+      },
+      {
+        "run": 2,
+        "time": "19:26:47",
+        "start_after_previous_ending": {
+          "vdevice_s": 0.08,
+          "llm_load_s": 10.3,
+          "reply": "你好！有什么问题<|im_end|>",
+          "generate_s": 1.0,
+          "ok": true
+        },
+        "ending": {
+          "released": true,
+          "release_s": 2.96,
+          "how": "release",
+          "exit_code": 0,
+          "ended_s": 3.0
+        },
+        "device_after": {
+          "status": "OK",
+          "name": "UGen300 USB AI Accelerator (Hailo-10H)",
+          "id": "USB\\VID_0B05&PID_1D6F\\HRT-USB-001"
+        },
+        "next_start_ok_without_unplug": true,
+        "llm_loaded_again": true
+      },
+      {
+        "run": 3,
+        "time": "19:27:04",
+        "start_after_previous_ending": {
+          "vdevice_s": 0.08,
+          "llm_load_s": 10.7,
+          "reply": "你好！有什么问题<|im_end|>",
+          "generate_s": 1.0,
+          "ok": true
+        },
+        "ending": {
+          "released": true,
+          "release_s": 2.94,
+          "how": "release",
+          "exit_code": 0,
+          "ended_s": 3.0
+        },
+        "device_after": {
+          "status": "OK",
+          "name": "UGen300 USB AI Accelerator (Hailo-10H)",
+          "id": "USB\\VID_0B05&PID_1D6F\\HRT-USB-001"
+        },
+        "next_start_ok_without_unplug": true,
+        "llm_loaded_again": true
+      },
+      {
+        "run": 4,
+        "time": "19:27:21",
+        "start_after_previous_ending": {
+          "vdevice_s": 0.1,
+          "llm_load_s": 10.7,
+          "reply": "你好！很高兴再次<|im_end|>",
+          "generate_s": 1.0,
+          "ok": true
+        },
+        "ending": {
+          "released": true,
+          "release_s": 2.92,
+          "how": "release",
+          "exit_code": 0,
+          "ended_s": 2.9
+        },
+        "device_after": {
+          "status": "OK",
+          "name": "UGen300 USB AI Accelerator (Hailo-10H)",
+          "id": "USB\\VID_0B05&PID_1D6F\\HRT-USB-001"
+        },
+        "next_start_ok_without_unplug": true,
+        "llm_loaded_again": true
+      },
+      {
+        "run": 5,
+        "time": "19:27:38",
+        "start_after_previous_ending": {
+          "vdevice_s": 0.08,
+          "llm_load_s": 10.4,
+          "reply": "你好！有什么需要<|im_end|>",
+          "generate_s": 1.0,
+          "ok": true
+        },
+        "ending": {
+          "released": true,
+          "release_s": 2.93,
+          "how": "release",
+          "exit_code": 0,
+          "ended_s": 3.0
+        },
+        "device_after": {
+          "status": "OK",
+          "name": "UGen300 USB AI Accelerator (Hailo-10H)",
+          "id": "USB\\VID_0B05&PID_1D6F\\HRT-USB-001"
+        },
+        "next_start_ok_without_unplug": true,
+        "llm_loaded_again": true
+      },
+      {
+        "run": 6,
+        "time": "19:27:54",
+        "start_after_previous_ending": {
+          "vdevice_s": 0.08,
+          "llm_load_s": 10.5,
+          "reply": "你好！很高兴再次<|im_end|>",
+          "generate_s": 1.0,
+          "ok": true
+        },
+        "ending": {
+          "released": true,
+          "release_s": 2.95,
+          "how": "release",
+          "exit_code": 0,
+          "ended_s": 3.0
+        },
+        "device_after": {
+          "status": "OK",
+          "name": "UGen300 USB AI Accelerator (Hailo-10H)",
+          "id": "USB\\VID_0B05&PID_1D6F\\HRT-USB-001"
+        },
+        "next_start_ok_without_unplug": true,
+        "llm_loaded_again": true
+      },
+      {
+        "run": 7,
+        "time": "19:28:11",
+        "start_after_previous_ending": {
+          "vdevice_s": 0.13,
+          "llm_load_s": 10.8,
+          "reply": "你好！有什么问题<|im_end|>",
+          "generate_s": 1.0,
+          "ok": true
+        },
+        "ending": {
+          "released": true,
+          "release_s": 2.98,
+          "how": "release",
+          "exit_code": 0,
+          "ended_s": 3.0
+        },
+        "device_after": {
+          "status": "OK",
+          "name": "UGen300 USB AI Accelerator (Hailo-10H)",
+          "id": "USB\\VID_0B05&PID_1D6F\\HRT-USB-001"
+        },
+        "next_start_ok_without_unplug": true,
+        "llm_loaded_again": true
+      },
+      {
+        "run": 8,
+        "time": "19:28:28",
+        "start_after_previous_ending": {
+          "vdevice_s": 0.08,
+          "llm_load_s": 10.5,
+          "reply": "你好！有什么我能<|im_end|>",
+          "generate_s": 1.0,
+          "ok": true
+        },
+        "ending": {
+          "released": true,
+          "release_s": 2.93,
+          "how": "release",
+          "exit_code": 0,
+          "ended_s": 3.0
+        },
+        "device_after": {
+          "status": "OK",
+          "name": "UGen300 USB AI Accelerator (Hailo-10H)",
+          "id": "USB\\VID_0B05&PID_1D6F\\HRT-USB-001"
+        },
+        "next_start_ok_without_unplug": true,
+        "llm_loaded_again": true
+      },
+      {
+        "run": 9,
+        "time": "19:28:44",
+        "start_after_previous_ending": {
+          "vdevice_s": 0.08,
+          "llm_load_s": 10.4,
+          "reply": "你好！有什么我可以<|im_end|>",
+          "generate_s": 1.0,
+          "ok": true
+        },
+        "ending": {
+          "released": true,
+          "release_s": 2.91,
+          "how": "release",
+          "exit_code": 0,
+          "ended_s": 2.9
+        },
+        "device_after": {
+          "status": "OK",
+          "name": "UGen300 USB AI Accelerator (Hailo-10H)",
+          "id": "USB\\VID_0B05&PID_1D6F\\HRT-USB-001"
+        },
+        "next_start_ok_without_unplug": true,
+        "llm_loaded_again": true
+      },
+      {
+        "run": 10,
+        "time": "19:29:01",
+        "start_after_previous_ending": {
+          "vdevice_s": 0.08,
+          "llm_load_s": 10.4,
+          "reply": "你好！有什么我能<|im_end|>",
+          "generate_s": 1.0,
+          "ok": true
+        },
+        "ending": {
+          "released": true,
+          "release_s": 2.91,
+          "how": "release",
+          "exit_code": 0,
+          "ended_s": 2.9
+        },
+        "device_after": {
+          "status": "OK",
+          "name": "UGen300 USB AI Accelerator (Hailo-10H)",
+          "id": "USB\\VID_0B05&PID_1D6F\\HRT-USB-001"
+        },
+        "next_start_ok_without_unplug": true,
+        "llm_loaded_again": true,
+        "final_probe": [
+          {
+            "waited_s": 0,
+            "start": {
+              "vdevice_s": 0.08,
+              "llm_load_s": 10.4,
+              "reply": "你好！有什么可以帮助<|im_end|>",
+              "generate_s": 1.0,
+              "ok": true
+            },
+            "end": {
+              "released": true,
+              "release_s": 2.93,
+              "how": "probe",
+              "exit_code": 0,
+              "ended_s": 3.0
+            }
+          }
+        ]
+      }
+    ],
+    "description": "LLM.release() and VDevice.release(), then a normal exit",
+    "stopped_because": null,
+    "summary": {
+      "runs_done": 10,
+      "next_start_ok": "10/10",
+      "llm_loaded_again": "10/10",
+      "median_llm_load_s": 10.5
+    },
+    "kernel_pnp_1010": []
+  },
+  "os_exit": {
+    "meta": {
+      "date": "2026-11-29 19:29:28 +0800",
+      "kind": "measured on this host with the UGen300 plugged in; not an estimate",
+      "host_model": "ASUSTeK COMPUTER INC. UX310UQK | Intel(R) Core(TM) i7-7500U CPU @ 2.70GHz | 11.9 GB RAM",
+      "host_note": "ASUS UX310UQ notebook (i7-7500U), weaker than the kit's Intel N150 box: host CPU numbers are for this notebook",
+      "os": "Windows-10-10.0.19045-SP0",
+      "python": "3.10.11",
+      "hailort_python": "5.3.2",
+      "hailortcli_version": "HailoRT-CLI version 5.3.2",
+      "firmware_version": "5.3.2 (release,app)",
+      "identify_exit_code": 0,
+      "usb_power_warning_verbatim": [
+        "[HailoRT] [warning] USB-C source electrical current advertised: 1.5A. The module may run in reduced-performance mode. For full performance, use a USB-C port that advertises 3.0A."
+      ],
+      "usb_bridge_fw_update_log": "[20:31:05] Device: name=UGen300 USB AI Accelerator (Hailo-10H) ID=USB\\VID_0B05&PID_1D6F\\HRT-USB-001 current_fw=1.11.11 available_fw=1.11.11"
+    },
+    "runs": [
+      {
+        "run": 1,
+        "time": "19:29:42",
+        "start_after_previous_ending": {
+          "vdevice_s": 0.09,
+          "llm_load_s": 10.7,
+          "reply": "你好！有什么问题<|im_end|>",
+          "generate_s": 1.0,
+          "ok": true
+        },
+        "ending": {
+          "how": "os_exit",
+          "exit_code": 0,
+          "ended_s": 0.0
+        },
+        "device_after": {
+          "status": "OK",
+          "name": "UGen300 USB AI Accelerator (Hailo-10H)",
+          "id": "USB\\VID_0B05&PID_1D6F\\HRT-USB-001"
+        },
+        "next_start_ok_without_unplug": true,
+        "llm_loaded_again": true
+      },
+      {
+        "run": 2,
+        "time": "19:29:58",
+        "start_after_previous_ending": {
+          "vdevice_s": 2.51,
+          "llm_load_s": 10.4,
+          "reply": "你好！有什么问题<|im_end|>",
+          "generate_s": 0.99,
+          "ok": true
+        },
+        "ending": {
+          "how": "os_exit",
+          "exit_code": 0,
+          "ended_s": 0.0
+        },
+        "device_after": {
+          "status": "OK",
+          "name": "UGen300 USB AI Accelerator (Hailo-10H)",
+          "id": "USB\\VID_0B05&PID_1D6F\\HRT-USB-001"
+        },
+        "next_start_ok_without_unplug": true,
+        "llm_loaded_again": true
+      },
+      {
+        "run": 3,
+        "time": "19:30:15",
+        "start_after_previous_ending": {
+          "vdevice_s": 2.5,
+          "llm_load_s": 10.5,
+          "reply": "你好！有什么问题<|im_end|>",
+          "generate_s": 1.0,
+          "ok": true
+        },
+        "ending": {
+          "how": "os_exit",
+          "exit_code": 0,
+          "ended_s": 0.0
+        },
+        "device_after": {
+          "status": "OK",
+          "name": "UGen300 USB AI Accelerator (Hailo-10H)",
+          "id": "USB\\VID_0B05&PID_1D6F\\HRT-USB-001"
+        },
+        "next_start_ok_without_unplug": true,
+        "llm_loaded_again": true
+      },
+      {
+        "run": 4,
+        "time": "19:30:30",
+        "start_after_previous_ending": {
+          "vdevice_s": 2.55,
+          "llm_load_s": 10.3,
+          "reply": "你好！有什么可以帮助<|im_end|>",
+          "generate_s": 1.0,
+          "ok": true
+        },
+        "ending": {
+          "how": "os_exit",
+          "exit_code": 0,
+          "ended_s": 0.0
+        },
+        "device_after": {
+          "status": "OK",
+          "name": "UGen300 USB AI Accelerator (Hailo-10H)",
+          "id": "USB\\VID_0B05&PID_1D6F\\HRT-USB-001"
+        },
+        "next_start_ok_without_unplug": true,
+        "llm_loaded_again": true
+      },
+      {
+        "run": 5,
+        "time": "19:30:46",
+        "start_after_previous_ending": {
+          "vdevice_s": 2.52,
+          "llm_load_s": 10.2,
+          "reply": "你好！有什么需要<|im_end|>",
+          "generate_s": 1.0,
+          "ok": true
+        },
+        "ending": {
+          "how": "os_exit",
+          "exit_code": 0,
+          "ended_s": 0.0
+        },
+        "device_after": {
+          "status": "OK",
+          "name": "UGen300 USB AI Accelerator (Hailo-10H)",
+          "id": "USB\\VID_0B05&PID_1D6F\\HRT-USB-001"
+        },
+        "next_start_ok_without_unplug": true,
+        "llm_loaded_again": true
+      },
+      {
+        "run": 6,
+        "time": "19:31:02",
+        "start_after_previous_ending": {
+          "vdevice_s": 2.54,
+          "llm_load_s": 10.4,
+          "reply": "你好！有什么问题<|im_end|>",
+          "generate_s": 1.0,
+          "ok": true
+        },
+        "ending": {
+          "how": "os_exit",
+          "exit_code": 0,
+          "ended_s": 0.0
+        },
+        "device_after": {
+          "status": "OK",
+          "name": "UGen300 USB AI Accelerator (Hailo-10H)",
+          "id": "USB\\VID_0B05&PID_1D6F\\HRT-USB-001"
+        },
+        "next_start_ok_without_unplug": true,
+        "llm_loaded_again": true
+      },
+      {
+        "run": 7,
+        "time": "19:31:18",
+        "start_after_previous_ending": {
+          "vdevice_s": 2.49,
+          "llm_load_s": 10.4,
+          "reply": "你好！有什么问题<|im_end|>",
+          "generate_s": 1.0,
+          "ok": true
+        },
+        "ending": {
+          "how": "os_exit",
+          "exit_code": 0,
+          "ended_s": 0.0
+        },
+        "device_after": {
+          "status": "OK",
+          "name": "UGen300 USB AI Accelerator (Hailo-10H)",
+          "id": "USB\\VID_0B05&PID_1D6F\\HRT-USB-001"
+        },
+        "next_start_ok_without_unplug": true,
+        "llm_loaded_again": true
+      },
+      {
+        "run": 8,
+        "time": "19:31:34",
+        "start_after_previous_ending": {
+          "vdevice_s": 2.53,
+          "llm_load_s": 10.2,
+          "reply": "你好！有什么我可以<|im_end|>",
+          "generate_s": 1.0,
+          "ok": true
+        },
+        "ending": {
+          "how": "os_exit",
+          "exit_code": 0,
+          "ended_s": 0.0
+        },
+        "device_after": {
+          "status": "OK",
+          "name": "UGen300 USB AI Accelerator (Hailo-10H)",
+          "id": "USB\\VID_0B05&PID_1D6F\\HRT-USB-001"
+        },
+        "next_start_ok_without_unplug": true,
+        "llm_loaded_again": true
+      },
+      {
+        "run": 9,
+        "time": "19:31:50",
+        "start_after_previous_ending": {
+          "vdevice_s": 2.51,
+          "llm_load_s": 10.4,
+          "reply": "你好！很高兴为您<|im_end|>",
+          "generate_s": 1.0,
+          "ok": true
+        },
+        "ending": {
+          "how": "os_exit",
+          "exit_code": 0,
+          "ended_s": 0.0
+        },
+        "device_after": {
+          "status": "OK",
+          "name": "UGen300 USB AI Accelerator (Hailo-10H)",
+          "id": "USB\\VID_0B05&PID_1D6F\\HRT-USB-001"
+        },
+        "next_start_ok_without_unplug": true,
+        "llm_loaded_again": true
+      },
+      {
+        "run": 10,
+        "time": "19:32:07",
+        "start_after_previous_ending": {
+          "vdevice_s": 2.6,
+          "llm_load_s": 10.5,
+          "reply": "你好！有什么可以<|im_end|>",
+          "generate_s": 1.0,
+          "ok": true
+        },
+        "ending": {
+          "how": "os_exit",
+          "exit_code": 0,
+          "ended_s": 0.0
+        },
+        "device_after": {
+          "status": "OK",
+          "name": "UGen300 USB AI Accelerator (Hailo-10H)",
+          "id": "USB\\VID_0B05&PID_1D6F\\HRT-USB-001"
+        },
+        "next_start_ok_without_unplug": true,
+        "llm_loaded_again": true,
+        "final_probe": [
+          {
+            "waited_s": 0,
+            "start": {
+              "vdevice_s": 2.54,
+              "llm_load_s": 10.4,
+              "reply": "你好！有什么问题<|im_end|>",
+              "generate_s": 1.0,
+              "ok": true
+            },
+            "end": {
+              "released": true,
+              "release_s": 3.01,
+              "how": "probe",
+              "exit_code": 0,
+              "ended_s": 3.0
+            }
+          }
+        ]
+      }
+    ],
+    "description": "no release; os._exit(0) right after the first reply",
+    "stopped_because": null,
+    "summary": {
+      "runs_done": 10,
+      "next_start_ok": "10/10",
+      "llm_loaded_again": "10/10",
+      "median_llm_load_s": 10.4
+    },
+    "kernel_pnp_1010": []
+  },
+  "kill": {
+    "meta": {
+      "date": "2026-11-29 19:33:19 +0800",
+      "kind": "measured on this host with the UGen300 plugged in; not an estimate",
+      "host_model": "ASUSTeK COMPUTER INC. UX310UQK | Intel(R) Core(TM) i7-7500U CPU @ 2.70GHz | 11.9 GB RAM",
+      "host_note": "ASUS UX310UQ notebook (i7-7500U), weaker than the kit's Intel N150 box: host CPU numbers are for this notebook",
+      "os": "Windows-10-10.0.19045-SP0",
+      "python": "3.10.11",
+      "hailort_python": "5.3.2",
+      "hailortcli_version": "HailoRT-CLI version 5.3.2",
+      "firmware_version": "5.3.2 (release,app)",
+      "identify_exit_code": 0,
+      "usb_power_warning_verbatim": [
+        "[HailoRT] [warning] USB-C source electrical current advertised: 1.5A. The module may run in reduced-performance mode. For full performance, use a USB-C port that advertises 3.0A."
+      ],
+      "usb_bridge_fw_update_log": "[20:31:05] Device: name=UGen300 USB AI Accelerator (Hailo-10H) ID=USB\\VID_0B05&PID_1D6F\\HRT-USB-001 current_fw=1.11.11 available_fw=1.11.11"
+    },
+    "runs": [
+      {
+        "run": 1,
+        "time": "19:33:35",
+        "start_after_previous_ending": {
+          "vdevice_s": 0.08,
+          "llm_load_s": 10.5,
+          "reply": "你好！有什么可以帮助<|im_end|>",
+          "generate_s": 1.0,
+          "ok": true
+        },
+        "ending": {
+          "killed_mid_generation": true,
+          "how": "kill",
+          "exit_code": 1,
+          "ended_s": 1.5
+        },
+        "device_after": {
+          "status": "OK",
+          "name": "UGen300 USB AI Accelerator (Hailo-10H)",
+          "id": "USB\\VID_0B05&PID_1D6F\\HRT-USB-001"
+        },
+        "next_start_ok_without_unplug": true,
+        "llm_loaded_again": true
+      },
+      {
+        "run": 2,
+        "time": "19:33:52",
+        "start_after_previous_ending": {
+          "vdevice_s": 2.54,
+          "llm_load_s": 10.4,
+          "reply": "你好！有什么可以帮助<|im_end|>",
+          "generate_s": 1.0,
+          "ok": true
+        },
+        "ending": {
+          "killed_mid_generation": true,
+          "how": "kill",
+          "exit_code": 1,
+          "ended_s": 1.5
+        },
+        "device_after": {
+          "status": "OK",
+          "name": "UGen300 USB AI Accelerator (Hailo-10H)",
+          "id": "USB\\VID_0B05&PID_1D6F\\HRT-USB-001"
+        },
+        "next_start_ok_without_unplug": true,
+        "llm_loaded_again": true,
+        "final_probe": [
+          {
+            "waited_s": 0,
+            "start": {
+              "vdevice_s": 2.53,
+              "llm_load_s": 10.5,
+              "reply": "你好！有什么我能<|im_end|>",
+              "generate_s": 1.01,
+              "ok": true
+            },
+            "end": {
+              "released": true,
+              "release_s": 2.99,
+              "how": "probe",
+              "exit_code": 0,
+              "ended_s": 3.0
+            }
+          }
+        ]
+      },
+      {
+        "run": 3,
+        "time": "19:34:41",
+        "start_after_previous_ending": {
+          "vdevice_s": 0.08,
+          "llm_load_s": 10.7,
+          "reply": "你好！很高兴能<|im_end|>",
+          "generate_s": 1.0,
+          "ok": true
+        },
+        "ending": {
+          "killed_mid_generation": true,
+          "how": "kill",
+          "exit_code": 1,
+          "ended_s": 1.5
+        },
+        "device_after": {
+          "status": "OK",
+          "name": "UGen300 USB AI Accelerator (Hailo-10H)",
+          "id": "USB\\VID_0B05&PID_1D6F\\HRT-USB-001"
+        },
+        "next_start_ok_without_unplug": true,
+        "llm_loaded_again": true
+      },
+      {
+        "run": 4,
+        "time": "19:34:58",
+        "start_after_previous_ending": {
+          "vdevice_s": 2.52,
+          "llm_load_s": 10.4,
+          "reply": "你好！有什么我可以<|im_end|>",
+          "generate_s": 1.0,
+          "ok": true
+        },
+        "ending": {
+          "killed_mid_generation": true,
+          "how": "kill",
+          "exit_code": 1,
+          "ended_s": 1.5
+        },
+        "device_after": {
+          "status": "OK",
+          "name": "UGen300 USB AI Accelerator (Hailo-10H)",
+          "id": "USB\\VID_0B05&PID_1D6F\\HRT-USB-001"
+        },
+        "next_start_ok_without_unplug": true,
+        "llm_loaded_again": true
+      },
+      {
+        "run": 5,
+        "time": "19:35:16",
+        "start_after_previous_ending": {
+          "vdevice_s": 2.51,
+          "llm_load_s": 10.3,
+          "reply": "你好！有什么我能<|im_end|>",
+          "generate_s": 1.0,
+          "ok": true
+        },
+        "ending": {
+          "killed_mid_generation": true,
+          "how": "kill",
+          "exit_code": 1,
+          "ended_s": 1.5
+        },
+        "device_after": {
+          "status": "OK",
+          "name": "UGen300 USB AI Accelerator (Hailo-10H)",
+          "id": "USB\\VID_0B05&PID_1D6F\\HRT-USB-001"
+        },
+        "next_start_ok_without_unplug": true,
+        "llm_loaded_again": true
+      },
+      {
+        "run": 6,
+        "time": "19:35:33",
+        "start_after_previous_ending": {
+          "vdevice_s": 2.53,
+          "llm_load_s": 10.4,
+          "reply": "你好！有什么可以帮助<|im_end|>",
+          "generate_s": 1.0,
+          "ok": true
+        },
+        "ending": {
+          "killed_mid_generation": true,
+          "how": "kill",
+          "exit_code": 1,
+          "ended_s": 1.5
+        },
+        "device_after": {
+          "status": "OK",
+          "name": "UGen300 USB AI Accelerator (Hailo-10H)",
+          "id": "USB\\VID_0B05&PID_1D6F\\HRT-USB-001"
+        },
+        "next_start_ok_without_unplug": true,
+        "llm_loaded_again": true
+      },
+      {
+        "run": 7,
+        "time": "19:35:50",
+        "start_after_previous_ending": {
+          "vdevice_s": 2.55,
+          "llm_load_s": 10.2,
+          "reply": "你好！有什么我能<|im_end|>",
+          "generate_s": 1.0,
+          "ok": true
+        },
+        "ending": {
+          "killed_mid_generation": true,
+          "how": "kill",
+          "exit_code": 1,
+          "ended_s": 1.5
+        },
+        "device_after": {
+          "status": "OK",
+          "name": "UGen300 USB AI Accelerator (Hailo-10H)",
+          "id": "USB\\VID_0B05&PID_1D6F\\HRT-USB-001"
+        },
+        "next_start_ok_without_unplug": true,
+        "llm_loaded_again": true
+      },
+      {
+        "run": 8,
+        "time": "19:36:08",
+        "start_after_previous_ending": {
+          "vdevice_s": 2.54,
+          "llm_load_s": 10.5,
+          "reply": "你好！很高兴为您<|im_end|>",
+          "generate_s": 1.0,
+          "ok": true
+        },
+        "ending": {
+          "killed_mid_generation": true,
+          "how": "kill",
+          "exit_code": 1,
+          "ended_s": 1.5
+        },
+        "device_after": {
+          "status": "OK",
+          "name": "UGen300 USB AI Accelerator (Hailo-10H)",
+          "id": "USB\\VID_0B05&PID_1D6F\\HRT-USB-001"
+        },
+        "next_start_ok_without_unplug": true,
+        "llm_loaded_again": true
+      },
+      {
+        "run": 9,
+        "time": "19:36:26",
+        "start_after_previous_ending": {
+          "vdevice_s": 2.52,
+          "llm_load_s": 10.6,
+          "reply": "你好！有什么我可以<|im_end|>",
+          "generate_s": 1.01,
+          "ok": true
+        },
+        "ending": {
+          "killed_mid_generation": true,
+          "how": "kill",
+          "exit_code": 1,
+          "ended_s": 1.5
+        },
+        "device_after": {
+          "status": "OK",
+          "name": "UGen300 USB AI Accelerator (Hailo-10H)",
+          "id": "USB\\VID_0B05&PID_1D6F\\HRT-USB-001"
+        },
+        "next_start_ok_without_unplug": true,
+        "llm_loaded_again": true
+      },
+      {
+        "run": 10,
+        "time": "19:36:44",
+        "start_after_previous_ending": {
+          "vdevice_s": 2.59,
+          "llm_load_s": 10.7,
+          "reply": "你好！有什么可以帮助<|im_end|>",
+          "generate_s": 1.0,
+          "ok": true
+        },
+        "ending": {
+          "killed_mid_generation": true,
+          "how": "kill",
+          "exit_code": 1,
+          "ended_s": 1.5
+        },
+        "device_after": {
+          "status": "OK",
+          "name": "UGen300 USB AI Accelerator (Hailo-10H)",
+          "id": "USB\\VID_0B05&PID_1D6F\\HRT-USB-001"
+        },
+        "next_start_ok_without_unplug": true,
+        "llm_loaded_again": true,
+        "final_probe": [
+          {
+            "waited_s": 0,
+            "start": {
+              "vdevice_s": 2.53,
+              "llm_load_s": 10.5,
+              "reply": "你好！有什么问题<|im_end|>",
+              "generate_s": 1.0,
+              "ok": true
+            },
+            "end": {
+              "released": true,
+              "release_s": 2.91,
+              "how": "probe",
+              "exit_code": 0,
+              "ended_s": 2.9
+            }
+          }
+        ]
+      }
+    ],
+    "description": "the parent kills the child (TerminateProcess) 1 s into a 400-token generation; the parent itself ends normally",
+    "stopped_because": null,
+    "summary": {
+      "runs_done": 10,
+      "killed_mid_generation": "10/10",
+      "next_start_ok": "10/10",
+      "llm_loaded_again": "10/10",
+      "median_llm_load_s": 10.5
+    },
+    "kernel_pnp_1010": [],
+    "stop_rule": "Set by the team lead on 2026-11-29: kill it 2 times first. Only if it works straight away both times (no replug, the LLM loads again), go on to 10 times. If any kill needs a replug, stop, test once more after the replug to confirm it recovers, and end step 3.",
+    "runs_done_total": 10,
+    "why_not_stopped": "The first 2 kills worked straight away, so the rule was followed through all 10. None of the 10 needed a replug and the LLM loaded again every time, so the run was not stopped."
+  }
+}

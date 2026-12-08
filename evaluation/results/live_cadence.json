@@ -1,0 +1,70 @@
+{
+  "what": "Camera load alone, YOLOX-Tiny on onnxruntime FP32, two pinned desktop i5-12400 cores, 1080p synthetic frame (evaluation/live_load.py, 45 s each). stream: people re-found in every frame at 5 fps. app: as prototype/app.js, a 5-frame count every 1.5 s, people re-found in every frame (the chip mode) or found once per count (the CPU station).",
+  "date": "2026-10-22 06:58",
+  "n150_in_desktop_cores": {
+    "passmark_multi_thread": 1.7,
+    "passmark_single_thread": 1.54
+  },
+  "modes": {
+    "stream_every_frame": {
+      "pinned_logical_cpus": [
+        8,
+        10
+      ],
+      "frames": 221,
+      "fps": 4.9,
+      "cores_busy": 1.59
+    },
+    "app_every_frame": {
+      "pinned_logical_cpus": [
+        2,
+        8
+      ],
+      "frames": 150,
+      "fps": 3.37,
+      "cores_busy": 1.03
+    },
+    "app_find_once": {
+      "pinned_logical_cpus": [
+        6,
+        8
+      ],
+      "frames": 150,
+      "fps": 3.41,
+      "cores_busy": 0.31
+    }
+  },
+  "openvino": {
+    "what": "The same YOLOX-Tiny weights and pre/post-processing through Intel OpenVINO 2026.4 on the CPU (FP32 IR from the ONNX, CPU defaults), two pinned desktop cores, 45 s each (evaluation/live_load.py --runtime openvino).",
+    "date": "2026-10-22 08:30",
+    "modes": {
+      "app_every_frame": {
+        "pinned_logical_cpus": [
+          8,
+          10
+        ],
+        "frames": 150,
+        "fps": 3.39,
+        "cores_busy": 0.87
+      },
+      "app_find_once": {
+        "pinned_logical_cpus": [
+          4,
+          8
+        ],
+        "frames": 150,
+        "fps": 3.43,
+        "cores_busy": 0.26
+      },
+      "stream_every_frame": {
+        "pinned_logical_cpus": [
+          0,
+          10
+        ],
+        "frames": 221,
+        "fps": 4.99,
+        "cores_busy": 1.37
+      }
+    }
+  }
+}

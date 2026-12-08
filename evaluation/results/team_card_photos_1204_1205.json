@@ -1,0 +1,70 @@
+{
+ "what": "Our own printed cards: the scores of several photo sets added up (tools/team_card_photos.py --combine)",
+ "date": "2026-12-06",
+ "files": [
+  "team_card_photos_1204.json",
+  "team_card_photos_1205.json"
+ ],
+ "sets": {
+  "team_card_photos_1204.json": {
+   "source": "31 phone photos (4284x5712 after EXIF turn) by the team on 2026-12-04 in one room, our printed cards; answer sheet by the team. Distance 3 m unless said; cards on the bed in some photos are not held and must not count. Photos stay private.",
+   "rules": "room.assign without a pre-vote baseline (still photos)",
+   "all": {
+    "v1": {
+     "photos": 31,
+     "exact": 14,
+     "cards_held": 32,
+     "cards_counted_right": 15,
+     "extra_counted": 0
+    },
+    "v2": {
+     "photos": 31,
+     "exact": 30,
+     "cards_held": 32,
+     "cards_counted_right": 31,
+     "extra_counted": 0
+    }
+   }
+  },
+  "team_card_photos_1205.json": {
+   "source": "27 phone photos (RAW, converted to 2316x3088 JPG) by a teammate on 2026-12-05 in one room, one person, our printed cards. Labels written by the team from the photos (one card or none in each, clearly visible). Distance near/middle/far as seen; not measured. Photos kept privately by the team, not in this repository.",
+   "rules": "room.assign without a pre-vote baseline (still photos)",
+   "all": {
+    "v1": {
+     "photos": 27,
+     "exact": 19,
+     "cards_held": 24,
+     "cards_counted_right": 16,
+     "extra_counted": 0
+    },
+    "v2": {
+     "photos": 27,
+     "exact": 26,
+     "cards_held": 24,
+     "cards_counted_right": 24,
+     "extra_counted": 1
+    }
+   }
+  }
+ },
+ "summary": {
+  "v1": {
+   "all": {
+    "photos": 58,
+    "exact": 33,
+    "cards_held": 56,
+    "cards_counted_right": 31,
+    "extra_counted": 0
+   }
+  },
+  "v2": {
+   "all": {
+    "photos": 58,
+    "exact": 56,
+    "cards_held": 56,
+    "cards_counted_right": 55,
+    "extra_counted": 1
+   }
+  }
+ }
+}

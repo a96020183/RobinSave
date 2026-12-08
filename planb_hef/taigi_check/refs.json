@@ -1,0 +1,602 @@
+{
+ "p002_0001_1_tw": {
+  "teacher": "救命啊 快來救我 幫忙喔 失火了",
+  "desktop_v3": "救命 快來救我 幫忙開燈",
+  "secs": 5.04,
+  "desktop_dolphin": "救命,快来救我,斗三天,火烧。",
+  "desktop_dolphin_base": "救命,快来来救我,到三火小家。",
+  "emu_dolphin_base_q2": "救命,快来来救我,到三火相家。",
+  "emu_dolphin_base_q2_masked": "救命,快来来救我,到三火相家。",
+  "emu_dolphin_base_q2_1lsb": "救命,快来来救我,到三火相家。"
+ },
+ "p002_0019_1_tw": {
+  "teacher": "我血壓太低了 快點叫救護車 我撐不住了",
+  "desktop_v3": "我會太多了 快來救護車 我要牽地了",
+  "secs": 7.26,
+  "desktop_dolphin": "我血压太低了 ,快叫救护车 ,我不砍住。",
+  "desktop_dolphin_base": "我血压太低啊,快叫救护车,砍住。",
+  "emu_dolphin_base_q2": "我血压太低啊,孩子叫救护车,我我不会砍住啊。",
+  "emu_dolphin_base_q2_masked": "我血压太低啊,孩子叫救护车,我我不会砍住啊。",
+  "emu_dolphin_base_q2_1lsb": "我血压想低啊,快叫救护车,砍住啊。"
+ },
+ "p002_0034_2_tw": {
+  "teacher": "我... 我被我家的狗撞到跌倒了 爬不起來",
+  "desktop_v3": "我被我家的狗撞到跌倒了 爬不起來",
+  "secs": 7.02,
+  "desktop_dolphin": "我我给我家的狗狗弄摔肚子 ,爬不住。",
+  "desktop_dolphin_base": "我我给我们家的狗弄把肚,爬不起来。",
+  "emu_dolphin_base_q2": "我我和我们家的狗弄些把肚,爬不起来。",
+  "emu_dolphin_base_q2_masked": "我我和我们家的狗弄些把肚,爬不起来。",
+  "emu_dolphin_base_q2_1lsb": "我我和我们家的狗弄些把肚,爬不起来。"
+ },
+ "p002_0053_3_tw": {
+  "teacher": "媽媽 我胸口悶悶的一直冒冷汗 快點來幫我",
+  "desktop_v3": "我胸口悶悶的一滴滴流行光 快來幫",
+  "secs": 7.44,
+  "desktop_dolphin": "我胸脚杂一直在老唱歌汗 ,快来跟我一样。",
+  "desktop_dolphin_base": "我向脚十一直在老唱歌,快跟我斗三。",
+  "emu_dolphin_base_q2": "我向脚也十一直在流唱歌 ,快来给我斗三。",
+  "emu_dolphin_base_q2_masked": "我向脚也十一直在流唱歌 ,快来给我斗三。",
+  "emu_dolphin_base_q2_1lsb": "我向脚也十一直在流唱歌,快来给我斗三。"
+ },
+ "p002_0070_4_tw": {
+  "teacher": "我的傷口很痛 止痛藥沒效怎麼辦 止痛藥沒效怎麼辦",
+  "desktop_v3": "我的傷口好痛 止痛藥沒效 不能賺",
+  "secs": 8.88,
+  "desktop_dolphin": "我会空嘴好疼的 ,只疼药无效,怎么?",
+  "desktop_dolphin_base": "我会空嘴疼的 ,青痛药无效?",
+  "emu_dolphin_base_q2": "我会空嘴疼的,薯痛药无效怎?",
+  "emu_dolphin_base_q2_masked": "我会空嘴疼的,薯痛药无效怎?",
+  "emu_dolphin_base_q2_1lsb": "我会空嘴疼的 ,醒痛药无效怎么?"
+ },
+ "p002_0087_5_tw": {
+  "teacher": "家庭與社會的共同體 家庭與社會的共同體 可以打電話給我孫子阿明 我想跟他聊天",
+  "desktop_v3": "可以打電話給我孫子 阿明 我想去解架",
+  "secs": 7.98,
+  "desktop_dolphin": "会使敲电话阮孙子也明 ,我想与伊开讲。",
+  "desktop_dolphin_base": "可以敲电话让我们我们孙子阿明,我想开。",
+  "emu_dolphin_base_q2": "可以敲电话阮孙子仔,阿明,我想才能开甲。",
+  "emu_dolphin_base_q2_masked": "可以敲电话阮孙子仔,阿明,我想才能开甲。",
+  "emu_dolphin_base_q2_1lsb": "可以卡电话我们孙子仔阿明我想才能开甲。"
+ },
+ "p002_0102_6_tw": {
+  "teacher": "把燈打開 房間太暗了 請進來",
+  "desktop_v3": "開燈 開燈 關燈要關暗一點",
+  "secs": 5.94,
+  "desktop_dolphin": "把电话打开 ,房间太过晚了。",
+  "desktop_dolphin_base": "把电话打开,北京想过案。",
+  "emu_dolphin_base_q2": "把电话打开开,北京想过案。",
+  "emu_dolphin_base_q2_masked": "把电话打开开,北京想过案。",
+  "emu_dolphin_base_q2_1lsb": "把电话打开,北京想过案。"
+ },
+ "p002_0117_6_tw": {
+  "teacher": "電燈開著 電燈開著 電燈開著 電燈開著",
+  "desktop_v3": "電燈開著 開燈 開燈 開燈 開�",
+  "secs": 9.54,
+  "desktop_dolphin": "电话火开开。",
+  "desktop_dolphin_base": "等会可以开。",
+  "emu_dolphin_base_q2": "等会可以开。",
+  "emu_dolphin_base_q2_masked": "等会可以开。",
+  "emu_dolphin_base_q2_1lsb": "等会可以开。"
+ },
+ "p002_0131_7_tw": {
+  "teacher": "廁所的電燈怎麼又開著了 快點關掉它 廁所的電燈怎麼又開著了 快點關掉它",
+  "desktop_v3": "廁所的電燈怎麼還開著呢 快把它關掉",
+  "secs": 6.72,
+  "desktop_dolphin": "锁电怎么开开 ,快把它关起来?",
+  "desktop_dolphin_base": "电话怎么会再开开 ,快自己赶起来?",
+  "emu_dolphin_base_q2": "锁电话怎么会再开开了 ,快自己赶起来?",
+  "emu_dolphin_base_q2_masked": "锁电话怎么会再开开了 ,快自己赶起来?",
+  "emu_dolphin_base_q2_1lsb": "本锁电话怎么会再开开了,快自己赶起来?"
+ },
+ "p002_0146_8_tw": {
+  "teacher": "媽媽 我來幫忙 不用啦 我家裡的人來幫忙了",
+  "desktop_v3": "媽媽 不用了 我家人來幫忙",
+  "secs": 7.8,
+  "desktop_dolphin": "毋免啦,阮厝人来斗相啊。",
+  "desktop_dolphin_base": "不用免啦,阮我家来斗三啊。",
+  "emu_dolphin_base_q2": "毋免啦,阮厝人来斗三啊。",
+  "emu_dolphin_base_q2_masked": "毋免啦,阮厝人来斗三啊。",
+  "emu_dolphin_base_q2_1lsb": "毋免啦,阮厝来到斗三啊。"
+ },
+ "p005_0001_1_tw": {
+  "teacher": "失火了 快來幫忙 救命啊 快來救我",
+  "desktop_v3": "火燒煮了 快來幫我 救命啊 快來救我",
+  "secs": 5.87,
+  "desktop_dolphin": "回小厝啊紧来到三江救命哦快来来救我",
+  "desktop_dolphin_base": "回小厝啊,三救来救啊。",
+  "emu_dolphin_base_q2": "回相厝啊,三救名来救啊。",
+  "emu_dolphin_base_q2_masked": "回相厝啊,三救名来救啊。",
+  "emu_dolphin_base_q2_1lsb": "回相厝啊,三救来救啊。"
+ },
+ "p005_0016_1_tw": {
+  "teacher": "我被關在這裡救人嗎",
+  "desktop_v3": "我去找關於這裡 救命啊",
+  "secs": 5.82,
+  "desktop_dolphin": "我去关遮救人哦",
+  "desktop_dolphin_base": "我去遮救人哦。",
+  "emu_dolphin_base_q2": "我去管理只救人哦。",
+  "emu_dolphin_base_q2_masked": "我去管理只救人哦。",
+  "emu_dolphin_base_q2_1lsb": "我去只救人哦。"
+ },
+ "p005_0032_2_tw": {
+  "teacher": "唉唷喂 我搬東西跌倒了 唉唷喂 我搬東西跌倒了",
+  "desktop_v3": "唉唷喂 我搬東西跌倒了",
+  "secs": 5.27,
+  "desktop_dolphin": "哎呦喂我搬物件摔倒啊",
+  "desktop_dolphin_base": "哎呦啊。",
+  "emu_dolphin_base_q2": "哎呦喂啊。",
+  "emu_dolphin_base_q2_masked": "哎呦喂啊。",
+  "emu_dolphin_base_q2_1lsb": "哎呦。"
+ },
+ "p005_0047_3_tw": {
+  "teacher": "我心跳加速 快喘不過氣來了",
+  "desktop_v3": "我心臟突然喘 喘不過氣來",
+  "secs": 4.74,
+  "desktop_dolphin": "我心中泡泡菜穿啊穿起来啊",
+  "desktop_dolphin_base": "心中ผ穿",
+  "emu_dolphin_base_q2": "我心中朴菜穿ก็ไม่穿ที",
+  "emu_dolphin_base_q2_masked": "我心中朴菜穿穿",
+  "emu_dolphin_base_q2_1lsb": "我心中ผก็ไม่穿ที"
+ },
+ "p005_0062_4_tw": {
+  "teacher": "我肚子好痛，救命啊",
+  "desktop_v3": "我肚子好痛 救命啊",
+  "secs": 6.74,
+  "desktop_dolphin": "我肚子出疼的救命哦",
+  "desktop_dolphin_base": "救",
+  "emu_dolphin_base_q2": "救",
+  "emu_dolphin_base_q2_masked": "救",
+  "emu_dolphin_base_q2_1lsb": "救"
+ },
+ "p005_0077_4_tw": {
+  "teacher": "我... 我的腳撞到椅子很痛耶",
+  "desktop_v3": "我的腳撞到椅子 很痛耶",
+  "secs": 6.36,
+  "desktop_dolphin": "我的脚就弄到,伊超疼的",
+  "desktop_dolphin_base": "ยคาที่ลเตเอช",
+  "emu_dolphin_base_q2": "วายคาที่ล่งเตเอียชฮ",
+  "emu_dolphin_base_q2_masked": "",
+  "emu_dolphin_base_q2_1lsb": "ยคาที่ล่งเตเอชฮ"
+ },
+ "p005_0092_5_tw": {
+  "teacher": "幫忙打給看護阿姨 幫忙打給看護阿姨",
+  "desktop_v3": "幫忙打給他看護仔的阿姨",
+  "secs": 6.78,
+  "desktop_dolphin": "到相口迄个看号阿啊。",
+  "desktop_dolphin_base": "到三卡,迄个看图啊一样。",
+  "emu_dolphin_base_q2": "到三口,迄个看图啊阿姨一样。",
+  "emu_dolphin_base_q2_masked": "到三口,迄个看图啊阿姨一样。",
+  "emu_dolphin_base_q2_1lsb": "到三口,迄个看图啊阿姨一样。"
+ },
+ "p005_0107_6_tw": {
+  "teacher": "請幫我開燈 我要讀書 我明天要考試 謝謝",
+  "desktop_v3": "請幫我開燈 我的特色 我也在哭泣 謝謝",
+  "secs": 8.61,
+  "desktop_dolphin": "请甲我开电话,我爱读册我明仔载爱考试倒车。",
+  "desktop_dolphin_base": "请给我开,我爱读册,才爱考试。",
+  "emu_dolphin_base_q2": "车给我开电话,我爱读册才爱考试谢谢。",
+  "emu_dolphin_base_q2_masked": "车给我开电话,我爱读册才爱考试谢谢。",
+  "emu_dolphin_base_q2_1lsb": "请给我开电话,我爱读册,我我妈才爱考试谢谢。"
+ },
+ "p005_0122_7_tw": {
+  "teacher": "這電燈太亮了 會刺眼 把電燈關掉",
+  "desktop_v3": "我... 喔 這是電燈太亮了 把電燈關掉",
+  "secs": 5.39,
+  "desktop_dolphin": "哦这电话箱亮啦会插肉,把电话关掉。",
+  "desktop_dolphin_base": "哦这箱光仔会插关。",
+  "emu_dolphin_base_q2": "学这电话箱光仔啦会插肉电话关空调。",
+  "emu_dolphin_base_q2_masked": "学这电话箱光仔啦会插肉电话关空调。",
+  "emu_dolphin_base_q2_1lsb": "学这电话箱光仔啦会插肉电话关空调。"
+ },
+ "p005_0137_7_tw": {
+  "teacher": "我睡不著 把電燈都關掉",
+  "desktop_v3": "我睡不著 把電燈都關掉",
+  "secs": 6.05,
+  "desktop_dolphin": "我睡不着,把电话都关掉。",
+  "desktop_dolphin_base": "我困去甲电拢关掉",
+  "emu_dolphin_base_q2": "我困去把电会拢关掉",
+  "emu_dolphin_base_q2_masked": "我困去把电会拢关掉",
+  "emu_dolphin_base_q2_1lsb": "我困去把电会拢关掉。"
+ },
+ "p007_0001_1_tw": {
+  "teacher": "失火救命 快來幫忙",
+  "desktop_v3": "失火了 救命啊 快來幫忙",
+  "secs": 3.72,
+  "desktop_dolphin": "买小厝哦救人哦紧来到斗三工哦",
+  "desktop_dolphin_base": "小哦叫人哦今来到三哦",
+  "emu_dolphin_base_q2": "喂小楚哦救人哦进来来到到三江哦",
+  "emu_dolphin_base_q2_masked": "喂小楚哦救人哦进来来到到三江哦",
+  "emu_dolphin_base_q2_1lsb": "喂小楚哦救人哦进来到三江哦"
+ },
+ "p007_0017_1_tw": {
+  "teacher": "樓下出車禍了 快幫我報警叫救護車",
+  "desktop_v3": "樓下出車好了 快幫我報警叫救護車",
+  "secs": 8.1,
+  "desktop_dolphin": "楼下出车祸啊,紧帮我报警叫救护车。",
+  "desktop_dolphin_base": "老楼下出车货,紧帮我报警叫救护车。",
+  "emu_dolphin_base_q2": "老楼下坐车车祸,请帮我帮我报警叫救护车。",
+  "emu_dolphin_base_q2_masked": "老楼下坐车车祸,请帮我帮我报警叫救护车。",
+  "emu_dolphin_base_q2_1lsb": "老骹出车货,请帮我帮我报警叫救护车。"
+ },
+ "p007_0033_2_tw": {
+  "teacher": "我跌倒了 趕快來牽我起來",
+  "desktop_v3": "我跌倒了 快來牽我 快來",
+  "secs": 5.58,
+  "desktop_dolphin": "我绊倒啊,进来甲我牵起来。",
+  "desktop_dolphin_base": "",
+  "emu_dolphin_base_q2": "我起来讲起来",
+  "emu_dolphin_base_q2_masked": "我起来讲起来",
+  "emu_dolphin_base_q2_1lsb": "我起来起来"
+ },
+ "p007_0049_3_tw": {
+  "teacher": "咳... 我好像吸到毒氣了 不能呼吸了",
+  "desktop_v3": "咳... 我好像去到毒氣了 不能呼吸了",
+  "secs": 8.21,
+  "desktop_dolphin": "敢吸着毒气啊,袂使喘开啊。",
+  "desktop_dolphin_base": "敢吸着毒气啊,袂使穿去啊。",
+  "emu_dolphin_base_q2": "吸毒气야袂穿去야",
+  "emu_dolphin_base_q2_masked": "吸毒气袂穿去",
+  "emu_dolphin_base_q2_1lsb": "吸着毒气야"
+ },
+ "p007_0065_4_tw": {
+  "teacher": "我的腳 關節好痛 現在不能走路了...",
+  "desktop_v3": "我的腳關節很痛 現在不小心走路了",
+  "secs": 6.33,
+  "desktop_dolphin": "外骹,拳足疼的,真不能走路路啊。",
+  "desktop_dolphin_base": "我骹,悬出疼诶真嘛袂使走路路啊。",
+  "emu_dolphin_base_q2": "我我靠观察出疼诶,亲嘛袂使走路路啊。",
+  "emu_dolphin_base_q2_masked": "我我靠观察出疼诶,亲嘛袂使走路路啊。",
+  "emu_dolphin_base_q2_1lsb": "我骹,悬杂出听诶真嘛袂使走路路啊。"
+ },
+ "p007_0081_5_tw": {
+  "teacher": "快幫我打電話給我兒子啦",
+  "desktop_v3": "快幫我打電話給我的兒子",
+  "secs": 3.43,
+  "desktop_dolphin": "紧帮我敲电话互我后生啦。",
+  "desktop_dolphin_base": "紧帮我敲互诶后生啦。",
+  "emu_dolphin_base_q2": "紧帮我敲,互诶后生啦。",
+  "emu_dolphin_base_q2_masked": "紧帮我敲,互诶后生啦。",
+  "emu_dolphin_base_q2_1lsb": "紧帮我敲电话,互诶儿子生啦。"
+ },
+ "p007_0097_5_tw": {
+  "teacher": "快點，快打電話給我妹妹 快點，快打電話給我妹妹",
+  "desktop_v3": "快點 快打電話給我妹妹",
+  "secs": 6.34,
+  "desktop_dolphin": "紧,紧敲电话给我小妹。",
+  "desktop_dolphin_base": "紧电话让我小妹。",
+  "emu_dolphin_base_q2": "紧脚电话让我小妹。",
+  "emu_dolphin_base_q2_masked": "紧脚电话让我小妹。",
+  "emu_dolphin_base_q2_1lsb": "紧电话让我小妹。"
+ },
+ "p007_0113_6_tw": {
+  "teacher": "這裡很暗，快把燈打開啦",
+  "desktop_v3": "這裡很暗 快把電燈開開",
+  "secs": 6.35,
+  "desktop_dolphin": "车案的,快把电话开开啦。",
+  "desktop_dolphin_base": "车足案快把电话开开啦。",
+  "emu_dolphin_base_q2": "车足案快把电话开开啦",
+  "emu_dolphin_base_q2_masked": "车足案快把电话开开啦",
+  "emu_dolphin_base_q2_1lsb": "车作案的快把电话开开啦"
+ },
+ "p007_0129_7_tw": {
+  "teacher": "把所有的電燈都關掉",
+  "desktop_v3": "將所有電燈都關掉",
+  "secs": 4.64,
+  "desktop_dolphin": "甲所有的电拢关牢。",
+  "desktop_dolphin_base": "把所有电话都挂。",
+  "emu_dolphin_base_q2": "把所有电话都挂。",
+  "emu_dolphin_base_q2_masked": "把所有电话都挂。",
+  "emu_dolphin_base_q2_1lsb": "把所有电话都挂。"
+ },
+ "p007_0145_8_tw": {
+  "teacher": "我沒事，不用緊張",
+  "desktop_v3": "我沒事 不用緊張 我沒事 不用緊張",
+  "secs": 4.9,
+  "desktop_dolphin": "我无没事啊。毋紧张。",
+  "desktop_dolphin_base": "我无事事啊。 毋免紧张。",
+  "emu_dolphin_base_q2": "我无事志啊。 毋免紧张。",
+  "emu_dolphin_base_q2_masked": "我无事志啊。 毋免紧张。",
+  "emu_dolphin_base_q2_1lsb": "我无事事啊。 毋免紧张。"
+ },
+ "p010_0001_1_tw": {
+  "teacher": "火燒房子了 拜託大家快來 來滅火",
+  "desktop_v3": "我消除了 拜託快來 趕快來幫我",
+  "secs": 7.38,
+  "desktop_dolphin": "哦换消出来了,拜托,大家今仔来拍会哦哦。",
+  "desktop_dolphin_base": "哦换。",
+  "emu_dolphin_base_q2": "哦换消出来了。",
+  "emu_dolphin_base_q2_masked": "哦换消出来了。",
+  "emu_dolphin_base_q2_1lsb": "哦出来了。"
+ },
+ "p010_0016_1_tw": {
+  "teacher": "來... 來哦，來救我 我被關在倉庫 快來救我",
+  "desktop_v3": "來 我喘不過氣了 我喘不過氣了 快來救我",
+  "secs": 6.66,
+  "desktop_dolphin": "我啦。",
+  "desktop_dolphin_base": "哎哟求我啦,,敢我。",
+  "emu_dolphin_base_q2": "来给我,好了,给我。",
+  "emu_dolphin_base_q2_masked": "来给我,好了,给我。",
+  "emu_dolphin_base_q2_1lsb": "来给我,,给我。"
+ },
+ "p010_0031_2_tw": {
+  "teacher": "我在整理貨的時候跌倒了 快來救我啦 救命啊 救命啊",
+  "desktop_v3": "我... 我在整理會的時候跌倒了 快來救我一下",
+  "secs": 7.5,
+  "desktop_dolphin": "啊,我在整理会的时候摔倒啦,快来敢救啦。",
+  "desktop_dolphin_base": "啊,我在整理会时阵跋倒啦,紧救啦。",
+  "emu_dolphin_base_q2": "啊,我在整理会时阵跋肚啦,起来救啦。",
+  "emu_dolphin_base_q2_masked": "啊,我在整理会时阵跋肚啦,起来救啦。",
+  "emu_dolphin_base_q2_1lsb": "啊,我在整理会时阵百度啦,起来救啦。"
+ },
+ "p010_0048_3_tw": {
+  "teacher": "阿彌陀佛 我喉嚨腫起來 喘不過氣來 誰能快點來救我",
+  "desktop_v3": "我喉嚨腫起來 呼吸吸不起來 喘不過氣來",
+  "secs": 7.44,
+  "desktop_dolphin": "啊阮好穿去啦,充刷去啦什么啦囝敢球啊。",
+  "desktop_dolphin_base": "청소소기",
+  "emu_dolphin_base_q2": "나치청소",
+  "emu_dolphin_base_q2_masked": "",
+  "emu_dolphin_base_q2_1lsb": "나청소"
+ },
+ "p010_0065_4_tw": {
+  "teacher": "我的膝蓋好痛 我沒辦法走路了啦",
+  "desktop_v3": "我的腳喉嚨很痛 我沒辦法走路了",
+  "secs": 5.82,
+  "desktop_dolphin": "啊骹头有足球,我无多三走下来。",
+  "desktop_dolphin_base": "啊卡踏作,我无租走。",
+  "emu_dolphin_base_q2": "啊卡踏夫作,我无租走。",
+  "emu_dolphin_base_q2_masked": "啊卡踏夫作,我无租走。",
+  "emu_dolphin_base_q2_1lsb": "啊卡踏夫作,我无租走。"
+ },
+ "p010_0082_5_tw": {
+  "teacher": "來 麻煩你打電話給我女兒 拜託",
+  "desktop_v3": "阿彌陀佛 你打電話給我女兒啦 拜託",
+  "secs": 6.42,
+  "desktop_dolphin": "啊麻烦你确定电话互阮查某囝啦,拜托诶哦。",
+  "desktop_dolphin_base": "啊麻烦你确定女儿啦拜托哦。",
+  "emu_dolphin_base_q2": "啊麻烦你差点早就啦,拜托哦。",
+  "emu_dolphin_base_q2_masked": "啊麻烦你差点早就啦,拜托哦。",
+  "emu_dolphin_base_q2_1lsb": "啊麻烦你啦拜托哦。"
+ },
+ "p010_0098_5_tw": {
+  "teacher": "好 麻煩你打電話給我孫子",
+  "desktop_v3": "媽媽 妳打電話給我乖 乖孫",
+  "secs": 6.36,
+  "desktop_dolphin": "啊麻烦你敲电话互爱互顺。",
+  "desktop_dolphin_base": "麻烦。",
+  "emu_dolphin_base_q2": "点孙。",
+  "emu_dolphin_base_q2_masked": "点孙。",
+  "emu_dolphin_base_q2_1lsb": "。"
+ },
+ "p010_0113_6_tw": {
+  "teacher": "家裡怎麼烏漆抹黑的 快開燈啦 怎麼會這樣",
+  "desktop_v3": "我... 我家裡的黑料快開燈啦",
+  "secs": 6.42,
+  "desktop_dolphin": "啊咱厝啊暗猫猫真开摕啦",
+  "desktop_dolphin_base": "啊咱厝暗啦。",
+  "emu_dolphin_base_q2": "啊暗啦。",
+  "emu_dolphin_base_q2_masked": "啊暗啦。",
+  "emu_dolphin_base_q2_1lsb": "啊暗啦。"
+ },
+ "p010_0128_7_tw": {
+  "teacher": "若是把電燈關掉 我去看電視比較清晰",
+  "desktop_v3": "把電燈關掉 我要看電燈 看電視比較像",
+  "secs": 6.48,
+  "desktop_dolphin": "啊甲电话关起来吼,我来看,看电视较清啦。",
+  "desktop_dolphin_base": "啊把电话拐起来,我看电影看电视清啦。",
+  "emu_dolphin_base_q2": "啊把电话拐起来吼,我看电影看电视清啦。",
+  "emu_dolphin_base_q2_masked": "啊把电话拐起来吼,我看电影看电视清啦。",
+  "emu_dolphin_base_q2_1lsb": "啊把电话拐起来,我看电影看电视清啦。。"
+ },
+ "p010_0143_8_tw": {
+  "teacher": "把我們設定的警報取消掉",
+  "desktop_v3": "有人認識警報 取消",
+  "secs": 7.62,
+  "desktop_dolphin": "把设定的警报给取消。",
+  "desktop_dolphin_base": "甲咱设定的敬报取消的。",
+  "emu_dolphin_base_q2": "甲咱设定的敬报甲取消的。。",
+  "emu_dolphin_base_q2_masked": "甲咱设定的敬报甲取消的。。",
+  "emu_dolphin_base_q2_1lsb": "甲咱设定的敬报吼甲取消的。 。"
+ },
+ "p015_0001_1_tw": {
+  "teacher": "失火了 救命啊... 救命啊...",
+  "desktop_v3": "失火了 救命啊 救命啊",
+  "secs": 3.98,
+  "desktop_dolphin": "快相处咯救人哦救人哦",
+  "desktop_dolphin_base": "爱小咯叫人吼叫人吼",
+  "emu_dolphin_base_q2": "爱小住咯叫人吼叫人哦",
+  "emu_dolphin_base_q2_masked": "爱小住咯叫人吼叫人哦",
+  "emu_dolphin_base_q2_1lsb": "快小咯叫人吼叫人吼"
+ },
+ "p015_0017_1_tw": {
+  "teacher": "外面車子發生衝突 快報警叫救護車",
+  "desktop_v3": "我被車子咬到人家 快報警叫救護車",
+  "secs": 4.59,
+  "desktop_dolphin": "我靠车小龙啊快报警叫叫我车",
+  "desktop_dolphin_base": "我靠车龙啊报警叫我车。",
+  "emu_dolphin_base_q2": "我靠车修龙啊经报警叫我叫我车",
+  "emu_dolphin_base_q2_masked": "我靠车修龙啊经报警叫我叫我车",
+  "emu_dolphin_base_q2_1lsb": "我靠车龙啊报警叫我叫我车。"
+ },
+ "p015_0033_2_tw": {
+  "teacher": "跌倒了 快來牽我一下",
+  "desktop_v3": "跌倒了 快來牽我一下",
+  "secs": 2.21,
+  "desktop_dolphin": "왔다왔게나가와간지",
+  "desktop_dolphin_base": "倒进来砍一个。",
+  "emu_dolphin_base_q2": "倒进来砍一个。",
+  "emu_dolphin_base_q2_masked": "倒进来砍一个。",
+  "emu_dolphin_base_q2_1lsb": "倒进来砍一个。"
+ },
+ "p015_0049_3_tw": {
+  "teacher": "我吸到毒氣 快喘不過氣了",
+  "desktop_v3": "糟了 我吸到毒氣 還沒喘不過氣了",
+  "secs": 3.34,
+  "desktop_dolphin": "哎呀我输着倒开强未喘开啊",
+  "desktop_dolphin_base": "哎呀开开啊。",
+  "emu_dolphin_base_q2": "哎呀开 정말啊。",
+  "emu_dolphin_base_q2_masked": "哎呀开啊。",
+  "emu_dolphin_base_q2_1lsb": "哎呀。"
+ },
+ "p015_0065_4_tw": {
+  "teacher": "我的腳關節很痛 不能走路了",
+  "desktop_v3": "我的腳關節很痛 沒辦法了",
+  "secs": 4.3,
+  "desktop_dolphin": "我会骹关遮疼诶,袂听路啊。",
+  "desktop_dolphin_base": "我会骹,关键则疼诶,欲听路啊。",
+  "emu_dolphin_base_q2": "我会骹,关则疼诶,买走路路啊。",
+  "emu_dolphin_base_q2_masked": "我会骹,关则疼诶,买走路路啊。",
+  "emu_dolphin_base_q2_1lsb": "我会骹,关键则听诶,买听路啊。"
+ },
+ "p015_0081_5_tw": {
+  "teacher": "幫我打電話給我兒子",
+  "desktop_v3": "幫我打電話給我兒子",
+  "secs": 3.14,
+  "desktop_dolphin": "给我倒卡点好问好心",
+  "desktop_dolphin_base": "给我盗卡电话,互阮后。",
+  "emu_dolphin_base_q2": "给我盗卡电话,互阮好心。",
+  "emu_dolphin_base_q2_masked": "给我盗卡电话,互阮好心。",
+  "emu_dolphin_base_q2_1lsb": "给我盗卡电话,互阮好心。"
+ },
+ "p015_0097_5_tw": {
+  "teacher": "快打電話給我妹妹",
+  "desktop_v3": "快打電話給我小伯",
+  "secs": 2.03,
+  "desktop_dolphin": "跟来好吧",
+  "desktop_dolphin_base": "跟卡点好滚小吧。",
+  "emu_dolphin_base_q2": "跟卡点轮好滚敲吧。",
+  "emu_dolphin_base_q2_masked": "跟卡点轮好滚敲吧。",
+  "emu_dolphin_base_q2_1lsb": "跟卡点了好滚小吧。"
+ },
+ "p015_0113_6_tw": {
+  "teacher": "這裡很暗 開燈",
+  "desktop_v3": "這裡很暗 開燈啦",
+  "secs": 2.43,
+  "desktop_dolphin": "驾照俺诶啦",
+  "desktop_dolphin_base": "。",
+  "emu_dolphin_base_q2": "。",
+  "emu_dolphin_base_q2_masked": "。",
+  "emu_dolphin_base_q2_1lsb": "。"
+ },
+ "p015_0129_7_tw": {
+  "teacher": "把電燈都關掉",
+  "desktop_v3": "把電燈都關掉",
+  "secs": 2.22,
+  "desktop_dolphin": "때너이런김식",
+  "desktop_dolphin_base": "되김시",
+  "emu_dolphin_base_q2": "가되김시",
+  "emu_dolphin_base_q2_masked": "",
+  "emu_dolphin_base_q2_1lsb": "가되김시"
+ },
+ "p015_0145_8_tw": {
+  "teacher": "我沒事 不用緊張",
+  "desktop_v3": "我沒事 不用緊張",
+  "secs": 2.58,
+  "desktop_dolphin": "我报代志免紧张",
+  "desktop_dolphin_base": "志免。。",
+  "emu_dolphin_base_q2": "我代志免紧张。。",
+  "emu_dolphin_base_q2_masked": "我代志免紧张。。",
+  "emu_dolphin_base_q2_1lsb": "志。。"
+ },
+ "p016_0001_1_tw": {
+  "teacher": "救命啊 快來救我 幫幫忙",
+  "desktop_v3": "救命 快來救我 幫我啊...",
+  "secs": 7.38,
+  "desktop_dolphin": "救命皆仔救啊斗相共哦",
+  "desktop_dolphin_base": "救命今篮球啊到三工哦",
+  "emu_dolphin_base_q2": "救咩进来救啊到三江哦",
+  "emu_dolphin_base_q2_masked": "救咩进来救啊到三江哦",
+  "emu_dolphin_base_q2_1lsb": "救命进来救啊到三江哦"
+ },
+ "p016_0017_1_tw": {
+  "teacher": "樓下出車禍了 快幫我叫警察 叫救護車",
+  "desktop_v3": "樓下出車禍了 快幫我叫警察 叫救護車",
+  "secs": 6.72,
+  "desktop_dolphin": "楼下出车好啊,快帮我叫警察,叫救护车。",
+  "desktop_dolphin_base": "骹出车好啊紧帮我叫警察叫救车",
+  "emu_dolphin_base_q2": "老骹出车好啊请帮我帮我叫警察叫救五车",
+  "emu_dolphin_base_q2_masked": "老骹出车好啊请帮我帮我叫警察叫救五车",
+  "emu_dolphin_base_q2_1lsb": "老骹出车好啊请帮我帮我叫警察叫救五车"
+ },
+ "p016_0032_2_tw": {
+  "teacher": "我的媽啊 我搬東西跌倒了",
+  "desktop_v3": "唉唷喂 我搬東西搬倒了",
+  "secs": 4.5,
+  "desktop_dolphin": "哎呀哎呦喂呀我搬物件搬到啊",
+  "desktop_dolphin_base": "哎呦我呀我搬搬到啊",
+  "emu_dolphin_base_q2": "哎呦喂呀我搬门门口拔到啊",
+  "emu_dolphin_base_q2_masked": "哎呦喂呀我搬门门口拔到啊",
+  "emu_dolphin_base_q2_1lsb": "哎呦喂呀我我把门门口拔到啊"
+ },
+ "p016_0048_3_tw": {
+  "teacher": "我... 我的喉嚨腫起來了 吸不到氣",
+  "desktop_v3": "我喉嚨腫起來了 吸不到氣了",
+  "secs": 7.86,
+  "desktop_dolphin": "妈呐今天开啊数条可以耶",
+  "desktop_dolphin_base": "买进来开啊四百条可以耶",
+  "emu_dolphin_base_q2": "买进开啊四百条可以耶",
+  "emu_dolphin_base_q2_masked": "买进开啊四百条可以耶",
+  "emu_dolphin_base_q2_1lsb": "买进开啊四百条可以耶"
+ },
+ "p016_0064_4_tw": {
+  "teacher": "媽 我的腰好痛 都動不了了",
+  "desktop_v3": "我的腰好痛 我不能動了啦",
+  "secs": 7.68,
+  "desktop_dolphin": "我腰就疼诶我袂振动啊啦",
+  "desktop_dolphin_base": "我会即听我未顶重啊啦",
+  "emu_dolphin_base_q2": "我会哟遮听我没顶当啊啦",
+  "emu_dolphin_base_q2_masked": "我会哟遮听我没顶当啊啦",
+  "emu_dolphin_base_q2_1lsb": "我会哟即听我未顶当啊啦"
+ },
+ "p016_0079_4_tw": {
+  "teacher": "媽媽 我需要止痛 快幫我想辦法啦",
+  "desktop_v3": "我需要止痛 快幫我想辦法啦",
+  "secs": 6.66,
+  "desktop_dolphin": "我需要接听,快帮我想办法啦。",
+  "desktop_dolphin_base": "我说几天跟帮我想办法啦。",
+  "emu_dolphin_base_q2": "我说几天跟帮我想办法啦。",
+  "emu_dolphin_base_q2_masked": "我说几天跟帮我想办法啦。",
+  "emu_dolphin_base_q2_1lsb": "我说几天跟帮我想办法啦。"
+ },
+ "p016_0095_5_tw": {
+  "teacher": "打電話給女兒 問她藥怎麼吃 打電話給女兒 問她藥怎麼吃",
+  "desktop_v3": "打電話給我女兒 問她藥怎麼吃",
+  "secs": 6.72,
+  "desktop_dolphin": "打电话电话给查某,问伊药啊怎么吃?",
+  "desktop_dolphin_base": "卡互查某囝,问药啊安怎食?",
+  "emu_dolphin_base_q2": "卡电话吼查某囝,问诶药啊安怎食?",
+  "emu_dolphin_base_q2_masked": "卡电话吼查某囝,问诶药啊安怎食?",
+  "emu_dolphin_base_q2_1lsb": "卡电话吼查某囝,问诶药啊安怎食?"
+ },
+ "p016_0110_6_tw": {
+  "teacher": "麻煩幫我開個會",
+  "desktop_v3": "麻煩幫我開個會",
+  "secs": 4.38,
+  "desktop_dolphin": "麻烦帮我开个会。",
+  "desktop_dolphin_base": "麻烦帮我开一个货。",
+  "emu_dolphin_base_q2": "麻烦帮我开一个货。",
+  "emu_dolphin_base_q2_masked": "麻烦帮我开一个货。",
+  "emu_dolphin_base_q2_1lsb": "麻烦帮我开一个货。"
+ },
+ "p016_0125_7_tw": {
+  "teacher": "麻煩幫我關火 謝謝",
+  "desktop_v3": "麻煩幫我開燈 謝謝",
+  "secs": 6.18,
+  "desktop_dolphin": "麻烦帮我关谢谢。",
+  "desktop_dolphin_base": "麻烦帮我光,谢谢。",
+  "emu_dolphin_base_q2": "麻烦帮我光货,谢谢。",
+  "emu_dolphin_base_q2_masked": "麻烦帮我光货,谢谢。",
+  "emu_dolphin_base_q2_1lsb": "麻烦帮我关货,谢谢!"
+ },
+ "p016_0140_7_tw": {
+  "teacher": "把暗燈關掉",
+  "desktop_v3": "把暗燈關掉",
+  "secs": 3.24,
+  "desktop_dolphin": "把暗灯关掉掉",
+  "desktop_dolphin_base": "到暗灯关掉条。。",
+  "emu_dolphin_base_q2": "到暗灯关掉条。。",
+  "emu_dolphin_base_q2_masked": "到暗灯关掉条。。",
+  "emu_dolphin_base_q2_1lsb": "到暗灯关掉条。。"
+ }
+}

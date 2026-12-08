@@ -1,0 +1,38 @@
+﻿12-04 00:26:48 start burn-in 1204 (Dolphin on the chip A/B): arms 10 min each, burn-in 180 min, python <repo>\.venv-hailo\Scripts\python.exe, commit 0354917
+12-04 00:26:50 card HEF here: True; Taiwanese encoder: True; Dolphin pack.json: True, HEF or parts: True
+12-04 00:26:50 hailortcli scan: Hailo Devices:
+[-] Device: usb/001:003
+12-04 00:26:50 python processes that may hold the chip: 0 
+12-04 00:27:58 tests: Ran 191 tests in 67.398s
+12-04 00:27:58 tests: System.Management.Automation.RemoteException
+12-04 00:27:58 tests: OK (skipped=2)
+12-04 00:27:58 arm chip-tw, Dolphin on the cpu (10 min, cards v2)
+12-04 00:38:31   [*** LOG ERROR #0001 ***] [2026-12-04 00:30:32] [HailoRT] rotating_file_sink: failed renaming .\hailort.log to .\hailort.1.log: permission denied [C:\Users\hailo\platform-sw\hailort\libhailort\src\hef\hef.cpp(1974)]
+12-04 00:38:31   [*** LOG ERROR #0002 ***] [2026-12-04 00:32:27] [HailoRT] rotating_file_sink: failed renaming C:\Users\<user>\AppData\Local\Hailo\HailoRT\hailort.log to C:\Users\<user>\AppData\Local\Hailo\HailoRT\hailort.1.log: permission denied [C:\Users\hailo\platform-sw\hailort\libhailort\src\hef\hef.cpp(1974)]
+12-04 00:38:31   [*** LOG ERROR #0003 ***] [2026-12-04 00:35:03] [HailoRT] rotating_file_sink: failed renaming .\hailort.log to .\hailort.1.log: permission denied [C:\Users\hailo\platform-sw\hailort\libhailort\src\hef\hef.cpp(1974)]
+12-04 00:38:31   [*** LOG ERROR #0004 ***] [2026-12-04 00:37:01] [HailoRT] rotating_file_sink: failed renaming C:\Users\<user>\AppData\Local\Hailo\HailoRT\hailort.log to C:\Users\<user>\AppData\Local\Hailo\HailoRT\hailort.1.log: permission denied [C:\Users\hailo\platform-sw\hailort\libhailort\src\hef\hef.cpp(1974)]
+12-04 00:38:31   chip-tw_dolphin-cpu label {'n': 30, 'median': 1.442, 'p95': 2.205, 'max': 3.384} cpu {'mean_pct': 18.1, 'peak_pct': 100.0, 'speaking_mean_pct': 11.8, 'working_mean_pct': 85.7, 'idle_mean_pct': 14.0} cam 0.636 second in time 30/30
+12-04 00:38:31   Wrote <repo>\evaluation\results\tw_second_ear_arms_dolphin_ab_ux310uq.json chip-tw_dolphin-cpu
+12-04 00:38:36 done: A/B arm chip-tw with Dolphin on the cpu (card v2 counting)
+12-04 00:38:36 arm chip-tw, Dolphin on the chip (10 min, cards v2)
+12-04 00:49:21   [*** LOG ERROR #0001 ***] [2026-12-04 00:40:34] [HailoRT] rotating_file_sink: failed renaming .\hailort.log to .\hailort.1.log: permission denied [C:\Users\hailo\platform-sw\hailort\libhailort\src\hef\hef.cpp(1974)]
+12-04 00:49:21   [*** LOG ERROR #0002 ***] [2026-12-04 00:42:19] [HailoRT] rotating_file_sink: failed renaming C:\Users\<user>\AppData\Local\Hailo\HailoRT\hailort.log to C:\Users\<user>\AppData\Local\Hailo\HailoRT\hailort.1.log: permission denied [C:\Users\hailo\platform-sw\hailort\libhailort\src\hef\hef.cpp(1974)]
+12-04 00:49:21   [*** LOG ERROR #0003 ***] [2026-12-04 00:45:23] [HailoRT] rotating_file_sink: failed renaming .\hailort.log to .\hailort.1.log: permission denied [C:\Users\hailo\platform-sw\hailort\libhailort\src\hef\hef.cpp(1974)]
+12-04 00:49:21   [*** LOG ERROR #0004 ***] [2026-12-04 00:46:57] [HailoRT] rotating_file_sink: failed renaming C:\Users\<user>\AppData\Local\Hailo\HailoRT\hailort.log to C:\Users\<user>\AppData\Local\Hailo\HailoRT\hailort.1.log: permission denied [C:\Users\hailo\platform-sw\hailort\libhailort\src\hef\hef.cpp(1974)]
+12-04 00:49:21   chip-tw_dolphin-chip label {'n': 30, 'median': 1.208, 'p95': 2.072, 'max': 2.174} cpu {'mean_pct': 18.3, 'peak_pct': 100.0, 'speaking_mean_pct': 9.4, 'working_mean_pct': 81.8, 'idle_mean_pct': 15.6} cam 0.623 second in time 30/30
+12-04 00:49:21   Wrote <repo>\evaluation\results\tw_second_ear_arms_dolphin_ab_ux310uq.json chip-tw_dolphin-chip
+12-04 00:49:25 done: A/B arm chip-tw with Dolphin on the chip (card v2 counting)
+12-04 00:49:25 burn-in started (Dolphin on the chip), pid 18388
+12-04 01:49:25 hour 1
+12-04 01:49:30 pushed: Burn-in 1204 (Dolphin on the chip): hour 1
+12-04 02:49:30 hour 2
+12-04 02:49:34 pushed: Burn-in 1204 (Dolphin on the chip): hour 2
+12-04 03:49:34 hour 3
+12-04 03:49:39 pushed: Burn-in 1204 (Dolphin on the chip): hour 3
+12-04 03:50:40 burn-in ended, exit 0; last lines:
+12-04 03:50:40   out: start {'launch_to_on_chip_s': 28.3, 'child_start_s': 15.8}
+12-04 03:50:40   out: Wrote <repo>\evaluation\results\burnin_1204_dolphin_chip.json {"host_cpu_pct": {"mean": 18.9, "in_call_mean": 21.3, "in_call_p95": 48.5, "max": 75.1, "readings": 1042, "note": "system-wide, psutil, the average over each 10 s health poll"}, "dolphin": {"switch": "on (ROBINSAVE_DOLPHIN_ON_CHIP=1)", "serving": "UGen300", "why_not_chip": null, "served": {"chip": 981, "cpu": 0}, "cpu_why": {}, "chip_s_median": 0.408, "chip_s_p95": 0.4393, "chip_load_error": null, "chip_check": {"secs": 0.7375, "chip_s": 0.6253, "chars": 41}, "last_error": null, "cpu_spare": "Do
+12-04 03:50:40 USB / Kernel-PnP events since the start: 0 (UGen300: 0, id 1010: 0)
+12-04 03:50:41 compare: paced turns 1203 (Dolphin CPU): {'rounds': 1113, 'answered': 1113, 'over_4_s': 0, 'median_s': 1.454, 'p95_s': 2.496, 'max_s': 3.476}
+12-04 03:50:41 compare: paced turns 1204 (Dolphin chip): {'rounds': 373, 'answered': 373, 'over_4_s': 0, 'median_s': 1.15, 'p95_s': 2.155, 'max_s': 2.858}
+12-04 03:50:45 pushed: Burn-in 1204: done (3 h station with Dolphin on the chip, A/B with 1203, USB events)

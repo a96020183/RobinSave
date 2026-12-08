@@ -1,0 +1,49 @@
+{
+  "what": "Desk estimate of a spoken turn on the UGen300 from Hailo's published decode rates (not a measurement).",
+  "clips": 71,
+  "audio_s": {
+    "median": 3.3,
+    "max": 5.4
+  },
+  "characters": {
+    "median": 10,
+    "max": 18
+  },
+  "qwen_s": 1.19,
+  "models": {
+    "Whisper-Small": {
+      "median_s": [
+        2.1,
+        2.6
+      ],
+      "p95_s": [
+        2.7,
+        3.4
+      ],
+      "max_s": [
+        2.9,
+        3.7
+      ]
+    },
+    "Whisper-Base": {
+      "median_s": [
+        1.6,
+        1.8
+      ],
+      "p95_s": [
+        1.8,
+        2.1
+      ],
+      "max_s": [
+        1.9,
+        2.3
+      ]
+    }
+  },
+  "full_6s_window_40_tokens_s": {
+    "Whisper-Small": 5.0,
+    "Whisper-Base": 2.8
+  },
+  "not_included": "encoder time, audio transfer over USB, the YES/NO check on replies that look like agreement",
+  "date": "2026-10-22"
+}

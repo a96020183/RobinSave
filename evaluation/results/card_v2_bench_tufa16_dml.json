@@ -1,0 +1,836 @@
+{
+ "date": "2026-12-03 03:15",
+ "settings": {
+  "to_width": 1920,
+  "overlap": 128,
+  "whole": true,
+  "whole_min": 100,
+  "nms": 0.45,
+  "conf": 0.4,
+  "low": 0.05
+ },
+ "input": "BGR uint8 0-255, no normalisation, no channel swap (host and HEF)",
+ "files": {
+  "card_yolox_tiny_640.hef": {
+   "bytes": 7311360,
+   "sha256": "6ad6075b31f13a6f44aeaf2bf18950763df576790c51a3d784ba4e589861258b",
+   "same_as_desktop": false
+  },
+  "card_yolox_tiny_640.onnx": {
+   "bytes": 20169487,
+   "sha256": "be324cae92d4da44de078c5f03031519656389b3bfc27f3eb4dc90ca7291b184",
+   "same_as_desktop": true
+  }
+ },
+ "engines": {
+  "dml0": {
+   "engine": "card YOLOX-Tiny v2 (GPU 0, onnxruntime DirectML)",
+   "speed": {
+    "frame": "1920x1080",
+    "network_passes_per_frame": 9,
+    "frame_ms_median": 275.7,
+    "frame_ms_p95": 280.4,
+    "frames_per_s": 3.6,
+    "one_pass_ms_median": 29.6,
+    "machine_cpu_pct_back_to_back": 12.6,
+    "machine_cpu_pct_at_page_pace": 5.6,
+    "frame_ms_median_at_page_pace": 345.0,
+    "five_frames_a_count_ms": 1379
+   },
+   "photos": {
+    "v2": {
+     "photos": 14,
+     "cards_raised_truth": 213,
+     "cards_reported": 144,
+     "cards_counted_right_pct": 57.3,
+     "photos_every_card_right": 0,
+     "majority_right": 13,
+     "photos_with_a_clear_majority": 14,
+     "cards_missed": 80,
+     "extra_cards": 11,
+     "should_be_0": {
+      "photos": 5,
+      "cards_reported": 17,
+      "photos_with_any_card": 3
+     }
+    },
+    "in_v1_rules": {
+     "photos": 14,
+     "cards_raised_truth": 213,
+     "cards_reported": 72,
+     "cards_counted_right_pct": 31.0,
+     "photos_every_card_right": 0,
+     "majority_right": 14,
+     "photos_with_a_clear_majority": 14,
+     "cards_missed": 144,
+     "extra_cards": 3,
+     "should_be_0": {
+      "photos": 5,
+      "cards_reported": 10,
+      "photos_with_any_card": 2
+     }
+    }
+   }
+  },
+  "dml1": {
+   "engine": "card YOLOX-Tiny v2 (GPU 1, onnxruntime DirectML)",
+   "speed": {
+    "frame": "1920x1080",
+    "network_passes_per_frame": 9,
+    "frame_ms_median": 111.2,
+    "frame_ms_p95": 130.1,
+    "frames_per_s": 8.8,
+    "one_pass_ms_median": 10.9,
+    "machine_cpu_pct_back_to_back": 15.5,
+    "machine_cpu_pct_at_page_pace": 4.9,
+    "frame_ms_median_at_page_pace": 216.8,
+    "five_frames_a_count_ms": 556
+   },
+   "photos": {
+    "v2": {
+     "photos": 14,
+     "cards_raised_truth": 213,
+     "cards_reported": 144,
+     "cards_counted_right_pct": 57.3,
+     "photos_every_card_right": 0,
+     "majority_right": 13,
+     "photos_with_a_clear_majority": 14,
+     "cards_missed": 80,
+     "extra_cards": 11,
+     "should_be_0": {
+      "photos": 5,
+      "cards_reported": 17,
+      "photos_with_any_card": 3
+     }
+    },
+    "in_v1_rules": {
+     "photos": 14,
+     "cards_raised_truth": 213,
+     "cards_reported": 72,
+     "cards_counted_right_pct": 31.0,
+     "photos_every_card_right": 0,
+     "majority_right": 14,
+     "photos_with_a_clear_majority": 14,
+     "cards_missed": 144,
+     "extra_cards": 3,
+     "should_be_0": {
+      "photos": 5,
+      "cards_reported": 10,
+      "photos_with_any_card": 2
+     }
+    }
+   }
+  }
+ },
+ "desktop_reference_same_photos": {
+  "float_onnx_host_decode": {
+   "v2": {
+    "cards_counted_right_pct": 57.3,
+    "majority_right": 13,
+    "photos_with_a_clear_majority": 14,
+    "photos": 14,
+    "cards_raised_truth": 213,
+    "cards_missed": 80,
+    "extra_cards": 11,
+    "should_be_0": {
+     "photos": 5,
+     "cards_reported": 17,
+     "photos_with_any_card": 3
+    }
+   },
+   "in_v1_rules": {
+    "cards_counted_right_pct": 31.0,
+    "majority_right": 14,
+    "photos_with_a_clear_majority": 14,
+    "photos": 14,
+    "cards_raised_truth": 213,
+    "cards_missed": 144,
+    "extra_cards": 3,
+    "should_be_0": {
+     "photos": 5,
+     "cards_reported": 10,
+     "photos_with_any_card": 2
+    }
+   }
+  },
+  "dfc_quantized_emulation": {
+   "v2": {
+    "cards_counted_right_pct": 59.2,
+    "majority_right": 13,
+    "photos_with_a_clear_majority": 14,
+    "photos": 14,
+    "cards_raised_truth": 213,
+    "cards_missed": 73,
+    "extra_cards": 14,
+    "should_be_0": {
+     "photos": 5,
+     "cards_reported": 19,
+     "photos_with_any_card": 4
+    }
+   },
+   "note": "Hailo DFC 5.3.0 SDK_QUANTIZED emulation of card_yolox_tiny_640.hef, same tiling and rules (badge veto); all 23 held-out photos: 59.4% (float 57.2%)"
+  }
+ },
+ "photos": {
+  "in_manifest": 19,
+  "here": 19,
+  "same_bytes_as_desktop": 19,
+  "notes": [],
+  "kept_in": "../card-photos (outside the repository)"
+ },
+ "per_photo": {
+  "dml0": {
+   "c_cdc2012_a.jpg": {
+    "truth": {
+     "red": 0,
+     "yellow": 0,
+     "green": 31
+    },
+    "v2": {
+     "red": 0,
+     "yellow": 0,
+     "green": 11
+    },
+    "in_v1_rules": {
+     "red": 0,
+     "yellow": 0,
+     "green": 9
+    }
+   },
+   "c_cdc2012_b.jpg": {
+    "truth": {
+     "red": 0,
+     "yellow": 0,
+     "green": 15
+    },
+    "v2": {
+     "red": 0,
+     "yellow": 0,
+     "green": 14
+    },
+    "in_v1_rules": {
+     "red": 0,
+     "yellow": 0,
+     "green": 6
+    }
+   },
+   "c_dosb_a.jpg": {
+    "truth": {
+     "red": 8,
+     "yellow": 0,
+     "green": 0
+    },
+    "v2": {
+     "red": 3,
+     "yellow": 0,
+     "green": 0
+    },
+    "in_v1_rules": {
+     "red": 2,
+     "yellow": 0,
+     "green": 0
+    }
+   },
+   "c_fdp_th2017_a.jpg": {
+    "truth": {
+     "red": 0,
+     "yellow": 0,
+     "green": 0
+    },
+    "v2": {
+     "red": 2,
+     "yellow": 1,
+     "green": 0
+    },
+    "in_v1_rules": {
+     "red": 1,
+     "yellow": 0,
+     "green": 0
+    }
+   },
+   "c_labour_sw2019_a.jpg": {
+    "truth": {
+     "red": 0,
+     "yellow": 11,
+     "green": 28
+    },
+    "v2": {
+     "red": 0,
+     "yellow": 6,
+     "green": 14
+    },
+    "in_v1_rules": {
+     "red": 0,
+     "yellow": 1,
+     "green": 6
+    }
+   },
+   "c_libdem2010_a.jpg": {
+    "truth": {
+     "red": 0,
+     "yellow": 3,
+     "green": 0
+    },
+    "v2": {
+     "red": 0,
+     "yellow": 1,
+     "green": 1
+    },
+    "in_v1_rules": {
+     "red": 0,
+     "yellow": 1,
+     "green": 0
+    }
+   },
+   "c_linke2022_a.jpg": {
+    "truth": {
+     "red": 8,
+     "yellow": 0,
+     "green": 0
+    },
+    "v2": {
+     "red": 7,
+     "yellow": 0,
+     "green": 0
+    },
+    "in_v1_rules": {
+     "red": 6,
+     "yellow": 0,
+     "green": 0
+    }
+   },
+   "c_piraten2012_a.jpg": {
+    "truth": {
+     "red": 0,
+     "yellow": 6,
+     "green": 0
+    },
+    "v2": {
+     "red": 1,
+     "yellow": 5,
+     "green": 0
+    },
+    "in_v1_rules": {
+     "red": 0,
+     "yellow": 4,
+     "green": 0
+    }
+   },
+   "c_spd2018_b.jpg": {
+    "truth": {
+     "red": 5,
+     "yellow": 0,
+     "green": 0
+    },
+    "v2": {
+     "red": 4,
+     "yellow": 0,
+     "green": 2
+    },
+    "in_v1_rules": {
+     "red": 3,
+     "yellow": 0,
+     "green": 0
+    }
+   },
+   "c_wmpl2017_white_a.jpg": {
+    "truth": {
+     "red": 0,
+     "yellow": 0,
+     "green": 0
+    },
+    "v2": {
+     "red": 0,
+     "yellow": 0,
+     "green": 0
+    },
+    "in_v1_rules": {
+     "red": 0,
+     "yellow": 0,
+     "green": 0
+    }
+   },
+   "f_linke_bpt_a.jpg": {
+    "truth": {
+     "red": 7,
+     "yellow": 0,
+     "green": 0
+    },
+    "v2": {
+     "red": 4,
+     "yellow": 0,
+     "green": 0
+    },
+    "in_v1_rules": {
+     "red": 3,
+     "yellow": 0,
+     "green": 0
+    }
+   },
+   "f_linke_sn2013_a.jpg": {
+    "truth": {
+     "red": 32,
+     "yellow": 0,
+     "green": 0
+    },
+    "v2": {
+     "red": 24,
+     "yellow": 2,
+     "green": 1
+    },
+    "in_v1_rules": {
+     "red": 9,
+     "yellow": 0,
+     "green": 0
+    }
+   },
+   "f_piraten2009_a.jpg": {
+    "truth": {
+     "red": 0,
+     "yellow": 0,
+     "green": 0
+    },
+    "v2": {
+     "red": 10,
+     "yellow": 3,
+     "green": 0
+    },
+    "in_v1_rules": {
+     "red": 8,
+     "yellow": 1,
+     "green": 0
+    }
+   },
+   "f_piraten_a.jpg": {
+    "truth": {
+     "red": 12,
+     "yellow": 0,
+     "green": 0
+    },
+    "v2": {
+     "red": 5,
+     "yellow": 1,
+     "green": 0
+    },
+    "in_v1_rules": {
+     "red": 4,
+     "yellow": 1,
+     "green": 0
+    }
+   },
+   "f_piraten_blue_b.jpg": {
+    "truth": {
+     "red": 0,
+     "yellow": 0,
+     "green": 0
+    },
+    "v2": {
+     "red": 0,
+     "yellow": 0,
+     "green": 0
+    },
+    "in_v1_rules": {
+     "red": 0,
+     "yellow": 0,
+     "green": 0
+    }
+   },
+   "f_piraten_by_a.jpg": {
+    "truth": {
+     "red": 0,
+     "yellow": 30,
+     "green": 0
+    },
+    "v2": {
+     "red": 3,
+     "yellow": 21,
+     "green": 0
+    },
+    "in_v1_rules": {
+     "red": 2,
+     "yellow": 3,
+     "green": 0
+    }
+   },
+   "f_spd_d_a.jpg": {
+    "truth": {
+     "red": 0,
+     "yellow": 0,
+     "green": 0
+    },
+    "v2": {
+     "red": 1,
+     "yellow": 0,
+     "green": 0
+    },
+    "in_v1_rules": {
+     "red": 0,
+     "yellow": 0,
+     "green": 0
+    }
+   },
+   "f_spd_sh_b.jpg": {
+    "truth": {
+     "red": 6,
+     "yellow": 0,
+     "green": 0
+    },
+    "v2": {
+     "red": 5,
+     "yellow": 0,
+     "green": 0
+    },
+    "in_v1_rules": {
+     "red": 4,
+     "yellow": 0,
+     "green": 0
+    }
+   },
+   "f_spd_sh_c.jpg": {
+    "truth": {
+     "red": 0,
+     "yellow": 0,
+     "green": 11
+    },
+    "v2": {
+     "red": 0,
+     "yellow": 0,
+     "green": 9
+    },
+    "in_v1_rules": {
+     "red": 0,
+     "yellow": 0,
+     "green": 8
+    }
+   }
+  },
+  "dml1": {
+   "c_cdc2012_a.jpg": {
+    "truth": {
+     "red": 0,
+     "yellow": 0,
+     "green": 31
+    },
+    "v2": {
+     "red": 0,
+     "yellow": 0,
+     "green": 11
+    },
+    "in_v1_rules": {
+     "red": 0,
+     "yellow": 0,
+     "green": 9
+    }
+   },
+   "c_cdc2012_b.jpg": {
+    "truth": {
+     "red": 0,
+     "yellow": 0,
+     "green": 15
+    },
+    "v2": {
+     "red": 0,
+     "yellow": 0,
+     "green": 14
+    },
+    "in_v1_rules": {
+     "red": 0,
+     "yellow": 0,
+     "green": 6
+    }
+   },
+   "c_dosb_a.jpg": {
+    "truth": {
+     "red": 8,
+     "yellow": 0,
+     "green": 0
+    },
+    "v2": {
+     "red": 3,
+     "yellow": 0,
+     "green": 0
+    },
+    "in_v1_rules": {
+     "red": 2,
+     "yellow": 0,
+     "green": 0
+    }
+   },
+   "c_fdp_th2017_a.jpg": {
+    "truth": {
+     "red": 0,
+     "yellow": 0,
+     "green": 0
+    },
+    "v2": {
+     "red": 2,
+     "yellow": 1,
+     "green": 0
+    },
+    "in_v1_rules": {
+     "red": 1,
+     "yellow": 0,
+     "green": 0
+    }
+   },
+   "c_labour_sw2019_a.jpg": {
+    "truth": {
+     "red": 0,
+     "yellow": 11,
+     "green": 28
+    },
+    "v2": {
+     "red": 0,
+     "yellow": 6,
+     "green": 14
+    },
+    "in_v1_rules": {
+     "red": 0,
+     "yellow": 1,
+     "green": 6
+    }
+   },
+   "c_libdem2010_a.jpg": {
+    "truth": {
+     "red": 0,
+     "yellow": 3,
+     "green": 0
+    },
+    "v2": {
+     "red": 0,
+     "yellow": 1,
+     "green": 1
+    },
+    "in_v1_rules": {
+     "red": 0,
+     "yellow": 1,
+     "green": 0
+    }
+   },
+   "c_linke2022_a.jpg": {
+    "truth": {
+     "red": 8,
+     "yellow": 0,
+     "green": 0
+    },
+    "v2": {
+     "red": 7,
+     "yellow": 0,
+     "green": 0
+    },
+    "in_v1_rules": {
+     "red": 6,
+     "yellow": 0,
+     "green": 0
+    }
+   },
+   "c_piraten2012_a.jpg": {
+    "truth": {
+     "red": 0,
+     "yellow": 6,
+     "green": 0
+    },
+    "v2": {
+     "red": 1,
+     "yellow": 5,
+     "green": 0
+    },
+    "in_v1_rules": {
+     "red": 0,
+     "yellow": 4,
+     "green": 0
+    }
+   },
+   "c_spd2018_b.jpg": {
+    "truth": {
+     "red": 5,
+     "yellow": 0,
+     "green": 0
+    },
+    "v2": {
+     "red": 4,
+     "yellow": 0,
+     "green": 2
+    },
+    "in_v1_rules": {
+     "red": 3,
+     "yellow": 0,
+     "green": 0
+    }
+   },
+   "c_wmpl2017_white_a.jpg": {
+    "truth": {
+     "red": 0,
+     "yellow": 0,
+     "green": 0
+    },
+    "v2": {
+     "red": 0,
+     "yellow": 0,
+     "green": 0
+    },
+    "in_v1_rules": {
+     "red": 0,
+     "yellow": 0,
+     "green": 0
+    }
+   },
+   "f_linke_bpt_a.jpg": {
+    "truth": {
+     "red": 7,
+     "yellow": 0,
+     "green": 0
+    },
+    "v2": {
+     "red": 4,
+     "yellow": 0,
+     "green": 0
+    },
+    "in_v1_rules": {
+     "red": 3,
+     "yellow": 0,
+     "green": 0
+    }
+   },
+   "f_linke_sn2013_a.jpg": {
+    "truth": {
+     "red": 32,
+     "yellow": 0,
+     "green": 0
+    },
+    "v2": {
+     "red": 24,
+     "yellow": 2,
+     "green": 1
+    },
+    "in_v1_rules": {
+     "red": 9,
+     "yellow": 0,
+     "green": 0
+    }
+   },
+   "f_piraten2009_a.jpg": {
+    "truth": {
+     "red": 0,
+     "yellow": 0,
+     "green": 0
+    },
+    "v2": {
+     "red": 10,
+     "yellow": 3,
+     "green": 0
+    },
+    "in_v1_rules": {
+     "red": 8,
+     "yellow": 1,
+     "green": 0
+    }
+   },
+   "f_piraten_a.jpg": {
+    "truth": {
+     "red": 12,
+     "yellow": 0,
+     "green": 0
+    },
+    "v2": {
+     "red": 5,
+     "yellow": 1,
+     "green": 0
+    },
+    "in_v1_rules": {
+     "red": 4,
+     "yellow": 1,
+     "green": 0
+    }
+   },
+   "f_piraten_blue_b.jpg": {
+    "truth": {
+     "red": 0,
+     "yellow": 0,
+     "green": 0
+    },
+    "v2": {
+     "red": 0,
+     "yellow": 0,
+     "green": 0
+    },
+    "in_v1_rules": {
+     "red": 0,
+     "yellow": 0,
+     "green": 0
+    }
+   },
+   "f_piraten_by_a.jpg": {
+    "truth": {
+     "red": 0,
+     "yellow": 30,
+     "green": 0
+    },
+    "v2": {
+     "red": 3,
+     "yellow": 21,
+     "green": 0
+    },
+    "in_v1_rules": {
+     "red": 2,
+     "yellow": 3,
+     "green": 0
+    }
+   },
+   "f_spd_d_a.jpg": {
+    "truth": {
+     "red": 0,
+     "yellow": 0,
+     "green": 0
+    },
+    "v2": {
+     "red": 1,
+     "yellow": 0,
+     "green": 0
+    },
+    "in_v1_rules": {
+     "red": 0,
+     "yellow": 0,
+     "green": 0
+    }
+   },
+   "f_spd_sh_b.jpg": {
+    "truth": {
+     "red": 6,
+     "yellow": 0,
+     "green": 0
+    },
+    "v2": {
+     "red": 5,
+     "yellow": 0,
+     "green": 0
+    },
+    "in_v1_rules": {
+     "red": 4,
+     "yellow": 0,
+     "green": 0
+    }
+   },
+   "f_spd_sh_c.jpg": {
+    "truth": {
+     "red": 0,
+     "yellow": 0,
+     "green": 11
+    },
+    "v2": {
+     "red": 0,
+     "yellow": 0,
+     "green": 9
+    },
+    "in_v1_rules": {
+     "red": 0,
+     "yellow": 0,
+     "green": 8
+    }
+   }
+  }
+ },
+ "synthetic_scenes": {
+  "skipped": "0 people found on the base photo"
+ }
+}

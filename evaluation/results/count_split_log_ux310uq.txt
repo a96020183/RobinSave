@@ -1,0 +1,25 @@
+﻿12-04 20:38:11 start count split (ux310uq): arms 10 min, python <repo>\.venv-hailo\Scripts\python.exe
+12-04 20:39:12 chip free; commit 23cd65b
+12-04 20:39:14 hailortcli scan: Hailo Devices:
+[-] Device: usb/001:004
+12-04 20:39:14 on battery: sampling power for chip-tw
+12-04 20:39:14 arm chip-tw, cards v2 (10 min)
+12-04 20:50:06   [HailoRT] [error] Operation 64 is not allowed when FW version in not supported. Host supported FW version is 5.3.2
+12-04 20:50:06   [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_UNSUPPORTED_FW_VERSION(16) - 
+12-04 20:50:06   chip-tw_dolphin-chip label {'n': 30, 'median': 1.376, 'p95': 2.966, 'max': 4.207} cpu {'mean_pct': 20.0, 'peak_pct': 100.0, 'speaking_mean_pct': 13.4, 'working_mean_pct': 84.4, 'idle_mean_pct': 15.8} cam 0.62 second in time 30/30
+12-04 20:50:06   Wrote <repo>\evaluation\results\tw_second_ear_arms_count_split_ux310uq.json chip-tw_dolphin-chip
+12-04 20:50:11 done: station arm chip-tw with the count split
+12-04 20:50:11 on battery: sampling power for cpu-tw
+12-04 20:50:11 arm cpu-tw, cards v2 (10 min)
+12-04 21:00:49   cpu-tw label {'n': 30, 'median': 2.367, 'p95': 3.247, 'max': 3.402} cpu {'mean_pct': 48.0, 'peak_pct': 100.0, 'speaking_mean_pct': 40.7, 'working_mean_pct': 93.3, 'idle_mean_pct': 43.1} cam 0.32 second in time 30/30
+12-04 21:00:49   Wrote <repo>\evaluation\results\tw_second_ear_arms_count_split_ux310uq.json cpu-tw
+12-04 21:00:53 done: station arm cpu-tw with the count split
+12-04 21:00:57 done: whole-notebook power on battery, chip arm vs CPU arm
+12-04 21:03:04   p016_0125_7_tw 0.4222 麻烦帮我光货,谢谢。
+12-04 21:03:04   p016_0140_7_tw 0.4142 到暗灯关掉条。。
+12-04 21:03:04   {"clips": 60, "reply_s": {"n": 60, "median": 0.417, "p95": 0.423, "max": 0.427}, "cer_vs_desktop_dolphin": 0.5368, "cer_vs_desktop_dolphin_base": 0.3175, "cer_vs_desktop_v3": 0.7827, "cer_vs_emu_dolphin_base_q2": 0.1958, "cer_vs_emu_dolphin_base_q2_1lsb": 0.1913, "cer_vs_emu_dolphin_base_q2_masked": 0.1529, "cer_vs_teacher": 0.7834}
+12-04 21:03:04   {"elder_42": "22/42", "taiwanese_36": "16/36", "empty_or_other": 12, "false_agree_by_rule": 0, "masked_replies": 2, "chip_s": {"n": 42, "median": 0.382, "p95": 0.392, "max": 0.396}, "desktop_cpu_reference": "Dolphin-base on the CPU: taiwanese_36 17/36"}
+12-04 21:03:04 elder audio deleted: True
+12-04 21:03:08 done: Dolphin-base on the chip, 42 elder replies with the rule flag (labels only)
+12-04 21:03:08 done
+12-04 21:03:11 done: done

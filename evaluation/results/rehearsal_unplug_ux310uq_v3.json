@@ -1,0 +1,1445 @@
+{
+ "what": "judge-mode rehearsal: chip state changes while the team pulls and replugs the UGen300",
+ "pulls": [
+  {
+   "unplugged_at": 75.32,
+   "replugged_at": 85.61,
+   "up_at": 101.69,
+   "out_s": 10.3,
+   "after_replug_s": 16.1,
+   "off_chip_s_seen": 26.4,
+   "station_last_recovery_s": 26.3
+  },
+  {
+   "unplugged_at": 130.44,
+   "replugged_at": 149.21,
+   "up_at": 165.27,
+   "out_s": 18.8,
+   "after_replug_s": 16.1,
+   "off_chip_s_seen": 34.8,
+   "station_last_recovery_s": 34.8
+  },
+  {
+   "unplugged_at": 182.69,
+   "replugged_at": 199.35,
+   "up_at": 214.94,
+   "out_s": 16.7,
+   "after_replug_s": 15.6,
+   "off_chip_s_seen": 32.2,
+   "station_last_recovery_s": 32.2
+  },
+  {
+   "unplugged_at": 241.85,
+   "replugged_at": 256.4,
+   "up_at": 275.54,
+   "out_s": 14.5,
+   "after_replug_s": 19.1,
+   "off_chip_s_seen": 33.7,
+   "station_last_recovery_s": 33.6
+  },
+  {
+   "unplugged_at": 295.71,
+   "replugged_at": 312.25,
+   "up_at": 329.27,
+   "out_s": 16.5,
+   "after_replug_s": 17.0,
+   "off_chip_s_seen": 33.6,
+   "station_last_recovery_s": 33.7
+  },
+  {
+   "unplugged_at": 351.26,
+   "replugged_at": 370.14,
+   "up_at": 386.13,
+   "out_s": 18.9,
+   "after_replug_s": 16.0,
+   "off_chip_s_seen": 34.9,
+   "station_last_recovery_s": 34.6
+  },
+  {
+   "unplugged_at": 403.54,
+   "replugged_at": 420.04,
+   "up_at": 435.49,
+   "out_s": 16.5,
+   "after_replug_s": 15.4,
+   "off_chip_s_seen": 31.9,
+   "station_last_recovery_s": 31.8
+  },
+  {
+   "unplugged_at": 462.56,
+   "replugged_at": 481.3,
+   "up_at": 497.38,
+   "out_s": 18.7,
+   "after_replug_s": 16.1,
+   "off_chip_s_seen": 34.8,
+   "station_last_recovery_s": 34.8
+  },
+  {
+   "unplugged_at": 515.11,
+   "replugged_at": 533.9,
+   "up_at": 549.77,
+   "out_s": 18.8,
+   "after_replug_s": 15.9,
+   "off_chip_s_seen": 34.7,
+   "station_last_recovery_s": 34.7
+  },
+  {
+   "unplugged_at": 572.21,
+   "replugged_at": 592.93,
+   "up_at": 611.52,
+   "out_s": 20.7,
+   "after_replug_s": 18.6,
+   "off_chip_s_seen": 39.3,
+   "station_last_recovery_s": 39.4
+  }
+ ],
+ "pull_in_progress": null,
+ "n_pulls": 10,
+ "after_replug_s_median": 16.1,
+ "poll_errors": 0,
+ "events": [
+  {
+   "t": 0.02,
+   "clock": "22:37:04",
+   "state": "up",
+   "snap": {
+    "state": "up",
+    "serving": "UGen300",
+    "last_recovery_s": null,
+    "recoveries": 0,
+    "job_where": {},
+    "job_ms": {},
+    "host_cpu_pct": 44.0,
+    "dolphin": "UGen300",
+    "cards_by": {}
+   }
+  },
+  {
+   "t": 75.32,
+   "clock": "22:38:20",
+   "state": "unplugged",
+   "snap": {
+    "state": "unplugged",
+    "serving": "host CPU",
+    "last_recovery_s": null,
+    "recoveries": 0,
+    "job_where": {
+     "people": "cpu",
+     "cards": "chip",
+     "ear": "chip",
+     "dolphin": "chip"
+    },
+    "job_ms": {
+     "people": 98.1,
+     "cards": 367.9,
+     "ear": 520.1,
+     "dolphin": 1017.0
+    },
+    "host_cpu_pct": 8.3,
+    "dolphin": "host CPU",
+    "cards_by": {
+     "chip": 11
+    }
+   }
+  },
+  {
+   "t": 85.61,
+   "clock": "22:38:30",
+   "state": "restarting",
+   "snap": {
+    "state": "restarting",
+    "serving": "host CPU",
+    "last_recovery_s": null,
+    "recoveries": 0,
+    "job_where": {
+     "people": "cpu",
+     "cards": "cpu",
+     "ear": "chip",
+     "dolphin": "chip"
+    },
+    "job_ms": {
+     "people": 98.1,
+     "cards": 2132.1,
+     "ear": 520.1,
+     "dolphin": 1017.0
+    },
+    "host_cpu_pct": 18.6,
+    "dolphin": "host CPU",
+    "cards_by": {
+     "chip": 11,
+     "cpu (chip unplugged)": 1
+    }
+   }
+  },
+  {
+   "t": 101.69,
+   "clock": "22:38:46",
+   "state": "up",
+   "snap": {
+    "state": "up",
+    "serving": "UGen300",
+    "last_recovery_s": 26.3,
+    "recoveries": 1,
+    "job_where": {
+     "people": "cpu",
+     "cards": "cpu",
+     "ear": "chip",
+     "dolphin": "cpu"
+    },
+    "job_ms": {
+     "people": 115.4,
+     "cards": 2058.6,
+     "ear": 520.1,
+     "dolphin": 834.4
+    },
+    "host_cpu_pct": 47.2,
+    "dolphin": "host CPU",
+    "cards_by": {
+     "chip": 11,
+     "cpu (chip unplugged)": 1,
+     "cpu (chip restarting)": 1
+    }
+   }
+  },
+  {
+   "t": 104.01,
+   "clock": "22:38:48",
+   "state": "up",
+   "snap": {
+    "state": "up",
+    "serving": "UGen300",
+    "last_recovery_s": 26.3,
+    "recoveries": 1,
+    "job_where": {
+     "people": "cpu",
+     "cards": "cpu",
+     "ear": "chip",
+     "dolphin": "cpu"
+    },
+    "job_ms": {
+     "people": 86.6,
+     "cards": 2058.6,
+     "ear": 520.1,
+     "dolphin": 834.4
+    },
+    "host_cpu_pct": 52.6,
+    "dolphin": "UGen300",
+    "cards_by": {
+     "chip": 11,
+     "cpu (chip unplugged)": 1,
+     "cpu (chip restarting)": 1
+    }
+   }
+  },
+  {
+   "t": 130.44,
+   "clock": "22:39:15",
+   "state": "unplugged",
+   "snap": {
+    "state": "unplugged",
+    "serving": "host CPU",
+    "last_recovery_s": 26.3,
+    "recoveries": 1,
+    "job_where": {
+     "people": "cpu",
+     "cards": "cpu",
+     "ear": "chip",
+     "dolphin": "chip"
+    },
+    "job_ms": {
+     "people": 130.5,
+     "cards": 2307.4,
+     "ear": 526.9,
+     "dolphin": 1020.3
+    },
+    "host_cpu_pct": 9.4,
+    "dolphin": "host CPU",
+    "cards_by": {
+     "chip": 13,
+     "cpu (chip unplugged)": 1,
+     "cpu (chip restarting)": 2,
+     "cpu (chip busy)": 1
+    }
+   }
+  },
+  {
+   "t": 149.21,
+   "clock": "22:39:34",
+   "state": "restarting",
+   "snap": {
+    "state": "restarting",
+    "serving": "host CPU",
+    "last_recovery_s": 26.3,
+    "recoveries": 1,
+    "job_where": {
+     "people": "cpu",
+     "cards": "cpu",
+     "ear": "chip",
+     "dolphin": "cpu"
+    },
+    "job_ms": {
+     "people": 63.9,
+     "cards": 2307.4,
+     "ear": 526.9,
+     "dolphin": 850.5
+    },
+    "host_cpu_pct": 20.5,
+    "dolphin": "host CPU",
+    "cards_by": {
+     "chip": 13,
+     "cpu (chip unplugged)": 1,
+     "cpu (chip restarting)": 2,
+     "cpu (chip busy)": 1
+    }
+   }
+  },
+  {
+   "t": 165.27,
+   "clock": "22:39:50",
+   "state": "up",
+   "snap": {
+    "state": "up",
+    "serving": "UGen300",
+    "last_recovery_s": 34.8,
+    "recoveries": 2,
+    "job_where": {
+     "people": "cpu",
+     "cards": "cpu",
+     "ear": "chip",
+     "dolphin": "cpu"
+    },
+    "job_ms": {
+     "people": 63.9,
+     "cards": 2347.9,
+     "ear": 526.9,
+     "dolphin": 850.5
+    },
+    "host_cpu_pct": 8.5,
+    "dolphin": "host CPU",
+    "cards_by": {
+     "chip": 13,
+     "cpu (chip unplugged)": 2,
+     "cpu (chip restarting)": 2,
+     "cpu (chip busy)": 1
+    }
+   }
+  },
+  {
+   "t": 167.41,
+   "clock": "22:39:52",
+   "state": "up",
+   "snap": {
+    "state": "up",
+    "serving": "UGen300",
+    "last_recovery_s": 34.8,
+    "recoveries": 2,
+    "job_where": {
+     "people": "cpu",
+     "cards": "cpu",
+     "ear": "chip",
+     "dolphin": "cpu"
+    },
+    "job_ms": {
+     "people": 63.9,
+     "cards": 2347.9,
+     "ear": 526.9,
+     "dolphin": 850.5
+    },
+    "host_cpu_pct": 7.6,
+    "dolphin": "UGen300",
+    "cards_by": {
+     "chip": 13,
+     "cpu (chip unplugged)": 2,
+     "cpu (chip restarting)": 2,
+     "cpu (chip busy)": 1
+    }
+   }
+  },
+  {
+   "t": 182.69,
+   "clock": "22:40:07",
+   "state": "unplugged",
+   "snap": {
+    "state": "unplugged",
+    "serving": "host CPU",
+    "last_recovery_s": 34.8,
+    "recoveries": 2,
+    "job_where": {
+     "people": "cpu",
+     "cards": "chip",
+     "ear": "chip",
+     "dolphin": "chip"
+    },
+    "job_ms": {
+     "people": 125.3,
+     "cards": 283.0,
+     "ear": 520.1,
+     "dolphin": 941.4
+    },
+    "host_cpu_pct": 13.2,
+    "dolphin": "host CPU",
+    "cards_by": {
+     "chip": 19,
+     "cpu (chip unplugged)": 2,
+     "cpu (chip restarting)": 2,
+     "cpu (chip busy)": 1
+    }
+   }
+  },
+  {
+   "t": 199.35,
+   "clock": "22:40:24",
+   "state": "restarting",
+   "snap": {
+    "state": "restarting",
+    "serving": "host CPU",
+    "last_recovery_s": 34.8,
+    "recoveries": 2,
+    "job_where": {
+     "people": "cpu",
+     "cards": "cpu",
+     "ear": "chip",
+     "dolphin": "cpu"
+    },
+    "job_ms": {
+     "people": 63.9,
+     "cards": 2737.6,
+     "ear": 520.1,
+     "dolphin": 866.6
+    },
+    "host_cpu_pct": 6.8,
+    "dolphin": "host CPU",
+    "cards_by": {
+     "chip": 19,
+     "cpu (chip unplugged)": 3,
+     "cpu (chip restarting)": 2,
+     "cpu (chip busy)": 1,
+     "cpu (chip error)": 1
+    }
+   }
+  },
+  {
+   "t": 203.5,
+   "clock": "22:40:28",
+   "state": "unplugged",
+   "snap": {
+    "state": "unplugged",
+    "serving": "host CPU",
+    "last_recovery_s": 34.8,
+    "recoveries": 2,
+    "job_where": {
+     "people": "cpu",
+     "cards": "cpu",
+     "ear": "chip",
+     "dolphin": "cpu"
+    },
+    "job_ms": {
+     "people": 63.9,
+     "cards": 2737.6,
+     "ear": 520.1,
+     "dolphin": 866.6
+    },
+    "host_cpu_pct": 17.8,
+    "dolphin": "host CPU",
+    "cards_by": {
+     "chip": 19,
+     "cpu (chip unplugged)": 3,
+     "cpu (chip restarting)": 2,
+     "cpu (chip busy)": 1,
+     "cpu (chip error)": 1
+    }
+   }
+  },
+  {
+   "t": 205.6,
+   "clock": "22:40:30",
+   "state": "restarting",
+   "snap": {
+    "state": "restarting",
+    "serving": "host CPU",
+    "last_recovery_s": 34.8,
+    "recoveries": 2,
+    "job_where": {
+     "people": "cpu",
+     "cards": "cpu",
+     "ear": "chip",
+     "dolphin": "cpu"
+    },
+    "job_ms": {
+     "people": 63.9,
+     "cards": 2737.6,
+     "ear": 520.1,
+     "dolphin": 866.6
+    },
+    "host_cpu_pct": 23.5,
+    "dolphin": "host CPU",
+    "cards_by": {
+     "chip": 19,
+     "cpu (chip unplugged)": 3,
+     "cpu (chip restarting)": 2,
+     "cpu (chip busy)": 1,
+     "cpu (chip error)": 1
+    }
+   }
+  },
+  {
+   "t": 214.94,
+   "clock": "22:40:39",
+   "state": "up",
+   "snap": {
+    "state": "up",
+    "serving": "UGen300",
+    "last_recovery_s": 32.2,
+    "recoveries": 3,
+    "job_where": {
+     "people": "cpu",
+     "cards": "cpu",
+     "ear": "chip",
+     "dolphin": "cpu"
+    },
+    "job_ms": {
+     "people": 63.9,
+     "cards": 2737.6,
+     "ear": 520.1,
+     "dolphin": 866.6
+    },
+    "host_cpu_pct": 13.0,
+    "dolphin": "host CPU",
+    "cards_by": {
+     "chip": 19,
+     "cpu (chip unplugged)": 3,
+     "cpu (chip restarting)": 2,
+     "cpu (chip busy)": 1,
+     "cpu (chip error)": 1
+    }
+   }
+  },
+  {
+   "t": 217.01,
+   "clock": "22:40:41",
+   "state": "up",
+   "snap": {
+    "state": "up",
+    "serving": "UGen300",
+    "last_recovery_s": 32.2,
+    "recoveries": 3,
+    "job_where": {
+     "people": "cpu",
+     "cards": "cpu",
+     "ear": "chip",
+     "dolphin": "cpu"
+    },
+    "job_ms": {
+     "people": 63.9,
+     "cards": 2737.6,
+     "ear": 520.1,
+     "dolphin": 866.6
+    },
+    "host_cpu_pct": 9.8,
+    "dolphin": "UGen300",
+    "cards_by": {
+     "chip": 19,
+     "cpu (chip unplugged)": 3,
+     "cpu (chip restarting)": 2,
+     "cpu (chip busy)": 1,
+     "cpu (chip error)": 1
+    }
+   }
+  },
+  {
+   "t": 241.85,
+   "clock": "22:41:06",
+   "state": "unplugged",
+   "snap": {
+    "state": "unplugged",
+    "serving": "host CPU",
+    "last_recovery_s": 32.2,
+    "recoveries": 3,
+    "job_where": {
+     "people": "chip",
+     "cards": "chip",
+     "ear": "chip",
+     "dolphin": "cpu"
+    },
+    "job_ms": {
+     "people": 28.0,
+     "cards": 280.5,
+     "ear": 520.1,
+     "dolphin": 866.6
+    },
+    "host_cpu_pct": 7.6,
+    "dolphin": "host CPU",
+    "cards_by": {
+     "chip": 22,
+     "cpu (chip unplugged)": 3,
+     "cpu (chip restarting)": 2,
+     "cpu (chip busy)": 1,
+     "cpu (chip error)": 1
+    }
+   }
+  },
+  {
+   "t": 256.4,
+   "clock": "22:41:21",
+   "state": "restarting",
+   "snap": {
+    "state": "restarting",
+    "serving": "host CPU",
+    "last_recovery_s": 32.2,
+    "recoveries": 3,
+    "job_where": {
+     "people": "cpu",
+     "cards": "cpu",
+     "ear": "chip",
+     "dolphin": "cpu"
+    },
+    "job_ms": {
+     "people": 64.1,
+     "cards": 1994.6,
+     "ear": 520.1,
+     "dolphin": 812.0
+    },
+    "host_cpu_pct": 64.5,
+    "dolphin": "host CPU",
+    "cards_by": {
+     "chip": 22,
+     "cpu (chip unplugged)": 6,
+     "cpu (chip restarting)": 2,
+     "cpu (chip busy)": 1,
+     "cpu (chip error)": 1
+    }
+   }
+  },
+  {
+   "t": 275.54,
+   "clock": "22:41:40",
+   "state": "up",
+   "snap": {
+    "state": "up",
+    "serving": "UGen300",
+    "last_recovery_s": 33.6,
+    "recoveries": 4,
+    "job_where": {
+     "people": "cpu",
+     "cards": "cpu",
+     "ear": "chip",
+     "dolphin": "cpu"
+    },
+    "job_ms": {
+     "people": 58.3,
+     "cards": 2165.9,
+     "ear": 520.1,
+     "dolphin": 934.0
+    },
+    "host_cpu_pct": 14.7,
+    "dolphin": "host CPU",
+    "cards_by": {
+     "chip": 22,
+     "cpu (chip unplugged)": 7,
+     "cpu (chip restarting)": 3,
+     "cpu (chip busy)": 1,
+     "cpu (chip error)": 1
+    }
+   }
+  },
+  {
+   "t": 278.1,
+   "clock": "22:41:42",
+   "state": "up",
+   "snap": {
+    "state": "up",
+    "serving": "UGen300",
+    "last_recovery_s": 33.6,
+    "recoveries": 4,
+    "job_where": {
+     "people": "cpu",
+     "cards": "cpu",
+     "ear": "chip",
+     "dolphin": "cpu"
+    },
+    "job_ms": {
+     "people": 58.3,
+     "cards": 2165.9,
+     "ear": 520.1,
+     "dolphin": 934.0
+    },
+    "host_cpu_pct": 8.3,
+    "dolphin": "UGen300",
+    "cards_by": {
+     "chip": 22,
+     "cpu (chip unplugged)": 7,
+     "cpu (chip restarting)": 3,
+     "cpu (chip busy)": 1,
+     "cpu (chip error)": 1
+    }
+   }
+  },
+  {
+   "t": 295.71,
+   "clock": "22:42:00",
+   "state": "unplugged",
+   "snap": {
+    "state": "unplugged",
+    "serving": "host CPU",
+    "last_recovery_s": 33.6,
+    "recoveries": 4,
+    "job_where": {
+     "people": "cpu",
+     "cards": "cpu",
+     "ear": "chip",
+     "dolphin": "chip"
+    },
+    "job_ms": {
+     "people": 58.3,
+     "cards": 2165.9,
+     "ear": 489.1,
+     "dolphin": 931.3
+    },
+    "host_cpu_pct": 6.2,
+    "dolphin": "host CPU",
+    "cards_by": {
+     "chip": 22,
+     "cpu (chip unplugged)": 7,
+     "cpu (chip restarting)": 3,
+     "cpu (chip busy)": 1,
+     "cpu (chip error)": 1
+    }
+   }
+  },
+  {
+   "t": 312.25,
+   "clock": "22:42:17",
+   "state": "restarting",
+   "snap": {
+    "state": "restarting",
+    "serving": "host CPU",
+    "last_recovery_s": 33.6,
+    "recoveries": 4,
+    "job_where": {
+     "people": "cpu",
+     "cards": "cpu",
+     "ear": "chip",
+     "dolphin": "chip"
+    },
+    "job_ms": {
+     "people": 73.1,
+     "cards": 2165.9,
+     "ear": 489.1,
+     "dolphin": 931.3
+    },
+    "host_cpu_pct": 6.2,
+    "dolphin": "host CPU",
+    "cards_by": {
+     "chip": 22,
+     "cpu (chip unplugged)": 9,
+     "cpu (chip restarting)": 3,
+     "cpu (chip busy)": 1,
+     "cpu (chip error)": 1
+    }
+   }
+  },
+  {
+   "t": 329.27,
+   "clock": "22:42:34",
+   "state": "up",
+   "snap": {
+    "state": "up",
+    "serving": "UGen300",
+    "last_recovery_s": 33.7,
+    "recoveries": 5,
+    "job_where": {
+     "people": "cpu",
+     "cards": "cpu",
+     "ear": "chip",
+     "dolphin": "cpu"
+    },
+    "job_ms": {
+     "people": 97.2,
+     "cards": 1930.1,
+     "ear": 489.1,
+     "dolphin": 792.1
+    },
+    "host_cpu_pct": 57.2,
+    "dolphin": "host CPU",
+    "cards_by": {
+     "chip": 22,
+     "cpu (chip unplugged)": 9,
+     "cpu (chip restarting)": 6,
+     "cpu (chip busy)": 1,
+     "cpu (chip error)": 1
+    }
+   }
+  },
+  {
+   "t": 332.54,
+   "clock": "22:42:37",
+   "state": "up",
+   "snap": {
+    "state": "up",
+    "serving": "UGen300",
+    "last_recovery_s": 33.7,
+    "recoveries": 5,
+    "job_where": {
+     "people": "cpu",
+     "cards": "cpu",
+     "ear": "chip",
+     "dolphin": "cpu"
+    },
+    "job_ms": {
+     "people": 122.3,
+     "cards": 1930.1,
+     "ear": 489.1,
+     "dolphin": 868.9
+    },
+    "host_cpu_pct": 57.2,
+    "dolphin": "UGen300",
+    "cards_by": {
+     "chip": 22,
+     "cpu (chip unplugged)": 9,
+     "cpu (chip restarting)": 6,
+     "cpu (chip busy)": 1,
+     "cpu (chip error)": 1
+    }
+   }
+  },
+  {
+   "t": 351.26,
+   "clock": "22:42:56",
+   "state": "unplugged",
+   "snap": {
+    "state": "unplugged",
+    "serving": "host CPU",
+    "last_recovery_s": 33.7,
+    "recoveries": 5,
+    "job_where": {
+     "people": "cpu",
+     "cards": "cpu",
+     "ear": "chip",
+     "dolphin": "cpu"
+    },
+    "job_ms": {
+     "people": 122.3,
+     "cards": 2167.6,
+     "ear": 489.1,
+     "dolphin": 868.9
+    },
+    "host_cpu_pct": 7.6,
+    "dolphin": "host CPU",
+    "cards_by": {
+     "chip": 22,
+     "cpu (chip unplugged)": 9,
+     "cpu (chip restarting)": 7,
+     "cpu (chip busy)": 1,
+     "cpu (chip error)": 1
+    }
+   }
+  },
+  {
+   "t": 370.14,
+   "clock": "22:43:14",
+   "state": "restarting",
+   "snap": {
+    "state": "restarting",
+    "serving": "host CPU",
+    "last_recovery_s": 33.7,
+    "recoveries": 5,
+    "job_where": {
+     "people": "cpu",
+     "cards": "cpu",
+     "ear": "chip",
+     "dolphin": "cpu"
+    },
+    "job_ms": {
+     "people": 77.7,
+     "cards": 2167.6,
+     "ear": 489.1,
+     "dolphin": 870.5
+    },
+    "host_cpu_pct": 7.9,
+    "dolphin": "host CPU",
+    "cards_by": {
+     "chip": 22,
+     "cpu (chip unplugged)": 9,
+     "cpu (chip restarting)": 7,
+     "cpu (chip busy)": 1,
+     "cpu (chip error)": 1
+    }
+   }
+  },
+  {
+   "t": 386.13,
+   "clock": "22:43:30",
+   "state": "up",
+   "snap": {
+    "state": "up",
+    "serving": "UGen300",
+    "last_recovery_s": 34.6,
+    "recoveries": 6,
+    "job_where": {
+     "people": "cpu",
+     "cards": "cpu",
+     "ear": "chip",
+     "dolphin": "cpu"
+    },
+    "job_ms": {
+     "people": 77.7,
+     "cards": 2318.1,
+     "ear": 489.1,
+     "dolphin": 870.5
+    },
+    "host_cpu_pct": 13.9,
+    "dolphin": "host CPU",
+    "cards_by": {
+     "chip": 22,
+     "cpu (chip unplugged)": 10,
+     "cpu (chip restarting)": 7,
+     "cpu (chip busy)": 1,
+     "cpu (chip error)": 1
+    }
+   }
+  },
+  {
+   "t": 388.45,
+   "clock": "22:43:33",
+   "state": "up",
+   "snap": {
+    "state": "up",
+    "serving": "UGen300",
+    "last_recovery_s": 34.6,
+    "recoveries": 6,
+    "job_where": {
+     "people": "cpu",
+     "cards": "cpu",
+     "ear": "chip",
+     "dolphin": "cpu"
+    },
+    "job_ms": {
+     "people": 77.7,
+     "cards": 2318.1,
+     "ear": 489.1,
+     "dolphin": 870.5
+    },
+    "host_cpu_pct": 10.6,
+    "dolphin": "UGen300",
+    "cards_by": {
+     "chip": 22,
+     "cpu (chip unplugged)": 10,
+     "cpu (chip restarting)": 7,
+     "cpu (chip busy)": 1,
+     "cpu (chip error)": 1
+    }
+   }
+  },
+  {
+   "t": 403.54,
+   "clock": "22:43:48",
+   "state": "unplugged",
+   "snap": {
+    "state": "unplugged",
+    "serving": "host CPU",
+    "last_recovery_s": 34.6,
+    "recoveries": 6,
+    "job_where": {
+     "people": "cpu",
+     "cards": "cpu",
+     "ear": "chip",
+     "dolphin": "chip"
+    },
+    "job_ms": {
+     "people": 88.9,
+     "cards": 2400.7,
+     "ear": 491.8,
+     "dolphin": 938.3
+    },
+    "host_cpu_pct": 42.5,
+    "dolphin": "host CPU",
+    "cards_by": {
+     "chip": 28,
+     "cpu (chip unplugged)": 10,
+     "cpu (chip restarting)": 7,
+     "cpu (chip busy)": 1,
+     "cpu (chip error)": 2
+    }
+   }
+  },
+  {
+   "t": 420.04,
+   "clock": "22:44:04",
+   "state": "restarting",
+   "snap": {
+    "state": "restarting",
+    "serving": "host CPU",
+    "last_recovery_s": 34.6,
+    "recoveries": 6,
+    "job_where": {
+     "people": "cpu",
+     "cards": "cpu",
+     "ear": "chip",
+     "dolphin": "cpu"
+    },
+    "job_ms": {
+     "people": 86.9,
+     "cards": 2473.2,
+     "ear": 491.8,
+     "dolphin": 828.5
+    },
+    "host_cpu_pct": 14.1,
+    "dolphin": "host CPU",
+    "cards_by": {
+     "chip": 28,
+     "cpu (chip unplugged)": 11,
+     "cpu (chip restarting)": 7,
+     "cpu (chip busy)": 1,
+     "cpu (chip error)": 2
+    }
+   }
+  },
+  {
+   "t": 435.49,
+   "clock": "22:44:20",
+   "state": "up",
+   "snap": {
+    "state": "up",
+    "serving": "UGen300",
+    "last_recovery_s": 31.8,
+    "recoveries": 7,
+    "job_where": {
+     "people": "cpu",
+     "cards": "cpu",
+     "ear": "chip",
+     "dolphin": "cpu"
+    },
+    "job_ms": {
+     "people": 86.9,
+     "cards": 2473.2,
+     "ear": 491.8,
+     "dolphin": 802.8
+    },
+    "host_cpu_pct": 16.6,
+    "dolphin": "host CPU",
+    "cards_by": {
+     "chip": 28,
+     "cpu (chip unplugged)": 11,
+     "cpu (chip restarting)": 7,
+     "cpu (chip busy)": 1,
+     "cpu (chip error)": 2
+    }
+   }
+  },
+  {
+   "t": 437.56,
+   "clock": "22:44:22",
+   "state": "up",
+   "snap": {
+    "state": "up",
+    "serving": "UGen300",
+    "last_recovery_s": 31.8,
+    "recoveries": 7,
+    "job_where": {
+     "people": "cpu",
+     "cards": "cpu",
+     "ear": "chip",
+     "dolphin": "cpu"
+    },
+    "job_ms": {
+     "people": 86.9,
+     "cards": 2473.2,
+     "ear": 491.8,
+     "dolphin": 802.8
+    },
+    "host_cpu_pct": 10.4,
+    "dolphin": "UGen300",
+    "cards_by": {
+     "chip": 28,
+     "cpu (chip unplugged)": 11,
+     "cpu (chip restarting)": 7,
+     "cpu (chip busy)": 1,
+     "cpu (chip error)": 2
+    }
+   }
+  },
+  {
+   "t": 462.56,
+   "clock": "22:44:47",
+   "state": "unplugged",
+   "snap": {
+    "state": "unplugged",
+    "serving": "host CPU",
+    "last_recovery_s": 31.8,
+    "recoveries": 7,
+    "job_where": {
+     "people": "chip",
+     "cards": "chip",
+     "ear": "chip",
+     "dolphin": "cpu"
+    },
+    "job_ms": {
+     "people": 28.5,
+     "cards": 279.6,
+     "ear": 491.8,
+     "dolphin": 802.8
+    },
+    "host_cpu_pct": 6.0,
+    "dolphin": "host CPU",
+    "cards_by": {
+     "chip": 31,
+     "cpu (chip unplugged)": 11,
+     "cpu (chip restarting)": 7,
+     "cpu (chip busy)": 1,
+     "cpu (chip error)": 2
+    }
+   }
+  },
+  {
+   "t": 481.3,
+   "clock": "22:45:06",
+   "state": "restarting",
+   "snap": {
+    "state": "restarting",
+    "serving": "host CPU",
+    "last_recovery_s": 31.8,
+    "recoveries": 7,
+    "job_where": {
+     "people": "cpu",
+     "cards": "cpu",
+     "ear": "chip",
+     "dolphin": "cpu"
+    },
+    "job_ms": {
+     "people": 57.4,
+     "cards": 2015.4,
+     "ear": 491.8,
+     "dolphin": 798.0
+    },
+    "host_cpu_pct": 37.8,
+    "dolphin": "host CPU",
+    "cards_by": {
+     "chip": 31,
+     "cpu (chip unplugged)": 15,
+     "cpu (chip restarting)": 7,
+     "cpu (chip busy)": 1,
+     "cpu (chip error)": 2
+    }
+   }
+  },
+  {
+   "t": 497.38,
+   "clock": "22:45:22",
+   "state": "up",
+   "snap": {
+    "state": "up",
+    "serving": "UGen300",
+    "last_recovery_s": 34.8,
+    "recoveries": 8,
+    "job_where": {
+     "people": "cpu",
+     "cards": "cpu",
+     "ear": "chip",
+     "dolphin": "cpu"
+    },
+    "job_ms": {
+     "people": 57.4,
+     "cards": 2015.4,
+     "ear": 491.8,
+     "dolphin": 798.0
+    },
+    "host_cpu_pct": 9.1,
+    "dolphin": "host CPU",
+    "cards_by": {
+     "chip": 31,
+     "cpu (chip unplugged)": 15,
+     "cpu (chip restarting)": 7,
+     "cpu (chip busy)": 1,
+     "cpu (chip error)": 2
+    }
+   }
+  },
+  {
+   "t": 499.99,
+   "clock": "22:45:24",
+   "state": "up",
+   "snap": {
+    "state": "up",
+    "serving": "UGen300",
+    "last_recovery_s": 34.8,
+    "recoveries": 8,
+    "job_where": {
+     "people": "cpu",
+     "cards": "cpu",
+     "ear": "chip",
+     "dolphin": "cpu"
+    },
+    "job_ms": {
+     "people": 57.4,
+     "cards": 2015.4,
+     "ear": 489.1,
+     "dolphin": 775.4
+    },
+    "host_cpu_pct": 15.4,
+    "dolphin": "UGen300",
+    "cards_by": {
+     "chip": 31,
+     "cpu (chip unplugged)": 15,
+     "cpu (chip restarting)": 7,
+     "cpu (chip busy)": 1,
+     "cpu (chip error)": 2
+    }
+   }
+  },
+  {
+   "t": 515.11,
+   "clock": "22:45:39",
+   "state": "unplugged",
+   "snap": {
+    "state": "unplugged",
+    "serving": "host CPU",
+    "last_recovery_s": 34.8,
+    "recoveries": 8,
+    "job_where": {
+     "people": "cpu",
+     "cards": "cpu",
+     "ear": "chip",
+     "dolphin": "cpu"
+    },
+    "job_ms": {
+     "people": 57.4,
+     "cards": 2015.4,
+     "ear": 489.1,
+     "dolphin": 775.4
+    },
+    "host_cpu_pct": 10.8,
+    "dolphin": "host CPU",
+    "cards_by": {
+     "chip": 31,
+     "cpu (chip unplugged)": 15,
+     "cpu (chip restarting)": 7,
+     "cpu (chip busy)": 1,
+     "cpu (chip error)": 2
+    }
+   }
+  },
+  {
+   "t": 533.9,
+   "clock": "22:45:58",
+   "state": "restarting",
+   "snap": {
+    "state": "restarting",
+    "serving": "host CPU",
+    "last_recovery_s": 34.8,
+    "recoveries": 8,
+    "job_where": {
+     "people": "cpu",
+     "cards": "cpu",
+     "ear": "chip",
+     "dolphin": "cpu"
+    },
+    "job_ms": {
+     "people": 104.6,
+     "cards": 2071.2,
+     "ear": 489.1,
+     "dolphin": 775.4
+    },
+    "host_cpu_pct": 16.9,
+    "dolphin": "host CPU",
+    "cards_by": {
+     "chip": 31,
+     "cpu (chip unplugged)": 16,
+     "cpu (chip restarting)": 7,
+     "cpu (chip busy)": 1,
+     "cpu (chip error)": 2
+    }
+   }
+  },
+  {
+   "t": 549.77,
+   "clock": "22:46:14",
+   "state": "up",
+   "snap": {
+    "state": "up",
+    "serving": "UGen300",
+    "last_recovery_s": 34.7,
+    "recoveries": 9,
+    "job_where": {
+     "people": "cpu",
+     "cards": "cpu",
+     "ear": "chip",
+     "dolphin": "cpu"
+    },
+    "job_ms": {
+     "people": 82.0,
+     "cards": 2272.2,
+     "ear": 489.1,
+     "dolphin": 707.4
+    },
+    "host_cpu_pct": 64.4,
+    "dolphin": "host CPU",
+    "cards_by": {
+     "chip": 31,
+     "cpu (chip unplugged)": 16,
+     "cpu (chip restarting)": 10,
+     "cpu (chip busy)": 1,
+     "cpu (chip error)": 2
+    }
+   }
+  },
+  {
+   "t": 553.51,
+   "clock": "22:46:18",
+   "state": "up",
+   "snap": {
+    "state": "up",
+    "serving": "UGen300",
+    "last_recovery_s": 34.7,
+    "recoveries": 9,
+    "job_where": {
+     "people": "cpu",
+     "cards": "cpu",
+     "ear": "chip",
+     "dolphin": "cpu"
+    },
+    "job_ms": {
+     "people": 82.0,
+     "cards": 2272.2,
+     "ear": 489.1,
+     "dolphin": 820.5
+    },
+    "host_cpu_pct": 66.0,
+    "dolphin": "UGen300",
+    "cards_by": {
+     "chip": 31,
+     "cpu (chip unplugged)": 16,
+     "cpu (chip restarting)": 11,
+     "cpu (chip busy)": 1,
+     "cpu (chip error)": 2
+    }
+   }
+  },
+  {
+   "t": 572.21,
+   "clock": "22:46:37",
+   "state": "unplugged",
+   "snap": {
+    "state": "unplugged",
+    "serving": "host CPU",
+    "last_recovery_s": 34.7,
+    "recoveries": 9,
+    "job_where": {
+     "people": "cpu",
+     "cards": "cpu",
+     "ear": "chip",
+     "dolphin": "cpu"
+    },
+    "job_ms": {
+     "people": 82.0,
+     "cards": 2272.2,
+     "ear": 489.1,
+     "dolphin": 820.5
+    },
+    "host_cpu_pct": 12.7,
+    "dolphin": "host CPU",
+    "cards_by": {
+     "chip": 31,
+     "cpu (chip unplugged)": 16,
+     "cpu (chip restarting)": 11,
+     "cpu (chip busy)": 1,
+     "cpu (chip error)": 2
+    }
+   }
+  },
+  {
+   "t": 592.93,
+   "clock": "22:46:57",
+   "state": "restarting",
+   "snap": {
+    "state": "restarting",
+    "serving": "host CPU",
+    "last_recovery_s": 34.7,
+    "recoveries": 9,
+    "job_where": {
+     "people": "cpu",
+     "cards": "cpu",
+     "ear": "chip",
+     "dolphin": "cpu"
+    },
+    "job_ms": {
+     "people": 72.9,
+     "cards": 2272.2,
+     "ear": 489.1,
+     "dolphin": 847.0
+    },
+    "host_cpu_pct": 54.8,
+    "dolphin": "host CPU",
+    "cards_by": {
+     "chip": 31,
+     "cpu (chip unplugged)": 17,
+     "cpu (chip restarting)": 11,
+     "cpu (chip busy)": 1,
+     "cpu (chip error)": 2
+    }
+   }
+  },
+  {
+   "t": 611.52,
+   "clock": "22:47:16",
+   "state": "up",
+   "snap": {
+    "state": "up",
+    "serving": "UGen300",
+    "last_recovery_s": 39.4,
+    "recoveries": 10,
+    "job_where": {
+     "people": "cpu",
+     "cards": "cpu",
+     "ear": "chip",
+     "dolphin": "cpu"
+    },
+    "job_ms": {
+     "people": 72.9,
+     "cards": 2245.5,
+     "ear": 489.1,
+     "dolphin": 692.6
+    },
+    "host_cpu_pct": 28.6,
+    "dolphin": "host CPU",
+    "cards_by": {
+     "chip": 31,
+     "cpu (chip unplugged)": 17,
+     "cpu (chip restarting)": 12,
+     "cpu (chip busy)": 1,
+     "cpu (chip error)": 2
+    }
+   }
+  },
+  {
+   "t": 613.6,
+   "clock": "22:47:18",
+   "state": "up",
+   "snap": {
+    "state": "up",
+    "serving": "UGen300",
+    "last_recovery_s": 39.4,
+    "recoveries": 10,
+    "job_where": {
+     "people": "cpu",
+     "cards": "cpu",
+     "ear": "chip",
+     "dolphin": "cpu"
+    },
+    "job_ms": {
+     "people": 72.9,
+     "cards": 2245.5,
+     "ear": 489.1,
+     "dolphin": 692.6
+    },
+    "host_cpu_pct": 52.7,
+    "dolphin": "UGen300",
+    "cards_by": {
+     "chip": 31,
+     "cpu (chip unplugged)": 17,
+     "cpu (chip restarting)": 12,
+     "cpu (chip busy)": 1,
+     "cpu (chip error)": 2
+    }
+   }
+  }
+ ]
+}

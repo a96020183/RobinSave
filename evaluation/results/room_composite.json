@@ -1,0 +1,28 @@
+{
+  "what": "Our vote cards pasted near people the detector finds in real crowd photos (local only); half the scenes add same-colour clothing patches that must be ignored. Measures card reading, not people finding, real hands, printing or room light.",
+  "photos": 13,
+  "scenes": 130,
+  "cards_raised": 504,
+  "without_baseline": {
+    "cards_counted_right_pct": 65.7,
+    "scenes_exact_pct": 27.7,
+    "majority_right_pct": 73.3,
+    "scenes_with_a_majority": 86,
+    "extra_counts_in_clothes_scenes": 0.89
+  },
+  "with_baseline": {
+    "cards_counted_right_pct": 80.0,
+    "scenes_exact_pct": 46.9,
+    "majority_right_pct": 83.7,
+    "scenes_with_a_majority": 86,
+    "extra_counts_in_clothes_scenes": 0.31
+  },
+  "median_ms_per_frame_cpu": 130,
+  "cpu_seconds_per_count_1080p_5_frames": 0.24,
+  "cpu": "desktop i5-12400, 2 onnxruntime threads",
+  "background_cpu_percent_before": 13.2,
+  "min_card_px": 30,
+  "frame_width_px": 1280,
+  "detector": "YOLOX-Tiny (CPU, onnxruntime), Hailo model-zoo weights (yolox_tiny 2023-05-31)",
+  "date": "2026-10-21"
+}

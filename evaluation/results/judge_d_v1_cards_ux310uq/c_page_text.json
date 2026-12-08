@@ -1,0 +1,93 @@
+{
+ "ui": "c",
+ "standby": {
+  "ui": "c",
+  "step": "standby",
+  "cardsOnChip": false,
+  "cardsRowIn": "jr-cpu-list",
+  "cardsRow": "數一次牌 One count 閒置 Idle — 用顏色規則colour rules, no model",
+  "cardsRowWhere": "cpu",
+  "jobIn": null,
+  "job": "",
+  "statusZh": "晶片待命",
+  "statusEn": "UGen300 standing by",
+  "band": "",
+  "head": "",
+  "inl": "",
+  "chipBox": "UGen300 插著 34 °C Plugged in 聽台語 Taiwanese ear 閒置 Idle 421 ms 準時 in time 1/1 找人 Find people 閒置 Idle 28 ms 後備耳朵 Dolphin ear 閒置 Idle 924 ms 已聽 heard 晶片 1・CPU 0",
+  "cpuBox": "筆電 CPU Host CPU 4% 主耳、判斷意思always on the CPU 數一次牌 One count 閒置 Idle — 用顏色規則colour rules, no model",
+  "lastAt": null,
+  "lastOnChip": null,
+  "lastCards": null,
+  "roomCards": {
+   "model": "v1 colour patches",
+   "reads_on": "host CPU (colour rules, no model)",
+   "counts_by": {
+    "cpu (colour rules)": 13
+   }
+  }
+ },
+ "standby_shot": "c_01_214210_standby.jpg",
+ "ring": {
+  "ui": "c",
+  "step": "ring",
+  "cardsOnChip": false,
+  "cardsRowIn": "jr-cpu-list",
+  "cardsRow": "數一次牌 One count 運作中 Active 1.0 s 每張 per frame 42 ms 用顏色規則colour rules, no model",
+  "cardsRowWhere": "cpu",
+  "jobIn": null,
+  "job": "",
+  "statusZh": "用顏色規則，這次 CPU 數",
+  "statusEn": "Colour rules, no model: the CPU took this count",
+  "band": "",
+  "head": "",
+  "inl": "",
+  "chipBox": "UGen300 插著 34 °C Plugged in 聽台語 Taiwanese ear 閒置 Idle 421 ms 準時 in time 1/1 找人 Find people 運作中 Active 30 ms 18 人 people 後備耳朵 Dolphin ear 閒置 Idle 924 ms 已聽 heard 晶片 1・CPU 0",
+  "cpuBox": "筆電 CPU Host CPU 9% 主耳、判斷意思always on the CPU 數一次牌 One count 運作中 Active 1.0 s 每張 per frame 42 ms 用顏色規則colour rules, no model",
+  "lastAt": 314,
+  "lastOnChip": false,
+  "lastCards": {
+   "chip": false,
+   "why": "rule"
+  },
+  "roomCards": {
+   "model": "v1 colour patches",
+   "reads_on": "host CPU (colour rules, no model)",
+   "counts_by": {
+    "cpu (colour rules)": 15
+   }
+  }
+ },
+ "ring_shot": "c_02_214213_ring-counted.jpg",
+ "ring2": {
+  "ui": "c",
+  "step": "ring",
+  "cardsOnChip": false,
+  "cardsRowIn": "jr-cpu-list",
+  "cardsRow": "數一次牌 One count 運作中 Active 1.0 s 每張 per frame 44 ms 用顏色規則colour rules, no model",
+  "cardsRowWhere": "cpu",
+  "jobIn": null,
+  "job": "",
+  "statusZh": "用顏色規則，這次 CPU 數",
+  "statusEn": "Colour rules, no model: the CPU took this count",
+  "band": "",
+  "head": "",
+  "inl": "",
+  "chipBox": "UGen300 插著 34 °C Plugged in 聽台語 Taiwanese ear 閒置 Idle 421 ms 準時 in time 1/1 找人 Find people 運作中 Active 28 ms 2 人 people 後備耳朵 Dolphin ear 閒置 Idle 924 ms 已聽 heard 晶片 1・CPU 0",
+  "cpuBox": "筆電 CPU Host CPU 18% 主耳、判斷意思always on the CPU 數一次牌 One count 運作中 Active 1.0 s 每張 per frame 44 ms 用顏色規則colour rules, no model",
+  "lastAt": 451,
+  "lastOnChip": false,
+  "lastCards": {
+   "chip": false,
+   "why": "rule"
+  },
+  "roomCards": {
+   "model": "v1 colour patches",
+   "reads_on": "host CPU (colour rules, no model)",
+   "counts_by": {
+    "cpu (colour rules)": 17
+   }
+  }
+ },
+ "ring2_shot": "c_03_214216_ring-again.jpg"
+}

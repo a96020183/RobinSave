@@ -1,0 +1,50 @@
+{
+ "image": "group_tv_room_count.jpg",
+ "n": 100,
+ "note": "same ONNX weights on CPU/iGPU (float); the HEF is the zoo int8 build",
+ "engines": {
+  "onnxruntime CPU, 2 threads": {
+   "detect_ms_median": 97.1,
+   "detect_ms_p95": 121.1,
+   "detect_fps": 10.45,
+   "machine_cpu_pct_back_to_back": 88.2,
+   "full_count_ms_median": 361,
+   "machine_cpu_pct_at_page_pace": 50.5,
+   "people_found": 0,
+   "engine": "YOLOX-Tiny (CPU, onnxruntime)"
+  },
+  "onnxruntime CPU, 4 threads": {
+   "detect_ms_median": 152.8,
+   "detect_ms_p95": 215.1,
+   "detect_fps": 6.28,
+   "machine_cpu_pct_back_to_back": 100.0,
+   "full_count_ms_median": 565,
+   "machine_cpu_pct_at_page_pace": 39.0,
+   "people_found": 0,
+   "engine": "YOLOX-Tiny (CPU, onnxruntime)"
+  },
+  "OpenVINO CPU": {
+   "detect_ms_median": 92.0,
+   "detect_ms_p95": 102.9,
+   "detect_fps": 10.89,
+   "machine_cpu_pct_back_to_back": 71.7,
+   "full_count_ms_median": 288,
+   "machine_cpu_pct_at_page_pace": 21.1,
+   "people_found": 0,
+   "engine": "YOLOX-Tiny (OpenVINO CPU: Intel(R) Core(TM) i7-7500U CPU @ 2.70GHz)"
+  },
+  "OpenVINO GPU (HD 620)": {
+   "error": "RuntimeError(\"Exception from src\\\\inference\\\\src\\\\cpp\\\\core.cpp:135:\\nException from src\\\\inference\\\\src\\\\dev\\\\plugin.cpp:59:\\nCheck 'false' failed at src\\\\plugins\\\\intel_gpu\\\\src\\\\plugin\\\\program_builder.cpp:168:\\n[GPU] ProgramBuilder build failed!\\nException from src\\\\plugins\\\\intel_gpu\\\\src\\\\runt"
+  },
+  "UGen300 (Hailo-10H)": {
+   "detect_ms_median": 11.0,
+   "detect_ms_p95": 12.5,
+   "detect_fps": 88.77,
+   "machine_cpu_pct_back_to_back": 33.4,
+   "full_count_ms_median": 61,
+   "machine_cpu_pct_at_page_pace": 9.6,
+   "people_found": 0,
+   "engine": "YOLOX-Tiny (UGen300, Hailo-10H)"
+  }
+ }
+}

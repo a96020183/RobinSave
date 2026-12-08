@@ -1,0 +1,93 @@
+﻿12-02 20:06 start
+python : 
+At <repo>\tools\run_tonight_1202b.ps1:37 char:1
++ python -m pip install -q onnxruntime openvino psutil 2>&1 | Out-File  ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+[notice] A new release of pip is available: 23.0.1 -> 26.3
+[notice] To update, run: python.exe -m pip install --upgrade pip
+cpu mandarin {"secs": {"n": 71, "median": 0.432, "p95": 0.543, "max": 0.578}, "enc_s": {"n": 71, "median": 0.238, "p95": 0.262, "max": 0.289}, "dec_s": {"n": 71, "median": 0.181, "p95": 0.29, "max": 0.32}, "machine_cpu_pct": 81.2, "cer": 0.1108}
+cpu taigi_public {"secs": {"n": 60, "median": 0.525, "p95": 0.795, "max": 0.902}, "enc_s": {"n": 60, "median": 0.273, "p95": 0.439, "max": 0.57}, "dec_s": {"n": 60, "median": 0.235, "p95": 0.452, "max": 0.569}, "machine_cpu_pct": 88.6, "cer": 0.4468}
+cpu elders {"secs": {"n": 42, "median": 0.413, "p95": 0.597, "max": 0.696}, "enc_s": {"n": 42, "median": 0.251, "p95": 0.316, "max": 0.331}, "dec_s": {"n": 42, "median": 0.149, "p95": 0.283, "max": 0.385}, "machine_cpu_pct": 83.8}
+ov-gpu FAILED RuntimeError("Exception from src\\inference\\src\\cpp\\core.cpp:120:\nException from src\\inference\\src\\dev\\plugin.cpp:54:\nCheck 'false' failed at src\\plugins\\intel_gpu\\src\\plugin\\program_bui
+ov-cpu mandarin {"secs": {"n": 71, "median": 0.392, "p95": 0.528, "max": 0.553}, "enc_s": {"n": 71, "median": 0.214, "p95": 0.243, "max": 0.273}, "dec_s": {"n": 71, "median": 0.175, "p95": 0.292, "max": 0.318}, "machine_cpu_pct": 71.0, "cer": 0.1108}
+ov-cpu taigi_public {"secs": {"n": 60, "median": 0.395, "p95": 0.506, "max": 0.786}, "enc_s": {"n": 60, "median": 0.177, "p95": 0.214, "max": 0.239}, "dec_s": {"n": 60, "median": 0.193, "p95": 0.31, "max": 0.559}, "machine_cpu_pct": 61.9, "cer": 0.4468}
+ov-cpu elders {"secs": {"n": 42, "median": 0.316, "p95": 0.399, "max": 0.442}, "enc_s": {"n": 42, "median": 0.18, "p95": 0.191, "max": 0.198}, "dec_s": {"n": 42, "median": 0.127, "p95": 0.2, "max": 0.242}, "machine_cpu_pct": 60.7}
+python : llama_context: n_ctx_seq (1536) < n_ctx_train (32768) -- the full capacity of the model will not be utilized
+At <repo>\tools\run_tonight_1202b.ps1:43 char:5
++     python tools/tw_ear_compare.py --pack $pack --elders "$aud/wav" - ...
++     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (llama_context: ...not be utilized:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+elders {"now": {"right_rewinds": 0, "wrong_rewinds": 0, "person_checks": 17, "missed_agreements": 0}, "chip agrees -> rewind": {"right_rewinds": 6, "wrong_rewinds": 2, "person_checks": 9, "missed_agreements": 0}}
+mandarin {"now": {"right_rewinds": 1, "wrong_rewinds": 0, "person_checks": 15, "missed_agreements": 0}, "chip agrees -> rewind": {"right_rewinds": 11, "wrong_rewinds": 4, "person_checks": 1, "missed_agreements": 0}}
+12-02 20:16 done: Taiwanese ear, encoder on CPU / HD 620 / OpenVINO CPU
+chip mandarin {"secs": {"n": 71, "median": 0.252, "p95": 0.358, "max": 0.405}, "enc_s": {"n": 71, "median": 0.088, "p95": 0.089, "max": 0.089}, "dec_s": {"n": 71, "median": 0.154, "p95": 0.259, "max": 0.305}, "machine_cpu_pct": 44.7, "cer": 0.1068}
+chip taigi_public {"secs": {"n": 60, "median": 0.276, "p95": 0.383, "max": 0.595}, "enc_s": {"n": 60, "median": 0.088, "p95": 0.089, "max": 0.089}, "dec_s": {"n": 60, "median": 0.177, "p95": 0.284, "max": 0.492}, "machine_cpu_pct": 44.9, "cer": 0.4492}
+chip elders {"secs": {"n": 42, "median": 0.215, "p95": 0.287, "max": 0.373}, "enc_s": {"n": 42, "median": 0.088, "p95": 0.089, "max": 0.089}, "dec_s": {"n": 42, "median": 0.116, "p95": 0.185, "max": 0.273}, "machine_cpu_pct": 43.2}
+cpu mandarin {"secs": {"n": 71, "median": 0.353, "p95": 0.466, "max": 0.488}, "enc_s": {"n": 71, "median": 0.176, "p95": 0.204, "max": 0.222}, "dec_s": {"n": 71, "median": 0.163, "p95": 0.275, "max": 0.294}, "machine_cpu_pct": 64.4, "cer": 0.1108}
+cpu taigi_public {"secs": {"n": 60, "median": 0.377, "p95": 0.529, "max": 0.701}, "enc_s": {"n": 60, "median": 0.179, "p95": 0.206, "max": 0.274}, "dec_s": {"n": 60, "median": 0.188, "p95": 0.3, "max": 0.509}, "machine_cpu_pct": 63.4, "cer": 0.4468}
+cpu elders {"secs": {"n": 42, "median": 0.325, "p95": 0.4, "max": 0.45}, "enc_s": {"n": 42, "median": 0.184, "p95": 0.206, "max": 0.208}, "dec_s": {"n": 42, "median": 0.127, "p95": 0.205, "max": 0.247}, "machine_cpu_pct": 66.9}
+python : llama_context: n_ctx_seq (1536) < n_ctx_train (32768) -- the full capacity of the model will not be utilized
+At <repo>\tools\run_tonight_1202b.ps1:53 char:9
++         python tools/tw_ear_compare.py --pack $pack --elders "$aud/wa ...
++         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (llama_context: ...not be utilized:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+elders {"now": {"right_rewinds": 0, "wrong_rewinds": 0, "person_checks": 17, "missed_agreements": 0}, "chip agrees -> rewind": {"right_rewinds": 5, "wrong_rewinds": 3, "person_checks": 9, "missed_agreements": 0}}
+mandarin {"now": {"right_rewinds": 1, "wrong_rewinds": 0, "person_checks": 15, "missed_agreements": 0}, "chip agrees -> rewind": {"right_rewinds": 11, "wrong_rewinds": 4, "person_checks": 1, "missed_agreements": 0}}
+12-02 20:21 done: Taiwanese ear with the encoder on the UGen300; money moment on elders and Mandarin
+start {'launch_to_on_chip_s': 26.4, 'child_start_s': 12.2}
+Wrote <repo>\evaluation\results\hailo_overnight_c_tw_second_ear.json {"rounds": 1169, "full_speed_rounds": 1169, "turns_not_answered": 0, "disconnects": 0, "recoveries": 0, "recovery_s_max": null, "gave_up": false, "hedged": {}, "heartbeat_found_dead": 0, "turn_s_median": 1.33, "turn_s_p95": 2.013, "turn_s_max": 3.187, "turns_over_4_s": 0, "second_ear": {"in_time": 1169, "of_rounds": 1169, "agree_within_0.2": 0, "disagree_over_0.2": 0, "station_counters": {"heard": 1169, "second_ear_in_time": 1169, "disagree": 231}}, "count_by": {"chip": 1169}, "count_s_median": 
+12-02 20:52 done: split C with the Taiwanese second ear, 30 min through server.py
+
+cpu0 label {'n': 30, 'median': 0.963, 'p95': 1.523, 'max': 1.861} cpu {'mean_pct': 13.2, 'peak_pct': 100.0, 'speaking_m
+ean_pct': 7.9, 'working_mean_pct': 79.3, 'idle_mean_pct': 10.1} cam 0.66 second in time None
+Wrote <repo>\evaluation\results\tw_second_ear_arms.json cpu0
+
+
+12-02 21:03 done: cpu0 
+
+cpu-tw label {'n': 30, 'median': 1.471, 'p95': 2.255, 'max': 2.34} cpu {'mean_pct': 17.1, 'peak_pct': 100.0, 'speaking_
+mean_pct': 9.5, 'working_mean_pct': 84.6, 'idle_mean_pct': 12.8} cam 0.66 second in time 30/30
+Wrote <repo>\evaluation\results\tw_second_ear_arms.json cpu-tw
+
+
+12-02 21:14 done: cpu-tw 
+
+[HailoRT] [error] Operation 64 is not allowed when FW version in not supported. Host supported FW version is 5.3.2
+[HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_UNSUPPORTED_FW_VERSION(16) - 
+chip-tw label {'n': 30, 'median': 1.173, 'p95': 1.956, 'max': 2.462} cpu {'mean_pct': 11.9, 'peak_pct': 100.0, 'speakin
+g_mean_pct': 4.0, 'working_mean_pct': 78.7, 'idle_mean_pct': 8.5} cam 0.66 second in time 30/30
+Wrote <repo>\evaluation\results\tw_second_ear_arms.json chip-tw
+
+
+12-02 21:24 done: chip-tw 
+
+cpu0_cores02 label {'n': 30, 'median': 1.622, 'p95': 2.706, 'max': 2.898} cpu {'mean_pct': 10.0, 'peak_pct': 72.8, 'spe
+aking_mean_pct': 6.4, 'working_mean_pct': 45.7, 'idle_mean_pct': 7.5} cam 0.66 second in time None
+Wrote <repo>\evaluation\results\tw_second_ear_arms.json cpu0_cores02
+
+
+12-02 21:35 done: cpu0 0,2
+
+cpu-tw_cores02 label {'n': 30, 'median': 2.394, 'p95': 3.658, 'max': 4.275} cpu {'mean_pct': 10.5, 'peak_pct': 71.1, 's
+peaking_mean_pct': 5.4, 'working_mean_pct': 46.0, 'idle_mean_pct': 6.4} cam 0.66 second in time 30/30
+Wrote <repo>\evaluation\results\tw_second_ear_arms.json cpu-tw_cores02
+
+
+12-02 21:45 done: cpu-tw 0,2
+
+[HailoRT] [error] Operation 64 is not allowed when FW version in not supported. Host supported FW version is 5.3.2
+[HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_UNSUPPORTED_FW_VERSION(16) - 
+chip-tw_cores02 label {'n': 30, 'median': 1.77, 'p95': 2.842, 'max': 2.927} cpu {'mean_pct': 6.7, 'peak_pct': 75.7, 'sp
+eaking_mean_pct': 2.4, 'working_mean_pct': 46.1, 'idle_mean_pct': 3.6} cam 0.66 second in time 30/30
+Wrote <repo>\evaluation\results\tw_second_ear_arms.json chip-tw_cores02
+
+
+12-02 21:56 done: chip-tw 0,2
+elder audio deleted: True

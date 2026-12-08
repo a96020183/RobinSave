@@ -1,0 +1,900 @@
+{
+ "what": "judge-mode rehearsal: chip state changes while the team pulls and replugs the UGen300",
+ "note": "step 5 (second run; the first had extra pulls from a repeated tone): hand pulls during replies and card counts (hailo_server_c.py); a tone says when to pull and plug",
+ "pulls": [
+  {
+   "unplugged_at": 20.86,
+   "replugged_at": 48.74,
+   "up_at": 60.28,
+   "out_s": 27.9,
+   "after_replug_s": 11.5,
+   "off_chip_s_seen": 39.4,
+   "station_last_recovery_s": 39.3,
+   "all_models_at": 64.83,
+   "all_models_after_replug_s": 16.1,
+   "cards_on_chip_now_then": true
+  },
+  {
+   "unplugged_at": 70.91,
+   "replugged_at": 97.99,
+   "up_at": 111.84,
+   "out_s": 27.1,
+   "after_replug_s": 13.9,
+   "off_chip_s_seen": 40.9,
+   "station_last_recovery_s": 40.6,
+   "all_models_at": 117.21,
+   "all_models_after_replug_s": 19.2,
+   "cards_on_chip_now_then": true
+  },
+  {
+   "unplugged_at": 124.18,
+   "replugged_at": 152.13,
+   "up_at": 167.48,
+   "out_s": 27.9,
+   "after_replug_s": 15.3,
+   "off_chip_s_seen": 43.3,
+   "station_last_recovery_s": 43.2,
+   "all_models_at": 170.67,
+   "all_models_after_replug_s": 18.5,
+   "cards_on_chip_now_then": true
+  }
+ ],
+ "pull_in_progress": null,
+ "n_pulls": 3,
+ "after_replug_s_median": 13.9,
+ "poll_errors": 0,
+ "contradictions": [],
+ "summary": {
+  "minutes": 2.8,
+  "polls": 316,
+  "poll_errors": 0,
+  "states_seen": [
+   "restarting",
+   "unplugged",
+   "up"
+  ],
+  "recoveries_max": 3,
+  "heartbeat_found_dead_max": 0,
+  "usb_scan_found_pulled_max": 1,
+  "gave_up_seen": false,
+  "health_s_max": 0.44,
+  "health_answers_over_1_s": []
+ },
+ "events": [
+  {
+   "t": 0.05,
+   "clock": "22:49:53",
+   "state": "up",
+   "snap": {
+    "state": "up",
+    "serving": "UGen300",
+    "last_recovery_s": null,
+    "recoveries": 0,
+    "job_where": {
+     "people": "chip",
+     "ear": "chip",
+     "dolphin": "chip",
+     "cards": "chip"
+    },
+    "job_ms": {
+     "people": 23.3,
+     "ear": 443.5,
+     "dolphin": 939.3,
+     "cards": 204.9
+    },
+    "host_cpu_pct": 36.3,
+    "dolphin": "UGen300",
+    "cards_by": {
+     "chip": 14
+    },
+    "restarting": false,
+    "gave_up": false,
+    "primary_failed": false,
+    "last_failure": null,
+    "process_alive": true,
+    "process_loading": false,
+    "why_dead": null,
+    "speech_on_chip": true,
+    "ears_on_chip": true,
+    "ears_why_off": null,
+    "cards_on_chip_now": true,
+    "heartbeat_found_dead": 0,
+    "usb_scan_found_pulled": 0
+   }
+  },
+  {
+   "t": 20.86,
+   "clock": "22:50:14",
+   "state": "unplugged",
+   "snap": {
+    "state": "unplugged",
+    "serving": "host CPU",
+    "last_recovery_s": null,
+    "recoveries": 0,
+    "job_where": {
+     "people": "cpu",
+     "ear": "chip",
+     "dolphin": "chip",
+     "cards": "cpu"
+    },
+    "job_ms": {
+     "people": 523.7,
+     "ear": 549.1,
+     "dolphin": 1124.9,
+     "cards": 2501.5
+    },
+    "host_cpu_pct": 100.0,
+    "dolphin": "host CPU",
+    "cards_by": {
+     "chip": 41,
+     "cpu (chip busy)": 5
+    },
+    "restarting": true,
+    "gave_up": false,
+    "primary_failed": true,
+    "last_failure": [
+     "22:50:14",
+     "ChipGone('UGen300 not on USB (scan)')"
+    ],
+    "process_alive": false,
+    "process_loading": false,
+    "why_dead": "the stick is off USB",
+    "speech_on_chip": false,
+    "ears_on_chip": false,
+    "ears_why_off": "chip down",
+    "cards_on_chip_now": false,
+    "heartbeat_found_dead": 0,
+    "usb_scan_found_pulled": 1
+   }
+  },
+  {
+   "t": 22.56,
+   "clock": "22:50:16",
+   "state": "unplugged",
+   "snap": {
+    "state": "unplugged",
+    "serving": "host CPU",
+    "last_recovery_s": null,
+    "recoveries": 0,
+    "job_where": {
+     "people": "cpu",
+     "ear": "chip",
+     "dolphin": "cpu",
+     "cards": "cpu"
+    },
+    "job_ms": {
+     "people": 185.2,
+     "ear": 549.1,
+     "dolphin": 991.9,
+     "cards": 2501.5
+    },
+    "host_cpu_pct": 100.0,
+    "dolphin": "host CPU",
+    "cards_by": {
+     "chip": 41,
+     "cpu (chip busy)": 5
+    },
+    "restarting": true,
+    "gave_up": false,
+    "primary_failed": true,
+    "last_failure": [
+     "22:50:14",
+     "ChipGone('UGen300 not on USB (scan)')"
+    ],
+    "process_alive": null,
+    "process_loading": null,
+    "why_dead": null,
+    "speech_on_chip": false,
+    "ears_on_chip": false,
+    "ears_why_off": "chip down",
+    "cards_on_chip_now": false,
+    "heartbeat_found_dead": 0,
+    "usb_scan_found_pulled": 1
+   }
+  },
+  {
+   "t": 48.74,
+   "clock": "22:50:42",
+   "state": "restarting",
+   "snap": {
+    "state": "restarting",
+    "serving": "host CPU",
+    "last_recovery_s": null,
+    "recoveries": 0,
+    "job_where": {
+     "people": "cpu",
+     "ear": "chip",
+     "dolphin": "cpu",
+     "cards": "cpu"
+    },
+    "job_ms": {
+     "people": 94.9,
+     "ear": 549.1,
+     "dolphin": 1175.3,
+     "cards": 1977.3
+    },
+    "host_cpu_pct": 80.8,
+    "dolphin": "host CPU",
+    "cards_by": {
+     "chip": 41,
+     "cpu (chip busy)": 5,
+     "cpu (chip unplugged)": 11
+    },
+    "restarting": true,
+    "gave_up": false,
+    "primary_failed": true,
+    "last_failure": [
+     "22:50:14",
+     "ChipGone('UGen300 not on USB (scan)')"
+    ],
+    "process_alive": null,
+    "process_loading": null,
+    "why_dead": null,
+    "speech_on_chip": false,
+    "ears_on_chip": false,
+    "ears_why_off": "chip down",
+    "cards_on_chip_now": false,
+    "heartbeat_found_dead": 0,
+    "usb_scan_found_pulled": 1
+   }
+  },
+  {
+   "t": 60.28,
+   "clock": "22:50:54",
+   "state": "up",
+   "snap": {
+    "state": "up",
+    "serving": "UGen300",
+    "last_recovery_s": 39.3,
+    "recoveries": 1,
+    "job_where": {
+     "people": "cpu",
+     "ear": "chip",
+     "dolphin": "cpu",
+     "cards": "cpu"
+    },
+    "job_ms": {
+     "people": 125.2,
+     "ear": 549.1,
+     "dolphin": 1175.3,
+     "cards": 2342.5
+    },
+    "host_cpu_pct": 100.0,
+    "dolphin": "host CPU",
+    "cards_by": {
+     "chip": 41,
+     "cpu (chip busy)": 5,
+     "cpu (chip unplugged)": 11,
+     "cpu (chip restarting)": 4
+    },
+    "restarting": false,
+    "gave_up": false,
+    "primary_failed": false,
+    "last_failure": [
+     "22:50:14",
+     "ChipGone('UGen300 not on USB (scan)')"
+    ],
+    "process_alive": true,
+    "process_loading": true,
+    "why_dead": null,
+    "speech_on_chip": true,
+    "ears_on_chip": true,
+    "ears_why_off": null,
+    "cards_on_chip_now": false,
+    "heartbeat_found_dead": 0,
+    "usb_scan_found_pulled": 1
+   }
+  },
+  {
+   "t": 62.63,
+   "clock": "22:50:56",
+   "state": "up",
+   "snap": {
+    "state": "up",
+    "serving": "UGen300",
+    "last_recovery_s": 39.3,
+    "recoveries": 1,
+    "job_where": {
+     "people": "cpu",
+     "ear": "chip",
+     "dolphin": "cpu",
+     "cards": "cpu"
+    },
+    "job_ms": {
+     "people": 109.8,
+     "ear": 549.1,
+     "dolphin": 1175.3,
+     "cards": 2342.5
+    },
+    "host_cpu_pct": 88.8,
+    "dolphin": "UGen300",
+    "cards_by": {
+     "chip": 41,
+     "cpu (chip busy)": 5,
+     "cpu (chip unplugged)": 11,
+     "cpu (chip restarting)": 5
+    },
+    "restarting": false,
+    "gave_up": false,
+    "primary_failed": false,
+    "last_failure": [
+     "22:50:14",
+     "ChipGone('UGen300 not on USB (scan)')"
+    ],
+    "process_alive": true,
+    "process_loading": true,
+    "why_dead": null,
+    "speech_on_chip": true,
+    "ears_on_chip": true,
+    "ears_why_off": null,
+    "cards_on_chip_now": false,
+    "heartbeat_found_dead": 0,
+    "usb_scan_found_pulled": 1
+   }
+  },
+  {
+   "t": 64.83,
+   "clock": "22:50:58",
+   "state": "up",
+   "snap": {
+    "state": "up",
+    "serving": "UGen300",
+    "last_recovery_s": 39.3,
+    "recoveries": 1,
+    "job_where": {
+     "people": "chip",
+     "ear": "chip",
+     "dolphin": "chip",
+     "cards": "cpu"
+    },
+    "job_ms": {
+     "people": 27.0,
+     "ear": 478.9,
+     "dolphin": 1040.0,
+     "cards": 2342.5
+    },
+    "host_cpu_pct": 81.8,
+    "dolphin": "UGen300",
+    "cards_by": {
+     "chip": 41,
+     "cpu (chip busy)": 5,
+     "cpu (chip unplugged)": 11,
+     "cpu (chip restarting)": 5
+    },
+    "restarting": false,
+    "gave_up": false,
+    "primary_failed": false,
+    "last_failure": [
+     "22:50:14",
+     "ChipGone('UGen300 not on USB (scan)')"
+    ],
+    "process_alive": true,
+    "process_loading": false,
+    "why_dead": null,
+    "speech_on_chip": true,
+    "ears_on_chip": true,
+    "ears_why_off": null,
+    "cards_on_chip_now": true,
+    "heartbeat_found_dead": 0,
+    "usb_scan_found_pulled": 1
+   }
+  },
+  {
+   "t": 70.91,
+   "clock": "22:51:04",
+   "state": "unplugged",
+   "snap": {
+    "state": "unplugged",
+    "serving": "host CPU",
+    "last_recovery_s": 39.3,
+    "recoveries": 1,
+    "job_where": {
+     "people": "chip",
+     "ear": "chip",
+     "dolphin": "chip",
+     "cards": "chip"
+    },
+    "job_ms": {
+     "people": 24.8,
+     "ear": 478.9,
+     "dolphin": 1030.5,
+     "cards": 194.2
+    },
+    "host_cpu_pct": 41.8,
+    "dolphin": "host CPU",
+    "cards_by": {
+     "chip": 52,
+     "cpu (chip busy)": 6,
+     "cpu (chip unplugged)": 11,
+     "cpu (chip restarting)": 5
+    },
+    "restarting": true,
+    "gave_up": false,
+    "primary_failed": true,
+    "last_failure": [
+     "22:51:04",
+     "ChipCallError('HailoCommunicationClosedException: Communication closed failure. Check server-client connection')"
+    ],
+    "process_alive": true,
+    "process_loading": false,
+    "why_dead": null,
+    "speech_on_chip": false,
+    "ears_on_chip": false,
+    "ears_why_off": "chip down",
+    "cards_on_chip_now": false,
+    "heartbeat_found_dead": 0,
+    "usb_scan_found_pulled": 1
+   }
+  },
+  {
+   "t": 71.57,
+   "clock": "22:51:05",
+   "state": "unplugged",
+   "snap": {
+    "state": "unplugged",
+    "serving": "host CPU",
+    "last_recovery_s": 39.3,
+    "recoveries": 1,
+    "job_where": {
+     "people": "chip",
+     "ear": "chip",
+     "dolphin": "chip",
+     "cards": "chip"
+    },
+    "job_ms": {
+     "people": 24.8,
+     "ear": 478.9,
+     "dolphin": 1030.5,
+     "cards": 194.2
+    },
+    "host_cpu_pct": 64.9,
+    "dolphin": "host CPU",
+    "cards_by": {
+     "chip": 52,
+     "cpu (chip busy)": 6,
+     "cpu (chip unplugged)": 11,
+     "cpu (chip restarting)": 5
+    },
+    "restarting": true,
+    "gave_up": false,
+    "primary_failed": true,
+    "last_failure": [
+     "22:51:04",
+     "ChipCallError('HailoCommunicationClosedException: Communication closed failure. Check server-client connection')"
+    ],
+    "process_alive": null,
+    "process_loading": null,
+    "why_dead": null,
+    "speech_on_chip": false,
+    "ears_on_chip": false,
+    "ears_why_off": "chip down",
+    "cards_on_chip_now": false,
+    "heartbeat_found_dead": 0,
+    "usb_scan_found_pulled": 1
+   }
+  },
+  {
+   "t": 97.99,
+   "clock": "22:51:31",
+   "state": "restarting",
+   "snap": {
+    "state": "restarting",
+    "serving": "host CPU",
+    "last_recovery_s": 39.3,
+    "recoveries": 1,
+    "job_where": {
+     "people": "cpu",
+     "ear": "chip",
+     "dolphin": "cpu",
+     "cards": "cpu"
+    },
+    "job_ms": {
+     "people": 95.6,
+     "ear": 478.9,
+     "dolphin": 1235.2,
+     "cards": 1957.0
+    },
+    "host_cpu_pct": 79.7,
+    "dolphin": "host CPU",
+    "cards_by": {
+     "chip": 52,
+     "cpu (chip busy)": 7,
+     "cpu (chip unplugged)": 20,
+     "cpu (chip restarting)": 5
+    },
+    "restarting": true,
+    "gave_up": false,
+    "primary_failed": true,
+    "last_failure": [
+     "22:51:04",
+     "ChipCallError('HailoCommunicationClosedException: Communication closed failure. Check server-client connection')"
+    ],
+    "process_alive": null,
+    "process_loading": null,
+    "why_dead": null,
+    "speech_on_chip": false,
+    "ears_on_chip": false,
+    "ears_why_off": "chip down",
+    "cards_on_chip_now": false,
+    "heartbeat_found_dead": 0,
+    "usb_scan_found_pulled": 1
+   }
+  },
+  {
+   "t": 111.84,
+   "clock": "22:51:45",
+   "state": "up",
+   "snap": {
+    "state": "up",
+    "serving": "UGen300",
+    "last_recovery_s": 40.6,
+    "recoveries": 2,
+    "job_where": {
+     "people": "cpu",
+     "ear": "chip",
+     "dolphin": "cpu",
+     "cards": "cpu"
+    },
+    "job_ms": {
+     "people": 119.8,
+     "ear": 478.9,
+     "dolphin": 1235.2,
+     "cards": 2278.2
+    },
+    "host_cpu_pct": 98.6,
+    "dolphin": "host CPU",
+    "cards_by": {
+     "chip": 52,
+     "cpu (chip busy)": 7,
+     "cpu (chip unplugged)": 21,
+     "cpu (chip restarting)": 10
+    },
+    "restarting": false,
+    "gave_up": false,
+    "primary_failed": false,
+    "last_failure": [
+     "22:51:04",
+     "ChipCallError('HailoCommunicationClosedException: Communication closed failure. Check server-client connection')"
+    ],
+    "process_alive": true,
+    "process_loading": true,
+    "why_dead": null,
+    "speech_on_chip": true,
+    "ears_on_chip": true,
+    "ears_why_off": null,
+    "cards_on_chip_now": false,
+    "heartbeat_found_dead": 0,
+    "usb_scan_found_pulled": 1
+   }
+  },
+  {
+   "t": 113.98,
+   "clock": "22:51:47",
+   "state": "up",
+   "snap": {
+    "state": "up",
+    "serving": "UGen300",
+    "last_recovery_s": 40.6,
+    "recoveries": 2,
+    "job_where": {
+     "people": "cpu",
+     "ear": "chip",
+     "dolphin": "cpu",
+     "cards": "cpu"
+    },
+    "job_ms": {
+     "people": 100.3,
+     "ear": 478.9,
+     "dolphin": 1235.2,
+     "cards": 2278.2
+    },
+    "host_cpu_pct": 90.7,
+    "dolphin": "UGen300",
+    "cards_by": {
+     "chip": 52,
+     "cpu (chip busy)": 7,
+     "cpu (chip unplugged)": 21,
+     "cpu (chip restarting)": 10
+    },
+    "restarting": false,
+    "gave_up": false,
+    "primary_failed": false,
+    "last_failure": [
+     "22:51:04",
+     "ChipCallError('HailoCommunicationClosedException: Communication closed failure. Check server-client connection')"
+    ],
+    "process_alive": true,
+    "process_loading": true,
+    "why_dead": null,
+    "speech_on_chip": true,
+    "ears_on_chip": true,
+    "ears_why_off": null,
+    "cards_on_chip_now": false,
+    "heartbeat_found_dead": 0,
+    "usb_scan_found_pulled": 1
+   }
+  },
+  {
+   "t": 117.21,
+   "clock": "22:51:51",
+   "state": "up",
+   "snap": {
+    "state": "up",
+    "serving": "UGen300",
+    "last_recovery_s": 40.6,
+    "recoveries": 2,
+    "job_where": {
+     "people": "cpu",
+     "ear": "chip",
+     "dolphin": "chip",
+     "cards": "cpu"
+    },
+    "job_ms": {
+     "people": 93.7,
+     "ear": 502.3,
+     "dolphin": 1378.4,
+     "cards": 2278.2
+    },
+    "host_cpu_pct": 84.5,
+    "dolphin": "UGen300",
+    "cards_by": {
+     "chip": 52,
+     "cpu (chip busy)": 7,
+     "cpu (chip unplugged)": 21,
+     "cpu (chip restarting)": 11
+    },
+    "restarting": false,
+    "gave_up": false,
+    "primary_failed": false,
+    "last_failure": [
+     "22:51:04",
+     "ChipCallError('HailoCommunicationClosedException: Communication closed failure. Check server-client connection')"
+    ],
+    "process_alive": true,
+    "process_loading": false,
+    "why_dead": null,
+    "speech_on_chip": true,
+    "ears_on_chip": true,
+    "ears_why_off": null,
+    "cards_on_chip_now": true,
+    "heartbeat_found_dead": 0,
+    "usb_scan_found_pulled": 1
+   }
+  },
+  {
+   "t": 124.18,
+   "clock": "22:51:58",
+   "state": "unplugged",
+   "snap": {
+    "state": "unplugged",
+    "serving": "host CPU",
+    "last_recovery_s": 40.6,
+    "recoveries": 2,
+    "job_where": {
+     "people": "chip",
+     "ear": "chip",
+     "dolphin": "chip",
+     "cards": "cpu"
+    },
+    "job_ms": {
+     "people": 23.8,
+     "ear": 502.3,
+     "dolphin": 996.7,
+     "cards": 3179.0
+    },
+    "host_cpu_pct": 85.2,
+    "dolphin": "host CPU",
+    "cards_by": {
+     "chip": 63,
+     "cpu (chip busy)": 8,
+     "cpu (chip unplugged)": 21,
+     "cpu (chip restarting)": 12
+    },
+    "restarting": true,
+    "gave_up": false,
+    "primary_failed": true,
+    "last_failure": [
+     "22:51:57",
+     "ChipCallError('HailoCommunicationClosedException: Communication closed failure. Check server-client connection')"
+    ],
+    "process_alive": false,
+    "process_loading": false,
+    "why_dead": "the stick is off USB",
+    "speech_on_chip": false,
+    "ears_on_chip": false,
+    "ears_why_off": "chip down",
+    "cards_on_chip_now": false,
+    "heartbeat_found_dead": 0,
+    "usb_scan_found_pulled": 1
+   }
+  },
+  {
+   "t": 127.4,
+   "clock": "22:52:01",
+   "state": "unplugged",
+   "snap": {
+    "state": "unplugged",
+    "serving": "host CPU",
+    "last_recovery_s": 40.6,
+    "recoveries": 2,
+    "job_where": {
+     "people": "cpu",
+     "ear": "chip",
+     "dolphin": "chip",
+     "cards": "cpu"
+    },
+    "job_ms": {
+     "people": 164.9,
+     "ear": 502.3,
+     "dolphin": 996.7,
+     "cards": 2858.0
+    },
+    "host_cpu_pct": 100.0,
+    "dolphin": "host CPU",
+    "cards_by": {
+     "chip": 63,
+     "cpu (chip busy)": 8,
+     "cpu (chip unplugged)": 22,
+     "cpu (chip restarting)": 12
+    },
+    "restarting": true,
+    "gave_up": false,
+    "primary_failed": true,
+    "last_failure": [
+     "22:51:57",
+     "ChipCallError('HailoCommunicationClosedException: Communication closed failure. Check server-client connection')"
+    ],
+    "process_alive": null,
+    "process_loading": null,
+    "why_dead": null,
+    "speech_on_chip": false,
+    "ears_on_chip": false,
+    "ears_why_off": "chip down",
+    "cards_on_chip_now": false,
+    "heartbeat_found_dead": 0,
+    "usb_scan_found_pulled": 1
+   }
+  },
+  {
+   "t": 152.13,
+   "clock": "22:52:26",
+   "state": "restarting",
+   "snap": {
+    "state": "restarting",
+    "serving": "host CPU",
+    "last_recovery_s": 40.6,
+    "recoveries": 2,
+    "job_where": {
+     "people": "cpu",
+     "ear": "chip",
+     "dolphin": "cpu",
+     "cards": "cpu"
+    },
+    "job_ms": {
+     "people": 89.9,
+     "ear": 502.3,
+     "dolphin": 1128.2,
+     "cards": 1936.8
+    },
+    "host_cpu_pct": 79.7,
+    "dolphin": "host CPU",
+    "cards_by": {
+     "chip": 63,
+     "cpu (chip busy)": 8,
+     "cpu (chip unplugged)": 31,
+     "cpu (chip restarting)": 12
+    },
+    "restarting": true,
+    "gave_up": false,
+    "primary_failed": true,
+    "last_failure": [
+     "22:51:57",
+     "ChipCallError('HailoCommunicationClosedException: Communication closed failure. Check server-client connection')"
+    ],
+    "process_alive": null,
+    "process_loading": null,
+    "why_dead": null,
+    "speech_on_chip": false,
+    "ears_on_chip": false,
+    "ears_why_off": "chip down",
+    "cards_on_chip_now": false,
+    "heartbeat_found_dead": 0,
+    "usb_scan_found_pulled": 1
+   }
+  },
+  {
+   "t": 167.48,
+   "clock": "22:52:41",
+   "state": "up",
+   "snap": {
+    "state": "up",
+    "serving": "UGen300",
+    "last_recovery_s": 43.2,
+    "recoveries": 3,
+    "job_where": {
+     "people": "cpu",
+     "ear": "chip",
+     "dolphin": "cpu",
+     "cards": "cpu"
+    },
+    "job_ms": {
+     "people": 187.5,
+     "ear": 502.3,
+     "dolphin": 1128.2,
+     "cards": 2723.4
+    },
+    "host_cpu_pct": 99.7,
+    "dolphin": "host CPU",
+    "cards_by": {
+     "chip": 63,
+     "cpu (chip busy)": 8,
+     "cpu (chip unplugged)": 32,
+     "cpu (chip restarting)": 16
+    },
+    "restarting": false,
+    "gave_up": false,
+    "primary_failed": false,
+    "last_failure": [
+     "22:51:57",
+     "ChipCallError('HailoCommunicationClosedException: Communication closed failure. Check server-client connection')"
+    ],
+    "process_alive": true,
+    "process_loading": true,
+    "why_dead": null,
+    "speech_on_chip": true,
+    "ears_on_chip": true,
+    "ears_why_off": null,
+    "cards_on_chip_now": false,
+    "heartbeat_found_dead": 0,
+    "usb_scan_found_pulled": 1
+   }
+  },
+  {
+   "t": 170.67,
+   "clock": "22:52:44",
+   "state": "up",
+   "snap": {
+    "state": "up",
+    "serving": "UGen300",
+    "last_recovery_s": 43.2,
+    "recoveries": 3,
+    "job_where": {
+     "people": "cpu",
+     "ear": "chip",
+     "dolphin": "cpu",
+     "cards": "cpu"
+    },
+    "job_ms": {
+     "people": 112.9,
+     "ear": 502.3,
+     "dolphin": 1128.2,
+     "cards": 2718.5
+    },
+    "host_cpu_pct": 90.8,
+    "dolphin": "UGen300",
+    "cards_by": {
+     "chip": 63,
+     "cpu (chip busy)": 8,
+     "cpu (chip unplugged)": 32,
+     "cpu (chip restarting)": 17
+    },
+    "restarting": false,
+    "gave_up": false,
+    "primary_failed": false,
+    "last_failure": [
+     "22:51:57",
+     "ChipCallError('HailoCommunicationClosedException: Communication closed failure. Check server-client connection')"
+    ],
+    "process_alive": true,
+    "process_loading": false,
+    "why_dead": null,
+    "speech_on_chip": true,
+    "ears_on_chip": true,
+    "ears_why_off": null,
+    "cards_on_chip_now": true,
+    "heartbeat_found_dead": 0,
+    "usb_scan_found_pulled": 1
+   }
+  }
+ ]
+}

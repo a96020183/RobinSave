@@ -1,0 +1,36 @@
+/* Voice check page. A separate file: the station's CSP allows only same-origin stylesheets, no inline styles. */
+.vc{max-width:980px;margin:28px auto;padding:0 24px}
+.vc h1{font-size:34px;margin:0 0 6px}
+.vc h2{font-size:24px;margin:0 0 8px}
+.vc .lead{font-size:20px;margin:0 0 4px}
+.vc .card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:22px 26px;margin:16px 0}
+.vc .phrase{font-size:64px;font-weight:800;color:var(--green);text-align:center;margin:18px 0 8px;line-height:1.25}
+.vc .phrase.small{font-size:36px;margin:12px 0 4px}
+.vc .phrase.thanks{font-size:44px}
+.vc .hint{text-align:center;color:var(--muted);font-size:20px}
+.vc .big{display:block;margin:18px auto 6px;font-size:28px;padding:22px 48px;border-radius:999px}
+.vc .rec{background:var(--accent)}
+.vc .rec.on{background:var(--red);animation:pulse 1.2s infinite}
+.vc .row{display:flex;flex-wrap:wrap;gap:14px;align-items:center;font-size:19px}
+.vc .row.spaced{margin-top:14px}
+.vc select{font:inherit;padding:6px 10px;border-radius:8px;border:1px solid var(--line)}
+.vc table{width:100%;border-collapse:collapse;font-size:16px}
+.vc th,.vc td{border-bottom:1px solid var(--line);padding:6px 8px;text-align:left}
+.vc .progress{font-size:18px;color:var(--muted);text-align:center}
+.vc .say{font-size:22px;line-height:1.8;margin:10px 0 12px;padding:14px 18px;background:var(--paper);border-radius:12px}
+.vc .say p{margin:0}
+.vc .sub{display:block;font-size:15px;font-weight:500;color:var(--muted);margin-top:2px}
+.vc .mic-result{font-size:20px;text-align:center;margin:10px 0 0}
+.vc .mic-result.good{color:var(--ok);font-weight:700}
+.vc .mic-result.bad{color:var(--red);font-weight:700}
+.vc .tips{font-size:18px;line-height:1.8;margin:8px auto 0;max-width:620px}
+.vc .tips p{margin:0}
+.vc .corner{text-align:right;font-size:15px;color:var(--muted);margin:0}
+.vc .done-note{text-align:center;font-size:20px;color:var(--green);font-weight:700}
+.vc .btns{display:flex;flex-wrap:wrap;gap:14px;justify-content:center}
+.vc .btns .big{margin:14px 0 6px}
+.vc .skip{display:block;margin:6px auto}
+.vc details{margin-top:16px}
+.vc summary{cursor:pointer;font-size:17px;color:var(--muted)}
+.vc .detail{font-size:13px;color:var(--muted);margin-top:10px}
+.vc [hidden]{display:none!important}

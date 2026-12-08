@@ -1,0 +1,302 @@
+{
+  "runs": {
+    "2": {
+      "pinned_logical_cpus": [
+        8,
+        10
+      ],
+      "core_load_during": {
+        "pinned": 99.9,
+        "siblings": 4.8
+      },
+      "per_logical_cpu_percent_before": [
+        24.1,
+        12.4,
+        26.2,
+        15.0,
+        24.9,
+        18.7,
+        19.2,
+        16.1,
+        17.5,
+        10.4,
+        13.0,
+        6.2
+      ],
+      "threads_per_model": 2,
+      "background_cpu_percent_before": 24.8,
+      "clips": 110,
+      "date": "2026-10-21 06:24",
+      "turn": {
+        "n": 110,
+        "median_s": 2.43,
+        "p95_s": 2.82,
+        "max_s": 2.93
+      },
+      "turn_base": {
+        "n": 110,
+        "median_s": 1.04,
+        "p95_s": 1.43,
+        "max_s": 1.52
+      },
+      "count": {
+        "n": 20,
+        "median_s": 0.23,
+        "p95_s": 0.25,
+        "max_s": 0.26
+      },
+      "turn_while_counting": {
+        "n": 110,
+        "median_s": 2.74,
+        "p95_s": 3.22,
+        "max_s": 3.5
+      },
+      "count_while_turn": {
+        "n": 110,
+        "median_s": 0.32,
+        "p95_s": 0.66,
+        "max_s": 0.85
+      },
+      "core_seconds_per_turn": 4.85,
+      "core_seconds_per_turn_base": 2.06,
+      "host_only": {
+        "turn_ms_mean": 5.1,
+        "turn_core_seconds_mean": 0.005,
+        "count_ms_mean": 102.7,
+        "count_core_seconds_mean": 0.131
+      },
+      "cores_busy_during_turns": 2.0,
+      "through_speech": {
+        "intent_right": "100/110",
+        "zh_cer": 0.0481,
+        "typed_intent_right": "103/110",
+        "settings": "Whisper-Small beam 3 with the domain prompt (station settings)"
+      },
+      "live_count": {
+        "people_every_frame": {
+          "live_alone": {
+            "fps": 4.8,
+            "cores_busy": 1.58
+          },
+          "turn_with_live": {
+            "n": 40,
+            "median_s": 14.92,
+            "p95_s": 18.9,
+            "max_s": 47.21
+          },
+          "fps_during_turns": 4.4
+        },
+        "people_once": {
+          "live_alone": {
+            "fps": 4.8,
+            "cores_busy": 0.4
+          },
+          "turn_with_live": {
+            "n": 40,
+            "median_s": 2.83,
+            "p95_s": 3.23,
+            "max_s": 3.23
+          },
+          "fps_during_turns": 4.7
+        },
+        "turn_without_live": {
+          "n": 40,
+          "median_s": 2.48,
+          "p95_s": 2.82,
+          "max_s": 2.99
+        },
+        "config": {
+          "cores": 2,
+          "model_threads": 2,
+          "detector_threads": 2,
+          "oversubscribed": true,
+          "same_process": true,
+          "note": "Four threads on two cores inside one Python process: an upper bound on contention, not a kit estimate. See live_cadence.json and live_process."
+        }
+      },
+      "live_process": {
+        "turn_without_live": {
+          "n": 40,
+          "median_s": 2.33,
+          "p95_s": 2.59,
+          "max_s": 2.69
+        },
+        "turn_with_live_process": {
+          "n": 40,
+          "median_s": 2.47,
+          "p95_s": 2.78,
+          "max_s": 2.89
+        },
+        "detector_process": {
+          "pinned_logical_cpus": [
+            0,
+            8
+          ],
+          "frames": 506,
+          "fps": 4.88,
+          "cores_busy": 1.59
+        },
+        "config": {
+          "speech_cores": [
+            6,
+            10
+          ],
+          "model_threads": 2,
+          "detector_cores": [
+            0,
+            8
+          ],
+          "detector_threads": 2,
+          "background_cpu_percent_before": 6.6,
+          "date": "2026-10-22 06:41",
+          "what": "Whisper-Small + Qwen (llama.cpp) turns on these cores; YOLOX-Tiny re-finding people every frame at 5 fps in a separate process on other cores"
+        }
+      }
+    },
+    "4": {
+      "pinned_logical_cpus": [
+        4,
+        6,
+        8,
+        10
+      ],
+      "core_load_during": {
+        "pinned": 99.8,
+        "siblings": 9.2
+      },
+      "per_logical_cpu_percent_before": [
+        23.8,
+        6.7,
+        16.0,
+        8.3,
+        12.4,
+        10.3,
+        16.1,
+        5.2,
+        4.7,
+        3.6,
+        9.8,
+        4.7
+      ],
+      "threads_per_model": 4,
+      "background_cpu_percent_before": 9.4,
+      "clips": 110,
+      "date": "2026-10-21 06:33",
+      "turn": {
+        "n": 110,
+        "median_s": 1.76,
+        "p95_s": 2.18,
+        "max_s": 2.53
+      },
+      "turn_base": {
+        "n": 110,
+        "median_s": 0.76,
+        "p95_s": 0.96,
+        "max_s": 1.02
+      },
+      "count": {
+        "n": 20,
+        "median_s": 0.19,
+        "p95_s": 0.2,
+        "max_s": 0.2
+      },
+      "turn_while_counting": {
+        "n": 110,
+        "median_s": 2.01,
+        "p95_s": 2.35,
+        "max_s": 2.62
+      },
+      "count_while_turn": {
+        "n": 110,
+        "median_s": 0.34,
+        "p95_s": 0.64,
+        "max_s": 0.69
+      },
+      "core_seconds_per_turn": 6.92,
+      "core_seconds_per_turn_base": 3.02,
+      "host_only": {
+        "turn_ms_mean": 10.6,
+        "turn_core_seconds_mean": 0.0095,
+        "count_ms_mean": 102.1,
+        "count_core_seconds_mean": 0.148
+      },
+      "cores_busy_during_turns": 3.93,
+      "live_count_2x2": {
+        "people_every_frame": {
+          "live_alone": {
+            "fps": 4.7,
+            "cores_busy": 1.77
+          },
+          "turn_with_live": {
+            "n": 40,
+            "median_s": 4.41,
+            "p95_s": 5.35,
+            "max_s": 5.54
+          },
+          "fps_during_turns": 4.9
+        },
+        "people_once": {
+          "live_alone": {
+            "fps": 4.8,
+            "cores_busy": 0.54
+          },
+          "turn_with_live": {
+            "n": 40,
+            "median_s": 2.32,
+            "p95_s": 2.54,
+            "max_s": 2.67
+          },
+          "fps_during_turns": 4.9
+        },
+        "turn_without_live": {
+          "n": 40,
+          "median_s": 2.21,
+          "p95_s": 2.39,
+          "max_s": 2.55
+        },
+        "config": {
+          "cores": 4,
+          "model_threads": 2,
+          "detector_threads": 2,
+          "oversubscribed": false,
+          "background_cpu_percent_before": 37.8,
+          "date": "2026-10-22 06:26",
+          "same_process": true
+        }
+      }
+    }
+  },
+  "what": "Whisper-Small + Qwen2.5-1.5B per turn and YOLOX-Tiny per card count on pinned physical cores of a desktop i5, N threads per model; plus the host-only work that stays on the host when the models run on the UGen300",
+  "cpu": "Intel64 Family 6 Model 151 Stepping 2, GenuineIntel",
+  "logical_cpus": 12,
+  "physical_cores": 6,
+  "note": "A desktop i5-12400 limited to 2 or 4 cores, not an N-series kit; Stage II measures the kit itself with and without the UGen300.",
+  "turn": {
+    "n": 110,
+    "median_s": 2.43,
+    "p95_s": 2.82,
+    "max_s": 2.93
+  },
+  "count": {
+    "n": 20,
+    "median_s": 0.23,
+    "p95_s": 0.25,
+    "max_s": 0.26
+  },
+  "turn_while_counting": {
+    "n": 110,
+    "median_s": 2.74,
+    "p95_s": 3.22,
+    "max_s": 3.5
+  },
+  "count_while_turn": {
+    "n": 110,
+    "median_s": 0.32,
+    "p95_s": 0.66,
+    "max_s": 0.85
+  },
+  "cores_busy_during_turns": 2.0,
+  "background_cpu_percent_before": 24.8,
+  "clips": 110,
+  "date": "2026-10-21 06:24"
+}

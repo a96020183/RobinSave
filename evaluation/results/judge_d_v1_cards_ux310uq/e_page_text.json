@@ -1,0 +1,93 @@
+{
+ "ui": "e",
+ "standby": {
+  "ui": "e",
+  "step": "standby",
+  "cardsOnChip": false,
+  "cardsRowIn": null,
+  "cardsRow": "",
+  "cardsRowWhere": null,
+  "jobIn": "s-slot-cpu",
+  "job": "Counting the cards",
+  "statusZh": "",
+  "statusEn": "",
+  "band": "",
+  "head": "UGen300 ready",
+  "inl": "",
+  "chipBox": "UGen300 plugged in",
+  "cpuBox": "Notebook CPU 25% busy Counting the cards",
+  "lastAt": null,
+  "lastOnChip": null,
+  "lastCards": null,
+  "roomCards": {
+   "model": "v1 colour patches",
+   "reads_on": "host CPU (colour rules, no model)",
+   "counts_by": {
+    "cpu (colour rules)": 19
+   }
+  }
+ },
+ "standby_shot": "e_01_214221_standby.jpg",
+ "ring": {
+  "ui": "e",
+  "step": "ring",
+  "cardsOnChip": false,
+  "cardsRowIn": null,
+  "cardsRow": "",
+  "cardsRowWhere": null,
+  "jobIn": "s-slot-cpu",
+  "job": "Counting the cards 1.1 s",
+  "statusZh": "",
+  "statusEn": "",
+  "band": "",
+  "head": "Colour rules on the CPU counted in",
+  "inl": "1.1 s",
+  "chipBox": "UGen300 plugged in",
+  "cpuBox": "Notebook CPU 32% busy Counting the cards 1.1 s",
+  "lastAt": 161,
+  "lastOnChip": false,
+  "lastCards": {
+   "chip": false,
+   "why": "rule"
+  },
+  "roomCards": {
+   "model": "v1 colour patches",
+   "reads_on": "host CPU (colour rules, no model)",
+   "counts_by": {
+    "cpu (colour rules)": 20
+   }
+  }
+ },
+ "ring_shot": "e_02_214224_ring-counted.jpg",
+ "ring2": {
+  "ui": "e",
+  "step": "ring",
+  "cardsOnChip": false,
+  "cardsRowIn": null,
+  "cardsRow": "",
+  "cardsRowWhere": null,
+  "jobIn": "s-slot-cpu",
+  "job": "Counting the cards 1.0 s",
+  "statusZh": "",
+  "statusEn": "",
+  "band": "",
+  "head": "Colour rules on the CPU counted in",
+  "inl": "1.0 s",
+  "chipBox": "UGen300 plugged in",
+  "cpuBox": "Notebook CPU 38% busy Counting the cards 1.0 s",
+  "lastAt": 379,
+  "lastOnChip": false,
+  "lastCards": {
+   "chip": false,
+   "why": "rule"
+  },
+  "roomCards": {
+   "model": "v1 colour patches",
+   "reads_on": "host CPU (colour rules, no model)",
+   "counts_by": {
+    "cpu (colour rules)": 23
+   }
+  }
+ },
+ "ring2_shot": "e_03_214227_ring-again.jpg"
+}

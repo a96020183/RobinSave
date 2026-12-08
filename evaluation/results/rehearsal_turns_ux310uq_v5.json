@@ -1,0 +1,539 @@
+{
+ "what": "judge replies during the unplug rehearsal: /api/stt (ear) then /api/intent (label), timed by the browser; machine_s = stt time + intent time (what the station took); wall_s = stt start to intent end, includes the operator reading the line back before Enter",
+ "turns": 17,
+ "over_4_s": 0,
+ "turns_not_up": 10,
+ "not_up_over_4_s": 0,
+ "failed": 0,
+ "rows": [
+  {
+   "clock": "23:24:50",
+   "stt_s": 1.194,
+   "intent_s": 0.004,
+   "machine_s": 1.198,
+   "wall_s": 1.572,
+   "state_at_start": "up",
+   "state_at_end": "up",
+   "typed": false,
+   "failed": false
+  },
+  {
+   "clock": "23:25:04",
+   "stt_s": 0.887,
+   "intent_s": 0.005,
+   "machine_s": 0.892,
+   "wall_s": 1.066,
+   "state_at_start": "up",
+   "state_at_end": "up",
+   "typed": false,
+   "failed": false
+  },
+  {
+   "clock": "23:25:25",
+   "stt_s": 0.706,
+   "intent_s": 0.087,
+   "machine_s": 0.793,
+   "wall_s": 1.128,
+   "state_at_start": "up",
+   "state_at_end": "up",
+   "typed": false,
+   "failed": false
+  },
+  {
+   "clock": "23:26:02",
+   "stt_s": 0.748,
+   "intent_s": 0.015,
+   "machine_s": 0.763,
+   "wall_s": 1.035,
+   "state_at_start": "unplugged",
+   "state_at_end": "unplugged",
+   "typed": false,
+   "failed": false
+  },
+  {
+   "clock": "23:26:16",
+   "stt_s": 1.55,
+   "intent_s": 0.007,
+   "machine_s": 1.557,
+   "wall_s": 1.596,
+   "state_at_start": "up",
+   "state_at_end": "up",
+   "typed": false,
+   "failed": false
+  },
+  {
+   "clock": "23:26:37",
+   "stt_s": 1.572,
+   "intent_s": 0.003,
+   "machine_s": 1.575,
+   "wall_s": 2.079,
+   "state_at_start": "unplugged",
+   "state_at_end": "unplugged",
+   "typed": false,
+   "failed": false
+  },
+  {
+   "clock": "23:27:16",
+   "stt_s": 0.464,
+   "intent_s": 1.015,
+   "machine_s": 1.479,
+   "wall_s": 1.535,
+   "state_at_start": "up",
+   "state_at_end": "up",
+   "typed": false,
+   "failed": false
+  },
+  {
+   "clock": "23:27:32",
+   "stt_s": 1.536,
+   "intent_s": 0.018,
+   "machine_s": 1.554,
+   "wall_s": 1.619,
+   "state_at_start": "unplugged",
+   "state_at_end": "unplugged",
+   "typed": false,
+   "failed": false
+  },
+  {
+   "clock": "23:27:54",
+   "stt_s": 1.868,
+   "intent_s": 0.005,
+   "machine_s": 1.873,
+   "wall_s": 2.12,
+   "state_at_start": "restarting",
+   "state_at_end": "restarting",
+   "typed": false,
+   "failed": false
+  },
+  {
+   "clock": "23:28:32",
+   "stt_s": 0.726,
+   "intent_s": 0.004,
+   "machine_s": 0.73,
+   "wall_s": 1.042,
+   "state_at_start": "up",
+   "state_at_end": "up",
+   "typed": false,
+   "failed": false
+  },
+  {
+   "clock": "23:28:46",
+   "stt_s": 1.594,
+   "intent_s": 0.006,
+   "machine_s": 1.6,
+   "wall_s": 2.12,
+   "state_at_start": "unplugged",
+   "state_at_end": "unplugged",
+   "typed": false,
+   "failed": false
+  },
+  {
+   "clock": "23:29:08",
+   "stt_s": 0.832,
+   "intent_s": 0.517,
+   "machine_s": 1.349,
+   "wall_s": 1.544,
+   "state_at_start": "up",
+   "state_at_end": "up",
+   "typed": false,
+   "failed": false
+  },
+  {
+   "clock": "23:29:46",
+   "stt_s": 0.782,
+   "intent_s": 0.016,
+   "machine_s": 0.798,
+   "wall_s": 1.042,
+   "state_at_start": "unplugged",
+   "state_at_end": "unplugged",
+   "typed": false,
+   "failed": false
+  },
+  {
+   "clock": "23:29:59",
+   "stt_s": 2.662,
+   "intent_s": 0.005,
+   "machine_s": 2.667,
+   "wall_s": 3.138,
+   "state_at_start": "restarting",
+   "state_at_end": "up",
+   "typed": false,
+   "failed": false
+  },
+  {
+   "clock": "23:30:22",
+   "stt_s": 1.406,
+   "intent_s": 0.005,
+   "machine_s": 1.411,
+   "wall_s": 1.554,
+   "state_at_start": "restarting",
+   "state_at_end": "restarting",
+   "typed": false,
+   "failed": false
+  },
+  {
+   "clock": "23:31:00",
+   "stt_s": 0.821,
+   "intent_s": 0.01,
+   "machine_s": 0.831,
+   "wall_s": 1.03,
+   "state_at_start": "restarting",
+   "state_at_end": "restarting",
+   "typed": false,
+   "failed": false
+  },
+  {
+   "clock": "23:31:14",
+   "stt_s": 0.99,
+   "intent_s": 0.015,
+   "machine_s": 1.005,
+   "wall_s": 1.061,
+   "state_at_start": "restarting",
+   "state_at_end": "restarting",
+   "typed": false,
+   "failed": false
+  }
+ ],
+ "requests": [
+  {
+   "kind": "stt",
+   "clock": "23:24:50",
+   "secs": 1.194,
+   "status": 200,
+   "failed": false,
+   "state_at_start": "up",
+   "serving_at_start": "UGen300",
+   "state_at_end": "up"
+  },
+  {
+   "kind": "intent",
+   "clock": "23:24:51",
+   "secs": 0.004,
+   "status": 200,
+   "failed": false,
+   "state_at_start": "up",
+   "serving_at_start": "UGen300",
+   "state_at_end": "up"
+  },
+  {
+   "kind": "stt",
+   "clock": "23:25:04",
+   "secs": 0.887,
+   "status": 200,
+   "failed": false,
+   "state_at_start": "up",
+   "serving_at_start": "UGen300",
+   "state_at_end": "up"
+  },
+  {
+   "kind": "intent",
+   "clock": "23:25:05",
+   "secs": 0.005,
+   "status": 200,
+   "failed": false,
+   "state_at_start": "up",
+   "serving_at_start": "UGen300",
+   "state_at_end": "up"
+  },
+  {
+   "kind": "stt",
+   "clock": "23:25:25",
+   "secs": 0.706,
+   "status": 200,
+   "failed": false,
+   "state_at_start": "up",
+   "serving_at_start": "UGen300",
+   "state_at_end": "up"
+  },
+  {
+   "kind": "intent",
+   "clock": "23:25:26",
+   "secs": 0.087,
+   "status": 200,
+   "failed": false,
+   "state_at_start": "up",
+   "serving_at_start": "UGen300",
+   "state_at_end": "up"
+  },
+  {
+   "kind": "stt",
+   "clock": "23:26:02",
+   "secs": 0.748,
+   "status": 200,
+   "failed": false,
+   "state_at_start": "unplugged",
+   "serving_at_start": "host CPU",
+   "state_at_end": "unplugged"
+  },
+  {
+   "kind": "intent",
+   "clock": "23:26:03",
+   "secs": 0.015,
+   "status": 200,
+   "failed": false,
+   "state_at_start": "unplugged",
+   "serving_at_start": "host CPU",
+   "state_at_end": "unplugged"
+  },
+  {
+   "kind": "stt",
+   "clock": "23:26:16",
+   "secs": 1.55,
+   "status": 200,
+   "failed": false,
+   "state_at_start": "up",
+   "serving_at_start": "UGen300",
+   "state_at_end": "up"
+  },
+  {
+   "kind": "intent",
+   "clock": "23:26:17",
+   "secs": 0.007,
+   "status": 200,
+   "failed": false,
+   "state_at_start": "up",
+   "serving_at_start": "UGen300",
+   "state_at_end": "up"
+  },
+  {
+   "kind": "stt",
+   "clock": "23:26:37",
+   "secs": 1.572,
+   "status": 200,
+   "failed": false,
+   "state_at_start": "unplugged",
+   "serving_at_start": "host CPU",
+   "state_at_end": "unplugged"
+  },
+  {
+   "kind": "intent",
+   "clock": "23:26:39",
+   "secs": 0.003,
+   "status": 200,
+   "failed": false,
+   "state_at_start": "unplugged",
+   "serving_at_start": "host CPU",
+   "state_at_end": "unplugged"
+  },
+  {
+   "kind": "stt",
+   "clock": "23:27:16",
+   "secs": 0.464,
+   "status": 200,
+   "failed": false,
+   "state_at_start": "up",
+   "serving_at_start": "UGen300",
+   "state_at_end": "up"
+  },
+  {
+   "kind": "intent",
+   "clock": "23:27:17",
+   "secs": 1.015,
+   "status": 200,
+   "failed": false,
+   "state_at_start": "up",
+   "serving_at_start": "UGen300",
+   "state_at_end": "up"
+  },
+  {
+   "kind": "stt",
+   "clock": "23:27:32",
+   "secs": 1.536,
+   "status": 200,
+   "failed": false,
+   "state_at_start": "unplugged",
+   "serving_at_start": "host CPU",
+   "state_at_end": "unplugged"
+  },
+  {
+   "kind": "intent",
+   "clock": "23:27:34",
+   "secs": 0.018,
+   "status": 200,
+   "failed": false,
+   "state_at_start": "unplugged",
+   "serving_at_start": "host CPU",
+   "state_at_end": "unplugged"
+  },
+  {
+   "kind": "stt",
+   "clock": "23:27:54",
+   "secs": 1.868,
+   "status": 200,
+   "failed": false,
+   "state_at_start": "restarting",
+   "serving_at_start": "host CPU",
+   "state_at_end": "restarting"
+  },
+  {
+   "kind": "intent",
+   "clock": "23:27:56",
+   "secs": 0.005,
+   "status": 200,
+   "failed": false,
+   "state_at_start": "restarting",
+   "serving_at_start": "host CPU",
+   "state_at_end": "restarting"
+  },
+  {
+   "kind": "stt",
+   "clock": "23:28:32",
+   "secs": 0.726,
+   "status": 200,
+   "failed": false,
+   "state_at_start": "up",
+   "serving_at_start": "UGen300",
+   "state_at_end": "up"
+  },
+  {
+   "kind": "intent",
+   "clock": "23:28:33",
+   "secs": 0.004,
+   "status": 200,
+   "failed": false,
+   "state_at_start": "up",
+   "serving_at_start": "UGen300",
+   "state_at_end": "up"
+  },
+  {
+   "kind": "stt",
+   "clock": "23:28:46",
+   "secs": 1.594,
+   "status": 200,
+   "failed": false,
+   "state_at_start": "unplugged",
+   "serving_at_start": "host CPU",
+   "state_at_end": "unplugged"
+  },
+  {
+   "kind": "intent",
+   "clock": "23:28:48",
+   "secs": 0.006,
+   "status": 200,
+   "failed": false,
+   "state_at_start": "unplugged",
+   "serving_at_start": "host CPU",
+   "state_at_end": "unplugged"
+  },
+  {
+   "kind": "stt",
+   "clock": "23:29:08",
+   "secs": 0.832,
+   "status": 200,
+   "failed": false,
+   "state_at_start": "up",
+   "serving_at_start": "UGen300",
+   "state_at_end": "up"
+  },
+  {
+   "kind": "intent",
+   "clock": "23:29:09",
+   "secs": 0.517,
+   "status": 200,
+   "failed": false,
+   "state_at_start": "up",
+   "serving_at_start": "UGen300",
+   "state_at_end": "up"
+  },
+  {
+   "kind": "stt",
+   "clock": "23:29:46",
+   "secs": 0.782,
+   "status": 200,
+   "failed": false,
+   "state_at_start": "unplugged",
+   "serving_at_start": "host CPU",
+   "state_at_end": "unplugged"
+  },
+  {
+   "kind": "intent",
+   "clock": "23:29:47",
+   "secs": 0.016,
+   "status": 200,
+   "failed": false,
+   "state_at_start": "unplugged",
+   "serving_at_start": "host CPU",
+   "state_at_end": "unplugged"
+  },
+  {
+   "kind": "stt",
+   "clock": "23:29:59",
+   "secs": 2.662,
+   "status": 200,
+   "failed": false,
+   "state_at_start": "restarting",
+   "serving_at_start": "host CPU",
+   "state_at_end": "up"
+  },
+  {
+   "kind": "intent",
+   "clock": "23:30:02",
+   "secs": 0.005,
+   "status": 200,
+   "failed": false,
+   "state_at_start": "up",
+   "serving_at_start": "UGen300",
+   "state_at_end": "up"
+  },
+  {
+   "kind": "stt",
+   "clock": "23:30:22",
+   "secs": 1.406,
+   "status": 200,
+   "failed": false,
+   "state_at_start": "restarting",
+   "serving_at_start": "host CPU",
+   "state_at_end": "restarting"
+  },
+  {
+   "kind": "intent",
+   "clock": "23:30:24",
+   "secs": 0.005,
+   "status": 200,
+   "failed": false,
+   "state_at_start": "restarting",
+   "serving_at_start": "host CPU",
+   "state_at_end": "restarting"
+  },
+  {
+   "kind": "stt",
+   "clock": "23:31:00",
+   "secs": 0.821,
+   "status": 200,
+   "failed": false,
+   "state_at_start": "restarting",
+   "serving_at_start": "host CPU",
+   "state_at_end": "restarting"
+  },
+  {
+   "kind": "intent",
+   "clock": "23:31:01",
+   "secs": 0.01,
+   "status": 200,
+   "failed": false,
+   "state_at_start": "restarting",
+   "serving_at_start": "host CPU",
+   "state_at_end": "restarting"
+  },
+  {
+   "kind": "stt",
+   "clock": "23:31:14",
+   "secs": 0.99,
+   "status": 200,
+   "failed": false,
+   "state_at_start": "restarting",
+   "serving_at_start": "host CPU",
+   "state_at_end": "restarting"
+  },
+  {
+   "kind": "intent",
+   "clock": "23:31:15",
+   "secs": 0.015,
+   "status": 200,
+   "failed": false,
+   "state_at_start": "restarting",
+   "serving_at_start": "host CPU",
+   "state_at_end": "restarting"
+  }
+ ]
+}

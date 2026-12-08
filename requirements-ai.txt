@@ -1,7 +1,26 @@
+# CPU-only environment (no UGen300, no HailoRT). Setup, step by step: docs/SETUP_UGEN300_WINDOWS.md, "CPU only".
+# Python 3.10, 64-bit. llama-cpp-python has no Windows wheel on PyPI: without the extra index pip builds it from
+# source and needs a C++ compiler. Install with:
+#   pip install -r requirements-ai.txt --extra-index-url https://abetlen.github.io/llama-cpp-python/whl/cpu
+#
+# numpy, onnxruntime, av and ctranslate2 are pinned to the versions the UGen300 environment's ranges
+# (requirements-hailo.txt) gave on Python 3.10: read on 2026-12-05 from the development PC's environment of
+# 2026-11-23. The notebook's environment, where the CPU arms were measured, was built from the same ranges on
+# 2026-11-29; its package list was not saved (our notes of that week name onnxruntime 1.23.2). Left unpinned, a new
+# Python 3.10 environment took numpy 2.0.2 and ctranslate2 4.9.2, a set no measurement ran on: the notebook has
+# numpy 1.x, and ctranslate2 4.9.2 came out on 2026-12-04, after every measurement.
 faster-whisper==1.2.1
+ctranslate2==4.9.1
+av==17.1.0
 llama-cpp-python==0.3.19
 huggingface-hub>=0.24,<1.0
-numpy>=1.24,<2.1
+numpy==1.26.4
+# room camera (optional): vote-card counting; onnxruntime runs the person and card detectors on the CPU
+opencv-python-headless==4.10.0.84
+onnxruntime==1.23.2
 # benchmark only
 psutil>=5.9
 opencc-python-reimplemented==0.1.7
+# the ears of --backend cpu-kit: Paraformer-zh (main) and Dolphin-small (fallback) run on sherpa-onnx. Without it
+# cpu-kit falls back to Whisper-Base and says so at start-up; the Stage I station (--backend cpu) never uses it.
+sherpa-onnx==1.13.8

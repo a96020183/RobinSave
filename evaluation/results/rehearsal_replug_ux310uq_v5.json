@@ -1,0 +1,130 @@
+{
+ "what": "(build 4a714f6): Hailo Whisper backup deferred after ready. Rehearsal stopped after 5 real pulls: the station gave up the chip (4 heartbeat kills while the stick was plugged in).",
+ "commit": "4a714f6",
+ "times_from": "Windows Win32_DeviceChangeEvent (pull = removal, replug = arrival); station states from /api/health every 0.5 s",
+ "pulls": [
+  {
+   "n": 1,
+   "pull": "23:25:46.6",
+   "station_unplugged_s": 1.5,
+   "replug": "23:26:05.4",
+   "reenum_s": 4.89,
+   "up": "23:26:16.08",
+   "up_s": 10.66,
+   "killed_by_heartbeat": "23:26:23.0 (6.9 s after up, still loading)"
+  },
+  {
+   "n": 2,
+   "pull": "23:26:30.3",
+   "station_unplugged_s": 1.0,
+   "replug": "23:26:47.9",
+   "reenum_s": 4.43,
+   "up": "23:26:57.60",
+   "up_s": 9.69,
+   "killed_by_heartbeat": "23:27:03.3 (5.7 s after up)"
+  },
+  {
+   "n": 3,
+   "pull": "23:27:23.3",
+   "station_unplugged_s": 0.58,
+   "replug": "23:27:41.7",
+   "reenum_s": 4.9,
+   "up": "23:27:55.27",
+   "up_s": 13.58,
+   "killed_by_heartbeat": "23:28:01.6 (6.3 s after up)"
+  },
+  {
+   "n": 4,
+   "pull": "23:28:33.5",
+   "station_unplugged_s": 1.35,
+   "replug": "23:28:53.2",
+   "reenum_s": 4.94,
+   "up": "23:29:03.54",
+   "up_s": 10.32,
+   "killed_by_heartbeat": null,
+   "all_loaded_s_after_up": 10.45
+  },
+  {
+   "n": 5,
+   "pull": "23:29:30.0",
+   "station_unplugged_s": 1.69,
+   "replug": "23:29:50.2",
+   "reenum_s": 4.91,
+   "up": "23:30:01.97",
+   "up_s": 11.8,
+   "killed_by_heartbeat": "23:30:08.2 (6.3 s after up) -> 4th failure in 600 s: staying on the CPU (gave_up)"
+  }
+ ],
+ "up_s_from_windows_replug": {
+  "min": 9.69,
+  "max": 13.58,
+  "within_15_s": 5,
+  "of": 5
+ },
+ "rehearsal_log_after_replug_s": [
+  9.3,
+  8.8,
+  12.8,
+  8.4,
+  11.5
+ ],
+ "rehearsal_log_note": "rehearsal_log counted 6 pulls; its pull 2 (23:26:31, out 1.1 s) is the heartbeat restart overlapping the real 2nd pull, not a separate pull",
+ "heartbeat_kills": 4,
+ "heartbeat_kill_cause": "child health() takes the device lock (hailo.py health: lock.acquire(timeout=5)); load_backup_ear holds it for the Whisper HEF (5.0-7.9 s); the parent health budget is 3.0 s -> \"UGen300 child killed: health gave no answer in 3.0 s\" while the stick is plugged in, counted as a real failure",
+ "gave_up_at": "23:30:14 (accelerator failed 4 times in 600 s: staying on the CPU); judge screen showed 停用",
+ "ready_while_pulled": "23:26:30.3 the 2nd pull hit the restart after heartbeat kill 1: \"Taiwanese ear did not load, genai Whisper-Base stays: HailoCommunicationClosedException\", the child said ready (recovery 2, 4.5 s) at 23:26:32.3 with the stick already out; the USB scan caught it at 23:26:33.9",
+ "restart_after_heartbeat_kill_s": [
+  4.5,
+  4.9,
+  5.2
+ ],
+ "first_start_load_s": {
+  "base": 4.73,
+  "base_taiwanese_ear": 3.14,
+  "base_taiwanese_ear_check": 1.16,
+  "dolphin": 3.64,
+  "people": 0.31,
+  "cards": 0.3,
+  "backup_whisper": 7.89,
+  "total": 16.89,
+  "start_s": 5.1
+ },
+ "replug_load_s": {
+  "base": [
+   4.69,
+   6.17
+  ],
+  "base_taiwanese_ear": [
+   3.33,
+   4.2
+  ],
+  "base_taiwanese_ear_check": [
+   0.75,
+   1.46
+  ],
+  "dolphin": [
+   1.88,
+   3.08
+  ],
+  "people": [
+   0.2,
+   0.31
+  ],
+  "cards": [
+   0.23,
+   0.27
+  ],
+  "backup_whisper": [
+   5.03,
+   7.25
+  ]
+ },
+ "replies": {
+  "turns": 17,
+  "failed": 0,
+  "over_4_s": 0,
+  "max_s": 2.667
+ },
+ "usb_scan_found_pulled_at_stop": 4,
+ "heartbeat_found_dead_at_stop": 4
+}

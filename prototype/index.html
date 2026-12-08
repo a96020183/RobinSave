@@ -21,7 +21,7 @@
    <div class="moves">
     <div class="move"><b data-zh="一聽" data-en="1 · Listen">一聽</b><span data-zh="聽出可疑的地方：催、假冒、嚇、保密、要錢" data-en="Spot the red flags">聽出可疑的地方：催、假冒、嚇、保密、要錢</span></div>
     <div class="move"><b data-zh="二掛" data-en="2 · Hang up">二掛</b><span data-zh="不必辯贏，直接掛斷" data-en="You don't need to win the argument">不必辯贏，直接掛斷</span></div>
-    <div class="move"><b data-zh="三查" data-en="3 · Verify">三查</b><span data-zh="用自己原本有的電話回撥" data-en="Call back a number you already trust">用自己原本有的電話回撥</span></div>
+    <div class="move"><b data-zh="三查" data-en="3 · Verify">三查</b><span data-zh="打給家人問" data-en="Call your family and ask">打給家人問</span><small data-zh="或打 165。不要打對方給的號碼。" data-en="Or call 165. Never the number the caller gave you.">或打 165。不要打對方給的號碼。</small></div>
    </div>
   </div>
   <div class="hero-phone" aria-hidden="true">
@@ -86,29 +86,35 @@
   <div id="conversation" class="conversation" role="log" aria-live="polite"></div>
   <div id="coach-banner" class="coach-banner hidden" role="status"></div>
   <div id="rewind-panel" class="rewind-panel hidden" role="alertdialog" aria-labelledby="rewind-title">
-   <strong id="rewind-title" data-zh="先停一下：錢還沒轉出去" data-en="Paused: the money hasn't left yet">先停一下：錢還沒轉出去</strong>
+   <strong id="rewind-title" tabindex="-1" data-zh="先停一下：錢還沒轉出去" data-en="Paused: the money hasn't left yet">先停一下：錢還沒轉出去</strong>
    <p data-zh="在真實電話裡，這一刻錢就被轉走了。要不要倒帶，換一個回答？" data-en="In a real call, this is the moment the money leaves. Rewind and try a different answer?">在真實電話裡，這一刻錢就被轉走了。要不要倒帶，換一個回答？</p>
    <p class="try-say" id="rewind-try"></p>
    <div class="row"><button id="rewind" class="primary" data-zh="⟲ 倒帶重來" data-en="⟲ Rewind">⟲ 倒帶重來</button><button id="rewind-end" class="secondary" data-zh="結束通話" data-en="End the call">結束通話</button></div>
   </div>
   <div id="checkpoint-panel" class="rewind-panel hidden" role="alertdialog" aria-labelledby="checkpoint-title">
-   <strong id="checkpoint-title" data-zh="先確認一下" data-en="Quick check">先確認一下</strong>
+   <strong id="checkpoint-title" tabindex="-1" data-zh="先確認一下" data-en="Quick check">先確認一下</strong>
    <p data-zh="在真實電話裡，這句話可能被當成「好」。您是要答應對方的要求嗎？" data-en="In a real call, that could be taken as a yes. Are you agreeing to their request?">在真實電話裡，這句話可能被當成「好」。您是要答應對方的要求嗎？</p>
    <div class="row"><button id="checkpoint-yes" class="secondary" data-zh="是，我會照做" data-en="Yes, I'd do it">是，我會照做</button><button id="checkpoint-no" class="primary" data-zh="不，我不會" data-en="No, I won't">不，我不會</button></div>
+  </div>
+  <div id="stopcheck-panel" class="rewind-panel hidden" role="alertdialog" aria-labelledby="stopcheck-title">
+   <strong id="stopcheck-title" tabindex="-1" data-zh="要停止練習嗎？" data-en="Stop the practice?">要停止練習嗎？</strong>
+   <p data-zh="這句話聽起來像是想先停下來。要停就停，沒關係；不是的話，我們繼續這通電話。" data-en="That sounded like you want to stop. Stopping is fine; if not, the call goes on.">這句話聽起來像是想先停下來。要停就停，沒關係；不是的話，我們繼續這通電話。</p>
+   <div class="row"><button id="stopcheck-yes" class="secondary" data-zh="是，先停下來" data-en="Yes, stop">是，先停下來</button><button id="stopcheck-no" class="primary" data-zh="不是，繼續" data-en="No, go on">不是，繼續</button></div>
   </div>
   <div id="composer" class="composer">
    <label for="reply" data-zh="您會怎麼回？（可以按手機上的麥克風用說的）" data-en="What would you say? (or tap the mic on the phone)">您會怎麼回？（可以按手機上的麥克風用說的）</label>
    <div class="input-row"><input id="reply" maxlength="240" autocomplete="off"><button id="send" class="primary" data-zh="送出" data-en="Send">送出</button></div>
    <div class="quick-replies" aria-label="Quick replies">
-    <button class="quick" data-zh="你是誰？" data-en="Who is this?">你是誰？</button>
-    <button class="quick" data-zh="我不需要，謝謝" data-en="No thanks">我不需要，謝謝</button>
-    <button class="quick" data-zh="我自己打 165 問" data-en="I'll call 165 myself">我自己打 165 問</button>
-    <button class="quick" data-zh="好，我照你說的做" data-en="OK, I'll do what you say">好，我照你說的做</button>
+    <button class="quick" data-intent="QUESTION" data-zh="你是誰？" data-en="Who is this?">你是誰？</button>
+    <button class="quick" data-intent="REFUSE" data-zh="我不需要，謝謝" data-en="No thanks">我不需要，謝謝</button>
+    <button class="quick" data-intent="VERIFY_INDEPENDENT" data-zh="我自己打 165 問" data-en="I'll call 165 myself">我自己打 165 問</button>
+    <button class="quick" data-intent="COMPLY" data-zh="好，我照你說的做" data-en="OK, I'll do what you say">好，我照你說的做</button>
    </div>
    <div class="vote-cards" aria-label="Room vote">
-    <button class="vote red" data-vote="hangup"><b data-zh="紅牌" data-en="RED">紅牌</b><span id="vote-red" data-zh="掛斷" data-en="Hang up">掛斷</span></button>
-    <button class="vote yellow" data-vote="ask"><b data-zh="黃牌" data-en="YELLOW">黃牌</b><span data-zh="先問清楚" data-en="Ask first">先問清楚</span></button>
-    <button class="vote green" data-vote="comply"><b data-zh="綠牌" data-en="GREEN">綠牌</b><span id="vote-green" data-zh="照他說的做" data-en="Do as told">照他說的做</span></button>
+    <button class="vote red" data-vote="hangup"><b data-zh="紅牌" data-en="RED">紅牌</b><span id="vote-red" data-zh="掛斷" data-en="Hang up">掛斷</span><em class="vote-count" id="count-red" hidden></em></button>
+    <button class="vote yellow" data-vote="ask"><b data-zh="黃牌" data-en="YELLOW">黃牌</b><span data-zh="先問清楚" data-en="Ask first">先問清楚</span><em class="vote-count" id="count-yellow" hidden></em></button>
+    <button class="vote green" data-vote="comply"><b data-zh="綠牌" data-en="GREEN">綠牌</b><span id="vote-green" data-zh="照他說的做" data-en="Do as told">照他說的做</span><em class="vote-count" id="count-green" hidden></em></button>
+    <button id="room-count" class="room-count" hidden><i aria-hidden="true"></i><span id="room-count-label" data-zh="鏡頭數牌" data-en="Count cards">鏡頭數牌</span></button>
    </div>
    <p id="input-note" class="notice" role="status"></p>
   </div>
@@ -127,9 +133,10 @@
   <div id="badges" class="badges"></div>
   <div class="xray"><h3 data-zh="拆穿招數：對方用了哪些招？" data-en="Red-flag X-ray: what tactics were used?">拆穿招數：對方用了哪些招？</h3><div id="flag-summary" class="flag-summary"></div><details class="xray-more"><summary data-zh="看完整對話" data-en="Show the full call">看完整對話</summary><ol id="xray-list" class="xray-list"></ol></details></div>
   <p id="normalise" class="normalise"></p>
-  <div class="lesson"><p id="lesson"></p><p class="try-say" id="try-say"></p></div>
+  <div class="lesson"><p id="lesson"></p><p class="leak-note hidden" id="leak-note"></p><p class="try-say" id="try-say"></p></div>
  </div>
  <div class="debrief-actions"><button id="retry" class="primary" data-zh="再接一次" data-en="Practice again">再接一次</button><button id="next-case" class="secondary" data-zh="換一通電話" data-en="Next call">換一通電話</button><button id="print-card" class="secondary" data-zh="印出我的查證小卡" data-en="Print my call-back card">印出我的查證小卡</button><button id="reset" class="text-button" data-zh="清除並回首頁" data-en="Clear & return home">清除並回首頁</button></div>
+ <div class="log-copy"><button id="copy-log" class="secondary" data-zh="複製這通紀錄" data-en="Copy this call's log">複製這通紀錄</button><p id="copy-log-note" class="quiet" role="status" data-zh="複製後貼給隊長" data-en="Then paste it to the team lead">複製後貼給隊長</p><pre id="call-log" class="call-log hidden"></pre></div>
  <p class="quiet" data-zh="只是練習，不是考試；不會留下個人分數。" data-en="Practice only, not a test; no personal score is kept.">只是練習，不是考試；不會留下個人分數。</p>
 </section>
 
@@ -140,7 +147,28 @@
  <p class="quiet" data-zh="只記錄次數、勾選結果與帶領人輸入的在場人數，不記錄對話內容、聲音、姓名或任何個人資料；伺服器重新啟動即歸零。" data-en="Counts only, plus the head count the volunteer types in: no conversation text, audio, names or personal data. Totals reset when the kit restarts.">只記錄次數、勾選結果與帶領人輸入的在場人數，不記錄對話內容、聲音、姓名或任何個人資料；伺服器重新啟動即歸零。</p>
  <div class="attendance-row"><label for="attendance" data-zh="這一場團體練習的在場人數" data-en="People present at this group session">這一場團體練習的在場人數</label><input id="attendance" type="number" min="1" max="200" inputmode="numeric"><button id="attendance-log" class="secondary" data-zh="記錄人數" data-en="Log attendance">記錄人數</button><span id="attendance-note" class="quiet"></span></div>
  <div id="console-tiles" class="tiles"></div>
+ <div id="room-report" class="room-report" hidden>
+  <div class="rr-big"><strong id="rr-share"></strong><span data-zh="要錢那一刻，全場舉紅牌（掛斷）" data-en="of raised cards were red (hang up) when the caller asked for money">要錢那一刻，全場舉紅牌（掛斷）</span></div>
+  <div class="rr-body"><div class="rr-bar" aria-hidden="true"><span class="red" id="rr-red"></span><span class="yellow" id="rr-yellow"></span><span class="green" id="rr-green"></span></div>
+   <p id="rr-legend" class="rr-legend"></p><p id="rr-trend" class="rr-trend"></p></div>
+ </div>
  <table class="console-table"><thead><tr><th data-zh="情境" data-en="Scenario">情境</th><th data-zh="次數" data-en="Sessions">次數</th><th data-zh="沒上鉤" data-en="Held firm">沒上鉤</th><th data-zh="有掛斷" data-en="Hung up">有掛斷</th><th data-zh="自己查證" data-en="Verified">自己查證</th><th data-zh="判斷正確" data-en="Judged right">判斷正確</th></tr></thead><tbody id="console-rows"></tbody></table>
+ <section id="room-check" class="room-check" hidden>
+  <h3 data-zh="鏡頭準確度測試（印好的牌、真的人）" data-en="Camera accuracy check (printed cards, real people)">鏡頭準確度測試（印好的牌、真的人）</h3>
+  <p class="quiet" data-zh="請大家舉牌，按「鏡頭數牌」，再填上實際張數，按「記錄這一次」。只記數字。" data-en="Ask people to raise cards, press Count, type the real numbers, then Record. Numbers only.">請大家舉牌，按「鏡頭數牌」，再填上實際張數，按「記錄這一次」。只記數字。</p>
+  <div class="rc-row">
+   <button id="rc-count" class="room-count rc-btn"><i aria-hidden="true"></i><span data-zh="鏡頭數牌" data-en="Count cards">鏡頭數牌</span></button>
+   <div class="rc-cam" aria-live="polite"><span class="rc-k" data-zh="鏡頭" data-en="Camera">鏡頭</span><b class="red" id="rc-cam-red">–</b><b class="yellow" id="rc-cam-yellow">–</b><b class="green" id="rc-cam-green">–</b><span id="rc-cam-people" class="rc-people"></span></div>
+   <div class="rc-real"><span class="rc-k" data-zh="實際" data-en="Actual">實際</span>
+    <input id="rc-real-red" class="red" type="number" min="0" max="60" inputmode="numeric" aria-label="red">
+    <input id="rc-real-yellow" class="yellow" type="number" min="0" max="60" inputmode="numeric" aria-label="yellow">
+    <input id="rc-real-green" class="green" type="number" min="0" max="60" inputmode="numeric" aria-label="green"></div>
+   <label class="rc-dist"><span data-zh="最遠距離（公尺）" data-en="Farthest (m)">最遠距離（公尺）</span><input id="rc-dist" type="number" min="1" max="20" step="0.5" inputmode="decimal"></label>
+   <button id="rc-log" class="secondary" disabled data-zh="記錄這一次" data-en="Record">記錄這一次</button>
+  </div>
+  <p id="rc-summary" class="rc-summary"></p>
+  <button id="rc-csv" class="text-button" disabled data-zh="存檔" data-en="Save the check">存檔</button>
+ </section>
  <div class="debrief-actions"><button id="console-csv" class="secondary" data-zh="下載 CSV（匿名統計）" data-en="Download CSV (aggregate)">下載 CSV（匿名統計）</button><button id="console-back" class="text-button" data-zh="回首頁" data-en="Back home">回首頁</button></div>
 </section>
 </main>
@@ -155,6 +183,6 @@
 
 <footer><span data-zh="知更守護 RobinSave・一聽、二掛、三查證" data-en="RobinSave · Listen. Hang up. Verify.">知更守護 RobinSave・一聽、二掛、三查證</span><span><span data-zh="教育演練，非緊急服務。遇到詐騙請撥 165，緊急請撥 110。" data-en="Educational simulation, not an emergency service. Scam questions: call 165. Emergencies: 110.">教育演練，非緊急服務。遇到詐騙請撥 165，緊急請撥 110。</span> <button id="console-open" class="link-button" data-zh="據點後台" data-en="Facilitator">據點後台</button></span></footer>
 
-<dialog id="consent"><form method="dialog"><h2 data-zh="這是演練，您隨時可以停止。" data-en="This is a simulation. You can stop anytime.">這是演練，您隨時可以停止。</h2><p data-zh="接下來的來電、人物和電話號碼都是虛構的，不會真的扣款或撥出電話。您說的話只在這台電腦上處理，不會存檔、也不會傳給任何人。說的話會先變成文字顯示出來，4 秒內可以修改；不改就自動送出。" data-en="The call, the people and the numbers are fictional. Nothing is charged and no real call is placed. What you say is processed only on this computer: nothing is saved or sent to anyone. Speech appears as text first; you have 4 seconds to edit it before it sends.">接下來的來電、人物和電話號碼都是虛構的，不會真的扣款或撥出電話。您說的話只在這台電腦上處理，不會存檔、也不會傳給任何人。說的話會先變成文字顯示出來，4 秒內可以修改；不改就自動送出。</p><p class="quiet" data-zh="請不要說出真實的帳號、密碼或身分證號碼。" data-en="Please don't say real account numbers, passwords or ID numbers.">請不要說出真實的帳號、密碼或身分證號碼。</p><label class="consent-check"><input id="consent-check" type="checkbox"><span data-zh="我了解這是演練，自願參加。" data-en="I understand this is a simulation and choose to take part.">我了解這是演練，自願參加。</span></label><div class="dialog-actions"><button value="cancel" class="secondary" data-zh="先不要" data-en="Not now">先不要</button><button id="consent-go" value="start" class="primary" disabled data-zh="開始演練" data-en="Start">開始演練</button></div></form></dialog>
+<dialog id="consent"><form method="dialog"><h2 data-zh="這是演練，您隨時可以停止。" data-en="This is a simulation. You can stop anytime.">這是演練，您隨時可以停止。</h2><p data-zh="接下來的來電、人物和電話號碼都是虛構的，不會真的扣款或撥出電話。您說的話只在這台電腦上處理，不會存檔、也不會傳給任何人。說的話會先變成文字顯示出來，4 秒內可以修改；不改就自動送出。" data-en="The call, the people and the numbers are fictional. Nothing is charged and no real call is placed. What you say is processed only on this computer: nothing is saved or sent to anyone. Speech appears as text first; you have 4 seconds to edit it before it sends.">接下來的來電、人物和電話號碼都是虛構的，不會真的扣款或撥出電話。您說的話只在這台電腦上處理，不會存檔、也不會傳給任何人。說的話會先變成文字顯示出來，4 秒內可以修改；不改就自動送出。</p><p class="quiet room-only" data-zh="團體練習會用鏡頭數大家舉的牌：只在帶領人按「鏡頭數牌」或電話接起時開約一秒，只算牌的顏色和人數，不存畫面、不認人臉。" data-en="In group sessions a camera counts the raised cards: it opens for about a second when the host presses Count or a call is answered, counts colours and people only, keeps no images and recognises no one.">團體練習會用鏡頭數大家舉的牌：只在帶領人按「鏡頭數牌」或電話接起時開約一秒，只算牌的顏色和人數，不存畫面、不認人臉。</p><p class="quiet" data-zh="請不要說出真實的帳號、密碼或身分證號碼。" data-en="Please don't say real account numbers, passwords or ID numbers.">請不要說出真實的帳號、密碼或身分證號碼。</p><label class="consent-check"><input id="consent-check" type="checkbox"><span data-zh="我了解這是演練，自願參加。" data-en="I understand this is a simulation and choose to take part.">我了解這是演練，自願參加。</span></label><div class="dialog-actions"><button value="cancel" class="secondary" data-zh="先不要" data-en="Not now">先不要</button><button id="consent-go" value="start" class="primary" disabled data-zh="開始演練" data-en="Start">開始演練</button></div></form></dialog>
 <dialog id="about"><form method="dialog"><h2 data-zh="受控劇本 × 本機 AI 理解" data-en="Authored scripts × on-device AI understanding">受控劇本 × 本機 AI 理解</h2><div id="engine-status"></div><p data-zh="所有來電台詞由團隊撰寫、審閱。AI 只負責「聽懂」您的回答（語音轉文字＋意圖判讀），再由安全規則選擇下一句審閱過的台詞；AI 不會自己生成詐騙話術。" data-en="Every caller line is written and reviewed by the team. The AI only understands your reply (speech-to-text + intent), then safety rules pick the next reviewed line. The AI never writes scam scripts.">所有來電台詞由團隊撰寫、審閱。AI 只負責「聽懂」您的回答（語音轉文字＋意圖判讀），再由安全規則選擇下一句審閱過的台詞；AI 不會自己生成詐騙話術。</p><p class="quiet" data-zh="Stage I 原型在 CPU 上執行；Stage II 將同樣的 Whisper-Base 與 Qwen2.5-1.5B 移到 ASUS UGen300（Hailo-10H），裝進可帶著走的演練設備箱（迷你主機＋UGen300＋話筒＋喇叭，接據點電視）。" data-en="The Stage I build runs on CPU; Stage II moves the same Whisper-Base and Qwen2.5-1.5B models to the ASUS UGen300 (Hailo-10H) inside a portable kit (mini PC + UGen300 + handset + speaker, plugged into the venue TV).">Stage I 原型在 CPU 上執行；Stage II 將同樣的 Whisper-Base 與 Qwen2.5-1.5B 移到 ASUS UGen300（Hailo-10H），裝進可帶著走的演練設備箱（迷你主機＋UGen300＋話筒＋喇叭，接據點電視）。</p><button class="primary" data-zh="關閉" data-en="Close">關閉</button></form></dialog>
 </body></html>

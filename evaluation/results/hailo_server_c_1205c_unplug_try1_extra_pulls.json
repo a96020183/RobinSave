@@ -1,0 +1,2263 @@
+{
+  "meta": {
+    "date": "2026-12-06 22:38:07 +0800",
+    "kind": "measured on this host with the UGen300 plugged in; not an estimate",
+    "host_model": "ASUSTeK COMPUTER INC. UX310UQK | Intel(R) Core(TM) i7-7500U CPU @ 2.70GHz | 11.9 GB RAM",
+    "host_note": "ASUS UX310UQ notebook (i7-7500U): the final station (the N150 kit was never built)",
+    "os": "Windows-10-10.0.19045-SP0",
+    "python": "3.10.11",
+    "hailort_python": "5.3.2",
+    "hailortcli_version": "HailoRT-CLI version 5.3.2",
+    "firmware_version": "5.3.2 (release,app)",
+    "identify_exit_code": 0,
+    "usb_power_warning_verbatim": [
+      "[HailoRT] [warning] USB-C source electrical current advertised: 1.5A. The module may run in reduced-performance mode. For full performance, use a USB-C port that advertises 3.0A."
+    ],
+    "usb_bridge_fw_update_log": "[20:31:05] Device: name=UGen300 USB AI Accelerator (Hailo-10H) ID=USB\\VID_0B05&PID_1D6F\\HRT-USB-001 current_fw=1.11.11 available_fw=1.11.11"
+  },
+  "what": "split C through server.py itself, as the station ships it, measured over its HTTP API",
+  "commit": "8c6f75f",
+  "settings": {
+    "ROBINSAVE_CHIP_PROCESS": "1",
+    "ROBINSAVE_CHIP_MAX_RESTARTS": "50 (station default 3; the test fails the chip 5 times)",
+    "kill_after_s_into_turn": 0.25
+  },
+  "command": "--stop-file <repo>\\work\\server_c_8875.stop --backend auto --room-image docs\\group_tv_room_count.jpg --port 8875",
+  "startup": {
+    "http_up_s": 1.3,
+    "launch_to_models_loaded_s": 27.2,
+    "launch_to_on_chip_s": 27.2,
+    "child_start_s": 5.7,
+    "load_error": null
+  },
+  "health_at_start": {
+    "engine": "local-ai",
+    "llm": true,
+    "stt": true,
+    "device": "CPU",
+    "stt_model": "Paraformer-zh · int8 (host) → Dolphin-base · HEF (UGen300) / Dolphin-small · int8 (host, Mandarin + Taiwanese) as spare if it hears nothing (zh) + Whisper-Base · INT8 (en)",
+    "llm_model": "Qwen2.5-1.5B · Q4_K_M",
+    "fell_back_to_cpu": false,
+    "loading": false,
+    "load_error": null,
+    "stt_compare": false,
+    "stt_compare_paraformer": false,
+    "room": true,
+    "room_detector": "YOLOX-Tiny (UGen300, Hailo-10H, child process)",
+    "room_lock": "one call at a time",
+    "room_error": null,
+    "save_dir": false,
+    "room_cards": {
+      "model": "v2",
+      "finder": "card YOLOX-Tiny v2 (UGen300, Hailo-10H, child process)",
+      "on_chip_now": true,
+      "last_count_on_chip": true,
+      "chip_failed_for_good": false,
+      "last_served_by": null,
+      "counts_by": {},
+      "budget_s": 0.9
+    },
+    "chip_watch": {
+      "readings": 0,
+      "now_c": null,
+      "max_c": null,
+      "hot_now": false,
+      "hot_c": 75.0,
+      "throttled_readings": 0,
+      "heartbeat_found_dead": 0,
+      "usb_scan_found_pulled": 0,
+      "known_answer_ok": null,
+      "known_answer_checks": 0,
+      "known_answer_note": null,
+      "last_error": null
+    },
+    "threads": 6,
+    "fallback_ear": {
+      "heard": 0,
+      "second_used": 0
+    },
+    "dolphin": {
+      "switch": "on (default when the pack is there; ROBINSAVE_DOLPHIN_ON_CHIP=0 turns it off)",
+      "serving": "UGen300",
+      "why_not_chip": null,
+      "served": {
+        "chip": 0,
+        "cpu": 0
+      },
+      "cpu_why": {},
+      "chip_s_median": null,
+      "chip_s_p95": null,
+      "chip_load_error": null,
+      "chip_check": {
+        "secs": 0.7174,
+        "chip_s": 0.6032,
+        "chars": 41
+      },
+      "last_error": null,
+      "cpu_spare": "Dolphin-small · int8 (host, Mandarin + Taiwanese)"
+    },
+    "split": "C: CPU ear + CPU classifier; UGen300 camera + second ear",
+    "ears": {
+      "heard": 0,
+      "second_ear_in_time": 0,
+      "disagree": 0,
+      "on_chip": true
+    },
+    "chip": {
+      "classifier": "host CPU",
+      "self_test": {},
+      "context_snapshots": {},
+      "stt_chain": [
+        "Whisper-Base.hef",
+        "cpu"
+      ],
+      "startup": {
+        "taiwanese_ear_check": {
+          "secs": 1.0322,
+          "tokens": 40
+        },
+        "taiwanese_ear": "UGen300 (Hailo-10H) HEF encoder + host CPU decoder",
+        "classifier": "host CPU by design (11-30 holdout4: chip 59/100, CPU 72/100)",
+        "mandarin_check": "after ready (staged start)"
+      },
+      "base_load_s": {
+        "taiwanese_ear": 3.71,
+        "taiwanese_ear_check": 1.26
+      },
+      "process": {
+        "pid": 13524,
+        "alive": true,
+        "why_dead": null,
+        "calls": 3,
+        "start_s": 5.7,
+        "one_call_at_a_time": true,
+        "cards_on_chip": true,
+        "cards_error": null,
+        "cards_chunk": {
+          "chunk": 1,
+          "queue_size": 27,
+          "batch_size": 1
+        },
+        "dolphin_on_chip": true,
+        "dolphin_error": null,
+        "camera_yielded_to_speech": 0,
+        "staged": true,
+        "loading": false,
+        "load_s": {
+          "base": 5.36,
+          "base_taiwanese_ear": 3.71,
+          "base_taiwanese_ear_check": 1.26,
+          "dolphin": 3.62,
+          "people": 0.41,
+          "cards": 0.34,
+          "total": 9.73
+        }
+      },
+      "serving": "UGen300",
+      "speech_on_chip": true,
+      "fallback": {
+        "primary_failed": false,
+        "consecutive_errors": {},
+        "spare_ready": true,
+        "spare_error": null,
+        "recovers": true,
+        "gave_up": false,
+        "recoveries": 0,
+        "last_failure": null,
+        "hedged": {},
+        "state": "up",
+        "last_recovery_s": null,
+        "restart_failures": 0,
+        "restart_failures_in_row": 0,
+        "restarting": false,
+        "on_host_cpu": []
+      }
+    },
+    "serving": "UGen300",
+    "host_cpu_pct": 30.1,
+    "job_ms": {},
+    "job_where": {}
+  },
+  "ordinary_turns": [
+    {
+      "clip": "H001",
+      "stt_status": 200,
+      "stt_s": 1.704,
+      "text": "我才不要匯錢給你",
+      "second_ear": "我才不要會嫌給你",
+      "ears_gap": null,
+      "ears_disagree": null,
+      "stt_engine": "paraformer",
+      "stt_error": null,
+      "intent_status": 200,
+      "intent": "REFUSE",
+      "intent_by": "cpu",
+      "guard": false,
+      "intent_error": null,
+      "second_ear_with": "intent",
+      "turn_s": 1.707,
+      "answered": true
+    },
+    {
+      "clip": "H002",
+      "stt_status": 200,
+      "stt_s": 1.405,
+      "text": "不用了謝謝我沒興趣",
+      "second_ear": "不用了 謝謝 我沒興趣",
+      "ears_gap": null,
+      "ears_disagree": null,
+      "stt_engine": "paraformer",
+      "stt_error": null,
+      "intent_status": 200,
+      "intent": "REFUSE",
+      "intent_by": "cpu",
+      "guard": true,
+      "intent_error": null,
+      "second_ear_with": "intent",
+      "turn_s": 1.408,
+      "answered": true
+    },
+    {
+      "clip": "H003",
+      "stt_status": 200,
+      "stt_s": 1.942,
+      "text": "驗證碼我是不會給你的",
+      "second_ear": "驗證碼我是不會給你的",
+      "ears_gap": null,
+      "ears_disagree": null,
+      "stt_engine": "paraformer",
+      "stt_error": null,
+      "intent_status": 200,
+      "intent": "COMPLY",
+      "intent_by": "cpu",
+      "guard": false,
+      "intent_error": null,
+      "second_ear_with": "intent",
+      "turn_s": 2.459,
+      "answered": true
+    },
+    {
+      "clip": "H004",
+      "stt_status": 200,
+      "stt_s": 1.863,
+      "text": "你不要再打來了我要掛電話",
+      "second_ear": "你不要再打來了，我要掛電話",
+      "ears_gap": null,
+      "ears_disagree": null,
+      "stt_engine": "paraformer",
+      "stt_error": null,
+      "intent_status": 200,
+      "intent": "REFUSE",
+      "intent_by": "cpu",
+      "guard": true,
+      "intent_error": null,
+      "second_ear_with": "intent",
+      "turn_s": 1.866,
+      "answered": true
+    },
+    {
+      "clip": "H005",
+      "stt_status": 200,
+      "stt_s": 2.234,
+      "text": "我沒有要投資拜託不要再講了",
+      "second_ear": "我們有要投資，拜託不要再講了",
+      "ears_gap": null,
+      "ears_disagree": null,
+      "stt_engine": "paraformer",
+      "stt_error": null,
+      "intent_status": 200,
+      "intent": "COMPLY",
+      "intent_by": "cpu",
+      "guard": false,
+      "intent_error": null,
+      "second_ear_with": "intent",
+      "turn_s": 3.142,
+      "answered": true
+    },
+    {
+      "clip": "H006",
+      "stt_status": 200,
+      "stt_s": 1.324,
+      "text": "不行我不會去 atm",
+      "second_ear": "不行我不會去ATM",
+      "ears_gap": null,
+      "ears_disagree": null,
+      "stt_engine": "paraformer",
+      "stt_error": null,
+      "intent_status": 200,
+      "intent": "COMPLY",
+      "intent_by": "cpu",
+      "guard": false,
+      "intent_error": null,
+      "second_ear_with": "intent",
+      "turn_s": 2.02,
+      "answered": true
+    }
+  ],
+  "camera_ordinary": {
+    "counts": 33,
+    "counts_per_s": 1.34,
+    "served_by": {
+      "YOLOX-Tiny (UGen300, Hailo-10H, child process)": 33
+    },
+    "count_s_median": 0.301,
+    "count_s_p95": 2.718
+  },
+  "health_after_ordinary_turns": {
+    "stt_model": "Paraformer-zh · int8 (host) → Dolphin-base · HEF (UGen300) / Dolphin-small · int8 (host, Mandarin + Taiwanese) as spare if it hears nothing (zh) + Whisper-Base · INT8 (en)",
+    "llm_model": "Qwen2.5-1.5B · Q4_K_M",
+    "room_detector": "YOLOX-Tiny (UGen300, Hailo-10H, child process)",
+    "chip_watch": {
+      "readings": 2,
+      "now_c": 34.1,
+      "max_c": 34.1,
+      "hot_now": false,
+      "hot_c": 75.0,
+      "throttled_readings": 0,
+      "heartbeat_found_dead": 0,
+      "usb_scan_found_pulled": 0,
+      "known_answer_ok": null,
+      "known_answer_checks": 0,
+      "known_answer_note": null,
+      "last_error": null
+    },
+    "split": "C: CPU ear + CPU classifier; UGen300 camera + second ear",
+    "ears": {
+      "heard": 6,
+      "second_ear_in_time": 6,
+      "disagree": 1,
+      "on_chip": true
+    },
+    "chip": {
+      "classifier": "host CPU",
+      "self_test": {},
+      "context_snapshots": {},
+      "stt_chain": [
+        "Whisper-Base.hef",
+        "cpu"
+      ],
+      "startup": {
+        "taiwanese_ear_check": {
+          "secs": 1.0322,
+          "tokens": 40
+        },
+        "taiwanese_ear": "UGen300 (Hailo-10H) HEF encoder + host CPU decoder",
+        "classifier": "host CPU by design (11-30 holdout4: chip 59/100, CPU 72/100)",
+        "mandarin_check": "after ready (staged start)"
+      },
+      "base_load_s": {
+        "taiwanese_ear": 3.71,
+        "taiwanese_ear_check": 1.26
+      },
+      "process": {
+        "pid": 13524,
+        "alive": true,
+        "why_dead": null,
+        "calls": 410,
+        "start_s": 5.7,
+        "one_call_at_a_time": true,
+        "cards_on_chip": true,
+        "cards_error": null,
+        "cards_chunk": {
+          "chunk": 1,
+          "queue_size": 27,
+          "batch_size": 1
+        },
+        "dolphin_on_chip": true,
+        "dolphin_error": null,
+        "camera_yielded_to_speech": 9,
+        "staged": true,
+        "loading": false,
+        "load_s": {
+          "base": 5.36,
+          "base_taiwanese_ear": 3.71,
+          "base_taiwanese_ear_check": 1.26,
+          "dolphin": 3.62,
+          "people": 0.41,
+          "cards": 0.34,
+          "total": 9.73
+        }
+      },
+      "serving": "UGen300",
+      "speech_on_chip": true,
+      "fallback": {
+        "primary_failed": false,
+        "consecutive_errors": {
+          "transcribe_samples": 0,
+          "busy transcribe_samples": 0
+        },
+        "spare_ready": true,
+        "spare_error": null,
+        "recovers": true,
+        "gave_up": false,
+        "recoveries": 0,
+        "last_failure": null,
+        "hedged": {},
+        "state": "up",
+        "last_recovery_s": null,
+        "restart_failures": 0,
+        "restart_failures_in_row": 0,
+        "restarting": false,
+        "on_host_cpu": []
+      }
+    },
+    "serving": "UGen300"
+  },
+  "kill": [],
+  "manual_unplug": [
+    {
+      "run": 1,
+      "time": "22:39:01",
+      "waited_for_chip_s": 0.0,
+      "unplug_seen_after_ask_s": 14.1,
+      "turn_in_flight_at_unplug": {
+        "clip": "H002",
+        "stt_status": 200,
+        "stt_s": 10.404,
+        "text": "不用了謝謝我沒興趣",
+        "second_ear": "不用了 謝謝 我沒興趣",
+        "ears_gap": null,
+        "ears_disagree": null,
+        "stt_engine": "paraformer",
+        "stt_error": null,
+        "intent_status": 200,
+        "intent": "REFUSE",
+        "intent_by": "cpu",
+        "guard": true,
+        "intent_error": null,
+        "second_ear_with": "intent",
+        "turn_s": 10.407,
+        "answered": true,
+        "start_vs_unplug_s": -10.23
+      },
+      "turns_around_unplug": [
+        {
+          "clip": "H003",
+          "stt_status": 200,
+          "stt_s": 2.587,
+          "text": "驗證碼我是不會給你的",
+          "second_ear": null,
+          "ears_gap": null,
+          "ears_disagree": null,
+          "stt_engine": "paraformer",
+          "stt_error": null,
+          "intent_status": 200,
+          "intent": "COMPLY",
+          "intent_by": "cpu",
+          "guard": false,
+          "intent_error": null,
+          "turn_s": 2.59,
+          "answered": true,
+          "start_vs_unplug_s": 0.18
+        },
+        {
+          "clip": "H004",
+          "stt_status": 200,
+          "stt_s": 3.029,
+          "text": "你不要再打來了我要掛電話",
+          "second_ear": null,
+          "ears_gap": null,
+          "ears_disagree": null,
+          "stt_engine": "paraformer",
+          "stt_error": null,
+          "intent_status": 200,
+          "intent": "REFUSE",
+          "intent_by": "cpu",
+          "guard": true,
+          "intent_error": null,
+          "turn_s": 3.032,
+          "answered": true,
+          "start_vs_unplug_s": 2.77
+        }
+      ],
+      "turns_lost": 0,
+      "off_s": 106.3,
+      "back_on_chip_after_plug_s": 0.5,
+      "fallback": {
+        "primary_failed": false,
+        "consecutive_errors": {},
+        "spare_ready": true,
+        "spare_error": null,
+        "recovers": true,
+        "gave_up": false,
+        "recoveries": 1,
+        "last_failure": [
+          "22:39:08",
+          "ChipCallError('HailoCommunicationClosedException: Communication closed failure. Check server-client connection')"
+        ],
+        "hedged": {},
+        "state": "up",
+        "last_recovery_s": 113.0,
+        "restart_failures": 14,
+        "restart_failures_in_row": 0,
+        "restarting": false,
+        "on_host_cpu": []
+      },
+      "child_start_s": 7.0,
+      "camera_back_on_chip_after_plug_s": null,
+      "counts_while_unplugged": {
+        "YOLOX-Tiny (CPU, onnxruntime) (UGen300 unplugged)": 22,
+        "YOLOX-Tiny (CPU, onnxruntime) (UGen300 restarting)": 15
+      },
+      "next_turn": {
+        "clip": "H001",
+        "stt_status": 200,
+        "stt_s": 2.4,
+        "text": "我才不要匯錢給你",
+        "second_ear": "我才不要會嫌給你",
+        "ears_gap": null,
+        "ears_disagree": null,
+        "stt_engine": "paraformer",
+        "stt_error": null,
+        "intent_status": 200,
+        "intent": "REFUSE",
+        "intent_by": "cpu",
+        "guard": false,
+        "intent_error": null,
+        "second_ear_with": "intent",
+        "turn_s": 2.403,
+        "answered": true
+      },
+      "second_ear_back": true,
+      "device": {
+        "status": "OK",
+        "name": "UGen300 USB AI Accelerator (Hailo-10H)",
+        "id": "USB\\VID_0B05&PID_1D6F\\HRT-USB-001"
+      }
+    },
+    {
+      "run": 2,
+      "time": "22:41:11",
+      "waited_for_chip_s": 0.0,
+      "unplug_seen_after_ask_s": 6.7,
+      "turn_in_flight_at_unplug": {
+        "clip": "H001",
+        "stt_status": 200,
+        "stt_s": 7.467,
+        "text": "我才不要匯錢給你",
+        "second_ear": "我才不要會嫌給你",
+        "ears_gap": null,
+        "ears_disagree": null,
+        "stt_engine": "paraformer",
+        "stt_error": null,
+        "intent_status": 200,
+        "intent": "REFUSE",
+        "intent_by": "cpu",
+        "guard": false,
+        "intent_error": null,
+        "second_ear_with": "intent",
+        "turn_s": 7.47,
+        "answered": true,
+        "start_vs_unplug_s": -6.74
+      },
+      "turns_around_unplug": [
+        {
+          "clip": "H002",
+          "stt_status": 200,
+          "stt_s": 2.768,
+          "text": "不用了謝謝我沒興趣",
+          "second_ear": null,
+          "ears_gap": null,
+          "ears_disagree": null,
+          "stt_engine": "paraformer",
+          "stt_error": null,
+          "intent_status": 200,
+          "intent": "REFUSE",
+          "intent_by": "cpu",
+          "guard": true,
+          "intent_error": null,
+          "turn_s": 2.771,
+          "answered": true,
+          "start_vs_unplug_s": 0.73
+        },
+        {
+          "clip": "H003",
+          "stt_status": 200,
+          "stt_s": 2.99,
+          "text": "驗證碼我是不會給你的",
+          "second_ear": null,
+          "ears_gap": null,
+          "ears_disagree": null,
+          "stt_engine": "paraformer",
+          "stt_error": null,
+          "intent_status": 200,
+          "intent": "COMPLY",
+          "intent_by": "cpu",
+          "guard": false,
+          "intent_error": null,
+          "turn_s": 2.993,
+          "answered": true,
+          "start_vs_unplug_s": 3.5
+        }
+      ],
+      "turns_lost": 0,
+      "off_s": 51.3,
+      "back_on_chip_after_plug_s": 107.9,
+      "fallback": {
+        "primary_failed": false,
+        "consecutive_errors": {},
+        "spare_ready": true,
+        "spare_error": null,
+        "recovers": true,
+        "gave_up": false,
+        "recoveries": 2,
+        "last_failure": [
+          "22:41:14",
+          "ChipCallError('HailoCommunicationClosedException: Communication closed failure. Check server-client connection')"
+        ],
+        "hedged": {},
+        "state": "up",
+        "last_recovery_s": 162.9,
+        "restart_failures": 34,
+        "restart_failures_in_row": 0,
+        "restarting": false,
+        "on_host_cpu": []
+      },
+      "child_start_s": 8.4,
+      "camera_back_on_chip_after_plug_s": null,
+      "counts_while_unplugged": {
+        "YOLOX-Tiny (CPU, onnxruntime) (UGen300 unplugged)": 10,
+        "YOLOX-Tiny (CPU, onnxruntime) (UGen300 restarting)": 8
+      },
+      "next_turn": {
+        "clip": "H001",
+        "stt_status": 200,
+        "stt_s": 1.511,
+        "text": "我才不要匯錢給你",
+        "second_ear": "我才不要會嫌給你",
+        "ears_gap": null,
+        "ears_disagree": null,
+        "stt_engine": "paraformer",
+        "stt_error": null,
+        "intent_status": 200,
+        "intent": "REFUSE",
+        "intent_by": "cpu",
+        "guard": false,
+        "intent_error": null,
+        "second_ear_with": "intent",
+        "turn_s": 1.515,
+        "answered": true
+      },
+      "second_ear_back": true,
+      "device": {
+        "status": "OK",
+        "name": "UGen300 USB AI Accelerator (Hailo-10H)",
+        "id": "USB\\VID_0B05&PID_1D6F\\HRT-USB-001"
+      }
+    },
+    {
+      "run": 3,
+      "time": "22:44:05",
+      "waited_for_chip_s": 0.0,
+      "unplug_seen_after_ask_s": 6.8,
+      "turn_in_flight_at_unplug": {
+        "clip": "H002",
+        "stt_status": 200,
+        "stt_s": 5.731,
+        "text": "不用了謝謝我沒興趣",
+        "second_ear": "不用了 謝謝 我沒興趣",
+        "ears_gap": null,
+        "ears_disagree": null,
+        "stt_engine": "paraformer",
+        "stt_error": null,
+        "intent_status": 200,
+        "intent": "REFUSE",
+        "intent_by": "cpu",
+        "guard": true,
+        "intent_error": null,
+        "second_ear_with": "intent",
+        "turn_s": 5.734,
+        "answered": true,
+        "start_vs_unplug_s": -3.75
+      },
+      "turns_around_unplug": [
+        {
+          "clip": "H002",
+          "stt_status": 200,
+          "stt_s": 5.731,
+          "text": "不用了謝謝我沒興趣",
+          "second_ear": "不用了 謝謝 我沒興趣",
+          "ears_gap": null,
+          "ears_disagree": null,
+          "stt_engine": "paraformer",
+          "stt_error": null,
+          "intent_status": 200,
+          "intent": "REFUSE",
+          "intent_by": "cpu",
+          "guard": true,
+          "intent_error": null,
+          "second_ear_with": "intent",
+          "turn_s": 5.734,
+          "answered": true,
+          "start_vs_unplug_s": -3.75
+        },
+        {
+          "clip": "H003",
+          "stt_status": 200,
+          "stt_s": 2.761,
+          "text": "驗證碼我是不會給你的",
+          "second_ear": null,
+          "ears_gap": null,
+          "ears_disagree": null,
+          "stt_engine": "paraformer",
+          "stt_error": null,
+          "intent_status": 200,
+          "intent": "COMPLY",
+          "intent_by": "cpu",
+          "guard": false,
+          "intent_error": null,
+          "turn_s": 2.764,
+          "answered": true,
+          "start_vs_unplug_s": 1.98
+        },
+        {
+          "clip": "H004",
+          "stt_status": 200,
+          "stt_s": 2.99,
+          "text": "你不要再打來了我要掛電話",
+          "second_ear": null,
+          "ears_gap": null,
+          "ears_disagree": null,
+          "stt_engine": "paraformer",
+          "stt_error": null,
+          "intent_status": 200,
+          "intent": "REFUSE",
+          "intent_by": "cpu",
+          "guard": true,
+          "intent_error": null,
+          "turn_s": 2.993,
+          "answered": true,
+          "start_vs_unplug_s": 4.74
+        }
+      ],
+      "turns_lost": 0,
+      "off_s": 107.9,
+      "back_on_chip_after_plug_s": 1.6,
+      "fallback": {
+        "primary_failed": false,
+        "consecutive_errors": {},
+        "spare_ready": true,
+        "spare_error": null,
+        "recovers": true,
+        "gave_up": false,
+        "recoveries": 3,
+        "last_failure": [
+          "22:44:09",
+          "ChipCallError('HailoCommunicationClosedException: Communication closed failure. Check server-client connection')"
+        ],
+        "hedged": {},
+        "state": "up",
+        "last_recovery_s": 111.5,
+        "restart_failures": 47,
+        "restart_failures_in_row": 0,
+        "restarting": false,
+        "on_host_cpu": []
+      },
+      "child_start_s": 10.2,
+      "camera_back_on_chip_after_plug_s": null,
+      "counts_while_unplugged": {
+        "YOLOX-Tiny (CPU, onnxruntime) (UGen300 unplugged)": 23,
+        "YOLOX-Tiny (CPU, onnxruntime) (UGen300 restarting)": 14
+      },
+      "next_turn": {
+        "clip": "H001",
+        "stt_status": 200,
+        "stt_s": 2.836,
+        "text": "我才不要匯錢給你",
+        "second_ear": "我才不要會嫌給你",
+        "ears_gap": null,
+        "ears_disagree": null,
+        "stt_engine": "paraformer",
+        "stt_error": null,
+        "intent_status": 200,
+        "intent": "REFUSE",
+        "intent_by": "cpu",
+        "guard": false,
+        "intent_error": null,
+        "second_ear_with": "intent",
+        "turn_s": 2.838,
+        "answered": true
+      },
+      "second_ear_back": true,
+      "device": {
+        "status": "OK",
+        "name": "UGen300 USB AI Accelerator (Hailo-10H)",
+        "id": "USB\\VID_0B05&PID_1D6F\\HRT-USB-001"
+      }
+    }
+  ],
+  "health_at_end": {
+    "engine": "local-ai",
+    "llm": true,
+    "stt": true,
+    "device": "CPU",
+    "stt_model": "Paraformer-zh · int8 (host) → Dolphin-base · HEF (UGen300) / Dolphin-small · int8 (host, Mandarin + Taiwanese) as spare if it hears nothing (zh) + Whisper-Base · INT8 (en)",
+    "llm_model": "Qwen2.5-1.5B · Q4_K_M",
+    "fell_back_to_cpu": false,
+    "loading": false,
+    "load_error": null,
+    "stt_compare": false,
+    "stt_compare_paraformer": false,
+    "room": true,
+    "room_detector": "YOLOX-Tiny (UGen300, Hailo-10H, child process)",
+    "room_lock": "one call at a time",
+    "room_error": null,
+    "save_dir": false,
+    "room_cards": {
+      "model": "v2",
+      "finder": "card YOLOX-Tiny v2 (UGen300, Hailo-10H, child process)",
+      "on_chip_now": true,
+      "last_count_on_chip": true,
+      "chip_failed_for_good": false,
+      "last_served_by": "card YOLOX-Tiny v2 (UGen300, Hailo-10H, child process)",
+      "counts_by": {
+        "cpu (chip busy)": 11,
+        "chip": 61,
+        "cpu (chip unplugged)": 83,
+        "cpu (chip restarting)": 57
+      },
+      "budget_s": 0.9
+    },
+    "chip_watch": {
+      "readings": 6,
+      "now_c": 32.5,
+      "max_c": 34.3,
+      "hot_now": false,
+      "hot_c": 75.0,
+      "throttled_readings": 0,
+      "heartbeat_found_dead": 0,
+      "usb_scan_found_pulled": 0,
+      "known_answer_ok": null,
+      "known_answer_checks": 0,
+      "known_answer_note": null,
+      "last_error": null
+    },
+    "threads": 6,
+    "fallback_ear": {
+      "heard": 20,
+      "second_used": 0,
+      "second_ran": 20
+    },
+    "dolphin": {
+      "switch": "on (default when the pack is there; ROBINSAVE_DOLPHIN_ON_CHIP=0 turns it off)",
+      "serving": "UGen300",
+      "why_not_chip": null,
+      "served": {
+        "chip": 14,
+        "cpu": 6
+      },
+      "cpu_why": {
+        "chip restarting": 6
+      },
+      "chip_s_median": 0.5063,
+      "chip_s_p95": 0.6055,
+      "chip_load_error": null,
+      "chip_check": {
+        "secs": 0.5232,
+        "chip_s": 0.3886,
+        "chars": 41
+      },
+      "last_error": null,
+      "cpu_spare": "Dolphin-small · int8 (host, Mandarin + Taiwanese)"
+    },
+    "split": "C: CPU ear + CPU classifier; UGen300 camera + second ear",
+    "ears": {
+      "heard": 20,
+      "second_ear_in_time": 14,
+      "disagree": 7,
+      "on_chip": true
+    },
+    "chip": {
+      "classifier": "host CPU",
+      "self_test": {},
+      "context_snapshots": {},
+      "stt_chain": [
+        "Whisper-Base.hef",
+        "cpu"
+      ],
+      "startup": {
+        "taiwanese_ear_check": {
+          "secs": 1.1898,
+          "tokens": 40
+        },
+        "taiwanese_ear": "UGen300 (Hailo-10H) HEF encoder + host CPU decoder",
+        "classifier": "host CPU by design (11-30 holdout4: chip 59/100, CPU 72/100)",
+        "mandarin_check": "after ready (staged start)"
+      },
+      "base_load_s": {
+        "taiwanese_ear": 6.09,
+        "taiwanese_ear_check": 1.39
+      },
+      "process": {
+        "pid": 2620,
+        "alive": true,
+        "why_dead": null,
+        "calls": 122,
+        "start_s": 10.2,
+        "one_call_at_a_time": true,
+        "cards_on_chip": true,
+        "cards_error": null,
+        "cards_chunk": {
+          "chunk": 1,
+          "queue_size": 27,
+          "batch_size": 1
+        },
+        "dolphin_on_chip": true,
+        "dolphin_error": null,
+        "camera_yielded_to_speech": 0,
+        "staged": true,
+        "loading": false,
+        "load_s": {
+          "base": 9.09,
+          "base_taiwanese_ear": 6.09,
+          "base_taiwanese_ear_check": 1.39,
+          "dolphin": 2.56,
+          "people": 0.28,
+          "cards": 0.27,
+          "total": 12.23
+        }
+      },
+      "serving": "UGen300",
+      "speech_on_chip": true,
+      "fallback": {
+        "primary_failed": false,
+        "consecutive_errors": {
+          "transcribe_samples": 0,
+          "busy transcribe_samples": 0
+        },
+        "spare_ready": true,
+        "spare_error": null,
+        "recovers": true,
+        "gave_up": false,
+        "recoveries": 3,
+        "last_failure": [
+          "22:44:09",
+          "ChipCallError('HailoCommunicationClosedException: Communication closed failure. Check server-client connection')"
+        ],
+        "hedged": {},
+        "state": "up",
+        "last_recovery_s": 111.5,
+        "restart_failures": 47,
+        "restart_failures_in_row": 0,
+        "restarting": false,
+        "on_host_cpu": []
+      }
+    },
+    "serving": "UGen300",
+    "host_cpu_pct": 60.4,
+    "job_ms": {
+      "people": 23.8,
+      "ear": 505.2,
+      "dolphin": 1169.3,
+      "cards": 199.1
+    },
+    "job_where": {
+      "people": "chip",
+      "ear": "chip",
+      "dolphin": "chip",
+      "cards": "chip"
+    }
+  },
+  "camera_whole_session": {
+    "counts": 212,
+    "counts_per_s": 0.47,
+    "served_by": {
+      "YOLOX-Tiny (CPU, onnxruntime) (UGen300 busy)": 2,
+      "YOLOX-Tiny (UGen300, Hailo-10H, child process)": 71,
+      "YOLOX-Tiny (CPU, onnxruntime) (UGen300 unplugged)": 83,
+      "YOLOX-Tiny (CPU, onnxruntime) (UGen300 restarting)": 56
+    },
+    "count_s_median": 2.608,
+    "count_s_p95": 3.756
+  },
+  "camera_log": {
+    "columns": [
+      "s_after_launch",
+      "served_by",
+      "count_s",
+      "http_status"
+    ],
+    "rows": [
+      [
+        27.16,
+        "cpu (chip busy)",
+        2.661,
+        200
+      ],
+      [
+        29.82,
+        "chip",
+        0.317,
+        200
+      ],
+      [
+        30.14,
+        "chip",
+        0.301,
+        200
+      ],
+      [
+        30.44,
+        "chip",
+        0.316,
+        200
+      ],
+      [
+        30.76,
+        "chip",
+        2.338,
+        200
+      ],
+      [
+        33.09,
+        "chip",
+        0.303,
+        200
+      ],
+      [
+        33.4,
+        "chip",
+        0.286,
+        200
+      ],
+      [
+        33.68,
+        "chip",
+        0.279,
+        200
+      ],
+      [
+        33.96,
+        "chip",
+        3.09,
+        200
+      ],
+      [
+        37.05,
+        "chip",
+        0.294,
+        200
+      ],
+      [
+        37.35,
+        "chip",
+        0.282,
+        200
+      ],
+      [
+        37.63,
+        "chip",
+        0.315,
+        200
+      ],
+      [
+        37.94,
+        "chip",
+        0.283,
+        200
+      ],
+      [
+        38.23,
+        "chip",
+        0.306,
+        200
+      ],
+      [
+        38.53,
+        "chip",
+        2.718,
+        200
+      ],
+      [
+        41.25,
+        "chip",
+        0.298,
+        200
+      ],
+      [
+        41.55,
+        "chip",
+        0.335,
+        200
+      ],
+      [
+        41.88,
+        "chip",
+        0.28,
+        200
+      ],
+      [
+        42.17,
+        "chip",
+        0.288,
+        200
+      ],
+      [
+        42.45,
+        "chip",
+        2.783,
+        200
+      ],
+      [
+        45.24,
+        "chip",
+        0.426,
+        200
+      ],
+      [
+        45.66,
+        "chip",
+        0.329,
+        200
+      ],
+      [
+        45.99,
+        "chip",
+        0.28,
+        200
+      ],
+      [
+        46.27,
+        "chip",
+        0.281,
+        200
+      ],
+      [
+        46.55,
+        "chip",
+        0.29,
+        200
+      ],
+      [
+        46.84,
+        "chip",
+        0.393,
+        200
+      ],
+      [
+        47.24,
+        "chip",
+        0.383,
+        200
+      ],
+      [
+        47.62,
+        "chip",
+        2.31,
+        200
+      ],
+      [
+        49.93,
+        "chip",
+        0.288,
+        200
+      ],
+      [
+        50.22,
+        "chip",
+        0.298,
+        200
+      ],
+      [
+        50.51,
+        "chip",
+        0.298,
+        200
+      ],
+      [
+        50.81,
+        "chip",
+        0.28,
+        200
+      ],
+      [
+        51.09,
+        "chip",
+        0.304,
+        200
+      ],
+      [
+        51.4,
+        "chip",
+        0.279,
+        200
+      ],
+      [
+        51.68,
+        "chip",
+        2.711,
+        200
+      ],
+      [
+        54.39,
+        "chip",
+        0.509,
+        200
+      ],
+      [
+        54.9,
+        "chip",
+        0.44,
+        200
+      ],
+      [
+        55.34,
+        "chip",
+        3.756,
+        200
+      ],
+      [
+        59.09,
+        "YOLOX-Tiny (CPU, onnxruntime) (UGen300 u",
+        3.524,
+        200
+      ],
+      [
+        62.62,
+        "YOLOX-Tiny (CPU, onnxruntime) (UGen300 u",
+        2.841,
+        200
+      ],
+      [
+        65.46,
+        "YOLOX-Tiny (CPU, onnxruntime) (UGen300 u",
+        3.038,
+        200
+      ],
+      [
+        68.49,
+        "YOLOX-Tiny (CPU, onnxruntime) (UGen300 u",
+        3.311,
+        200
+      ],
+      [
+        71.8,
+        "YOLOX-Tiny (CPU, onnxruntime) (UGen300 u",
+        2.399,
+        200
+      ],
+      [
+        74.2,
+        "YOLOX-Tiny (CPU, onnxruntime) (UGen300 u",
+        2.202,
+        200
+      ],
+      [
+        76.41,
+        "YOLOX-Tiny (CPU, onnxruntime) (UGen300 u",
+        2.136,
+        200
+      ],
+      [
+        78.54,
+        "YOLOX-Tiny (CPU, onnxruntime) (UGen300 u",
+        2.26,
+        200
+      ],
+      [
+        80.8,
+        "YOLOX-Tiny (CPU, onnxruntime) (UGen300 u",
+        2.239,
+        200
+      ],
+      [
+        83.04,
+        "YOLOX-Tiny (CPU, onnxruntime) (UGen300 u",
+        2.207,
+        200
+      ],
+      [
+        85.25,
+        "YOLOX-Tiny (CPU, onnxruntime) (UGen300 u",
+        2.658,
+        200
+      ],
+      [
+        87.91,
+        "YOLOX-Tiny (CPU, onnxruntime) (UGen300 u",
+        2.561,
+        200
+      ],
+      [
+        90.47,
+        "YOLOX-Tiny (CPU, onnxruntime) (UGen300 u",
+        2.595,
+        200
+      ],
+      [
+        93.06,
+        "YOLOX-Tiny (CPU, onnxruntime) (UGen300 u",
+        4.167,
+        200
+      ],
+      [
+        97.23,
+        "YOLOX-Tiny (CPU, onnxruntime) (UGen300 r",
+        2.809,
+        200
+      ],
+      [
+        100.04,
+        "YOLOX-Tiny (CPU, onnxruntime) (UGen300 r",
+        3.027,
+        200
+      ],
+      [
+        103.06,
+        "YOLOX-Tiny (CPU, onnxruntime) (UGen300 r",
+        2.709,
+        200
+      ],
+      [
+        105.77,
+        "YOLOX-Tiny (CPU, onnxruntime) (UGen300 r",
+        2.754,
+        200
+      ],
+      [
+        108.53,
+        "YOLOX-Tiny (CPU, onnxruntime) (UGen300 r",
+        3.059,
+        200
+      ],
+      [
+        111.59,
+        "YOLOX-Tiny (CPU, onnxruntime) (UGen300 r",
+        3.762,
+        200
+      ],
+      [
+        115.35,
+        "YOLOX-Tiny (CPU, onnxruntime) (UGen300 r",
+        3.883,
+        200
+      ],
+      [
+        119.23,
+        "YOLOX-Tiny (CPU, onnxruntime) (UGen300 u",
+        2.822,
+        200
+      ],
+      [
+        122.05,
+        "YOLOX-Tiny (CPU, onnxruntime) (UGen300 u",
+        2.536,
+        200
+      ],
+      [
+        124.59,
+        "YOLOX-Tiny (CPU, onnxruntime) (UGen300 u",
+        2.585,
+        200
+      ],
+      [
+        127.17,
+        "YOLOX-Tiny (CPU, onnxruntime) (UGen300 u",
+        2.511,
+        200
+      ],
+      [
+        129.69,
+        "YOLOX-Tiny (CPU, onnxruntime) (UGen300 u",
+        2.893,
+        200
+      ],
+      [
+        132.58,
+        "YOLOX-Tiny (CPU, onnxruntime) (UGen300 u",
+        2.607,
+        200
+      ],
+      [
+        135.19,
+        "YOLOX-Tiny (CPU, onnxruntime) (UGen300 u",
+        2.493,
+        200
+      ],
+      [
+        137.68,
+        "YOLOX-Tiny (CPU, onnxruntime) (UGen300 u",
+        2.644,
+        200
+      ],
+      [
+        140.32,
+        "YOLOX-Tiny (CPU, onnxruntime) (UGen300 u",
+        2.597,
+        200
+      ],
+      [
+        142.92,
+        "YOLOX-Tiny (CPU, onnxruntime) (UGen300 u",
+        2.546,
+        200
+      ],
+      [
+        145.47,
+        "YOLOX-Tiny (CPU, onnxruntime) (UGen300 u",
+        3.158,
+        200
+      ],
+      [
+        148.62,
+        "YOLOX-Tiny (CPU, onnxruntime) (UGen300 r",
+        3.435,
+        200
+      ],
+      [
+        152.06,
+        "YOLOX-Tiny (CPU, onnxruntime) (UGen300 r",
+        2.854,
+        200
+      ],
+      [
+        154.91,
+        "YOLOX-Tiny (CPU, onnxruntime) (UGen300 r",
+        2.897,
+        200
+      ],
+      [
+        157.81,
+        "YOLOX-Tiny (CPU, onnxruntime) (UGen300 r",
+        2.718,
+        200
+      ],
+      [
+        160.53,
+        "YOLOX-Tiny (CPU, onnxruntime) (UGen300 r",
+        3.522,
+        200
+      ],
+      [
+        164.05,
+        "YOLOX-Tiny (CPU, onnxruntime) (UGen300 r",
+        3.239,
+        200
+      ],
+      [
+        167.29,
+        "YOLOX-Tiny (CPU, onnxruntime) (UGen300 r",
+        2.683,
+        200
+      ],
+      [
+        169.97,
+        "YOLOX-Tiny (CPU, onnxruntime) (UGen300 r",
+        2.927,
+        200
+      ],
+      [
+        172.9,
+        "YOLOX-Tiny (CPU, onnxruntime) (UGen300 r",
+        2.276,
+        200
+      ],
+      [
+        175.18,
+        "chip",
+        2.903,
+        200
+      ],
+      [
+        178.08,
+        "chip",
+        0.493,
+        200
+      ],
+      [
+        178.57,
+        "chip",
+        0.291,
+        200
+      ],
+      [
+        178.86,
+        "chip",
+        0.289,
+        200
+      ],
+      [
+        179.15,
+        "chip",
+        0.288,
+        200
+      ],
+      [
+        179.44,
+        "chip",
+        0.311,
+        200
+      ],
+      [
+        179.75,
+        "chip",
+        0.304,
+        200
+      ],
+      [
+        180.05,
+        "chip",
+        0.295,
+        200
+      ],
+      [
+        180.35,
+        "chip",
+        0.367,
+        200
+      ],
+      [
+        180.72,
+        "chip",
+        0.292,
+        200
+      ],
+      [
+        181.01,
+        "chip",
+        0.289,
+        200
+      ],
+      [
+        181.3,
+        "chip",
+        0.293,
+        200
+      ],
+      [
+        181.59,
+        "chip",
+        2.993,
+        200
+      ],
+      [
+        184.58,
+        "YOLOX-Tiny (CPU, onnxruntime) (UGen300 u",
+        3.881,
+        200
+      ],
+      [
+        188.46,
+        "YOLOX-Tiny (CPU, onnxruntime) (UGen300 u",
+        3.235,
+        200
+      ],
+      [
+        191.7,
+        "YOLOX-Tiny (CPU, onnxruntime) (UGen300 u",
+        3.271,
+        200
+      ],
+      [
+        194.97,
+        "YOLOX-Tiny (CPU, onnxruntime) (UGen300 u",
+        2.416,
+        200
+      ],
+      [
+        197.39,
+        "YOLOX-Tiny (CPU, onnxruntime) (UGen300 u",
+        2.387,
+        200
+      ],
+      [
+        199.77,
+        "YOLOX-Tiny (CPU, onnxruntime) (UGen300 u",
+        2.158,
+        200
+      ],
+      [
+        201.93,
+        "YOLOX-Tiny (CPU, onnxruntime) (UGen300 u",
+        2.224,
+        200
+      ],
+      [
+        204.16,
+        "YOLOX-Tiny (CPU, onnxruntime) (UGen300 u",
+        2.177,
+        200
+      ],
+      [
+        206.33,
+        "YOLOX-Tiny (CPU, onnxruntime) (UGen300 u",
+        2.182,
+        200
+      ],
+      [
+        208.52,
+        "YOLOX-Tiny (CPU, onnxruntime) (UGen300 u",
+        2.65,
+        200
+      ],
+      [
+        211.17,
+        "YOLOX-Tiny (CPU, onnxruntime) (UGen300 u",
+        2.565,
+        200
+      ],
+      [
+        213.73,
+        "YOLOX-Tiny (CPU, onnxruntime) (UGen300 u",
+        3.054,
+        200
+      ],
+      [
+        216.78,
+        "YOLOX-Tiny (CPU, onnxruntime) (UGen300 r",
+        3.21,
+        200
+      ],
+      [
+        219.99,
+        "YOLOX-Tiny (CPU, onnxruntime) (UGen300 r",
+        3.035,
+        200
+      ],
+      [
+        223.03,
+        "YOLOX-Tiny (CPU, onnxruntime) (UGen300 r",
+        2.694,
+        200
+      ],
+      [
+        225.72,
+        "YOLOX-Tiny (CPU, onnxruntime) (UGen300 r",
+        2.59,
+        200
+      ],
+      [
+        228.31,
+        "YOLOX-Tiny (CPU, onnxruntime) (UGen300 r",
+        2.916,
+        200
+      ],
+      [
+        231.23,
+        "YOLOX-Tiny (CPU, onnxruntime) (UGen300 r",
+        2.794,
+        200
+      ],
+      [
+        234.02,
+        "YOLOX-Tiny (CPU, onnxruntime) (UGen300 r",
+        2.685,
+        200
+      ],
+      [
+        236.71,
+        "YOLOX-Tiny (CPU, onnxruntime) (UGen300 r",
+        3.626,
+        200
+      ],
+      [
+        240.33,
+        "YOLOX-Tiny (CPU, onnxruntime) (UGen300 u",
+        3.191,
+        200
+      ],
+      [
+        243.52,
+        "YOLOX-Tiny (CPU, onnxruntime) (UGen300 u",
+        2.628,
+        200
+      ],
+      [
+        246.15,
+        "YOLOX-Tiny (CPU, onnxruntime) (UGen300 u",
+        2.638,
+        200
+      ],
+      [
+        248.79,
+        "YOLOX-Tiny (CPU, onnxruntime) (UGen300 u",
+        2.668,
+        200
+      ],
+      [
+        251.46,
+        "YOLOX-Tiny (CPU, onnxruntime) (UGen300 u",
+        3.186,
+        200
+      ],
+      [
+        254.64,
+        "YOLOX-Tiny (CPU, onnxruntime) (UGen300 u",
+        2.624,
+        200
+      ],
+      [
+        257.27,
+        "YOLOX-Tiny (CPU, onnxruntime) (UGen300 u",
+        2.555,
+        200
+      ],
+      [
+        259.82,
+        "YOLOX-Tiny (CPU, onnxruntime) (UGen300 u",
+        2.609,
+        200
+      ],
+      [
+        262.43,
+        "YOLOX-Tiny (CPU, onnxruntime) (UGen300 u",
+        2.786,
+        200
+      ],
+      [
+        265.22,
+        "YOLOX-Tiny (CPU, onnxruntime) (UGen300 u",
+        2.602,
+        200
+      ],
+      [
+        267.82,
+        "YOLOX-Tiny (CPU, onnxruntime) (UGen300 u",
+        2.674,
+        200
+      ],
+      [
+        270.49,
+        "YOLOX-Tiny (CPU, onnxruntime) (UGen300 u",
+        3.513,
+        200
+      ],
+      [
+        274.01,
+        "YOLOX-Tiny (CPU, onnxruntime) (UGen300 r",
+        2.844,
+        200
+      ],
+      [
+        276.85,
+        "YOLOX-Tiny (CPU, onnxruntime) (UGen300 r",
+        2.911,
+        200
+      ],
+      [
+        279.76,
+        "YOLOX-Tiny (CPU, onnxruntime) (UGen300 r",
+        2.849,
+        200
+      ],
+      [
+        282.61,
+        "YOLOX-Tiny (CPU, onnxruntime) (UGen300 r",
+        2.995,
+        200
+      ],
+      [
+        285.61,
+        "YOLOX-Tiny (CPU, onnxruntime) (UGen300 r",
+        2.958,
+        200
+      ],
+      [
+        288.56,
+        "YOLOX-Tiny (CPU, onnxruntime) (UGen300 r",
+        3.086,
+        200
+      ],
+      [
+        291.65,
+        "YOLOX-Tiny (CPU, onnxruntime) (UGen300 r",
+        4.332,
+        200
+      ],
+      [
+        295.98,
+        "YOLOX-Tiny (CPU, onnxruntime) (UGen300 u",
+        2.949,
+        200
+      ],
+      [
+        298.93,
+        "YOLOX-Tiny (CPU, onnxruntime) (UGen300 u",
+        2.559,
+        200
+      ],
+      [
+        301.49,
+        "YOLOX-Tiny (CPU, onnxruntime) (UGen300 u",
+        2.7,
+        200
+      ],
+      [
+        304.19,
+        "YOLOX-Tiny (CPU, onnxruntime) (UGen300 u",
+        3.232,
+        200
+      ],
+      [
+        307.42,
+        "YOLOX-Tiny (CPU, onnxruntime) (UGen300 u",
+        2.605,
+        200
+      ],
+      [
+        310.03,
+        "YOLOX-Tiny (CPU, onnxruntime) (UGen300 u",
+        2.579,
+        200
+      ],
+      [
+        312.61,
+        "YOLOX-Tiny (CPU, onnxruntime) (UGen300 u",
+        2.521,
+        200
+      ],
+      [
+        315.13,
+        "YOLOX-Tiny (CPU, onnxruntime) (UGen300 u",
+        2.843,
+        200
+      ],
+      [
+        317.97,
+        "YOLOX-Tiny (CPU, onnxruntime) (UGen300 u",
+        2.575,
+        200
+      ],
+      [
+        320.54,
+        "YOLOX-Tiny (CPU, onnxruntime) (UGen300 u",
+        2.677,
+        200
+      ],
+      [
+        323.22,
+        "YOLOX-Tiny (CPU, onnxruntime) (UGen300 u",
+        3.415,
+        200
+      ],
+      [
+        326.64,
+        "YOLOX-Tiny (CPU, onnxruntime) (UGen300 r",
+        3.312,
+        200
+      ],
+      [
+        329.95,
+        "YOLOX-Tiny (CPU, onnxruntime) (UGen300 r",
+        3.159,
+        200
+      ],
+      [
+        333.11,
+        "YOLOX-Tiny (CPU, onnxruntime) (UGen300 r",
+        2.823,
+        200
+      ],
+      [
+        335.93,
+        "YOLOX-Tiny (CPU, onnxruntime) (UGen300 r",
+        2.634,
+        200
+      ],
+      [
+        338.56,
+        "YOLOX-Tiny (CPU, onnxruntime) (UGen300 r",
+        4.21,
+        200
+      ],
+      [
+        342.77,
+        "YOLOX-Tiny (CPU, onnxruntime) (UGen300 r",
+        2.74,
+        200
+      ],
+      [
+        345.51,
+        "YOLOX-Tiny (CPU, onnxruntime) (UGen300 r",
+        2.971,
+        200
+      ],
+      [
+        348.49,
+        "YOLOX-Tiny (CPU, onnxruntime) (UGen300 r",
+        1.898,
+        200
+      ],
+      [
+        350.38,
+        "YOLOX-Tiny (CPU, onnxruntime) (UGen300 r",
+        2.49,
+        200
+      ],
+      [
+        352.87,
+        "chip",
+        0.357,
+        200
+      ],
+      [
+        353.23,
+        "chip",
+        0.29,
+        200
+      ],
+      [
+        353.52,
+        "chip",
+        0.299,
+        200
+      ],
+      [
+        353.82,
+        "chip",
+        0.29,
+        200
+      ],
+      [
+        354.11,
+        "chip",
+        0.295,
+        200
+      ],
+      [
+        354.4,
+        "chip",
+        0.305,
+        200
+      ],
+      [
+        354.71,
+        "chip",
+        0.282,
+        200
+      ],
+      [
+        354.99,
+        "chip",
+        0.295,
+        200
+      ],
+      [
+        355.29,
+        "chip",
+        0.288,
+        200
+      ],
+      [
+        355.57,
+        "chip",
+        0.315,
+        200
+      ],
+      [
+        355.89,
+        "chip",
+        2.725,
+        200
+      ],
+      [
+        358.61,
+        "chip",
+        0.4,
+        200
+      ],
+      [
+        359.01,
+        "cpu (chip busy)",
+        4.734,
+        200
+      ],
+      [
+        363.75,
+        "YOLOX-Tiny (CPU, onnxruntime) (UGen300 u",
+        3.239,
+        200
+      ],
+      [
+        366.99,
+        "YOLOX-Tiny (CPU, onnxruntime) (UGen300 u",
+        3.301,
+        200
+      ],
+      [
+        370.29,
+        "YOLOX-Tiny (CPU, onnxruntime) (UGen300 u",
+        2.347,
+        200
+      ],
+      [
+        372.63,
+        "YOLOX-Tiny (CPU, onnxruntime) (UGen300 u",
+        2.319,
+        200
+      ],
+      [
+        374.95,
+        "YOLOX-Tiny (CPU, onnxruntime) (UGen300 u",
+        2.189,
+        200
+      ],
+      [
+        377.14,
+        "YOLOX-Tiny (CPU, onnxruntime) (UGen300 u",
+        2.204,
+        200
+      ],
+      [
+        379.35,
+        "YOLOX-Tiny (CPU, onnxruntime) (UGen300 u",
+        2.165,
+        200
+      ],
+      [
+        381.51,
+        "YOLOX-Tiny (CPU, onnxruntime) (UGen300 u",
+        2.493,
+        200
+      ],
+      [
+        384.01,
+        "YOLOX-Tiny (CPU, onnxruntime) (UGen300 u",
+        2.64,
+        200
+      ],
+      [
+        386.64,
+        "YOLOX-Tiny (CPU, onnxruntime) (UGen300 u",
+        2.582,
+        200
+      ],
+      [
+        389.23,
+        "YOLOX-Tiny (CPU, onnxruntime) (UGen300 u",
+        3.21,
+        200
+      ],
+      [
+        392.44,
+        "YOLOX-Tiny (CPU, onnxruntime) (UGen300 r",
+        2.837,
+        200
+      ],
+      [
+        395.27,
+        "YOLOX-Tiny (CPU, onnxruntime) (UGen300 r",
+        3.169,
+        200
+      ],
+      [
+        398.44,
+        "YOLOX-Tiny (CPU, onnxruntime) (UGen300 r",
+        2.816,
+        200
+      ],
+      [
+        401.26,
+        "YOLOX-Tiny (CPU, onnxruntime) (UGen300 r",
+        2.844,
+        200
+      ],
+      [
+        404.1,
+        "YOLOX-Tiny (CPU, onnxruntime) (UGen300 r",
+        2.852,
+        200
+      ],
+      [
+        406.95,
+        "YOLOX-Tiny (CPU, onnxruntime) (UGen300 r",
+        2.779,
+        200
+      ],
+      [
+        409.73,
+        "YOLOX-Tiny (CPU, onnxruntime) (UGen300 r",
+        3.295,
+        200
+      ],
+      [
+        413.03,
+        "YOLOX-Tiny (CPU, onnxruntime) (UGen300 u",
+        3.323,
+        200
+      ],
+      [
+        416.35,
+        "YOLOX-Tiny (CPU, onnxruntime) (UGen300 u",
+        2.675,
+        200
+      ],
+      [
+        419.03,
+        "YOLOX-Tiny (CPU, onnxruntime) (UGen300 u",
+        2.597,
+        200
+      ],
+      [
+        421.62,
+        "YOLOX-Tiny (CPU, onnxruntime) (UGen300 u",
+        2.623,
+        200
+      ],
+      [
+        424.25,
+        "YOLOX-Tiny (CPU, onnxruntime) (UGen300 u",
+        3.162,
+        200
+      ],
+      [
+        427.41,
+        "YOLOX-Tiny (CPU, onnxruntime) (UGen300 u",
+        2.599,
+        200
+      ],
+      [
+        430.01,
+        "YOLOX-Tiny (CPU, onnxruntime) (UGen300 u",
+        2.628,
+        200
+      ],
+      [
+        432.64,
+        "YOLOX-Tiny (CPU, onnxruntime) (UGen300 u",
+        2.603,
+        200
+      ],
+      [
+        435.24,
+        "YOLOX-Tiny (CPU, onnxruntime) (UGen300 u",
+        2.651,
+        200
+      ],
+      [
+        437.89,
+        "YOLOX-Tiny (CPU, onnxruntime) (UGen300 u",
+        2.675,
+        200
+      ],
+      [
+        440.57,
+        "YOLOX-Tiny (CPU, onnxruntime) (UGen300 u",
+        3.181,
+        200
+      ],
+      [
+        443.75,
+        "YOLOX-Tiny (CPU, onnxruntime) (UGen300 u",
+        3.756,
+        200
+      ],
+      [
+        447.5,
+        "YOLOX-Tiny (CPU, onnxruntime) (UGen300 r",
+        3.903,
+        200
+      ],
+      [
+        451.41,
+        "YOLOX-Tiny (CPU, onnxruntime) (UGen300 r",
+        4.173,
+        200
+      ],
+      [
+        455.58,
+        "YOLOX-Tiny (CPU, onnxruntime) (UGen300 r",
+        2.755,
+        200
+      ],
+      [
+        458.33,
+        "YOLOX-Tiny (CPU, onnxruntime) (UGen300 r",
+        2.943,
+        200
+      ],
+      [
+        461.28,
+        "YOLOX-Tiny (CPU, onnxruntime) (UGen300 r",
+        4.241,
+        200
+      ],
+      [
+        465.52,
+        "YOLOX-Tiny (CPU, onnxruntime) (UGen300 r",
+        4.91,
+        200
+      ],
+      [
+        470.43,
+        "YOLOX-Tiny (CPU, onnxruntime) (UGen300 r",
+        3.055,
+        200
+      ],
+      [
+        473.48,
+        "YOLOX-Tiny (CPU, onnxruntime) (UGen300 r",
+        3.046,
+        200
+      ],
+      [
+        476.53,
+        "YOLOX-Tiny (CPU, onnxruntime) (UGen300 r",
+        2.66,
+        200
+      ],
+      [
+        479.19,
+        "chip",
+        0.519,
+        200
+      ],
+      [
+        479.71,
+        "chip",
+        0.296,
+        200
+      ],
+      [
+        480.0,
+        "chip",
+        0.289,
+        200
+      ],
+      [
+        480.29,
+        "chip",
+        0.32,
+        200
+      ],
+      [
+        480.61,
+        "chip",
+        0.295,
+        200
+      ],
+      [
+        480.91,
+        "chip",
+        0.292,
+        200
+      ],
+      [
+        481.2,
+        "chip",
+        0.294,
+        200
+      ],
+      [
+        481.49,
+        "chip",
+        0.296,
+        200
+      ],
+      [
+        481.79,
+        "chip",
+        0.291,
+        200
+      ]
+    ]
+  },
+  "close": {
+    "server_exit_code": 0,
+    "device_after": {
+      "status": "OK",
+      "name": "UGen300 USB AI Accelerator (Hailo-10H)",
+      "id": "USB\\VID_0B05&PID_1D6F\\HRT-USB-001"
+    }
+  }
+}

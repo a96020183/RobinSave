@@ -1,0 +1,380 @@
+{"clock":"23:33:58.655","mode":"count","start":true,"check":"n","photo_hold_s":25}
+{"clock":"23:33:58.675","mode":"count","change":{"step":"standby","k":"ok","head":"UGen300 ready","fig":"","pp":"","note":"","plug":"","rewind":false,"check":false,"stop":false,"cpuTop":"3%"},"k":"ok","head":"UGen300 ready","clk":"0:00 / 3:00"}
+{"clock":"23:33:58.749","mode":"count","shot":"count_001_233358_standby-ok-UGen300-ready.jpg"}
+{"clock":"23:34:00.249","mode":"count","call_start":1}
+{"clock":"23:34:01.328","mode":"count","key":"Space"}
+{"clock":"23:34:02.833","mode":"count","change":{"step":"ring","head":"The UGen300 counted the cards in","cpuTop":"12%"},"k":"ok","head":"The UGen300 counted the cards in","clk":"0:01 / 3:00"}
+{"clock":"23:34:02.908","mode":"count","shot":"count_002_233402_ring-ok-The-UGen300-counted-the-cards-in.jpg"}
+{"clock":"23:34:03.547","mode":"count","change":{"cpuTop":"15%"},"k":"ok","head":"The UGen300 counted the cards in","clk":"0:02 / 3:00"}
+{"clock":"23:34:06.050","mode":"count","key":"3"}
+{"clock":"23:34:08.057","mode":"count","change":{"step":"listen","head":"UGen300 ready","cpuTop":"16%"},"k":"ok","head":"UGen300 ready","clk":"0:06 / 3:00"}
+{"clock":"23:34:08.143","mode":"count","shot":"count_003_233408_listen-ok-UGen300-ready.jpg"}
+{"clock":"23:34:15.610","mode":"count","change":{"cpuTop":"9%"},"k":"ok","head":"UGen300 ready","clk":"0:14 / 3:00"}
+{"clock":"23:34:19.035","mode":"count","key":"M"}
+{"clock":"23:34:23.656","mode":"count","key":"M"}
+{"clock":"23:34:24.881","mode":"count","reply_text":"我先掛掉自己打一百六十五問問看","record_s":4.62,"text_after_stop_s":1.21,"k_now":"ok","health":{"state":"up","serving":"UGen300","job_ms":{"people":23,"cards":278.3,"ear":382.9,"dolphin":865.6},"job_where":{"people":"chip","cards":"chip","ear":"chip","dolphin":"chip"},"ears_on_chip":true}}
+{"clock":"23:34:24.919","mode":"count","sent":"15 chars"}
+{"clock":"23:34:26.928","mode":"count","change":{"step":"pressure","head":"The UGen300 counted the cards in","cpuTop":"11%"},"k":"ok","head":"The UGen300 counted the cards in","clk":"0:25 / 3:00"}
+{"clock":"23:34:26.992","mode":"count","shot":"count_004_233426_pressure-ok-The-UGen300-counted-the-cards-in.jpg"}
+{"clock":"23:34:27.611","mode":"count","change":{"cpuTop":"12%"},"k":"ok","head":"The UGen300 counted the cards in","clk":"0:26 / 3:00"}
+{"clock":"23:34:29.789","mode":"count","change":{"cpuTop":"15%"},"k":"ok","head":"The UGen300 counted the cards in","clk":"0:28 / 3:00"}
+{"clock":"23:34:34.735","mode":"count","key":"2"}
+{"clock":"23:34:36.747","mode":"count","change":{"step":"money"},"k":"ok","head":"The UGen300 counted the cards in","clk":"0:35 / 3:00"}
+{"clock":"23:34:36.824","mode":"count","shot":"count_005_233436_money-ok-The-UGen300-counted-the-cards-in.jpg"}
+{"clock":"23:34:41.840","mode":"count","change":{"cpuTop":"16%"},"k":"ok","head":"The UGen300 counted the cards in","clk":"0:40 / 3:00"}
+{"clock":"23:34:42.901","mode":"count","change":{"cpuTop":"15%"},"k":"ok","head":"The UGen300 counted the cards in","clk":"0:41 / 3:00"}
+{"clock":"23:34:50.020","mode":"count","tone":"pull"}
+{"clock":"23:34:50.020","mode":"count","pull_tone_at":"money, a chip count on the screen","fig":"","head":"The UGen300 counted the cards in"}
+{"clock":"23:34:50.812","mode":"count","change":{"cpuTop":"16%"},"k":"ok","head":"The UGen300 counted the cards in","clk":"0:49 / 3:00"}
+{"clock":"23:34:52.919","mode":"count","change":{"cpuTop":"18%"},"k":"ok","head":"The UGen300 counted the cards in","clk":"0:51 / 3:00"}
+{"clock":"23:34:53.974","mode":"count","change":{"cpuTop":"19%"},"k":"ok","head":"The UGen300 counted the cards in","clk":"0:52 / 3:00"}
+{"clock":"23:34:55.021","mode":"count","change":{"k":"out","head":"UGen300 pulled out. The CPU took over","fig":"1.3 s → …","pp":"CPU 15% → 25%","cpuTop":"25%"},"k":"out","head":"UGen300 pulled out. The CPU took over","clk":"0:53 / 3:00"}
+{"clock":"23:34:55.158","mode":"count","shot":"count_006_233455_money-out-UGen300-pulled-out-The-CPU-took-over.jpg"}
+{"clock":"23:34:55.159","mode":"count","red_cross":"out","after_tone_s":5.02,"head":"UGen300 pulled out. The CPU took over"}
+{"clock":"23:34:55.943","mode":"count","change":{"pp":"CPU 15% → 29%","cpuTop":"29%"},"k":"out","head":"UGen300 pulled out. The CPU took over","clk":"0:54 / 3:00"}
+{"clock":"23:34:56.984","mode":"count","change":{"pp":"CPU 15% → 33%","cpuTop":"33%"},"k":"out","head":"UGen300 pulled out. The CPU took over","clk":"0:55 / 3:00"}
+{"clock":"23:34:57.760","mode":"count","change":{"fig":"1.3 s → 3.3 s"},"k":"out","head":"UGen300 pulled out. The CPU took over","clk":"0:56 / 3:00"}
+{"clock":"23:34:57.837","mode":"count","shot":"count_007_233457_money-out-UGen300-pulled-out-The-CPU-took-over.jpg"}
+{"clock":"23:34:57.837","mode":"count","cpu_count_on_screen":"1.3 s → 3.3 s","pp":"CPU 15% → 33%","note":"","n":1,"after_red_cross_s":2.74}
+{"clock":"23:34:58.102","mode":"count","change":{"pp":"CPU 15% → 37%","cpuTop":"37%"},"k":"out","head":"UGen300 pulled out. The CPU took over","clk":"0:56 / 3:00"}
+{"clock":"23:34:59.160","mode":"count","change":{"pp":"CPU 15% → 41%","cpuTop":"41%"},"k":"out","head":"UGen300 pulled out. The CPU took over","clk":"0:57 / 3:00"}
+{"clock":"23:34:59.945","mode":"count","change":{"pp":"CPU 15% → 50%","cpuTop":"50%"},"k":"out","head":"UGen300 pulled out. The CPU took over","clk":"0:58 / 3:00"}
+{"clock":"23:35:02.035","mode":"count","change":{"fig":"1.3 s → 3.2 s"},"k":"out","head":"UGen300 pulled out. The CPU took over","clk":"1:00 / 3:00"}
+{"clock":"23:35:02.107","mode":"count","shot":"count_008_233502_money-out-UGen300-pulled-out-The-CPU-took-over.jpg"}
+{"clock":"23:35:02.107","mode":"count","cpu_count_on_screen":"1.3 s → 3.2 s","pp":"CPU 15% → 50%","note":"","n":2,"after_red_cross_s":7.01}
+{"clock":"23:35:02.626","mode":"count","key":"M"}
+{"clock":"23:35:07.237","mode":"count","key":"M"}
+{"clock":"23:35:08.443","mode":"count","reply_text":"我先掛掉自己打一百六十五問問看","record_s":4.61,"text_after_stop_s":1.2,"k_now":"out","health":{"state":"unplugged","serving":"host CPU","job_ms":{"people":76,"cards":2182.1,"ear":382.9,"dolphin":959.4},"job_where":{"people":"cpu","cards":"cpu","ear":"chip","dolphin":"cpu"},"ears_on_chip":false}}
+{"clock":"23:35:08.446","mode":"count","sent":"15 chars"}
+{"clock":"23:35:08.449","mode":"count","change":{"fig":"1.3 s → 3.3 s","pp":"CPU 15% → 49%","cpuTop":"49%"},"k":"out","head":"UGen300 pulled out. The CPU took over","clk":"1:07 / 3:00"}
+{"clock":"23:35:08.525","mode":"count","shot":"count_009_233508_money-out-UGen300-pulled-out-The-CPU-took-over.jpg"}
+{"clock":"23:35:08.526","mode":"count","cpu_count_on_screen":"1.3 s → 3.3 s","pp":"CPU 15% → 49%","note":"","n":3,"after_red_cross_s":13.43}
+{"clock":"23:35:08.840","mode":"count","change":{"check":true},"k":"out","head":"UGen300 pulled out. The CPU took over","clk":"1:07 / 3:00"}
+{"clock":"23:35:08.914","mode":"count","shot":"count_010_233508_money-out-didyoumean.jpg"}
+{"clock":"23:35:08.914","mode":"count","did_that_mean_yes_after_send_s":0.47}
+{"clock":"23:35:11.435","mode":"count","key":"N"}
+{"clock":"23:35:12.949","mode":"count","change":{"step":"hangup","fig":"1.3 s → 3.2 s","pp":"CPU 15% → 62%","check":false,"cpuTop":"62%"},"k":"out","head":"UGen300 pulled out. The CPU took over","clk":"1:11 / 3:00"}
+{"clock":"23:35:13.021","mode":"count","shot":"count_011_233513_hangup-out-UGen300-pulled-out-The-CPU-took-over.jpg"}
+{"clock":"23:35:13.022","mode":"count","cpu_count_on_screen":"1.3 s → 3.2 s","pp":"CPU 15% → 62%","note":"","n":4,"after_red_cross_s":17.93}
+{"clock":"23:35:14.266","mode":"count","change":{"pp":"CPU 15% → 59%","cpuTop":"59%"},"k":"out","head":"UGen300 pulled out. The CPU took over","clk":"1:12 / 3:00"}
+{"clock":"23:35:15.204","mode":"count","change":{"pp":"CPU 15% → 48%","cpuTop":"48%"},"k":"out","head":"UGen300 pulled out. The CPU took over","clk":"1:13 / 3:00"}
+{"clock":"23:35:16.447","mode":"count","change":{"pp":"CPU 15% → 31%","cpuTop":"31%"},"k":"out","head":"UGen300 pulled out. The CPU took over","clk":"1:14 / 3:00"}
+{"clock":"23:35:17.382","mode":"count","change":{"pp":"CPU 15% → 29%","cpuTop":"29%"},"k":"out","head":"UGen300 pulled out. The CPU took over","clk":"1:15 / 3:00"}
+{"clock":"23:35:18.311","mode":"count","change":{"pp":"CPU 15% → 11%","cpuTop":"11%"},"k":"out","head":"UGen300 pulled out. The CPU took over","clk":"1:16 / 3:00"}
+{"clock":"23:35:19.558","mode":"count","change":{"pp":"CPU 15% → 10%","cpuTop":"10%"},"k":"out","head":"UGen300 pulled out. The CPU took over","clk":"1:17 / 3:00"}
+{"clock":"23:35:20.189","mode":"count","tone":"plug"}
+{"clock":"23:35:20.493","mode":"count","change":{"pp":"CPU 15% → 9%","cpuTop":"9%"},"k":"out","head":"UGen300 pulled out. The CPU took over","clk":"1:18 / 3:00"}
+{"clock":"23:35:26.413","mode":"count","change":{"pp":"CPU 15% → 8%","cpuTop":"8%"},"k":"out","head":"UGen300 pulled out. The CPU took over","clk":"1:25 / 3:00"}
+{"clock":"23:35:32.639","mode":"count","change":{"pp":"CPU 15% → 7%","cpuTop":"7%"},"k":"out","head":"UGen300 pulled out. The CPU took over","clk":"1:31 / 3:00"}
+{"clock":"23:35:34.817","mode":"count","change":{"pp":"CPU 15% → 6%","cpuTop":"6%"},"k":"out","head":"UGen300 pulled out. The CPU took over","clk":"1:33 / 3:00"}
+{"clock":"23:35:39.803","mode":"count","change":{"k":"wait","head":"Plugged back in. The UGen300 is coming back","pp":"CPU 15% → 7%","note":"Waiting 0 s","cpuTop":"7%"},"k":"wait","head":"Plugged back in. The UGen300 is coming back","clk":"1:38 / 3:00"}
+{"clock":"23:35:39.919","mode":"count","shot":"count_012_233539_hangup-wait-Plugged-back-in-The-UGen300-is-comin.jpg"}
+{"clock":"23:35:39.919","mode":"count","replug_seen":"wait","after_plug_tone_s":19.62,"head":"Plugged back in. The UGen300 is coming back"}
+{"clock":"23:35:40.843","mode":"count","change":{"note":"Waiting 1 s"},"k":"wait","head":"Plugged back in. The UGen300 is coming back","clk":"1:39 / 3:00"}
+{"clock":"23:35:41.781","mode":"count","change":{"note":"Waiting 2 s"},"k":"wait","head":"Plugged back in. The UGen300 is coming back","clk":"1:40 / 3:00"}
+{"clock":"23:35:42.714","mode":"count","change":{"pp":"CPU 15% → 8%","note":"Waiting 3 s","cpuTop":"8%"},"k":"wait","head":"Plugged back in. The UGen300 is coming back","clk":"1:41 / 3:00"}
+{"clock":"23:35:43.960","mode":"count","change":{"pp":"CPU 15% → 13%","note":"Waiting 4 s","cpuTop":"13%"},"k":"wait","head":"Plugged back in. The UGen300 is coming back","clk":"1:42 / 3:00"}
+{"clock":"23:35:44.897","mode":"count","change":{"note":"Waiting 5 s"},"k":"wait","head":"Plugged back in. The UGen300 is coming back","clk":"1:43 / 3:00"}
+{"clock":"23:35:45.828","mode":"count","change":{"pp":"CPU 15% → 14%","note":"Waiting 6 s","cpuTop":"14%"},"k":"wait","head":"Plugged back in. The UGen300 is coming back","clk":"1:44 / 3:00"}
+{"clock":"23:35:47.076","mode":"count","change":{"pp":"CPU 15% → 24%","note":"Waiting 7 s","cpuTop":"24%"},"k":"wait","head":"Plugged back in. The UGen300 is coming back","clk":"1:45 / 3:00"}
+{"clock":"23:35:47.704","mode":"count","change":{"note":"Waiting 8 s"},"k":"wait","head":"Plugged back in. The UGen300 is coming back","clk":"1:46 / 3:00"}
+{"clock":"23:35:48.952","mode":"count","change":{"pp":"CPU 15% → 25%","note":"Waiting 9 s","cpuTop":"25%"},"k":"wait","head":"Plugged back in. The UGen300 is coming back","clk":"1:47 / 3:00"}
+{"clock":"23:35:49.885","mode":"count","change":{"pp":"CPU 15% → 29%","note":"Waiting 10 s","cpuTop":"29%"},"k":"wait","head":"Plugged back in. The UGen300 is coming back","clk":"1:48 / 3:00"}
+{"clock":"23:35:50.816","mode":"count","change":{"note":"Waiting 11 s"},"k":"wait","head":"Plugged back in. The UGen300 is coming back","clk":"1:49 / 3:00"}
+{"clock":"23:35:52.062","mode":"count","change":{"note":"Waiting 12 s"},"k":"wait","head":"Plugged back in. The UGen300 is coming back","clk":"1:50 / 3:00"}
+{"clock":"23:35:52.997","mode":"count","change":{"pp":"CPU 15% → 22%","note":"Waiting 13 s","cpuTop":"22%"},"k":"wait","head":"Plugged back in. The UGen300 is coming back","clk":"1:51 / 3:00"}
+{"clock":"23:35:53.308","mode":"count","change":{"k":"ok","head":"Back on the UGen300","fig":"3.2 s → 1.1 s","pp":"","note":"Off the chip for 54.1 s","cpuTop":"…"},"k":"ok","head":"Back on the UGen300","clk":"1:51 / 3:00"}
+{"clock":"23:35:53.381","mode":"count","shot":"count_013_233553_hangup-ok-Back-on-the-UGen300.jpg"}
+{"clock":"23:35:53.382","mode":"count","back_seen":"Back on the UGen300","step":"hangup","phase":"incall","fig":"3.2 s → 1.1 s","pp":"","note":"Off the chip for 54.1 s","after_replug_seen_s":13.51}
+{"clock":"23:35:54.008","mode":"count","change":{"pp":"CPU 8% → 12%","cpuTop":"12%"},"k":"ok","head":"Back on the UGen300","clk":"1:52 / 3:00"}
+{"clock":"23:35:54.946","mode":"count","change":{"pp":"CPU 8% → 11%","cpuTop":"11%"},"k":"ok","head":"Back on the UGen300","clk":"1:53 / 3:00"}
+{"clock":"23:35:56.188","mode":"count","change":{"pp":"CPU 8% → 10%","cpuTop":"10%"},"k":"ok","head":"Back on the UGen300","clk":"1:54 / 3:00"}
+{"clock":"23:36:01.166","mode":"count","change":{"pp":"CPU 8% → 8%","cpuTop":"8%"},"k":"ok","head":"Back on the UGen300","clk":"1:59 / 3:00"}
+{"clock":"23:36:03.036","mode":"count","change":{"pp":"CPU 8% → 6%","cpuTop":"6%"},"k":"ok","head":"Back on the UGen300","clk":"2:01 / 3:00"}
+{"clock":"23:36:04.279","mode":"count","change":{"pp":"CPU 8% → 8%","cpuTop":"8%"},"k":"ok","head":"Back on the UGen300","clk":"2:02 / 3:00"}
+{"clock":"23:36:08.322","mode":"count","change":{"head":"UGen300 ready","fig":"","pp":"","note":""},"k":"ok","head":"UGen300 ready","clk":"2:06 / 3:00"}
+{"clock":"23:36:08.392","mode":"count","shot":"count_014_233608_hangup-ok-UGen300-ready.jpg"}
+{"clock":"23:36:12.122","mode":"count","change":{"cpuTop":"9%"},"k":"ok","head":"UGen300 ready","clk":"2:10 / 3:00"}
+{"clock":"23:36:22.397","mode":"count","change":{"cpuTop":"7%"},"k":"ok","head":"UGen300 ready","clk":"2:20 / 3:00"}
+{"clock":"23:36:26.452","mode":"count","change":{"cpuTop":"9%"},"k":"ok","head":"UGen300 ready","clk":"2:24 / 3:00"}
+{"clock":"23:36:30.492","mode":"count","change":{"cpuTop":"8%"},"k":"ok","head":"UGen300 ready","clk":"2:28 / 3:00"}
+{"clock":"23:36:38.273","mode":"count","change":{"cpuTop":"6%"},"k":"ok","head":"UGen300 ready","clk":"2:36 / 3:00"}
+{"clock":"23:36:44.501","mode":"count","change":{"cpuTop":"7%"},"k":"ok","head":"UGen300 ready","clk":"2:42 / 3:00"}
+{"clock":"23:36:54.476","mode":"count","change":{"cpuTop":"6%"},"k":"ok","head":"UGen300 ready","clk":"2:53 / 3:00"}
+{"clock":"23:37:02.590","mode":"count","change":{"cpuTop":"8%"},"k":"ok","head":"UGen300 ready","clk":"3:01 / 3:00"}
+{"clock":"23:37:04.462","mode":"count","change":{"cpuTop":"9%"},"k":"ok","head":"UGen300 ready","clk":"3:03 / 3:00"}
+{"clock":"23:37:08.534","mode":"count","change":{"cpuTop":"12%"},"k":"ok","head":"UGen300 ready","clk":"3:07 / 3:00"}
+{"clock":"23:37:10.712","mode":"count","change":{"cpuTop":"13%"},"k":"ok","head":"UGen300 ready","clk":"3:09 / 3:00"}
+{"clock":"23:37:12.577","mode":"count","change":{"cpuTop":"14%"},"k":"ok","head":"UGen300 ready","clk":"3:11 / 3:00"}
+{"clock":"23:37:14.757","mode":"count","change":{"cpuTop":"15%"},"k":"ok","head":"UGen300 ready","clk":"3:13 / 3:00"}
+{"clock":"23:37:18.806","mode":"count","change":{"cpuTop":"14%"},"k":"ok","head":"UGen300 ready","clk":"3:17 / 3:00"}
+{"clock":"23:37:22.851","mode":"count","change":{"cpuTop":"11%"},"k":"ok","head":"UGen300 ready","clk":"3:21 / 3:00"}
+{"clock":"23:37:24.719","mode":"count","change":{"cpuTop":"6%"},"k":"ok","head":"UGen300 ready","clk":"3:23 / 3:00"}
+{"clock":"23:37:36.847","mode":"count","change":{"cpuTop":"7%"},"k":"ok","head":"UGen300 ready","clk":"3:35 / 3:00"}
+{"clock":"23:37:38.715","mode":"count","change":{"cpuTop":"8%"},"k":"ok","head":"UGen300 ready","clk":"3:37 / 3:00"}
+{"clock":"23:37:46.813","mode":"count","change":{"cpuTop":"7%"},"k":"ok","head":"UGen300 ready","clk":"3:45 / 3:00"}
+{"clock":"23:37:54.896","mode":"count","change":{"cpuTop":"6%"},"k":"ok","head":"UGen300 ready","clk":"3:53 / 3:00"}
+{"clock":"23:38:11.077","mode":"count","change":{"cpuTop":"7%"},"k":"ok","head":"UGen300 ready","clk":"4:09 / 3:00"}
+{"clock":"23:38:12.944","mode":"count","change":{"cpuTop":"6%"},"k":"ok","head":"UGen300 ready","clk":"4:11 / 3:00"}
+{"clock":"23:38:15.119","mode":"count","change":{"cpuTop":"5%"},"k":"ok","head":"UGen300 ready","clk":"4:13 / 3:00"}
+{"clock":"23:38:19.164","mode":"count","change":{"cpuTop":"6%"},"k":"ok","head":"UGen300 ready","clk":"4:17 / 3:00"}
+{"clock":"23:38:23.212","mode":"count","change":{"cpuTop":"9%"},"k":"ok","head":"UGen300 ready","clk":"4:21 / 3:00"}
+{"clock":"23:38:25.080","mode":"count","change":{"cpuTop":"11%"},"k":"ok","head":"UGen300 ready","clk":"4:23 / 3:00"}
+{"clock":"23:38:26.964","mode":"count","change":{"cpuTop":"12%"},"k":"ok","head":"UGen300 ready","clk":"4:25 / 3:00"}
+{"clock":"23:38:29.139","mode":"count","change":{"cpuTop":"13%"},"k":"ok","head":"UGen300 ready","clk":"4:27 / 3:00"}
+{"clock":"23:38:31.006","mode":"count","change":{"cpuTop":"17%"},"k":"ok","head":"UGen300 ready","clk":"4:29 / 3:00"}
+{"clock":"23:38:33.183","mode":"count","change":{"cpuTop":"13%"},"k":"ok","head":"UGen300 ready","clk":"4:31 / 3:00"}
+{"clock":"23:38:37.231","mode":"count","change":{"cpuTop":"8%"},"k":"ok","head":"UGen300 ready","clk":"4:35 / 3:00"}
+{"clock":"23:38:39.094","mode":"count","change":{"cpuTop":"6%"},"k":"ok","head":"UGen300 ready","clk":"4:37 / 3:00"}
+{"clock":"23:38:41.277","mode":"count","change":{"cpuTop":"5%"},"k":"ok","head":"UGen300 ready","clk":"4:39 / 3:00"}
+{"clock":"23:38:49.055","mode":"count","change":{"cpuTop":"2%"},"k":"ok","head":"UGen300 ready","clk":"4:47 / 3:00"}
+{"clock":"23:38:55.295","mode":"count","change":{"cpuTop":"6%"},"k":"ok","head":"UGen300 ready","clk":"4:53 / 3:00"}
+{"clock":"23:40:59.939","mode":"reply","start":true,"check":"y","photo_hold_s":0}
+{"clock":"23:40:59.942","mode":"reply","change":{"step":"standby","k":"ok","head":"UGen300 ready","fig":"","pp":"","note":"","plug":"","rewind":false,"check":false,"stop":false,"cpuTop":"5%"},"k":"ok","head":"UGen300 ready","clk":"0:00 / 3:00"}
+{"clock":"23:41:00.022","mode":"reply","shot":"reply_001_234100_standby-ok-UGen300-ready.jpg"}
+{"clock":"23:41:01.536","mode":"reply","call_start":1}
+{"clock":"23:41:02.677","mode":"reply","key":"Space"}
+{"clock":"23:41:04.190","mode":"reply","change":{"step":"ring","head":"The UGen300 counted the cards in","cpuTop":"10%"},"k":"ok","head":"The UGen300 counted the cards in","clk":"0:00 / 3:00"}
+{"clock":"23:41:04.270","mode":"reply","shot":"reply_002_234104_ring-ok-The-UGen300-counted-the-cards-in.jpg"}
+{"clock":"23:41:04.890","mode":"reply","change":{"cpuTop":"13%"},"k":"ok","head":"The UGen300 counted the cards in","clk":"0:02 / 3:00"}
+{"clock":"23:41:06.791","mode":"reply","change":{"cpuTop":"18%"},"k":"ok","head":"The UGen300 counted the cards in","clk":"0:04 / 3:00"}
+{"clock":"23:41:07.442","mode":"reply","key":"3"}
+{"clock":"23:41:09.447","mode":"reply","change":{"step":"listen","head":"UGen300 ready"},"k":"ok","head":"UGen300 ready","clk":"0:06 / 3:00"}
+{"clock":"23:41:09.536","mode":"reply","shot":"reply_003_234109_listen-ok-UGen300-ready.jpg"}
+{"clock":"23:41:14.832","mode":"reply","change":{"cpuTop":"12%"},"k":"ok","head":"UGen300 ready","clk":"0:12 / 3:00"}
+{"clock":"23:41:18.880","mode":"reply","change":{"cpuTop":"10%"},"k":"ok","head":"UGen300 ready","clk":"0:16 / 3:00"}
+{"clock":"23:41:20.447","mode":"reply","tone":"pull"}
+{"clock":"23:41:20.447","mode":"reply","pull_tone_at":"the judge reply (M in 1.5 s)"}
+{"clock":"23:41:21.967","mode":"reply","key":"M"}
+{"clock":"23:41:26.583","mode":"reply","key":"M"}
+{"clock":"23:41:28.003","mode":"reply","reply_text":"好啦我現在去轉賬好啦我現","record_s":4.62,"text_after_stop_s":1.41,"k_now":"out","health":{"state":"unplugged","serving":"host CPU","job_ms":{"people":28.9,"cards":280.1,"ear":382.9,"dolphin":866.4},"job_where":{"people":"chip","cards":"chip","ear":"chip","dolphin":"cpu"},"ears_on_chip":false}}
+{"clock":"23:41:28.039","mode":"reply","sent":"12 chars"}
+{"clock":"23:41:30.049","mode":"reply","change":{"k":"out","head":"UGen300 pulled out. The CPU took over","fig":"1.3 s → …","pp":"CPU 6% → 37%","rewind":true,"cpuTop":"37%"},"k":"out","head":"UGen300 pulled out. The CPU took over","clk":"0:27 / 3:00"}
+{"clock":"23:41:30.130","mode":"reply","shot":"reply_004_234130_listen-out-rewind.jpg"}
+{"clock":"23:41:30.131","mode":"reply","red_cross":"out","after_tone_s":9.61,"head":"UGen300 pulled out. The CPU took over"}
+{"clock":"23:41:32.651","mode":"reply","key":"R"}
+{"clock":"23:41:34.162","mode":"reply","change":{"pp":"CPU 6% → 25%","rewind":false,"cpuTop":"25%"},"k":"out","head":"UGen300 pulled out. The CPU took over","clk":"0:31 / 3:00"}
+{"clock":"23:41:34.241","mode":"reply","shot":"reply_005_234134_listen-out-UGen300-pulled-out-The-CPU-took-over.jpg"}
+{"clock":"23:41:34.245","mode":"reply","key":"M"}
+{"clock":"23:41:38.856","mode":"reply","key":"M"}
+{"clock":"23:41:39.865","mode":"reply","reply_text":"好啦我現在去轉賬好啦我","record_s":4.61,"text_after_stop_s":0.98,"k_now":"out","health":{"state":"unplugged","serving":"host CPU","job_ms":{"people":28.9,"cards":280.1,"ear":382.9,"dolphin":773.4},"job_where":{"people":"chip","cards":"chip","ear":"chip","dolphin":"cpu"},"ears_on_chip":false}}
+{"clock":"23:41:39.869","mode":"reply","sent":"11 chars"}
+{"clock":"23:41:41.878","mode":"reply","change":{"pp":"CPU 6% → 16%","rewind":true,"cpuTop":"16%"},"k":"out","head":"UGen300 pulled out. The CPU took over","clk":"0:38 / 3:00"}
+{"clock":"23:41:41.956","mode":"reply","shot":"reply_006_234141_listen-out-rewind.jpg"}
+{"clock":"23:41:41.965","mode":"reply","tone":"plug"}
+{"clock":"23:41:44.477","mode":"reply","key":"R"}
+{"clock":"23:41:45.981","mode":"reply","change":{"pp":"CPU 6% → 18%","rewind":false,"cpuTop":"18%"},"k":"out","head":"UGen300 pulled out. The CPU took over","clk":"0:42 / 3:00"}
+{"clock":"23:41:46.057","mode":"reply","shot":"reply_007_234146_listen-out-UGen300-pulled-out-The-CPU-took-over.jpg"}
+{"clock":"23:41:46.061","mode":"reply","key":"M"}
+{"clock":"23:41:50.673","mode":"reply","key":"M"}
+{"clock":"23:41:51.442","mode":"reply","reply_text":"好啦我現在去轉賬好啦我","record_s":4.61,"text_after_stop_s":0.76,"k_now":"out","health":{"state":"unplugged","serving":"host CPU","job_ms":{"people":28.9,"cards":280.1,"ear":382.9,"dolphin":727.8},"job_where":{"people":"chip","cards":"chip","ear":"chip","dolphin":"cpu"},"ears_on_chip":false}}
+{"clock":"23:41:51.446","mode":"reply","sent":"11 chars"}
+{"clock":"23:41:53.450","mode":"reply","change":{"pp":"CPU 6% → 5%","rewind":true,"cpuTop":"5%"},"k":"out","head":"UGen300 pulled out. The CPU took over","clk":"0:50 / 3:00"}
+{"clock":"23:41:53.540","mode":"reply","shot":"reply_008_234153_listen-out-rewind.jpg"}
+{"clock":"23:41:56.058","mode":"reply","key":"R"}
+{"clock":"23:41:57.565","mode":"reply","change":{"pp":"CPU 6% → 15%","rewind":false,"cpuTop":"15%"},"k":"out","head":"UGen300 pulled out. The CPU took over","clk":"0:54 / 3:00"}
+{"clock":"23:41:57.639","mode":"reply","shot":"reply_009_234157_listen-out-UGen300-pulled-out-The-CPU-took-over.jpg"}
+{"clock":"23:41:57.643","mode":"reply","key":"M"}
+{"clock":"23:42:02.249","mode":"reply","key":"M"}
+{"clock":"23:42:03.231","mode":"reply","reply_text":"好啦我現在去轉賬好啦我","record_s":4.61,"text_after_stop_s":0.98,"k_now":"out","health":{"state":"unplugged","serving":"host CPU","job_ms":{"people":28.9,"cards":280.1,"ear":382.9,"dolphin":773.4},"job_where":{"people":"chip","cards":"chip","ear":"chip","dolphin":"cpu"},"ears_on_chip":false}}
+{"clock":"23:42:03.235","mode":"reply","sent":"11 chars"}
+{"clock":"23:42:05.242","mode":"reply","change":{"pp":"CPU 6% → 13%","rewind":true,"cpuTop":"13%"},"k":"out","head":"UGen300 pulled out. The CPU took over","clk":"1:01 / 3:00"}
+{"clock":"23:42:05.309","mode":"reply","shot":"reply_010_234205_listen-out-rewind.jpg"}
+{"clock":"23:42:07.818","mode":"reply","key":"R"}
+{"clock":"23:42:09.324","mode":"reply","change":{"pp":"CPU 6% → 9%","rewind":false,"cpuTop":"9%"},"k":"out","head":"UGen300 pulled out. The CPU took over","clk":"1:06 / 3:00"}
+{"clock":"23:42:09.397","mode":"reply","shot":"reply_011_234209_listen-out-UGen300-pulled-out-The-CPU-took-over.jpg"}
+{"clock":"23:42:09.400","mode":"reply","key":"M"}
+{"clock":"23:42:14.018","mode":"reply","key":"M"}
+{"clock":"23:42:14.782","mode":"reply","reply_text":"好啦我現在去轉賬好啦我","record_s":4.62,"text_after_stop_s":0.76,"k_now":"out","health":{"state":"unplugged","serving":"host CPU","job_ms":{"people":28.9,"cards":280.1,"ear":382.9,"dolphin":682.2},"job_where":{"people":"chip","cards":"chip","ear":"chip","dolphin":"cpu"},"ears_on_chip":false}}
+{"clock":"23:42:14.787","mode":"reply","sent":"11 chars"}
+{"clock":"23:42:16.796","mode":"reply","change":{"pp":"CPU 6% → 11%","rewind":true,"cpuTop":"11%"},"k":"out","head":"UGen300 pulled out. The CPU took over","clk":"1:13 / 3:00"}
+{"clock":"23:42:16.869","mode":"reply","shot":"reply_012_234216_listen-out-rewind.jpg"}
+{"clock":"23:42:19.377","mode":"reply","key":"R"}
+{"clock":"23:42:20.885","mode":"reply","change":{"pp":"CPU 6% → 12%","rewind":false,"cpuTop":"12%"},"k":"out","head":"UGen300 pulled out. The CPU took over","clk":"1:17 / 3:00"}
+{"clock":"23:42:20.973","mode":"reply","shot":"reply_013_234220_listen-out-UGen300-pulled-out-The-CPU-took-over.jpg"}
+{"clock":"23:42:20.977","mode":"reply","key":"M"}
+{"clock":"23:42:25.596","mode":"reply","key":"M"}
+{"clock":"23:42:26.481","mode":"reply","reply_text":"好啦我現在去轉賬好啦我","record_s":4.62,"text_after_stop_s":0.88,"k_now":"out","health":{"state":"unplugged","serving":"host CPU","job_ms":{"people":28.9,"cards":280.1,"ear":382.9,"dolphin":669.9},"job_where":{"people":"chip","cards":"chip","ear":"chip","dolphin":"cpu"},"ears_on_chip":false}}
+{"clock":"23:42:26.485","mode":"reply","sent":"11 chars"}
+{"clock":"23:42:28.499","mode":"reply","change":{"pp":"CPU 6% → 10%","rewind":true,"cpuTop":"10%"},"k":"out","head":"UGen300 pulled out. The CPU took over","clk":"1:25 / 3:00"}
+{"clock":"23:42:28.578","mode":"reply","shot":"reply_014_234228_listen-out-rewind.jpg"}
+{"clock":"23:42:31.100","mode":"reply","key":"R"}
+{"clock":"23:42:32.605","mode":"reply","change":{"pp":"CPU 6% → 12%","rewind":false,"cpuTop":"12%"},"k":"out","head":"UGen300 pulled out. The CPU took over","clk":"1:29 / 3:00"}
+{"clock":"23:42:32.685","mode":"reply","shot":"reply_015_234232_listen-out-UGen300-pulled-out-The-CPU-took-over.jpg"}
+{"clock":"23:42:32.688","mode":"reply","key":"M"}
+{"clock":"23:42:37.296","mode":"reply","key":"M"}
+{"clock":"23:42:38.363","mode":"reply","reply_text":"好啦我現在去轉賬好啦我","record_s":4.61,"text_after_stop_s":1.06,"k_now":"out","health":{"state":"unplugged","serving":"host CPU","job_ms":{"people":28.9,"cards":280.1,"ear":382.9,"dolphin":669.9},"job_where":{"people":"chip","cards":"chip","ear":"chip","dolphin":"cpu"},"ears_on_chip":false}}
+{"clock":"23:42:38.368","mode":"reply","sent":"11 chars"}
+{"clock":"23:42:40.382","mode":"reply","change":{"pp":"CPU 6% → 14%","rewind":true,"cpuTop":"14%"},"k":"out","head":"UGen300 pulled out. The CPU took over","clk":"1:37 / 3:00"}
+{"clock":"23:42:40.467","mode":"reply","shot":"reply_016_234240_listen-out-rewind.jpg"}
+{"clock":"23:42:42.980","mode":"reply","key":"R"}
+{"clock":"23:42:44.485","mode":"reply","change":{"pp":"CPU 6% → 27%","rewind":false,"cpuTop":"27%"},"k":"out","head":"UGen300 pulled out. The CPU took over","clk":"1:41 / 3:00"}
+{"clock":"23:42:44.590","mode":"reply","shot":"reply_017_234244_listen-out-UGen300-pulled-out-The-CPU-took-over.jpg"}
+{"clock":"23:42:44.595","mode":"reply","key":"M"}
+{"clock":"23:42:49.201","mode":"reply","key":"M"}
+{"clock":"23:42:50.412","mode":"reply","reply_text":"好啦我現在去轉賬好啦我","record_s":4.61,"text_after_stop_s":1.21,"k_now":"out","health":{"state":"unplugged","serving":"host CPU","job_ms":{"people":28.9,"cards":280.1,"ear":382.9,"dolphin":758.1},"job_where":{"people":"chip","cards":"chip","ear":"chip","dolphin":"cpu"},"ears_on_chip":false}}
+{"clock":"23:42:50.414","mode":"reply","sent":"11 chars"}
+{"clock":"23:42:52.418","mode":"reply","change":{"pp":"CPU 6% → 11%","rewind":true,"cpuTop":"11%"},"k":"out","head":"UGen300 pulled out. The CPU took over","clk":"1:49 / 3:00"}
+{"clock":"23:42:52.494","mode":"reply","shot":"reply_018_234252_listen-out-rewind.jpg"}
+{"clock":"23:42:55.014","mode":"reply","key":"R"}
+{"clock":"23:42:56.523","mode":"reply","change":{"pp":"CPU 6% → 9%","rewind":false,"cpuTop":"9%"},"k":"out","head":"UGen300 pulled out. The CPU took over","clk":"1:53 / 3:00"}
+{"clock":"23:42:56.625","mode":"reply","shot":"reply_019_234256_listen-out-UGen300-pulled-out-The-CPU-took-over.jpg"}
+{"clock":"23:42:56.629","mode":"reply","key":"M"}
+{"clock":"23:43:01.235","mode":"reply","key":"M"}
+{"clock":"23:43:02.037","mode":"reply","reply_text":"好啦我現在去轉賬好啦我","record_s":4.61,"text_after_stop_s":0.8,"k_now":"out","health":{"state":"unplugged","serving":"host CPU","job_ms":{"people":28.9,"cards":280.1,"ear":382.9,"dolphin":675.4},"job_where":{"people":"chip","cards":"chip","ear":"chip","dolphin":"cpu"},"ears_on_chip":false}}
+{"clock":"23:43:02.040","mode":"reply","sent":"11 chars"}
+{"clock":"23:43:04.051","mode":"reply","change":{"k":"wait","head":"Plugged back in. The UGen300 is coming back","pp":"CPU 6% → 7%","note":"Waiting 0 s","rewind":true,"cpuTop":"7%"},"k":"wait","head":"Plugged back in. The UGen300 is coming back","clk":"2:01 / 3:00"}
+{"clock":"23:43:04.165","mode":"reply","shot":"reply_020_234304_listen-wait-rewind.jpg"}
+{"clock":"23:43:04.166","mode":"reply","replug_seen":"wait","after_plug_tone_s":82.17,"head":"Plugged back in. The UGen300 is coming back"}
+{"clock":"23:43:06.688","mode":"reply","key":"R"}
+{"clock":"23:43:08.200","mode":"reply","change":{"pp":"CPU 6% → 21%","note":"Waiting 4 s","rewind":false,"cpuTop":"21%"},"k":"wait","head":"Plugged back in. The UGen300 is coming back","clk":"2:05 / 3:00"}
+{"clock":"23:43:08.274","mode":"reply","shot":"reply_021_234308_listen-wait-Plugged-back-in-The-UGen300-is-comin.jpg"}
+{"clock":"23:43:08.278","mode":"reply","key":"M"}
+{"clock":"23:43:12.888","mode":"reply","key":"M"}
+{"clock":"23:43:14.388","mode":"reply","reply_text":"好啦我現在去轉賬好啦我","record_s":4.61,"text_after_stop_s":1.49,"k_now":"wait","health":{"state":"up","serving":"UGen300","job_ms":{"people":28.9,"cards":280.1,"ear":382.9,"dolphin":758.1},"job_where":{"people":"chip","cards":"chip","ear":"chip","dolphin":"cpu"},"ears_on_chip":true}}
+{"clock":"23:43:14.391","mode":"reply","sent":"11 chars"}
+{"clock":"23:43:16.401","mode":"reply","change":{"pp":"CPU 6% → 25%","note":"Waiting 11 s","rewind":true,"cpuTop":"25%"},"k":"wait","head":"Plugged back in. The UGen300 is coming back","clk":"2:12 / 3:00"}
+{"clock":"23:43:16.478","mode":"reply","shot":"reply_022_234316_listen-wait-rewind.jpg"}
+{"clock":"23:43:18.988","mode":"reply","key":"R"}
+{"clock":"23:43:20.505","mode":"reply","change":{"pp":"CPU 6% → 24%","note":"Waiting 16 s","rewind":false,"cpuTop":"24%"},"k":"wait","head":"Plugged back in. The UGen300 is coming back","clk":"2:17 / 3:00"}
+{"clock":"23:43:20.582","mode":"reply","shot":"reply_023_234320_listen-wait-Plugged-back-in-The-UGen300-is-comin.jpg"}
+{"clock":"23:43:20.585","mode":"reply","key":"M"}
+{"clock":"23:43:25.203","mode":"reply","key":"M"}
+{"clock":"23:43:25.786","mode":"reply","reply_text":"好啦我現在去轉賬好啦我","record_s":4.62,"text_after_stop_s":0.58,"k_now":"ok","health":{"state":"up","serving":"UGen300","job_ms":{"people":32.6,"cards":280.1,"ear":366.6,"dolphin":758.1},"job_where":{"people":"chip","cards":"chip","ear":"chip","dolphin":"cpu"},"ears_on_chip":true}}
+{"clock":"23:43:25.791","mode":"reply","sent":"11 chars"}
+{"clock":"23:43:27.801","mode":"reply","change":{"k":"ok","head":"Back on the UGen300","fig":"… → 1.4 s","pp":"CPU 11% → 6%","note":"Off the chip for 108.9 s","rewind":true,"cpuTop":"6%"},"k":"ok","head":"Back on the UGen300","clk":"2:24 / 3:00"}
+{"clock":"23:43:27.872","mode":"reply","shot":"reply_024_234327_listen-ok-rewind.jpg"}
+{"clock":"23:43:27.873","mode":"reply","back_seen":"Back on the UGen300","step":"listen","phase":"incall","fig":"… → 1.4 s","pp":"CPU 11% → 6%","note":"Off the chip for 108.9 s","after_replug_seen_s":23.75}
+{"clock":"23:43:30.381","mode":"reply","key":"R"}
+{"clock":"23:43:31.885","mode":"reply","change":{"pp":"CPU 11% → 2%","rewind":false,"cpuTop":"2%"},"k":"ok","head":"Back on the UGen300","clk":"2:28 / 3:00"}
+{"clock":"23:43:31.962","mode":"reply","shot":"reply_025_234331_listen-ok-Back-on-the-UGen300.jpg"}
+{"clock":"23:43:31.967","mode":"reply","key":"M"}
+{"clock":"23:43:36.580","mode":"reply","key":"M"}
+{"clock":"23:43:37.170","mode":"reply","reply_text":"好啦我現在去轉賬好啦我","record_s":4.61,"text_after_stop_s":0.58,"k_now":"ok","health":{"state":"up","serving":"UGen300","job_ms":{"people":32.6,"cards":280.1,"ear":350.4,"dolphin":787.8},"job_where":{"people":"chip","cards":"chip","ear":"chip","dolphin":"chip"},"ears_on_chip":true}}
+{"clock":"23:43:37.174","mode":"reply","sent":"11 chars"}
+{"clock":"23:43:39.187","mode":"reply","change":{"head":"UGen300 ready","fig":"","pp":"","note":"","rewind":true,"cpuTop":"4%"},"k":"ok","head":"UGen300 ready","clk":"2:36 / 3:00"}
+{"clock":"23:43:39.264","mode":"reply","shot":"reply_026_234339_listen-ok-rewind.jpg"}
+{"clock":"23:43:41.779","mode":"reply","key":"R"}
+{"clock":"23:43:43.293","mode":"reply","change":{"rewind":false,"cpuTop":"18%"},"k":"ok","head":"UGen300 ready","clk":"2:40 / 3:00"}
+{"clock":"23:43:43.367","mode":"reply","shot":"reply_027_234343_listen-ok-UGen300-ready.jpg"}
+{"clock":"23:43:43.370","mode":"reply","key":"M"}
+{"clock":"23:43:47.989","mode":"reply","key":"M"}
+{"clock":"23:43:48.800","mode":"reply","reply_text":"好啦我現在去轉賬好啦我","record_s":4.62,"text_after_stop_s":0.81,"k_now":"ok","health":{"state":"up","serving":"UGen300","job_ms":{"people":32.6,"cards":280.1,"ear":355.1,"dolphin":746.4},"job_where":{"people":"chip","cards":"chip","ear":"chip","dolphin":"chip"},"ears_on_chip":true}}
+{"clock":"23:43:48.808","mode":"reply","sent":"11 chars"}
+{"clock":"23:49:43.972","mode":"reply","start":true,"check":"y","photo_hold_s":0}
+{"clock":"23:49:43.974","mode":"reply","change":{"step":"standby","k":"ok","head":"UGen300 ready","fig":"","pp":"","note":"","plug":"","rewind":false,"check":false,"stop":false,"cpuTop":"1%"},"k":"ok","head":"UGen300 ready","clk":"0:00 / 3:00"}
+{"clock":"23:49:44.053","mode":"reply","shot":"reply_redo_001_234944_standby-ok-UGen300-ready.jpg"}
+{"clock":"23:49:45.565","mode":"reply","call_start":1}
+{"clock":"23:49:46.637","mode":"reply","key":"Space"}
+{"clock":"23:49:48.140","mode":"reply","change":{"step":"ring","head":"The UGen300 counted the cards in","cpuTop":"3%"},"k":"ok","head":"The UGen300 counted the cards in","clk":"0:00 / 3:00"}
+{"clock":"23:49:48.223","mode":"reply","shot":"reply_redo_002_234948_ring-ok-The-UGen300-counted-the-cards-in.jpg"}
+{"clock":"23:49:49.457","mode":"reply","change":{"cpuTop":"9%"},"k":"ok","head":"The UGen300 counted the cards in","clk":"0:02 / 3:00"}
+{"clock":"23:49:51.327","mode":"reply","change":{"cpuTop":"14%"},"k":"ok","head":"The UGen300 counted the cards in","clk":"0:04 / 3:00"}
+{"clock":"23:49:51.336","mode":"reply","key":"3"}
+{"clock":"23:49:53.348","mode":"reply","change":{"step":"listen","head":"UGen300 ready"},"k":"ok","head":"UGen300 ready","clk":"0:06 / 3:00"}
+{"clock":"23:49:53.438","mode":"reply","shot":"reply_redo_003_234953_listen-ok-UGen300-ready.jpg"}
+{"clock":"23:49:55.310","mode":"reply","change":{"cpuTop":"15%"},"k":"ok","head":"UGen300 ready","clk":"0:08 / 3:00"}
+{"clock":"23:49:59.355","mode":"reply","change":{"cpuTop":"13%"},"k":"ok","head":"UGen300 ready","clk":"0:12 / 3:00"}
+{"clock":"23:50:01.534","mode":"reply","change":{"cpuTop":"12%"},"k":"ok","head":"UGen300 ready","clk":"0:14 / 3:00"}
+{"clock":"23:50:04.338","mode":"reply","key":"M"}
+{"clock":"23:50:08.954","mode":"reply","key":"M"}
+{"clock":"23:50:09.728","mode":"reply","reply_text":"好啦我現在去轉賬好啦我現","record_s":4.62,"text_after_stop_s":0.76,"k_now":"ok","health":{"state":"up","serving":"UGen300","job_ms":{"people":27.4,"cards":284.6,"ear":350.4,"dolphin":787.8},"job_where":{"people":"chip","cards":"chip","ear":"chip","dolphin":"chip"},"ears_on_chip":true}}
+{"clock":"23:50:09.740","mode":"reply","sent":"12 chars"}
+{"clock":"23:50:11.755","mode":"reply","change":{"rewind":true},"k":"ok","head":"UGen300 ready","clk":"0:24 / 3:00"}
+{"clock":"23:50:11.827","mode":"reply","shot":"reply_redo_004_235011_listen-ok-rewind.jpg"}
+{"clock":"23:50:11.827","mode":"reply","rewind":1,"in_a_row":1,"step":"listen"}
+{"clock":"23:50:14.337","mode":"reply","key":"R"}
+{"clock":"23:50:15.854","mode":"reply","change":{"rewind":false},"k":"ok","head":"UGen300 ready","clk":"0:28 / 3:00"}
+{"clock":"23:50:15.933","mode":"reply","shot":"reply_redo_005_235015_listen-ok-UGen300-ready.jpg"}
+{"clock":"23:50:15.937","mode":"reply","typed":"你是哪一位？","why":"rewind after the clip at the listen step"}
+{"clock":"23:50:17.941","mode":"reply","change":{"step":"pressure","head":"The UGen300 counted the cards in"},"k":"ok","head":"The UGen300 counted the cards in","clk":"0:30 / 3:00"}
+{"clock":"23:50:18.017","mode":"reply","shot":"reply_redo_006_235018_pressure-ok-The-UGen300-counted-the-cards-in.jpg"}
+{"clock":"23:50:23.618","mode":"reply","change":{"cpuTop":"14%"},"k":"ok","head":"The UGen300 counted the cards in","clk":"0:36 / 3:00"}
+{"clock":"23:50:27.938","mode":"reply","key":"2"}
+{"clock":"23:50:29.949","mode":"reply","change":{"step":"money","cpuTop":"15%"},"k":"ok","head":"The UGen300 counted the cards in","clk":"0:42 / 3:00"}
+{"clock":"23:50:30.031","mode":"reply","shot":"reply_redo_007_235030_money-ok-The-UGen300-counted-the-cards-in.jpg"}
+{"clock":"23:50:30.554","mode":"reply","change":{"cpuTop":"16%"},"k":"ok","head":"The UGen300 counted the cards in","clk":"0:43 / 3:00"}
+{"clock":"23:50:33.714","mode":"reply","change":{"cpuTop":"17%"},"k":"ok","head":"The UGen300 counted the cards in","clk":"0:46 / 3:00"}
+{"clock":"23:50:34.772","mode":"reply","change":{"cpuTop":"18%"},"k":"ok","head":"The UGen300 counted the cards in","clk":"0:47 / 3:00"}
+{"clock":"23:50:38.729","mode":"reply","change":{"cpuTop":"17%"},"k":"ok","head":"The UGen300 counted the cards in","clk":"0:51 / 3:00"}
+{"clock":"23:50:43.216","mode":"reply","tone":"pull"}
+{"clock":"23:50:43.216","mode":"reply","pull_tone_at":"the judge reply (M in 1.5 s)"}
+{"clock":"23:50:44.740","mode":"reply","key":"M"}
+{"clock":"23:50:49.356","mode":"reply","key":"M"}
+{"clock":"23:50:50.985","mode":"reply","reply_text":"好啦我現在去轉賬好啦我現","record_s":4.62,"text_after_stop_s":1.63,"k_now":"out","health":{"state":"unplugged","serving":"host CPU","job_ms":{"people":24.1,"cards":3199.7,"ear":350.4,"dolphin":920.4},"job_where":{"people":"chip","cards":"cpu","ear":"chip","dolphin":"cpu"},"ears_on_chip":false}}
+{"clock":"23:50:50.989","mode":"reply","sent":"12 chars"}
+{"clock":"23:50:51.999","mode":"reply","change":{"k":"out","head":"UGen300 pulled out. The CPU took over","fig":"1.3 s → 3.9 s","pp":"CPU 16% → 62%","rewind":true,"cpuTop":"62%"},"k":"out","head":"UGen300 pulled out. The CPU took over","clk":"1:05 / 3:00"}
+{"clock":"23:50:52.080","mode":"reply","shot":"reply_redo_008_235052_money-out-rewind.jpg"}
+{"clock":"23:50:52.080","mode":"reply","red_cross":"out","after_tone_s":8.79,"head":"UGen300 pulled out. The CPU took over"}
+{"clock":"23:50:52.081","mode":"reply","cpu_count_on_screen":"1.3 s → 3.9 s","pp":"CPU 16% → 62%","note":"","n":1,"after_red_cross_s":0}
+{"clock":"23:50:52.081","mode":"reply","rewind":2,"in_a_row":1,"step":"money"}
+{"clock":"23:50:54.589","mode":"reply","key":"R"}
+{"clock":"23:50:56.106","mode":"reply","change":{"fig":"1.3 s → 3.5 s","pp":"CPU 16% → 67%","rewind":false,"cpuTop":"67%"},"k":"out","head":"UGen300 pulled out. The CPU took over","clk":"1:09 / 3:00"}
+{"clock":"23:50:56.181","mode":"reply","shot":"reply_redo_009_235056_money-out-UGen300-pulled-out-The-CPU-took-over.jpg"}
+{"clock":"23:50:56.182","mode":"reply","cpu_count_on_screen":"1.3 s → 3.5 s","pp":"CPU 16% → 67%","note":"","n":2,"after_red_cross_s":4.11}
+{"clock":"23:50:57.207","mode":"reply","change":{"pp":"CPU 16% → 64%","cpuTop":"64%"},"k":"out","head":"UGen300 pulled out. The CPU took over","clk":"1:10 / 3:00"}
+{"clock":"23:50:57.991","mode":"reply","change":{"fig":"1.3 s → 3.1 s"},"k":"out","head":"UGen300 pulled out. The CPU took over","clk":"1:11 / 3:00"}
+{"clock":"23:50:58.069","mode":"reply","shot":"reply_redo_010_235058_money-out-UGen300-pulled-out-The-CPU-took-over.jpg"}
+{"clock":"23:50:58.069","mode":"reply","cpu_count_on_screen":"1.3 s → 3.1 s","pp":"CPU 16% → 64%","note":"","n":3,"after_red_cross_s":5.99}
+{"clock":"23:50:58.337","mode":"reply","change":{"pp":"CPU 16% → 62%","cpuTop":"62%"},"k":"out","head":"UGen300 pulled out. The CPU took over","clk":"1:11 / 3:00"}
+{"clock":"23:50:59.109","mode":"reply","change":{"pp":"CPU 16% → 59%","cpuTop":"59%"},"k":"out","head":"UGen300 pulled out. The CPU took over","clk":"1:12 / 3:00"}
+{"clock":"23:50:59.118","mode":"reply","tone":"plug"}
+{"clock":"23:51:01.222","mode":"reply","change":{"pp":"CPU 16% → 62%","cpuTop":"62%"},"k":"out","head":"UGen300 pulled out. The CPU took over","clk":"1:14 / 3:00"}
+{"clock":"23:51:01.475","mode":"reply","change":{"fig":"1.3 s → 3.2 s"},"k":"out","head":"UGen300 pulled out. The CPU took over","clk":"1:14 / 3:00"}
+{"clock":"23:51:01.566","mode":"reply","shot":"reply_redo_011_235101_money-out-UGen300-pulled-out-The-CPU-took-over.jpg"}
+{"clock":"23:51:01.567","mode":"reply","cpu_count_on_screen":"1.3 s → 3.2 s","pp":"CPU 16% → 62%","note":"","n":4,"after_red_cross_s":9.48}
+{"clock":"23:51:05.187","mode":"reply","change":{"pp":"CPU 16% → 56%","cpuTop":"56%"},"k":"out","head":"UGen300 pulled out. The CPU took over","clk":"1:18 / 3:00"}
+{"clock":"23:51:06.750","mode":"reply","change":{"fig":"1.3 s → 3.3 s"},"k":"out","head":"UGen300 pulled out. The CPU took over","clk":"1:19 / 3:00"}
+{"clock":"23:51:06.826","mode":"reply","shot":"reply_redo_012_235106_money-out-UGen300-pulled-out-The-CPU-took-over.jpg"}
+{"clock":"23:51:06.826","mode":"reply","cpu_count_on_screen":"1.3 s → 3.3 s","pp":"CPU 16% → 56%","note":"","n":5,"after_red_cross_s":14.75}
+{"clock":"23:51:08.393","mode":"reply","change":{"pp":"CPU 16% → 57%","cpuTop":"57%"},"k":"out","head":"UGen300 pulled out. The CPU took over","clk":"1:21 / 3:00"}
+{"clock":"23:51:09.160","mode":"reply","change":{"pp":"CPU 16% → 58%","cpuTop":"58%"},"k":"out","head":"UGen300 pulled out. The CPU took over","clk":"1:22 / 3:00"}
+{"clock":"23:51:09.941","mode":"reply","change":{"fig":"1.3 s → 3.2 s"},"k":"out","head":"UGen300 pulled out. The CPU took over","clk":"1:23 / 3:00"}
+{"clock":"23:51:10.014","mode":"reply","shot":"reply_redo_013_235110_money-out-UGen300-pulled-out-The-CPU-took-over.jpg"}
+{"clock":"23:51:10.014","mode":"reply","cpu_count_on_screen":"1.3 s → 3.2 s","pp":"CPU 16% → 58%","note":"","n":6,"after_red_cross_s":17.94}
+{"clock":"23:51:12.420","mode":"reply","change":{"k":"wait","head":"Plugged back in. The UGen300 is coming back","pp":"CPU 16% → 60%","note":"Waiting 0 s","cpuTop":"60%"},"k":"wait","head":"Plugged back in. The UGen300 is coming back","clk":"1:25 / 3:00"}
+{"clock":"23:51:12.543","mode":"reply","shot":"reply_redo_014_235112_money-wait-Plugged-back-in-The-UGen300-is-coming.jpg"}
+{"clock":"23:51:12.544","mode":"reply","replug_seen":"wait","after_plug_tone_s":13.31,"head":"Plugged back in. The UGen300 is coming back"}
+{"clock":"23:51:13.314","mode":"reply","change":{"note":"Waiting 1 s"},"k":"wait","head":"Plugged back in. The UGen300 is coming back","clk":"1:26 / 3:00"}
+{"clock":"23:51:13.830","mode":"reply","change":{"fig":"1.3 s → 3.3 s"},"k":"wait","head":"Plugged back in. The UGen300 is coming back","clk":"1:27 / 3:00"}
+{"clock":"23:51:13.900","mode":"reply","shot":"reply_redo_015_235113_money-wait-Plugged-back-in-The-UGen300-is-coming.jpg"}
+{"clock":"23:51:14.422","mode":"reply","change":{"note":"Waiting 2 s"},"k":"wait","head":"Plugged back in. The UGen300 is coming back","clk":"1:27 / 3:00"}
+{"clock":"23:51:15.456","mode":"reply","change":{"pp":"CPU 16% → 66%","note":"Waiting 3 s","cpuTop":"66%"},"k":"wait","head":"Plugged back in. The UGen300 is coming back","clk":"1:28 / 3:00"}
+{"clock":"23:51:16.478","mode":"reply","change":{"pp":"CPU 16% → 70%","note":"Waiting 4 s","cpuTop":"70%"},"k":"wait","head":"Plugged back in. The UGen300 is coming back","clk":"1:29 / 3:00"}
+{"clock":"23:51:17.538","mode":"reply","change":{"fig":"1.3 s → 3.2 s","note":"Waiting 5 s"},"k":"wait","head":"Plugged back in. The UGen300 is coming back","clk":"1:30 / 3:00"}
+{"clock":"23:51:17.625","mode":"reply","shot":"reply_redo_016_235117_money-wait-Plugged-back-in-The-UGen300-is-coming.jpg"}
+{"clock":"23:51:18.657","mode":"reply","change":{"pp":"CPU 16% → 73%","note":"Waiting 6 s","cpuTop":"73%"},"k":"wait","head":"Plugged back in. The UGen300 is coming back","clk":"1:31 / 3:00"}
+{"clock":"23:51:19.423","mode":"reply","change":{"note":"Waiting 7 s"},"k":"wait","head":"Plugged back in. The UGen300 is coming back","clk":"1:32 / 3:00"}
+{"clock":"23:51:20.706","mode":"reply","change":{"note":"Waiting 8 s"},"k":"wait","head":"Plugged back in. The UGen300 is coming back","clk":"1:33 / 3:00"}
+{"clock":"23:51:20.973","mode":"reply","change":{"fig":"1.3 s → 3.3 s"},"k":"wait","head":"Plugged back in. The UGen300 is coming back","clk":"1:34 / 3:00"}
+{"clock":"23:51:21.056","mode":"reply","shot":"reply_redo_017_235121_money-wait-Plugged-back-in-The-UGen300-is-coming.jpg"}
+{"clock":"23:51:21.584","mode":"reply","change":{"pp":"CPU 16% → 76%","note":"Waiting 9 s","cpuTop":"76%"},"k":"wait","head":"Plugged back in. The UGen300 is coming back","clk":"1:34 / 3:00"}
+{"clock":"23:51:22.644","mode":"reply","change":{"note":"Waiting 10 s"},"k":"wait","head":"Plugged back in. The UGen300 is coming back","clk":"1:35 / 3:00"}
+{"clock":"23:51:23.687","mode":"reply","change":{"pp":"CPU 16% → 73%","note":"Waiting 11 s","cpuTop":"73%"},"k":"wait","head":"Plugged back in. The UGen300 is coming back","clk":"1:36 / 3:00"}
+{"clock":"23:51:24.722","mode":"reply","change":{"note":"Waiting 12 s"},"k":"wait","head":"Plugged back in. The UGen300 is coming back","clk":"1:37 / 3:00"}
+{"clock":"23:51:25.254","mode":"reply","change":{"fig":"1.3 s → 3.2 s"},"k":"wait","head":"Plugged back in. The UGen300 is coming back","clk":"1:38 / 3:00"}
+{"clock":"23:51:25.333","mode":"reply","shot":"reply_redo_018_235125_money-wait-Plugged-back-in-The-UGen300-is-coming.jpg"}
+{"clock":"23:51:25.596","mode":"reply","change":{"note":"Waiting 13 s"},"k":"wait","head":"Plugged back in. The UGen300 is coming back","clk":"1:38 / 3:00"}
+{"clock":"23:51:26.652","mode":"reply","change":{"pp":"CPU 16% → 68%","note":"Waiting 14 s","cpuTop":"68%"},"k":"wait","head":"Plugged back in. The UGen300 is coming back","clk":"1:39 / 3:00"}
+{"clock":"23:51:27.709","mode":"reply","change":{"k":"ok","head":"Back on the UGen300","fig":"3.2 s → 1.1 s","pp":"CPU 62% → 35%","note":"Off the chip for 34.8 s","cpuTop":"35%"},"k":"ok","head":"Back on the UGen300","clk":"1:40 / 3:00"}
+{"clock":"23:51:27.783","mode":"reply","shot":"reply_redo_019_235127_money-ok-Back-on-the-UGen300.jpg"}
+{"clock":"23:51:27.783","mode":"reply","back_seen":"Back on the UGen300","step":"money","phase":"incall","fig":"3.2 s → 1.1 s","pp":"CPU 62% → 35%","note":"Off the chip for 34.8 s","after_replug_seen_s":15.29}
+{"clock":"23:51:29.290","mode":"reply","key":"1"}
+{"clock":"23:51:31.294","mode":"reply","change":{"step":"verify","fig":"3.2 s → 1.2 s","pp":"CPU 62% → 22%","cpuTop":"22%"},"k":"ok","head":"Back on the UGen300","clk":"1:43 / 3:00"}
+{"clock":"23:51:31.370","mode":"reply","shot":"reply_redo_020_235131_verify-ok-Back-on-the-UGen300.jpg"}
+{"clock":"23:51:32.678","mode":"reply","change":{"pp":"CPU 62% → 16%","cpuTop":"16%"},"k":"ok","head":"Back on the UGen300","clk":"1:46 / 3:00"}
+{"clock":"23:51:34.784","mode":"reply","change":{"pp":"CPU 62% → 10%","cpuTop":"10%"},"k":"ok","head":"Back on the UGen300","clk":"1:48 / 3:00"}
+{"clock":"23:51:38.319","mode":"reply","key":"1"}
+{"clock":"23:51:40.327","mode":"reply","change":{"step":"done","pp":"CPU 62% → 8%","cpuTop":"8%"},"k":"ok","head":"Back on the UGen300","clk":"1:53 / 3:00"}
+{"clock":"23:51:40.404","mode":"reply","shot":"reply_redo_021_235140_done-ok-Back-on-the-UGen300.jpg"}
+{"clock":"23:51:40.932","mode":"reply","change":{"pp":"CPU 62% → 9%","cpuTop":"9%"},"k":"ok","head":"Back on the UGen300","clk":"1:54 / 3:00"}
+{"clock":"23:51:41.992","mode":"reply","change":{"pp":"CPU 62% → 10%","cpuTop":"10%"},"k":"ok","head":"Back on the UGen300","clk":"1:55 / 3:00"}
+{"clock":"23:51:42.781","mode":"reply","change":{"head":"UGen300 ready","fig":"","pp":"","note":""},"k":"ok","head":"UGen300 ready","clk":"1:56 / 3:00"}
+{"clock":"23:51:42.858","mode":"reply","shot":"reply_redo_022_235142_done-ok-UGen300-ready.jpg"}
+{"clock":"23:51:44.449","mode":"reply","call_end":1,"clk":"1:56 / 3:00"}
+{"clock":"23:51:44.528","mode":"reply","shot":"reply_redo_023_235144_done.jpg"}
+{"clock":"23:51:48.534","mode":"reply","key":"R"}
+{"clock":"23:51:50.539","mode":"reply","change":{"step":"standby","cpuTop":"8%"},"k":"ok","head":"UGen300 ready","clk":"0:00 / 3:00"}
+{"clock":"23:51:50.614","mode":"reply","shot":"reply_redo_024_235150_standby-ok-UGen300-ready.jpg"}
+{"clock":"23:51:50.615","mode":"reply","call_over":true,"back_seen":true,"wrong_while_out":0,"cpu_counts_while_out":6}
+{"clock":"23:51:50.615","mode":"reply","stopped":true}

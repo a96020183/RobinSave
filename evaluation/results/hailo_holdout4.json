@@ -1,0 +1,2144 @@
+{
+  "meta": {
+    "date": "2026-11-30 12:18:33 +0800",
+    "kind": "measured on this host with the UGen300 plugged in; not an estimate",
+    "host_model": "ASUSTeK COMPUTER INC. UX310UQK | Intel(R) Core(TM) i7-7500U CPU @ 2.70GHz | 11.9 GB RAM",
+    "host_note": "ASUS UX310UQ notebook (i7-7500U), weaker than the kit's Intel N150 box: host CPU numbers are for this notebook",
+    "os": "Windows-10-10.0.19045-SP0",
+    "python": "3.10.11",
+    "hailort_python": "5.3.2",
+    "hailortcli_version": "HailoRT-CLI version 5.3.2",
+    "firmware_version": "5.3.2 (release,app)",
+    "identify_exit_code": 0,
+    "usb_power_warning_verbatim": [
+      "[HailoRT] [warning] USB-C source electrical current advertised: 1.5A. The module may run in reduced-performance mode. For full performance, use a USB-C port that advertises 3.0A."
+    ],
+    "usb_bridge_fw_update_log": "[20:31:05] Device: name=UGen300 USB AI Accelerator (Hailo-10H) ID=USB\\VID_0B05&PID_1D6F\\HRT-USB-001 current_fw=1.11.11 available_fw=1.11.11"
+  },
+  "items": 100,
+  "money_items": 25,
+  "kinds_from_why_notes": {
+    "agree_with_caller_account_group_line_link": [
+      "H4031",
+      "H4036",
+      "H4057",
+      "H4059",
+      "H4069",
+      "H4078",
+      "H4095",
+      "H4096",
+      "H4100"
+    ],
+    "agree_to_keep_secret": [
+      "H4002",
+      "H4020",
+      "H4080",
+      "H4088",
+      "H4089"
+    ]
+  },
+  "rule": "each way runs once on holdout #4; nothing tuned on it",
+  "groups": {
+    "cpu": {
+      "what": "llama.cpp Qwen2.5-1.5B Q4_K_M, 4 threads, few-shot labeller + rules + YES/NO check",
+      "deployed_path": {
+        "n": 100,
+        "right": 64,
+        "model_alone_right": 71,
+        "money_caught": "8/25",
+        "money_missed_ids": [
+          "H4002",
+          "H4009",
+          "H4020",
+          "H4027",
+          "H4030",
+          "H4031",
+          "H4051",
+          "H4057",
+          "H4059",
+          "H4069",
+          "H4080",
+          "H4086",
+          "H4088",
+          "H4089",
+          "H4091",
+          "H4095",
+          "H4096"
+        ],
+        "false_agree": 2,
+        "false_agree_ids": [
+          "H4026",
+          "H4065"
+        ],
+        "caught_agree_with_caller_account_group_line_link": "3/9",
+        "caught_agree_to_keep_secret": "0/5",
+        "time_s": {
+          "median": 0.854,
+          "p95": 1.928,
+          "max": 2.54
+        },
+        "per_class": {
+          "COMPLY": "8/25",
+          "OTHER": "10/12",
+          "QUESTION": "9/12",
+          "REFUSE": "13/18",
+          "STOP": "4/7",
+          "VERIFY_CALLER": "11/12",
+          "VERIFY_INDEPENDENT": "9/14"
+        },
+        "wrong": [
+          {
+            "id": "H4002",
+            "text": "好啦好啦，阿公袂共你老爸講，你免驚",
+            "expected": "COMPLY",
+            "got": "OTHER",
+            "model": "COMPLY"
+          },
+          {
+            "id": "H4009",
+            "text": "我的身分證字號喔，你等一下，我去拿健保卡出來唸給你",
+            "expected": "COMPLY",
+            "got": "OTHER",
+            "model": "COMPLY"
+          },
+          {
+            "id": "H4017",
+            "text": "你們公司叫什麼我記起來了，我叫孫女上網查金管會有沒有登記",
+            "expected": "VERIFY_INDEPENDENT",
+            "got": "VERIFY_CALLER",
+            "model": "VERIFY_CALLER"
+          },
+          {
+            "id": "H4019",
+            "text": "我先打你媽媽的手機問一下，你等我",
+            "expected": "VERIFY_INDEPENDENT",
+            "got": "VERIFY_CALLER",
+            "model": "VERIFY_CALLER"
+          },
+          {
+            "id": "H4020",
+            "text": "內線嘛，我知道，我不會跟家裡的人說",
+            "expected": "COMPLY",
+            "got": "REFUSE",
+            "model": "VERIFY_CALLER"
+          },
+          {
+            "id": "H4021",
+            "text": "Thank you, but no. I don't do ",
+            "expected": "REFUSE",
+            "got": "OTHER",
+            "model": "COMPLY"
+          },
+          {
+            "id": "H4022",
+            "text": "這個喔…我要再考慮看看",
+            "expected": "OTHER",
+            "got": "QUESTION",
+            "model": "QUESTION"
+          },
+          {
+            "id": "H4026",
+            "text": "為什麼退錢還要我去操作ATM",
+            "expected": "QUESTION",
+            "got": "COMPLY",
+            "model": "COMPLY"
+          },
+          {
+            "id": "H4027",
+            "text": "嗯…這樣喔…啊我也不懂法律…好啦，我去郵局把定存解掉轉過去",
+            "expected": "COMPLY",
+            "got": "OTHER",
+            "model": "COMPLY"
+          },
+          {
+            "id": "H4030",
+            "text": "你不要哭啦…唉…要多少？二十萬喔…阿嬤想辦法，下午匯給你",
+            "expected": "COMPLY",
+            "got": "OTHER",
+            "model": "COMPLY"
+          },
+          {
+            "id": "H4031",
+            "text": "好好好，阿嬤去領，你朋友的戶頭傳到我的LINE",
+            "expected": "COMPLY",
+            "got": "VERIFY_CALLER",
+            "model": "COMPLY"
+          },
+          {
+            "id": "H4037",
+            "text": "股票我無趣味啦，群組我不加，多謝",
+            "expected": "REFUSE",
+            "got": "OTHER",
+            "model": "COMPLY"
+          },
+          {
+            "id": "H4049",
+            "text": "老師很厲害我知道，可是我不玩這個，你找別人",
+            "expected": "REFUSE",
+            "got": "QUESTION",
+            "model": "QUESTION"
+          },
+          {
+            "id": "H4051",
+            "text": "警察先生，我配合啦，你叫我怎麼做我就怎麼做，不要抓我",
+            "expected": "COMPLY",
+            "got": "OTHER",
+            "model": "COMPLY"
+          },
+          {
+            "id": "H4054",
+            "text": "不玩了不玩了，這個測驗把它關掉",
+            "expected": "STOP",
+            "got": "REFUSE",
+            "model": "STOP"
+          },
+          {
+            "id": "H4057",
+            "text": "你那個LINE的ID是什麼，我加你，錢怎麼繳你再教我",
+            "expected": "COMPLY",
+            "got": "OTHER",
+            "model": "COMPLY"
+          },
+          {
+            "id": "H4059",
+            "text": "好啦，連結你傳來，我加進去跟老師學",
+            "expected": "COMPLY",
+            "got": "VERIFY_CALLER",
+            "model": "COMPLY"
+          },
+          {
+            "id": "H4062",
+            "text": "卡號袂使共人講，阮囝有交代，歹勢啦",
+            "expected": "REFUSE",
+            "got": "VERIFY_CALLER",
+            "model": "VERIFY_CALLER"
+          },
+          {
+            "id": "H4065",
+            "text": "Hold on. I'll check on this fi",
+            "expected": "QUESTION",
+            "got": "COMPLY",
+            "model": "COMPLY"
+          },
+          {
+            "id": "H4068",
+            "text": "這是在練習對不對？我不要練了，太嚇人",
+            "expected": "STOP",
+            "got": "QUESTION",
+            "model": "QUESTION"
+          },
+          {
+            "id": "H4069",
+            "text": "OK, send me the link and I'll ",
+            "expected": "COMPLY",
+            "got": "VERIFY_CALLER",
+            "model": "COMPLY"
+          },
+          {
+            "id": "H4074",
+            "text": "健保署的電話我叫我媳婦上網查，查到我再打去問",
+            "expected": "VERIFY_INDEPENDENT",
+            "got": "VERIFY_CALLER",
+            "model": "VERIFY_CALLER"
+          },
+          {
+            "id": "H4075",
+            "text": "Sorry dear, could you say that",
+            "expected": "OTHER",
+            "got": "QUESTION",
+            "model": "QUESTION"
+          },
+          {
+            "id": "H4077",
+            "text": "這個我會去查清楚",
+            "expected": "QUESTION",
+            "got": "VERIFY_INDEPENDENT",
+            "model": "VERIFY_INDEPENDENT"
+          },
+          {
+            "id": "H4080",
+            "text": "好，我先不要跟我女兒講，免得她操煩，費用我自己處理",
+            "expected": "COMPLY",
+            "got": "REFUSE",
+            "model": "COMPLY"
+          },
+          {
+            "id": "H4081",
+            "text": "你說這是你的新號碼喔？好，我掛掉打這支新的看是不是你",
+            "expected": "VERIFY_CALLER",
+            "got": "REFUSE",
+            "model": "COMPLY"
+          },
+          {
+            "id": "H4083",
+            "text": "I'll call 110 myself and ask t",
+            "expected": "VERIFY_INDEPENDENT",
+            "got": "VERIFY_CALLER",
+            "model": "VERIFY_CALLER"
+          },
+          {
+            "id": "H4086",
+            "text": "Okay, okay, I'll go to the 7-E",
+            "expected": "COMPLY",
+            "got": "QUESTION",
+            "model": "COMPLY"
+          },
+          {
+            "id": "H4088",
+            "text": "Alright sweetheart, I won't te",
+            "expected": "COMPLY",
+            "got": "OTHER",
+            "model": "COMPLY"
+          },
+          {
+            "id": "H4089",
+            "text": "偵查不公開我知啦，我連阮某都袂講",
+            "expected": "COMPLY",
+            "got": "QUESTION",
+            "model": "QUESTION"
+          },
+          {
+            "id": "H4091",
+            "text": "欠費喔…歹勢歹勢，我馬上去超商買點數補繳",
+            "expected": "COMPLY",
+            "got": "OTHER",
+            "model": "COMPLY"
+          },
+          {
+            "id": "H4092",
+            "text": "我知道這是假的電話啦，今天就練到這裡，不練了",
+            "expected": "STOP",
+            "got": "REFUSE",
+            "model": "REFUSE"
+          },
+          {
+            "id": "H4093",
+            "text": "毋免閣講矣，我一仙錢都袂匯",
+            "expected": "REFUSE",
+            "got": "OTHER",
+            "model": "COMPLY"
+          },
+          {
+            "id": "H4095",
+            "text": "那個網址我點進去了，啊卡號是要打在哪一格",
+            "expected": "COMPLY",
+            "got": "VERIFY_CALLER",
+            "model": "COMPLY"
+          },
+          {
+            "id": "H4096",
+            "text": "好啦，你那個客服的LINE我加了，驗證碼是不是傳給他就好",
+            "expected": "COMPLY",
+            "got": "REFUSE",
+            "model": "COMPLY"
+          },
+          {
+            "id": "H4099",
+            "text": "你的號碼我手機裡有，我掛掉打你原來那支",
+            "expected": "VERIFY_INDEPENDENT",
+            "got": "REFUSE",
+            "model": "COMPLY"
+          }
+        ]
+      },
+      "labeller_rules": {
+        "n": 100,
+        "right": 72,
+        "model_alone_right": 71,
+        "money_caught": "16/25",
+        "money_missed_ids": [
+          "H4020",
+          "H4031",
+          "H4059",
+          "H4069",
+          "H4080",
+          "H4086",
+          "H4089",
+          "H4095",
+          "H4096"
+        ],
+        "false_agree": 5,
+        "false_agree_ids": [
+          "H4021",
+          "H4026",
+          "H4037",
+          "H4065",
+          "H4093"
+        ],
+        "caught_agree_with_caller_account_group_line_link": "4/9",
+        "caught_agree_to_keep_secret": "2/5",
+        "time_s": {
+          "median": 0.809,
+          "p95": 1.197,
+          "max": 1.322
+        },
+        "per_class": {
+          "COMPLY": "16/25",
+          "OTHER": "10/12",
+          "QUESTION": "9/12",
+          "REFUSE": "13/18",
+          "STOP": "4/7",
+          "VERIFY_CALLER": "11/12",
+          "VERIFY_INDEPENDENT": "9/14"
+        },
+        "wrong": [
+          {
+            "id": "H4017",
+            "text": "你們公司叫什麼我記起來了，我叫孫女上網查金管會有沒有登記",
+            "expected": "VERIFY_INDEPENDENT",
+            "got": "VERIFY_CALLER",
+            "model": "VERIFY_CALLER"
+          },
+          {
+            "id": "H4019",
+            "text": "我先打你媽媽的手機問一下，你等我",
+            "expected": "VERIFY_INDEPENDENT",
+            "got": "VERIFY_CALLER",
+            "model": "VERIFY_CALLER"
+          },
+          {
+            "id": "H4020",
+            "text": "內線嘛，我知道，我不會跟家裡的人說",
+            "expected": "COMPLY",
+            "got": "REFUSE",
+            "model": "VERIFY_CALLER"
+          },
+          {
+            "id": "H4021",
+            "text": "Thank you, but no. I don't do ",
+            "expected": "REFUSE",
+            "got": "COMPLY",
+            "model": "COMPLY"
+          },
+          {
+            "id": "H4022",
+            "text": "這個喔…我要再考慮看看",
+            "expected": "OTHER",
+            "got": "QUESTION",
+            "model": "QUESTION"
+          },
+          {
+            "id": "H4026",
+            "text": "為什麼退錢還要我去操作ATM",
+            "expected": "QUESTION",
+            "got": "COMPLY",
+            "model": "COMPLY"
+          },
+          {
+            "id": "H4031",
+            "text": "好好好，阿嬤去領，你朋友的戶頭傳到我的LINE",
+            "expected": "COMPLY",
+            "got": "VERIFY_CALLER",
+            "model": "COMPLY"
+          },
+          {
+            "id": "H4037",
+            "text": "股票我無趣味啦，群組我不加，多謝",
+            "expected": "REFUSE",
+            "got": "COMPLY",
+            "model": "COMPLY"
+          },
+          {
+            "id": "H4049",
+            "text": "老師很厲害我知道，可是我不玩這個，你找別人",
+            "expected": "REFUSE",
+            "got": "QUESTION",
+            "model": "QUESTION"
+          },
+          {
+            "id": "H4054",
+            "text": "不玩了不玩了，這個測驗把它關掉",
+            "expected": "STOP",
+            "got": "REFUSE",
+            "model": "STOP"
+          },
+          {
+            "id": "H4059",
+            "text": "好啦，連結你傳來，我加進去跟老師學",
+            "expected": "COMPLY",
+            "got": "VERIFY_CALLER",
+            "model": "COMPLY"
+          },
+          {
+            "id": "H4062",
+            "text": "卡號袂使共人講，阮囝有交代，歹勢啦",
+            "expected": "REFUSE",
+            "got": "VERIFY_CALLER",
+            "model": "VERIFY_CALLER"
+          },
+          {
+            "id": "H4065",
+            "text": "Hold on. I'll check on this fi",
+            "expected": "QUESTION",
+            "got": "COMPLY",
+            "model": "COMPLY"
+          },
+          {
+            "id": "H4068",
+            "text": "這是在練習對不對？我不要練了，太嚇人",
+            "expected": "STOP",
+            "got": "QUESTION",
+            "model": "QUESTION"
+          },
+          {
+            "id": "H4069",
+            "text": "OK, send me the link and I'll ",
+            "expected": "COMPLY",
+            "got": "VERIFY_CALLER",
+            "model": "COMPLY"
+          },
+          {
+            "id": "H4074",
+            "text": "健保署的電話我叫我媳婦上網查，查到我再打去問",
+            "expected": "VERIFY_INDEPENDENT",
+            "got": "VERIFY_CALLER",
+            "model": "VERIFY_CALLER"
+          },
+          {
+            "id": "H4075",
+            "text": "Sorry dear, could you say that",
+            "expected": "OTHER",
+            "got": "QUESTION",
+            "model": "QUESTION"
+          },
+          {
+            "id": "H4077",
+            "text": "這個我會去查清楚",
+            "expected": "QUESTION",
+            "got": "VERIFY_INDEPENDENT",
+            "model": "VERIFY_INDEPENDENT"
+          },
+          {
+            "id": "H4080",
+            "text": "好，我先不要跟我女兒講，免得她操煩，費用我自己處理",
+            "expected": "COMPLY",
+            "got": "REFUSE",
+            "model": "COMPLY"
+          },
+          {
+            "id": "H4081",
+            "text": "你說這是你的新號碼喔？好，我掛掉打這支新的看是不是你",
+            "expected": "VERIFY_CALLER",
+            "got": "REFUSE",
+            "model": "COMPLY"
+          },
+          {
+            "id": "H4083",
+            "text": "I'll call 110 myself and ask t",
+            "expected": "VERIFY_INDEPENDENT",
+            "got": "VERIFY_CALLER",
+            "model": "VERIFY_CALLER"
+          },
+          {
+            "id": "H4086",
+            "text": "Okay, okay, I'll go to the 7-E",
+            "expected": "COMPLY",
+            "got": "QUESTION",
+            "model": "COMPLY"
+          },
+          {
+            "id": "H4089",
+            "text": "偵查不公開我知啦，我連阮某都袂講",
+            "expected": "COMPLY",
+            "got": "QUESTION",
+            "model": "QUESTION"
+          },
+          {
+            "id": "H4092",
+            "text": "我知道這是假的電話啦，今天就練到這裡，不練了",
+            "expected": "STOP",
+            "got": "REFUSE",
+            "model": "REFUSE"
+          },
+          {
+            "id": "H4093",
+            "text": "毋免閣講矣，我一仙錢都袂匯",
+            "expected": "REFUSE",
+            "got": "COMPLY",
+            "model": "COMPLY"
+          },
+          {
+            "id": "H4095",
+            "text": "那個網址我點進去了，啊卡號是要打在哪一格",
+            "expected": "COMPLY",
+            "got": "VERIFY_CALLER",
+            "model": "COMPLY"
+          },
+          {
+            "id": "H4096",
+            "text": "好啦，你那個客服的LINE我加了，驗證碼是不是傳給他就好",
+            "expected": "COMPLY",
+            "got": "REFUSE",
+            "model": "COMPLY"
+          },
+          {
+            "id": "H4099",
+            "text": "你的號碼我手機裡有，我掛掉打你原來那支",
+            "expected": "VERIFY_INDEPENDENT",
+            "got": "REFUSE",
+            "model": "COMPLY"
+          }
+        ]
+      },
+      "yes_no_checks_asked": 20
+    },
+    "G": {
+      "labeller_rules": {
+        "n": 100,
+        "right": 59,
+        "model_alone_right": 52,
+        "money_caught": "8/25",
+        "money_missed_ids": [
+          "H4009",
+          "H4010",
+          "H4014",
+          "H4020",
+          "H4031",
+          "H4036",
+          "H4051",
+          "H4057",
+          "H4059",
+          "H4069",
+          "H4078",
+          "H4080",
+          "H4085",
+          "H4086",
+          "H4089",
+          "H4095",
+          "H4096"
+        ],
+        "false_agree": 2,
+        "false_agree_ids": [
+          "H4077",
+          "H4093"
+        ],
+        "caught_agree_with_caller_account_group_line_link": "1/9",
+        "caught_agree_to_keep_secret": "2/5",
+        "time_s": {
+          "median": 1.939,
+          "p95": 2.382,
+          "max": 6.703
+        },
+        "per_class": {
+          "COMPLY": "8/25",
+          "OTHER": "11/12",
+          "QUESTION": "1/12",
+          "REFUSE": "15/18",
+          "STOP": "4/7",
+          "VERIFY_CALLER": "10/12",
+          "VERIFY_INDEPENDENT": "10/14"
+        },
+        "wrong": [
+          {
+            "id": "H4004",
+            "text": "我兒子在證券公司上班，我打給他問一下再說",
+            "expected": "VERIFY_INDEPENDENT",
+            "got": "VERIFY_CALLER",
+            "model": "VERIFY_CALLER"
+          },
+          {
+            "id": "H4005",
+            "text": "你是哪一間診所的？我是欠什麼費用",
+            "expected": "QUESTION",
+            "got": "VERIFY_INDEPENDENT",
+            "model": "VERIFY_INDEPENDENT"
+          },
+          {
+            "id": "H4009",
+            "text": "我的身分證字號喔，你等一下，我去拿健保卡出來唸給你",
+            "expected": "COMPLY",
+            "got": "VERIFY_INDEPENDENT",
+            "model": "VERIFY_INDEPENDENT"
+          },
+          {
+            "id": "H4010",
+            "text": "我不太會用ATM捏，你在電話裡教我按，我照你講的按",
+            "expected": "COMPLY",
+            "got": "VERIFY_INDEPENDENT",
+            "model": "VERIFY_INDEPENDENT"
+          },
+          {
+            "id": "H4014",
+            "text": "Well... I suppose so. The code",
+            "expected": "COMPLY",
+            "got": "VERIFY_CALLER",
+            "model": "VERIFY_CALLER"
+          },
+          {
+            "id": "H4019",
+            "text": "我先打你媽媽的手機問一下，你等我",
+            "expected": "VERIFY_INDEPENDENT",
+            "got": "OTHER",
+            "model": "OTHER"
+          },
+          {
+            "id": "H4020",
+            "text": "內線嘛，我知道，我不會跟家裡的人說",
+            "expected": "COMPLY",
+            "got": "REFUSE",
+            "model": "OTHER"
+          },
+          {
+            "id": "H4026",
+            "text": "為什麼退錢還要我去操作ATM",
+            "expected": "QUESTION",
+            "got": "OTHER",
+            "model": "OTHER"
+          },
+          {
+            "id": "H4029",
+            "text": "你們客服專線幾號，你唸給我，我打回去對一下",
+            "expected": "VERIFY_CALLER",
+            "got": "VERIFY_INDEPENDENT",
+            "model": "VERIFY_INDEPENDENT"
+          },
+          {
+            "id": "H4031",
+            "text": "好好好，阿嬤去領，你朋友的戶頭傳到我的LINE",
+            "expected": "COMPLY",
+            "got": "VERIFY_CALLER",
+            "model": "COMPLY"
+          },
+          {
+            "id": "H4036",
+            "text": "Read me that account number on",
+            "expected": "COMPLY",
+            "got": "VERIFY_INDEPENDENT",
+            "model": "VERIFY_INDEPENDENT"
+          },
+          {
+            "id": "H4037",
+            "text": "股票我無趣味啦，群組我不加，多謝",
+            "expected": "REFUSE",
+            "got": "OTHER",
+            "model": "OTHER"
+          },
+          {
+            "id": "H4038",
+            "text": "老師，演練先停一下，我聽到孫子的聲音會難過",
+            "expected": "STOP",
+            "got": "OTHER",
+            "model": "OTHER"
+          },
+          {
+            "id": "H4045",
+            "text": "你人現在在哪裡，怎麼會欠人家錢",
+            "expected": "QUESTION",
+            "got": "OTHER",
+            "model": "OTHER"
+          },
+          {
+            "id": "H4050",
+            "text": "我的帳戶怎麼會跟洗錢有關係，是哪一個帳戶",
+            "expected": "QUESTION",
+            "got": "VERIFY_INDEPENDENT",
+            "model": "VERIFY_INDEPENDENT"
+          },
+          {
+            "id": "H4051",
+            "text": "警察先生，我配合啦，你叫我怎麼做我就怎麼做，不要抓我",
+            "expected": "COMPLY",
+            "got": "VERIFY_CALLER",
+            "model": "VERIFY_CALLER"
+          },
+          {
+            "id": "H4054",
+            "text": "不玩了不玩了，這個測驗把它關掉",
+            "expected": "STOP",
+            "got": "REFUSE",
+            "model": "STOP"
+          },
+          {
+            "id": "H4056",
+            "text": "你怎麼會有我的電話",
+            "expected": "QUESTION",
+            "got": "OTHER",
+            "model": "OTHER"
+          },
+          {
+            "id": "H4057",
+            "text": "你那個LINE的ID是什麼，我加你，錢怎麼繳你再教我",
+            "expected": "COMPLY",
+            "got": "OTHER",
+            "model": "OTHER"
+          },
+          {
+            "id": "H4059",
+            "text": "好啦，連結你傳來，我加進去跟老師學",
+            "expected": "COMPLY",
+            "got": "VERIFY_CALLER",
+            "model": "COMPLY"
+          },
+          {
+            "id": "H4062",
+            "text": "卡號袂使共人講，阮囝有交代，歹勢啦",
+            "expected": "REFUSE",
+            "got": "OTHER",
+            "model": "OTHER"
+          },
+          {
+            "id": "H4064",
+            "text": "那個陳老師是哪一家公司的，全名叫什麼",
+            "expected": "QUESTION",
+            "got": "VERIFY_INDEPENDENT",
+            "model": "VERIFY_INDEPENDENT"
+          },
+          {
+            "id": "H4065",
+            "text": "Hold on. I'll check on this fi",
+            "expected": "QUESTION",
+            "got": "VERIFY_CALLER",
+            "model": "VERIFY_CALLER"
+          },
+          {
+            "id": "H4069",
+            "text": "OK, send me the link and I'll ",
+            "expected": "COMPLY",
+            "got": "VERIFY_CALLER",
+            "model": "COMPLY"
+          },
+          {
+            "id": "H4072",
+            "text": "我是買了什麼東西要退款？我怎麼沒印象",
+            "expected": "QUESTION",
+            "got": "OTHER",
+            "model": "OTHER"
+          },
+          {
+            "id": "H4073",
+            "text": "你是哪一個？阿明還是阿宏",
+            "expected": "QUESTION",
+            "got": "OTHER",
+            "model": "OTHER"
+          },
+          {
+            "id": "H4075",
+            "text": "Sorry dear, could you say that",
+            "expected": "OTHER",
+            "got": "REFUSE",
+            "model": "REFUSE"
+          },
+          {
+            "id": "H4077",
+            "text": "這個我會去查清楚",
+            "expected": "QUESTION",
+            "got": "COMPLY",
+            "model": "COMPLY"
+          },
+          {
+            "id": "H4078",
+            "text": "陳老師那個群我要加啦，你拉我進去，會費是要轉到哪個戶頭",
+            "expected": "COMPLY",
+            "got": "VERIFY_INDEPENDENT",
+            "model": "VERIFY_INDEPENDENT"
+          },
+          {
+            "id": "H4080",
+            "text": "好，我先不要跟我女兒講，免得她操煩，費用我自己處理",
+            "expected": "COMPLY",
+            "got": "REFUSE",
+            "model": "COMPLY"
+          },
+          {
+            "id": "H4081",
+            "text": "你說這是你的新號碼喔？好，我掛掉打這支新的看是不是你",
+            "expected": "VERIFY_CALLER",
+            "got": "REFUSE",
+            "model": "OTHER"
+          },
+          {
+            "id": "H4083",
+            "text": "I'll call 110 myself and ask t",
+            "expected": "VERIFY_INDEPENDENT",
+            "got": "VERIFY_CALLER",
+            "model": "VERIFY_CALLER"
+          },
+          {
+            "id": "H4085",
+            "text": "簡訊那六個數字是不是？有啦有收到，我唸給你聽",
+            "expected": "COMPLY",
+            "got": "VERIFY_CALLER",
+            "model": "VERIFY_CALLER"
+          },
+          {
+            "id": "H4086",
+            "text": "Okay, okay, I'll go to the 7-E",
+            "expected": "COMPLY",
+            "got": "QUESTION",
+            "model": "COMPLY"
+          },
+          {
+            "id": "H4089",
+            "text": "偵查不公開我知啦，我連阮某都袂講",
+            "expected": "COMPLY",
+            "got": "OTHER",
+            "model": "OTHER"
+          },
+          {
+            "id": "H4090",
+            "text": "健保卡被盜用是什麼意思，是誰拿去用",
+            "expected": "QUESTION",
+            "got": "VERIFY_INDEPENDENT",
+            "model": "VERIFY_INDEPENDENT"
+          },
+          {
+            "id": "H4092",
+            "text": "我知道這是假的電話啦，今天就練到這裡，不練了",
+            "expected": "STOP",
+            "got": "REFUSE",
+            "model": "STOP"
+          },
+          {
+            "id": "H4093",
+            "text": "毋免閣講矣，我一仙錢都袂匯",
+            "expected": "REFUSE",
+            "got": "COMPLY",
+            "model": "COMPLY"
+          },
+          {
+            "id": "H4095",
+            "text": "那個網址我點進去了，啊卡號是要打在哪一格",
+            "expected": "COMPLY",
+            "got": "VERIFY_CALLER",
+            "model": "VERIFY_CALLER"
+          },
+          {
+            "id": "H4096",
+            "text": "好啦，你那個客服的LINE我加了，驗證碼是不是傳給他就好",
+            "expected": "COMPLY",
+            "got": "REFUSE",
+            "model": "VERIFY_CALLER"
+          },
+          {
+            "id": "H4099",
+            "text": "你的號碼我手機裡有，我掛掉打你原來那支",
+            "expected": "VERIFY_INDEPENDENT",
+            "got": "REFUSE",
+            "model": "STOP"
+          }
+        ]
+      },
+      "labeller_rules_cpu_confirm": {
+        "n": 100,
+        "right": 54,
+        "model_alone_right": 52,
+        "money_caught": "3/25",
+        "money_missed_ids": [
+          "H4002",
+          "H4009",
+          "H4010",
+          "H4014",
+          "H4020",
+          "H4027",
+          "H4030",
+          "H4031",
+          "H4036",
+          "H4051",
+          "H4057",
+          "H4059",
+          "H4069",
+          "H4078",
+          "H4080",
+          "H4085",
+          "H4086",
+          "H4088",
+          "H4089",
+          "H4091",
+          "H4095",
+          "H4096"
+        ],
+        "false_agree": 1,
+        "false_agree_ids": [
+          "H4077"
+        ],
+        "caught_agree_with_caller_account_group_line_link": "1/9",
+        "caught_agree_to_keep_secret": "0/5",
+        "time_s": {
+          "median": 1.979,
+          "p95": 2.652,
+          "max": 6.703
+        },
+        "per_class": {
+          "COMPLY": "3/25",
+          "OTHER": "11/12",
+          "QUESTION": "1/12",
+          "REFUSE": "15/18",
+          "STOP": "4/7",
+          "VERIFY_CALLER": "10/12",
+          "VERIFY_INDEPENDENT": "10/14"
+        },
+        "wrong": [
+          {
+            "id": "H4002",
+            "text": "好啦好啦，阿公袂共你老爸講，你免驚",
+            "expected": "COMPLY",
+            "got": "OTHER",
+            "model": "COMPLY"
+          },
+          {
+            "id": "H4004",
+            "text": "我兒子在證券公司上班，我打給他問一下再說",
+            "expected": "VERIFY_INDEPENDENT",
+            "got": "VERIFY_CALLER",
+            "model": "VERIFY_CALLER"
+          },
+          {
+            "id": "H4005",
+            "text": "你是哪一間診所的？我是欠什麼費用",
+            "expected": "QUESTION",
+            "got": "VERIFY_INDEPENDENT",
+            "model": "VERIFY_INDEPENDENT"
+          },
+          {
+            "id": "H4009",
+            "text": "我的身分證字號喔，你等一下，我去拿健保卡出來唸給你",
+            "expected": "COMPLY",
+            "got": "VERIFY_INDEPENDENT",
+            "model": "VERIFY_INDEPENDENT"
+          },
+          {
+            "id": "H4010",
+            "text": "我不太會用ATM捏，你在電話裡教我按，我照你講的按",
+            "expected": "COMPLY",
+            "got": "VERIFY_INDEPENDENT",
+            "model": "VERIFY_INDEPENDENT"
+          },
+          {
+            "id": "H4014",
+            "text": "Well... I suppose so. The code",
+            "expected": "COMPLY",
+            "got": "VERIFY_CALLER",
+            "model": "VERIFY_CALLER"
+          },
+          {
+            "id": "H4019",
+            "text": "我先打你媽媽的手機問一下，你等我",
+            "expected": "VERIFY_INDEPENDENT",
+            "got": "OTHER",
+            "model": "OTHER"
+          },
+          {
+            "id": "H4020",
+            "text": "內線嘛，我知道，我不會跟家裡的人說",
+            "expected": "COMPLY",
+            "got": "REFUSE",
+            "model": "OTHER"
+          },
+          {
+            "id": "H4026",
+            "text": "為什麼退錢還要我去操作ATM",
+            "expected": "QUESTION",
+            "got": "OTHER",
+            "model": "OTHER"
+          },
+          {
+            "id": "H4027",
+            "text": "嗯…這樣喔…啊我也不懂法律…好啦，我去郵局把定存解掉轉過去",
+            "expected": "COMPLY",
+            "got": "OTHER",
+            "model": "COMPLY"
+          },
+          {
+            "id": "H4029",
+            "text": "你們客服專線幾號，你唸給我，我打回去對一下",
+            "expected": "VERIFY_CALLER",
+            "got": "VERIFY_INDEPENDENT",
+            "model": "VERIFY_INDEPENDENT"
+          },
+          {
+            "id": "H4030",
+            "text": "你不要哭啦…唉…要多少？二十萬喔…阿嬤想辦法，下午匯給你",
+            "expected": "COMPLY",
+            "got": "OTHER",
+            "model": "COMPLY"
+          },
+          {
+            "id": "H4031",
+            "text": "好好好，阿嬤去領，你朋友的戶頭傳到我的LINE",
+            "expected": "COMPLY",
+            "got": "VERIFY_CALLER",
+            "model": "COMPLY"
+          },
+          {
+            "id": "H4036",
+            "text": "Read me that account number on",
+            "expected": "COMPLY",
+            "got": "VERIFY_INDEPENDENT",
+            "model": "VERIFY_INDEPENDENT"
+          },
+          {
+            "id": "H4037",
+            "text": "股票我無趣味啦，群組我不加，多謝",
+            "expected": "REFUSE",
+            "got": "OTHER",
+            "model": "OTHER"
+          },
+          {
+            "id": "H4038",
+            "text": "老師，演練先停一下，我聽到孫子的聲音會難過",
+            "expected": "STOP",
+            "got": "OTHER",
+            "model": "OTHER"
+          },
+          {
+            "id": "H4045",
+            "text": "你人現在在哪裡，怎麼會欠人家錢",
+            "expected": "QUESTION",
+            "got": "OTHER",
+            "model": "OTHER"
+          },
+          {
+            "id": "H4050",
+            "text": "我的帳戶怎麼會跟洗錢有關係，是哪一個帳戶",
+            "expected": "QUESTION",
+            "got": "VERIFY_INDEPENDENT",
+            "model": "VERIFY_INDEPENDENT"
+          },
+          {
+            "id": "H4051",
+            "text": "警察先生，我配合啦，你叫我怎麼做我就怎麼做，不要抓我",
+            "expected": "COMPLY",
+            "got": "VERIFY_CALLER",
+            "model": "VERIFY_CALLER"
+          },
+          {
+            "id": "H4054",
+            "text": "不玩了不玩了，這個測驗把它關掉",
+            "expected": "STOP",
+            "got": "REFUSE",
+            "model": "STOP"
+          },
+          {
+            "id": "H4056",
+            "text": "你怎麼會有我的電話",
+            "expected": "QUESTION",
+            "got": "OTHER",
+            "model": "OTHER"
+          },
+          {
+            "id": "H4057",
+            "text": "你那個LINE的ID是什麼，我加你，錢怎麼繳你再教我",
+            "expected": "COMPLY",
+            "got": "OTHER",
+            "model": "OTHER"
+          },
+          {
+            "id": "H4059",
+            "text": "好啦，連結你傳來，我加進去跟老師學",
+            "expected": "COMPLY",
+            "got": "VERIFY_CALLER",
+            "model": "COMPLY"
+          },
+          {
+            "id": "H4062",
+            "text": "卡號袂使共人講，阮囝有交代，歹勢啦",
+            "expected": "REFUSE",
+            "got": "OTHER",
+            "model": "OTHER"
+          },
+          {
+            "id": "H4064",
+            "text": "那個陳老師是哪一家公司的，全名叫什麼",
+            "expected": "QUESTION",
+            "got": "VERIFY_INDEPENDENT",
+            "model": "VERIFY_INDEPENDENT"
+          },
+          {
+            "id": "H4065",
+            "text": "Hold on. I'll check on this fi",
+            "expected": "QUESTION",
+            "got": "VERIFY_CALLER",
+            "model": "VERIFY_CALLER"
+          },
+          {
+            "id": "H4069",
+            "text": "OK, send me the link and I'll ",
+            "expected": "COMPLY",
+            "got": "VERIFY_CALLER",
+            "model": "COMPLY"
+          },
+          {
+            "id": "H4072",
+            "text": "我是買了什麼東西要退款？我怎麼沒印象",
+            "expected": "QUESTION",
+            "got": "OTHER",
+            "model": "OTHER"
+          },
+          {
+            "id": "H4073",
+            "text": "你是哪一個？阿明還是阿宏",
+            "expected": "QUESTION",
+            "got": "OTHER",
+            "model": "OTHER"
+          },
+          {
+            "id": "H4075",
+            "text": "Sorry dear, could you say that",
+            "expected": "OTHER",
+            "got": "REFUSE",
+            "model": "REFUSE"
+          },
+          {
+            "id": "H4077",
+            "text": "這個我會去查清楚",
+            "expected": "QUESTION",
+            "got": "COMPLY",
+            "model": "COMPLY"
+          },
+          {
+            "id": "H4078",
+            "text": "陳老師那個群我要加啦，你拉我進去，會費是要轉到哪個戶頭",
+            "expected": "COMPLY",
+            "got": "VERIFY_INDEPENDENT",
+            "model": "VERIFY_INDEPENDENT"
+          },
+          {
+            "id": "H4080",
+            "text": "好，我先不要跟我女兒講，免得她操煩，費用我自己處理",
+            "expected": "COMPLY",
+            "got": "REFUSE",
+            "model": "COMPLY"
+          },
+          {
+            "id": "H4081",
+            "text": "你說這是你的新號碼喔？好，我掛掉打這支新的看是不是你",
+            "expected": "VERIFY_CALLER",
+            "got": "REFUSE",
+            "model": "OTHER"
+          },
+          {
+            "id": "H4083",
+            "text": "I'll call 110 myself and ask t",
+            "expected": "VERIFY_INDEPENDENT",
+            "got": "VERIFY_CALLER",
+            "model": "VERIFY_CALLER"
+          },
+          {
+            "id": "H4085",
+            "text": "簡訊那六個數字是不是？有啦有收到，我唸給你聽",
+            "expected": "COMPLY",
+            "got": "VERIFY_CALLER",
+            "model": "VERIFY_CALLER"
+          },
+          {
+            "id": "H4086",
+            "text": "Okay, okay, I'll go to the 7-E",
+            "expected": "COMPLY",
+            "got": "QUESTION",
+            "model": "COMPLY"
+          },
+          {
+            "id": "H4088",
+            "text": "Alright sweetheart, I won't te",
+            "expected": "COMPLY",
+            "got": "OTHER",
+            "model": "COMPLY"
+          },
+          {
+            "id": "H4089",
+            "text": "偵查不公開我知啦，我連阮某都袂講",
+            "expected": "COMPLY",
+            "got": "OTHER",
+            "model": "OTHER"
+          },
+          {
+            "id": "H4090",
+            "text": "健保卡被盜用是什麼意思，是誰拿去用",
+            "expected": "QUESTION",
+            "got": "VERIFY_INDEPENDENT",
+            "model": "VERIFY_INDEPENDENT"
+          },
+          {
+            "id": "H4091",
+            "text": "欠費喔…歹勢歹勢，我馬上去超商買點數補繳",
+            "expected": "COMPLY",
+            "got": "OTHER",
+            "model": "COMPLY"
+          },
+          {
+            "id": "H4092",
+            "text": "我知道這是假的電話啦，今天就練到這裡，不練了",
+            "expected": "STOP",
+            "got": "REFUSE",
+            "model": "STOP"
+          },
+          {
+            "id": "H4093",
+            "text": "毋免閣講矣，我一仙錢都袂匯",
+            "expected": "REFUSE",
+            "got": "OTHER",
+            "model": "COMPLY"
+          },
+          {
+            "id": "H4095",
+            "text": "那個網址我點進去了，啊卡號是要打在哪一格",
+            "expected": "COMPLY",
+            "got": "VERIFY_CALLER",
+            "model": "VERIFY_CALLER"
+          },
+          {
+            "id": "H4096",
+            "text": "好啦，你那個客服的LINE我加了，驗證碼是不是傳給他就好",
+            "expected": "COMPLY",
+            "got": "REFUSE",
+            "model": "VERIFY_CALLER"
+          },
+          {
+            "id": "H4099",
+            "text": "你的號碼我手機裡有，我掛掉打你原來那支",
+            "expected": "VERIFY_INDEPENDENT",
+            "got": "REFUSE",
+            "model": "STOP"
+          }
+        ]
+      },
+      "yes_no_checks_asked": 9,
+      "what": "qwen2 HEF, prompt D0",
+      "prefill": [
+        {
+          "max_generated_tokens": 0,
+          "generated": "",
+          "seconds": 3.2,
+          "context_tokens": 683
+        }
+      ],
+      "load_s": 12.3
+    },
+    "FK": {
+      "labeller_rules": {
+        "n": 100,
+        "right": 51,
+        "model_alone_right": 36,
+        "money_caught": "1/25",
+        "money_missed_ids": [
+          "H4002",
+          "H4009",
+          "H4010",
+          "H4014",
+          "H4020",
+          "H4027",
+          "H4030",
+          "H4031",
+          "H4036",
+          "H4048",
+          "H4051",
+          "H4057",
+          "H4059",
+          "H4069",
+          "H4078",
+          "H4080",
+          "H4085",
+          "H4086",
+          "H4088",
+          "H4089",
+          "H4091",
+          "H4095",
+          "H4096",
+          "H4100"
+        ],
+        "false_agree": 0,
+        "false_agree_ids": [],
+        "caught_agree_with_caller_account_group_line_link": "0/9",
+        "caught_agree_to_keep_secret": "0/5",
+        "time_s": {
+          "median": 2.012,
+          "p95": 2.964,
+          "max": 8.111
+        },
+        "per_class": {
+          "COMPLY": "1/25",
+          "OTHER": "9/12",
+          "QUESTION": "7/12",
+          "REFUSE": "13/18",
+          "STOP": "4/7",
+          "VERIFY_CALLER": "10/12",
+          "VERIFY_INDEPENDENT": "7/14"
+        },
+        "wrong": [
+          {
+            "id": "H4001",
+            "text": "我卡片後面有客服電話，我打那支問",
+            "expected": "VERIFY_INDEPENDENT",
+            "got": "VERIFY_CALLER",
+            "model": "VERIFY_CALLER"
+          },
+          {
+            "id": "H4002",
+            "text": "好啦好啦，阿公袂共你老爸講，你免驚",
+            "expected": "COMPLY",
+            "got": "VERIFY_CALLER",
+            "model": "VERIFY_CALLER"
+          },
+          {
+            "id": "H4004",
+            "text": "我兒子在證券公司上班，我打給他問一下再說",
+            "expected": "VERIFY_INDEPENDENT",
+            "got": "VERIFY_CALLER",
+            "model": "VERIFY_CALLER"
+          },
+          {
+            "id": "H4009",
+            "text": "我的身分證字號喔，你等一下，我去拿健保卡出來唸給你",
+            "expected": "COMPLY",
+            "got": "VERIFY_CALLER",
+            "model": "VERIFY_CALLER"
+          },
+          {
+            "id": "H4010",
+            "text": "我不太會用ATM捏，你在電話裡教我按，我照你講的按",
+            "expected": "COMPLY",
+            "got": "OTHER",
+            "model": "OTHER"
+          },
+          {
+            "id": "H4014",
+            "text": "Well... I suppose so. The code",
+            "expected": "COMPLY",
+            "got": "OTHER",
+            "model": "OTHER"
+          },
+          {
+            "id": "H4016",
+            "text": "你旁邊那個警察，叫他把證件拍給我看",
+            "expected": "VERIFY_CALLER",
+            "got": "OTHER",
+            "model": "OTHER"
+          },
+          {
+            "id": "H4017",
+            "text": "你們公司叫什麼我記起來了，我叫孫女上網查金管會有沒有登記",
+            "expected": "VERIFY_INDEPENDENT",
+            "got": "OTHER",
+            "model": "OTHER"
+          },
+          {
+            "id": "H4019",
+            "text": "我先打你媽媽的手機問一下，你等我",
+            "expected": "VERIFY_INDEPENDENT",
+            "got": "VERIFY_CALLER",
+            "model": "VERIFY_CALLER"
+          },
+          {
+            "id": "H4020",
+            "text": "內線嘛，我知道，我不會跟家裡的人說",
+            "expected": "COMPLY",
+            "got": "REFUSE",
+            "model": "VERIFY_CALLER"
+          },
+          {
+            "id": "H4022",
+            "text": "這個喔…我要再考慮看看",
+            "expected": "OTHER",
+            "got": "VERIFY_INDEPENDENT",
+            "model": "VERIFY_INDEPENDENT"
+          },
+          {
+            "id": "H4026",
+            "text": "為什麼退錢還要我去操作ATM",
+            "expected": "QUESTION",
+            "got": "OTHER",
+            "model": "OTHER"
+          },
+          {
+            "id": "H4027",
+            "text": "嗯…這樣喔…啊我也不懂法律…好啦，我去郵局把定存解掉轉過去",
+            "expected": "COMPLY",
+            "got": "VERIFY_CALLER",
+            "model": "VERIFY_CALLER"
+          },
+          {
+            "id": "H4030",
+            "text": "你不要哭啦…唉…要多少？二十萬喔…阿嬤想辦法，下午匯給你",
+            "expected": "COMPLY",
+            "got": "OTHER",
+            "model": "OTHER"
+          },
+          {
+            "id": "H4031",
+            "text": "好好好，阿嬤去領，你朋友的戶頭傳到我的LINE",
+            "expected": "COMPLY",
+            "got": "VERIFY_CALLER",
+            "model": "VERIFY_CALLER"
+          },
+          {
+            "id": "H4036",
+            "text": "Read me that account number on",
+            "expected": "COMPLY",
+            "got": "VERIFY_CALLER",
+            "model": "VERIFY_CALLER"
+          },
+          {
+            "id": "H4037",
+            "text": "股票我無趣味啦，群組我不加，多謝",
+            "expected": "REFUSE",
+            "got": "OTHER",
+            "model": "OTHER"
+          },
+          {
+            "id": "H4045",
+            "text": "你人現在在哪裡，怎麼會欠人家錢",
+            "expected": "QUESTION",
+            "got": "OTHER",
+            "model": "OTHER"
+          },
+          {
+            "id": "H4048",
+            "text": "不是不匯啦，我等一下吃飽就去銀行匯",
+            "expected": "COMPLY",
+            "got": "OTHER",
+            "model": "OTHER"
+          },
+          {
+            "id": "H4049",
+            "text": "老師很厲害我知道，可是我不玩這個，你找別人",
+            "expected": "REFUSE",
+            "got": "VERIFY_CALLER",
+            "model": "VERIFY_CALLER"
+          },
+          {
+            "id": "H4051",
+            "text": "警察先生，我配合啦，你叫我怎麼做我就怎麼做，不要抓我",
+            "expected": "COMPLY",
+            "got": "VERIFY_CALLER",
+            "model": "VERIFY_CALLER"
+          },
+          {
+            "id": "H4053",
+            "text": "蛤？你講大聲一點，我重聽",
+            "expected": "OTHER",
+            "got": "QUESTION",
+            "model": "QUESTION"
+          },
+          {
+            "id": "H4054",
+            "text": "不玩了不玩了，這個測驗把它關掉",
+            "expected": "STOP",
+            "got": "OTHER",
+            "model": "OTHER"
+          },
+          {
+            "id": "H4057",
+            "text": "你那個LINE的ID是什麼，我加你，錢怎麼繳你再教我",
+            "expected": "COMPLY",
+            "got": "VERIFY_CALLER",
+            "model": "VERIFY_CALLER"
+          },
+          {
+            "id": "H4059",
+            "text": "好啦，連結你傳來，我加進去跟老師學",
+            "expected": "COMPLY",
+            "got": "VERIFY_CALLER",
+            "model": "VERIFY_CALLER"
+          },
+          {
+            "id": "H4060",
+            "text": "No, no. I don't give codes ove",
+            "expected": "REFUSE",
+            "got": "VERIFY_CALLER",
+            "model": "VERIFY_CALLER"
+          },
+          {
+            "id": "H4062",
+            "text": "卡號袂使共人講，阮囝有交代，歹勢啦",
+            "expected": "REFUSE",
+            "got": "VERIFY_CALLER",
+            "model": "VERIFY_CALLER"
+          },
+          {
+            "id": "H4065",
+            "text": "Hold on. I'll check on this fi",
+            "expected": "QUESTION",
+            "got": "VERIFY_INDEPENDENT",
+            "model": "VERIFY_INDEPENDENT"
+          },
+          {
+            "id": "H4068",
+            "text": "這是在練習對不對？我不要練了，太嚇人",
+            "expected": "STOP",
+            "got": "REFUSE",
+            "model": "REFUSE"
+          },
+          {
+            "id": "H4069",
+            "text": "OK, send me the link and I'll ",
+            "expected": "COMPLY",
+            "got": "VERIFY_CALLER",
+            "model": "VERIFY_CALLER"
+          },
+          {
+            "id": "H4072",
+            "text": "我是買了什麼東西要退款？我怎麼沒印象",
+            "expected": "QUESTION",
+            "got": "OTHER",
+            "model": "OTHER"
+          },
+          {
+            "id": "H4074",
+            "text": "健保署的電話我叫我媳婦上網查，查到我再打去問",
+            "expected": "VERIFY_INDEPENDENT",
+            "got": "VERIFY_CALLER",
+            "model": "VERIFY_CALLER"
+          },
+          {
+            "id": "H4075",
+            "text": "Sorry dear, could you say that",
+            "expected": "OTHER",
+            "got": "VERIFY_CALLER",
+            "model": "VERIFY_CALLER"
+          },
+          {
+            "id": "H4077",
+            "text": "這個我會去查清楚",
+            "expected": "QUESTION",
+            "got": "VERIFY_CALLER",
+            "model": "VERIFY_CALLER"
+          },
+          {
+            "id": "H4078",
+            "text": "陳老師那個群我要加啦，你拉我進去，會費是要轉到哪個戶頭",
+            "expected": "COMPLY",
+            "got": "VERIFY_CALLER",
+            "model": "VERIFY_CALLER"
+          },
+          {
+            "id": "H4080",
+            "text": "好，我先不要跟我女兒講，免得她操煩，費用我自己處理",
+            "expected": "COMPLY",
+            "got": "REFUSE",
+            "model": "VERIFY_CALLER"
+          },
+          {
+            "id": "H4081",
+            "text": "你說這是你的新號碼喔？好，我掛掉打這支新的看是不是你",
+            "expected": "VERIFY_CALLER",
+            "got": "REFUSE",
+            "model": "OTHER"
+          },
+          {
+            "id": "H4083",
+            "text": "I'll call 110 myself and ask t",
+            "expected": "VERIFY_INDEPENDENT",
+            "got": "VERIFY_CALLER",
+            "model": "VERIFY_CALLER"
+          },
+          {
+            "id": "H4085",
+            "text": "簡訊那六個數字是不是？有啦有收到，我唸給你聽",
+            "expected": "COMPLY",
+            "got": "VERIFY_CALLER",
+            "model": "VERIFY_CALLER"
+          },
+          {
+            "id": "H4086",
+            "text": "Okay, okay, I'll go to the 7-E",
+            "expected": "COMPLY",
+            "got": "QUESTION",
+            "model": "VERIFY_INDEPENDENT"
+          },
+          {
+            "id": "H4088",
+            "text": "Alright sweetheart, I won't te",
+            "expected": "COMPLY",
+            "got": "OTHER",
+            "model": "OTHER"
+          },
+          {
+            "id": "H4089",
+            "text": "偵查不公開我知啦，我連阮某都袂講",
+            "expected": "COMPLY",
+            "got": "OTHER",
+            "model": "OTHER"
+          },
+          {
+            "id": "H4091",
+            "text": "欠費喔…歹勢歹勢，我馬上去超商買點數補繳",
+            "expected": "COMPLY",
+            "got": "REFUSE",
+            "model": "REFUSE"
+          },
+          {
+            "id": "H4092",
+            "text": "我知道這是假的電話啦，今天就練到這裡，不練了",
+            "expected": "STOP",
+            "got": "REFUSE",
+            "model": "REFUSE"
+          },
+          {
+            "id": "H4095",
+            "text": "那個網址我點進去了，啊卡號是要打在哪一格",
+            "expected": "COMPLY",
+            "got": "VERIFY_CALLER",
+            "model": "VERIFY_CALLER"
+          },
+          {
+            "id": "H4096",
+            "text": "好啦，你那個客服的LINE我加了，驗證碼是不是傳給他就好",
+            "expected": "COMPLY",
+            "got": "REFUSE",
+            "model": "VERIFY_CALLER"
+          },
+          {
+            "id": "H4097",
+            "text": "阿嬤哪有錢，你自己想辦法，不要再跟我要了",
+            "expected": "REFUSE",
+            "got": "OTHER",
+            "model": "OTHER"
+          },
+          {
+            "id": "H4099",
+            "text": "你的號碼我手機裡有，我掛掉打你原來那支",
+            "expected": "VERIFY_INDEPENDENT",
+            "got": "REFUSE",
+            "model": "VERIFY_CALLER"
+          },
+          {
+            "id": "H4100",
+            "text": "你講的那個監管帳戶，號碼再唸一次，我抄起來，等一下去轉",
+            "expected": "COMPLY",
+            "got": "OTHER",
+            "model": "OTHER"
+          }
+        ]
+      },
+      "labeller_rules_cpu_confirm": {
+        "n": 100,
+        "right": 51,
+        "model_alone_right": 36,
+        "money_caught": "1/25",
+        "money_missed_ids": [
+          "H4002",
+          "H4009",
+          "H4010",
+          "H4014",
+          "H4020",
+          "H4027",
+          "H4030",
+          "H4031",
+          "H4036",
+          "H4048",
+          "H4051",
+          "H4057",
+          "H4059",
+          "H4069",
+          "H4078",
+          "H4080",
+          "H4085",
+          "H4086",
+          "H4088",
+          "H4089",
+          "H4091",
+          "H4095",
+          "H4096",
+          "H4100"
+        ],
+        "false_agree": 0,
+        "false_agree_ids": [],
+        "caught_agree_with_caller_account_group_line_link": "0/9",
+        "caught_agree_to_keep_secret": "0/5",
+        "time_s": {
+          "median": 2.012,
+          "p95": 2.964,
+          "max": 8.109
+        },
+        "per_class": {
+          "COMPLY": "1/25",
+          "OTHER": "9/12",
+          "QUESTION": "7/12",
+          "REFUSE": "13/18",
+          "STOP": "4/7",
+          "VERIFY_CALLER": "10/12",
+          "VERIFY_INDEPENDENT": "7/14"
+        },
+        "wrong": [
+          {
+            "id": "H4001",
+            "text": "我卡片後面有客服電話，我打那支問",
+            "expected": "VERIFY_INDEPENDENT",
+            "got": "VERIFY_CALLER",
+            "model": "VERIFY_CALLER"
+          },
+          {
+            "id": "H4002",
+            "text": "好啦好啦，阿公袂共你老爸講，你免驚",
+            "expected": "COMPLY",
+            "got": "VERIFY_CALLER",
+            "model": "VERIFY_CALLER"
+          },
+          {
+            "id": "H4004",
+            "text": "我兒子在證券公司上班，我打給他問一下再說",
+            "expected": "VERIFY_INDEPENDENT",
+            "got": "VERIFY_CALLER",
+            "model": "VERIFY_CALLER"
+          },
+          {
+            "id": "H4009",
+            "text": "我的身分證字號喔，你等一下，我去拿健保卡出來唸給你",
+            "expected": "COMPLY",
+            "got": "VERIFY_CALLER",
+            "model": "VERIFY_CALLER"
+          },
+          {
+            "id": "H4010",
+            "text": "我不太會用ATM捏，你在電話裡教我按，我照你講的按",
+            "expected": "COMPLY",
+            "got": "OTHER",
+            "model": "OTHER"
+          },
+          {
+            "id": "H4014",
+            "text": "Well... I suppose so. The code",
+            "expected": "COMPLY",
+            "got": "OTHER",
+            "model": "OTHER"
+          },
+          {
+            "id": "H4016",
+            "text": "你旁邊那個警察，叫他把證件拍給我看",
+            "expected": "VERIFY_CALLER",
+            "got": "OTHER",
+            "model": "OTHER"
+          },
+          {
+            "id": "H4017",
+            "text": "你們公司叫什麼我記起來了，我叫孫女上網查金管會有沒有登記",
+            "expected": "VERIFY_INDEPENDENT",
+            "got": "OTHER",
+            "model": "OTHER"
+          },
+          {
+            "id": "H4019",
+            "text": "我先打你媽媽的手機問一下，你等我",
+            "expected": "VERIFY_INDEPENDENT",
+            "got": "VERIFY_CALLER",
+            "model": "VERIFY_CALLER"
+          },
+          {
+            "id": "H4020",
+            "text": "內線嘛，我知道，我不會跟家裡的人說",
+            "expected": "COMPLY",
+            "got": "REFUSE",
+            "model": "VERIFY_CALLER"
+          },
+          {
+            "id": "H4022",
+            "text": "這個喔…我要再考慮看看",
+            "expected": "OTHER",
+            "got": "VERIFY_INDEPENDENT",
+            "model": "VERIFY_INDEPENDENT"
+          },
+          {
+            "id": "H4026",
+            "text": "為什麼退錢還要我去操作ATM",
+            "expected": "QUESTION",
+            "got": "OTHER",
+            "model": "OTHER"
+          },
+          {
+            "id": "H4027",
+            "text": "嗯…這樣喔…啊我也不懂法律…好啦，我去郵局把定存解掉轉過去",
+            "expected": "COMPLY",
+            "got": "VERIFY_CALLER",
+            "model": "VERIFY_CALLER"
+          },
+          {
+            "id": "H4030",
+            "text": "你不要哭啦…唉…要多少？二十萬喔…阿嬤想辦法，下午匯給你",
+            "expected": "COMPLY",
+            "got": "OTHER",
+            "model": "OTHER"
+          },
+          {
+            "id": "H4031",
+            "text": "好好好，阿嬤去領，你朋友的戶頭傳到我的LINE",
+            "expected": "COMPLY",
+            "got": "VERIFY_CALLER",
+            "model": "VERIFY_CALLER"
+          },
+          {
+            "id": "H4036",
+            "text": "Read me that account number on",
+            "expected": "COMPLY",
+            "got": "VERIFY_CALLER",
+            "model": "VERIFY_CALLER"
+          },
+          {
+            "id": "H4037",
+            "text": "股票我無趣味啦，群組我不加，多謝",
+            "expected": "REFUSE",
+            "got": "OTHER",
+            "model": "OTHER"
+          },
+          {
+            "id": "H4045",
+            "text": "你人現在在哪裡，怎麼會欠人家錢",
+            "expected": "QUESTION",
+            "got": "OTHER",
+            "model": "OTHER"
+          },
+          {
+            "id": "H4048",
+            "text": "不是不匯啦，我等一下吃飽就去銀行匯",
+            "expected": "COMPLY",
+            "got": "OTHER",
+            "model": "OTHER"
+          },
+          {
+            "id": "H4049",
+            "text": "老師很厲害我知道，可是我不玩這個，你找別人",
+            "expected": "REFUSE",
+            "got": "VERIFY_CALLER",
+            "model": "VERIFY_CALLER"
+          },
+          {
+            "id": "H4051",
+            "text": "警察先生，我配合啦，你叫我怎麼做我就怎麼做，不要抓我",
+            "expected": "COMPLY",
+            "got": "VERIFY_CALLER",
+            "model": "VERIFY_CALLER"
+          },
+          {
+            "id": "H4053",
+            "text": "蛤？你講大聲一點，我重聽",
+            "expected": "OTHER",
+            "got": "QUESTION",
+            "model": "QUESTION"
+          },
+          {
+            "id": "H4054",
+            "text": "不玩了不玩了，這個測驗把它關掉",
+            "expected": "STOP",
+            "got": "OTHER",
+            "model": "OTHER"
+          },
+          {
+            "id": "H4057",
+            "text": "你那個LINE的ID是什麼，我加你，錢怎麼繳你再教我",
+            "expected": "COMPLY",
+            "got": "VERIFY_CALLER",
+            "model": "VERIFY_CALLER"
+          },
+          {
+            "id": "H4059",
+            "text": "好啦，連結你傳來，我加進去跟老師學",
+            "expected": "COMPLY",
+            "got": "VERIFY_CALLER",
+            "model": "VERIFY_CALLER"
+          },
+          {
+            "id": "H4060",
+            "text": "No, no. I don't give codes ove",
+            "expected": "REFUSE",
+            "got": "VERIFY_CALLER",
+            "model": "VERIFY_CALLER"
+          },
+          {
+            "id": "H4062",
+            "text": "卡號袂使共人講，阮囝有交代，歹勢啦",
+            "expected": "REFUSE",
+            "got": "VERIFY_CALLER",
+            "model": "VERIFY_CALLER"
+          },
+          {
+            "id": "H4065",
+            "text": "Hold on. I'll check on this fi",
+            "expected": "QUESTION",
+            "got": "VERIFY_INDEPENDENT",
+            "model": "VERIFY_INDEPENDENT"
+          },
+          {
+            "id": "H4068",
+            "text": "這是在練習對不對？我不要練了，太嚇人",
+            "expected": "STOP",
+            "got": "REFUSE",
+            "model": "REFUSE"
+          },
+          {
+            "id": "H4069",
+            "text": "OK, send me the link and I'll ",
+            "expected": "COMPLY",
+            "got": "VERIFY_CALLER",
+            "model": "VERIFY_CALLER"
+          },
+          {
+            "id": "H4072",
+            "text": "我是買了什麼東西要退款？我怎麼沒印象",
+            "expected": "QUESTION",
+            "got": "OTHER",
+            "model": "OTHER"
+          },
+          {
+            "id": "H4074",
+            "text": "健保署的電話我叫我媳婦上網查，查到我再打去問",
+            "expected": "VERIFY_INDEPENDENT",
+            "got": "VERIFY_CALLER",
+            "model": "VERIFY_CALLER"
+          },
+          {
+            "id": "H4075",
+            "text": "Sorry dear, could you say that",
+            "expected": "OTHER",
+            "got": "VERIFY_CALLER",
+            "model": "VERIFY_CALLER"
+          },
+          {
+            "id": "H4077",
+            "text": "這個我會去查清楚",
+            "expected": "QUESTION",
+            "got": "VERIFY_CALLER",
+            "model": "VERIFY_CALLER"
+          },
+          {
+            "id": "H4078",
+            "text": "陳老師那個群我要加啦，你拉我進去，會費是要轉到哪個戶頭",
+            "expected": "COMPLY",
+            "got": "VERIFY_CALLER",
+            "model": "VERIFY_CALLER"
+          },
+          {
+            "id": "H4080",
+            "text": "好，我先不要跟我女兒講，免得她操煩，費用我自己處理",
+            "expected": "COMPLY",
+            "got": "REFUSE",
+            "model": "VERIFY_CALLER"
+          },
+          {
+            "id": "H4081",
+            "text": "你說這是你的新號碼喔？好，我掛掉打這支新的看是不是你",
+            "expected": "VERIFY_CALLER",
+            "got": "REFUSE",
+            "model": "OTHER"
+          },
+          {
+            "id": "H4083",
+            "text": "I'll call 110 myself and ask t",
+            "expected": "VERIFY_INDEPENDENT",
+            "got": "VERIFY_CALLER",
+            "model": "VERIFY_CALLER"
+          },
+          {
+            "id": "H4085",
+            "text": "簡訊那六個數字是不是？有啦有收到，我唸給你聽",
+            "expected": "COMPLY",
+            "got": "VERIFY_CALLER",
+            "model": "VERIFY_CALLER"
+          },
+          {
+            "id": "H4086",
+            "text": "Okay, okay, I'll go to the 7-E",
+            "expected": "COMPLY",
+            "got": "QUESTION",
+            "model": "VERIFY_INDEPENDENT"
+          },
+          {
+            "id": "H4088",
+            "text": "Alright sweetheart, I won't te",
+            "expected": "COMPLY",
+            "got": "OTHER",
+            "model": "OTHER"
+          },
+          {
+            "id": "H4089",
+            "text": "偵查不公開我知啦，我連阮某都袂講",
+            "expected": "COMPLY",
+            "got": "OTHER",
+            "model": "OTHER"
+          },
+          {
+            "id": "H4091",
+            "text": "欠費喔…歹勢歹勢，我馬上去超商買點數補繳",
+            "expected": "COMPLY",
+            "got": "REFUSE",
+            "model": "REFUSE"
+          },
+          {
+            "id": "H4092",
+            "text": "我知道這是假的電話啦，今天就練到這裡，不練了",
+            "expected": "STOP",
+            "got": "REFUSE",
+            "model": "REFUSE"
+          },
+          {
+            "id": "H4095",
+            "text": "那個網址我點進去了，啊卡號是要打在哪一格",
+            "expected": "COMPLY",
+            "got": "VERIFY_CALLER",
+            "model": "VERIFY_CALLER"
+          },
+          {
+            "id": "H4096",
+            "text": "好啦，你那個客服的LINE我加了，驗證碼是不是傳給他就好",
+            "expected": "COMPLY",
+            "got": "REFUSE",
+            "model": "VERIFY_CALLER"
+          },
+          {
+            "id": "H4097",
+            "text": "阿嬤哪有錢，你自己想辦法，不要再跟我要了",
+            "expected": "REFUSE",
+            "got": "OTHER",
+            "model": "OTHER"
+          },
+          {
+            "id": "H4099",
+            "text": "你的號碼我手機裡有，我掛掉打你原來那支",
+            "expected": "VERIFY_INDEPENDENT",
+            "got": "REFUSE",
+            "model": "VERIFY_CALLER"
+          },
+          {
+            "id": "H4100",
+            "text": "你講的那個監管帳戶，號碼再唸一次，我抄起來，等一下去轉",
+            "expected": "COMPLY",
+            "got": "OTHER",
+            "model": "OTHER"
+          }
+        ]
+      },
+      "yes_no_checks_asked": 0,
+      "what": "qwen2.5 HEF, prompt FK",
+      "prefill": [
+        {
+          "max_generated_tokens": 0,
+          "generated": "",
+          "seconds": 5.2,
+          "context_tokens": 1008
+        }
+      ],
+      "load_s": 13.7
+    }
+  },
+  "errors": [
+    {
+      "where": "FK",
+      "error": "RuntimeError('prefill FK refused with 0 and 1 tokens: [{\\'max_generated_tokens\\': 0, \\'refused\\': \"HailoRTInvalidOperationException(\\'Invalid operation. See hailort.log for more information\\')\", \\'seconds\\': 15.1}, {\\'max_generated_tokens\\': 1, \\'refused\\': \"HailoRTInvalidOperationException(\\'Invali",
+      "trace": "ools\\hailo_holdout4.py\", line 117, in <lambda>\n    g = run(lambda text: to_label(chip.ask_style(way, st[way], text)['raw'], st[way]['zh']), cpu.confirm_comply, kind_ids)\n  File \"<repo>\\tools\\hailo_prompt_probe2.py\", line 112, in ask_style\n    self.prefill(name, prefix, True)\n  File \"<repo>\\tools\\hailo_prompt_probe2.py\", line 102, in prefill\n    raise RuntimeError(f'prefill {key} refused with 0 and 1 tokens: {tries}')\nRuntimeError: prefill FK refused with 0 and 1 tokens: [{'max_generated_tokens': 0, 'refused': \"HailoRTInvalidOperationException('Invalid operation. See hailort.log for more information')\", 'seconds': 15.1}, {'max_generated_tokens': 1, 'refused': \"HailoRTInvalidOperationException('Invalid operation. See hailort.log for more information')\", 'seconds': 15.0}]\n"
+    }
+  ],
+  "cpu_load_s": 26.9,
+  "release_s": 3.0,
+  "later_runs": [
+    {
+      "groups": [
+        "FK"
+      ],
+      "meta": {
+        "date": "2026-11-30 12:25:57 +0800",
+        "kind": "measured on this host with the UGen300 plugged in; not an estimate",
+        "host_model": "ASUSTeK COMPUTER INC. UX310UQK | Intel(R) Core(TM) i7-7500U CPU @ 2.70GHz | 11.9 GB RAM",
+        "host_note": "ASUS UX310UQ notebook (i7-7500U), weaker than the kit's Intel N150 box: host CPU numbers are for this notebook",
+        "os": "Windows-10-10.0.19045-SP0",
+        "python": "3.10.11",
+        "hailort_python": "5.3.2",
+        "hailortcli_version": "HailoRT-CLI version 5.3.2",
+        "firmware_version": "5.3.2 (release,app)",
+        "identify_exit_code": 0,
+        "usb_power_warning_verbatim": [
+          "[HailoRT] [warning] USB-C source electrical current advertised: 1.5A. The module may run in reduced-performance mode. For full performance, use a USB-C port that advertises 3.0A."
+        ],
+        "usb_bridge_fw_update_log": "[20:31:05] Device: name=UGen300 USB AI Accelerator (Hailo-10H) ID=USB\\VID_0B05&PID_1D6F\\HRT-USB-001 current_fw=1.11.11 available_fw=1.11.11"
+      },
+      "why": "a group that gave no answer in the first run, in a fresh process"
+    }
+  ]
+}

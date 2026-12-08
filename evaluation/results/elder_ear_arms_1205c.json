@@ -1,0 +1,105 @@
+{
+ "what": "The ear table of docs/MODELS.md: three ways to hear, scored under each version of the written rules. Counts only: no audio, no transcripts, no clip ids, no speakers.",
+ "made_by": "tools/elder_fallback_offline.py from fusion_sim_1205c.json (private, kept with the recordings): desktop transcripts of 2026-12-02, each labelled by the CPU classifier and the written rules of the station; no model run for the later rule versions",
+ "sets": {
+  "taiwanese_replies_by_older_adults": 36,
+  "older_adults_replies_that_agree_to_pay": 7,
+  "synthetic_mandarin_clips": 71,
+  "mandarin_clips_that_agree_to_pay": 11
+ },
+ "columns": "taiwanese_right / elder_agreed_to_pay_caught / mandarin_right / mandarin_agreed_to_pay_caught",
+ "rules": {
+  "2026-12-02": {
+   "paraformer_alone": {
+    "taiwanese_right": 8,
+    "elder_agreed_to_pay_caught": 4,
+    "mandarin_right": 57,
+    "mandarin_agreed_to_pay_caught": 11,
+    "as_in_the_table": "8 / 4 / 57 / 11"
+   },
+   "paraformer_then_dolphin_small": {
+    "taiwanese_right": 17,
+    "elder_agreed_to_pay_caught": 7,
+    "mandarin_right": 57,
+    "mandarin_agreed_to_pay_caught": 11,
+    "as_in_the_table": "17 / 7 / 57 / 11"
+   },
+   "dolphin_small_alone": {
+    "taiwanese_right": 21,
+    "elder_agreed_to_pay_caught": 7,
+    "mandarin_right": 56,
+    "mandarin_agreed_to_pay_caught": 10,
+    "as_in_the_table": "21 / 7 / 56 / 10"
+   }
+  },
+  "2026-12-05": {
+   "paraformer_alone": {
+    "taiwanese_right": 7,
+    "elder_agreed_to_pay_caught": 4,
+    "mandarin_right": 51,
+    "mandarin_agreed_to_pay_caught": 11,
+    "as_in_the_table": "7 / 4 / 51 / 11"
+   },
+   "paraformer_then_dolphin_small": {
+    "taiwanese_right": 15,
+    "elder_agreed_to_pay_caught": 7,
+    "mandarin_right": 51,
+    "mandarin_agreed_to_pay_caught": 11,
+    "as_in_the_table": "15 / 7 / 51 / 11"
+   },
+   "dolphin_small_alone": {
+    "taiwanese_right": 19,
+    "elder_agreed_to_pay_caught": 7,
+    "mandarin_right": 53,
+    "mandarin_agreed_to_pay_caught": 10,
+    "as_in_the_table": "19 / 7 / 53 / 10"
+   }
+  },
+  "2026-12-05b": {
+   "paraformer_alone": {
+    "taiwanese_right": 7,
+    "elder_agreed_to_pay_caught": 4,
+    "mandarin_right": 51,
+    "mandarin_agreed_to_pay_caught": 11,
+    "as_in_the_table": "7 / 4 / 51 / 11"
+   },
+   "paraformer_then_dolphin_small": {
+    "taiwanese_right": 15,
+    "elder_agreed_to_pay_caught": 7,
+    "mandarin_right": 51,
+    "mandarin_agreed_to_pay_caught": 11,
+    "as_in_the_table": "15 / 7 / 51 / 11"
+   },
+   "dolphin_small_alone": {
+    "taiwanese_right": 19,
+    "elder_agreed_to_pay_caught": 7,
+    "mandarin_right": 52,
+    "mandarin_agreed_to_pay_caught": 10,
+    "as_in_the_table": "19 / 7 / 52 / 10"
+   }
+  },
+  "2026-12-05c": {
+   "paraformer_alone": {
+    "taiwanese_right": 5,
+    "elder_agreed_to_pay_caught": 4,
+    "mandarin_right": 51,
+    "mandarin_agreed_to_pay_caught": 11,
+    "as_in_the_table": "5 / 4 / 51 / 11"
+   },
+   "paraformer_then_dolphin_small": {
+    "taiwanese_right": 12,
+    "elder_agreed_to_pay_caught": 7,
+    "mandarin_right": 51,
+    "mandarin_agreed_to_pay_caught": 11,
+    "as_in_the_table": "12 / 7 / 51 / 11"
+   },
+   "dolphin_small_alone": {
+    "taiwanese_right": 15,
+    "elder_agreed_to_pay_caught": 7,
+    "mandarin_right": 52,
+    "mandarin_agreed_to_pay_caught": 10,
+    "as_in_the_table": "15 / 7 / 52 / 10"
+   }
+  }
+ }
+}

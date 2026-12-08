@@ -1,4 +1,5 @@
 .venv/
+.venv-hailo/
 models/
 __pycache__/
 *.pyc
@@ -8,4 +9,29 @@ build/
 *.log
 .env
 *.zip
-submission/config.json
+# local settings files (may hold keys)
+config.json
+# never commit recordings of real people
+*.webm
+*.m4a
+planb_hef/*/dolphin.hef
+planb_hef/tw_v5_hybrid/
+
+# card detector v2 HEF/ONNX (a compiled pack: copied in by hand, never committed)
+planb_hef/card_v2/
+
+# Dolphin-base q2 pack (a compiled pack: copied in by hand, never committed)
+planb_hef/dolphin_base_q2/
+
+# zips of the three packs for the GitHub release (tools/pack_release_assets.py): never committed
+release_assets/
+
+# audio: only the synthetic test clips and the public TaigiSpeech check clips are tracked
+*.wav
+!evaluation/clips/*.wav
+!planb_hef/taigi_check/*.wav
+# model binaries, installers and key files never go in
+*.hef
+*.onnx
+*.msi
+*key*.txt

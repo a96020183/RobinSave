@@ -1,0 +1,21 @@
+{
+ "what": "median of after_replug_s over the pulls of a stored rehearsal file (tools/rehearsal_log.py --median-of)",
+ "source": "rehearsal_unplug_ux310uq_v6.json",
+ "rule": "mean of the two middle values when the number of pulls is even",
+ "stored_after_replug_s_median": 10.6,
+ "stored_rule": "upper of the two middle values (tools/rehearsal_log.py before 2026-12-05)",
+ "after_replug_s": [
+  10.6,
+  11.1,
+  12.4,
+  9.3,
+  10.0,
+  10.4,
+  9.4,
+  9.3,
+  10.9,
+  11.4
+ ],
+ "n": 10,
+ "after_replug_s_median": 10.5
+}

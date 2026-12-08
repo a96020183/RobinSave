@@ -2,21 +2,31 @@
 # Install: copy to /etc/systemd/system/, then `systemctl enable --now robinsave-station`.
 [Unit]
 Description=RobinSave scam-call practice station (local only)
-Wants=systemd-udev-settle.service
-After=network-pre.target systemd-udev-settle.service
+# The stick enumerates as a USB loader after every power cycle; ASUS's hailort-usb-driver package uploads its runtime.
+# ExecStartPre below waits until Python can open the device.
+After=network-pre.target
 
 [Service]
 Type=simple
 User=robinsave
-# Device access comes from HailoRT's udev rules; add the user to the group they create.
-SupplementaryGroups=plugdev
+# Device access comes from HailoRT's udev rules (plugdev); the webcam needs video.
+SupplementaryGroups=plugdev video
 WorkingDirectory=/opt/robinsave
-# The USB accelerator can enumerate after boot: wait up to 30 s for HailoRT to see it.
-ExecStartPre=/bin/sh -c 'for i in $(seq 30); do hailortcli scan 2>/dev/null | grep -q Device && exit 0; sleep 1; done; echo "UGen300 not found; starting on CPU"; exit 0'
-# auto = UGen300 first (retries 30 s more); if it is missing or fails twice in a row, the CPU backend takes over.
-ExecStart=/opt/robinsave/.venv-hailo/bin/python server.py --backend auto
+# The USB accelerator can enumerate after boot (its runtime is uploaded over USB first): wait up to 30 s until
+# Python can open it. `hailortcli scan` alone is not enough: it can list a device Python cannot open.
+ExecStartPre=/bin/sh -c 'for i in $(seq 30); do /opt/robinsave/.venv-hailo/bin/python -c "from hailo_platform import VDevice; VDevice().release()" 2>/dev/null && exit 0; sleep 1; done; echo "UGen300 not usable; starting on CPU"; exit 0'
+# auto = split C, the measured station, with no environment variable needed: the host CPU hears (Paraformer-zh, then
+#   Dolphin) and labels (Qwen GGUF + written rules); the UGen300, in a child process, runs the Taiwanese second ear's
+#   encoder, Dolphin-base, the person detector and the card detector. If the stick is missing, hung or pulled, the CPU
+#   does that work and the stick is used again as soon as it is back (also when the station started without it).
+# --camera 0: the webcam on the TV counts raised vote cards (people and cards on the UGen300, CPU spare).
+# --threads 2: the CPU classifier's threads on four N-series cores shared with the browser.
+# The Taiwanese ear, Dolphin-base and the card detector need their packs in planb_hef/ (README: Run it).
+ExecStart=/opt/robinsave/.venv-hailo/bin/python server.py --backend auto --camera 0 --threads 2
 Restart=on-failure
 RestartSec=3
+# The wait for the stick (up to 30 tries) plus model loading can pass systemd's 90 s default.
+TimeoutStartSec=180
 # Loopback only; the server refuses non-local clients as well.
 IPAddressDeny=any
 IPAddressAllow=localhost

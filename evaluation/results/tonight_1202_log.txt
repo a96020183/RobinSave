@@ -1,0 +1,183 @@
+﻿12-02 19:28 start
+python : 
+At <repo>\tools\run_tonight_1202.ps1:21 char:1
++ python -m pip install -q kaldi-native-fbank 2>&1 | Out-File -Append - ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+[notice] A new release of pip is available: 23.0.1 -> 26.3
+[notice] To update, run: python.exe -m pip install --upgrade pip
+Hailo Devices:
+[-] Device: usb/001:005
+----------------------------------------------------------------------
+Ran 141 tests in 50.184s
+
+OK (skipped=2)
+loaded in 1.96 s {'in': [80, 1027, 1], 'out': {'dolphin_base/conv106': [1, 256, 40002]}}
+H001 0.3975 
+H002 0.3982 
+H003 0.4011 
+H004 0.4026 
+H005 0.4016 
+H006 0.4002 
+H007 0.4043 
+H008 0.3953 
+H009 0.3939 加你的
+H010 0.3996 
+H011 0.4014 
+H012 0.4005 
+H013 0.402 
+H014 0.4004 
+H015 0.4035 派出问
+H016 0.3965 
+H017 0.3983 
+H018 0.3952 
+H019 0.4113 
+H020 0.4249 
+H021 0.4041 
+H022 0.3972 
+H023 0.3972 
+H024 0.3972 
+H025 0.3987 的来
+H026 0.4047 
+H027 0.4 那只
+H028 0.4056 
+H029 0.4037 
+H030 0.4042 
+H031 0.402 
+H032 0.3993 
+H033 0.3997 
+H034 0.3987 
+H035 0.4073 
+H036 0.4172 
+H037 0.3973 
+H038 0.397 
+H039 0.4004 
+H040 0.4 
+H041 0.3999 
+H042 0.4011 
+H043 0.3957 
+H044 0.3933 
+H045 0.3947 
+H046 0.4024 
+H047 0.3991 
+H048 0.402 
+H049 0.4039 
+H050 0.3977 
+H051 0.3983 
+H052 0.3997 
+H053 0.3953 
+H054 0.3955 
+H055 0.4479 
+H056 0.3971 
+H057 0.3993 
+H058 0.4018 热
+H059 0.3997 孙计
+H060 0.4019 
+H061 0.3923 。
+H062 0.3972 
+H063 0.3913 
+H064 0.3987 
+H065 0.3942 
+H066 0.3985 
+H067 0.4026 
+H068 0.3986 
+H069 0.4019 
+H070 0.3996 
+H140 0.3997 
+{"reply_s": {"n": 71, "median": 0.4, "p95": 0.407, "max": 0.448}, "chip_s": {"n": 71, "median": 0.381, "p95": 0.385, "max": 0.429}, "feat_s": {"n": 71, "median": 0.005, "p95": 0.01, "max": 0.015}, "mandarin_cer": 0.9866, "clips": 71}
+p002_0001_1_tw 0.3952 
+p002_0019_1_tw 0.4042 
+p002_0034_2_tw 0.4044 
+p002_0053_3_tw 0.4139 
+p002_0070_4_tw 0.4095 
+p002_0087_5_tw 0.4132 
+p002_0102_6_tw 0.4063 
+p002_0117_6_tw 0.4054 
+p002_0131_7_tw 0.4098 
+p002_0146_8_tw 0.4002 
+p005_0001_1_tw 0.3974 
+p005_0016_1_tw 0.397 
+p005_0032_2_tw 0.3938 
+p005_0047_3_tw 0.4003 
+p005_0062_4_tw 0.4002 
+p005_0077_4_tw 0.4033 
+p005_0092_5_tw 0.3973 
+p005_0107_6_tw 0.4031 
+p005_0122_7_tw 0.3987 
+p005_0137_7_tw 0.3973 
+p007_0001_1_tw 0.3997 
+p007_0017_1_tw 0.4038 
+p007_0033_2_tw 0.3941 
+p007_0049_3_tw 0.4068 
+p007_0065_4_tw 0.4102 
+p007_0081_5_tw 0.3982 
+p007_0097_5_tw 0.3991 
+p007_0113_6_tw 0.402 
+p007_0129_7_tw 0.3956 
+p007_0145_8_tw 0.3939 
+p010_0001_1_tw 0.3982 
+p010_0016_1_tw 0.4029 
+p010_0031_2_tw 0.3997 
+p010_0048_3_tw 0.4024 
+p010_0065_4_tw 0.3986 
+p010_0082_5_tw 0.403 
+p010_0098_5_tw 0.4002 
+p010_0113_6_tw 0.4066 
+p010_0128_7_tw 0.408 
+p010_0143_8_tw 0.4052 
+p015_0001_1_tw 0.4024 叫
+p015_0017_1_tw 0.3935 
+p015_0033_2_tw 0.3962 
+p015_0049_3_tw 0.3984 
+p015_0065_4_tw 0.4026 
+p015_0081_5_tw 0.4024 
+p015_0097_5_tw 0.3967 敲吧
+p015_0113_6_tw 0.3995 
+p015_0129_7_tw 0.3987 
+p015_0145_8_tw 0.3993 
+p016_0001_1_tw 0.4073 救三
+p016_0017_1_tw 0.413 老咖叫叫
+p016_0032_2_tw 0.3925 
+p016_0048_3_tw 0.4036 啊素
+p016_0064_4_tw 0.3971 
+p016_0079_4_tw 0.3952 
+p016_0095_5_tw 0.4044 
+p016_0110_6_tw 0.3977 
+p016_0125_7_tw 0.4027 
+p016_0140_7_tw 0.3964 
+{"clips": 60, "reply_s": {"n": 60, "median": 0.4, "p95": 0.41, "max": 0.414}, "cer_vs_desktop_dolphin": 0.9926, "cer_vs_desktop_dolphin_base": 0.9867, "cer_vs_desktop_v3": 0.9957, "cer_vs_teacher": 0.9963}
+12-02 19:30 done: Dolphin-base HEF speed on the UGen300
+start {'launch_to_on_chip_s': 28.9, 'child_start_s': 6.8}
+Wrote <repo>\evaluation\results\hailo_overnight_c_taiwanese_ear.json {"rounds": 1435, "full_speed_rounds": 1435, "turns_not_answered": 0, "disconnects": 0, "recoveries": 0, "recovery_s_max": null, "gave_up": false, "hedged": {}, "heartbeat_found_dead": 0, "turn_s_median": 1.08, "turn_s_p95": 1.464, "turn_s_max": 2.427, "turns_over_4_s": 0, "second_ear": {"in_time": 1435, "of_rounds": 1435, "agree_within_0.2": 0, "disagree_over_0.2": 0, "station_counters": {"heard": 1435, "second_ear_in_time": 1435, "disagree": 302}}, "count_by": {"chip": 1435}, "count_s_median": 
+12-02 20:02 done: split C with the Taiwanese fallback ear, 30 min
+python : 
+At <repo>\tools\run_tonight_1202.ps1:41 char:5
++     python -m pip install -q openvino psutil 2>&1 | Out-File -Append  ...
++     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+[notice] A new release of pip is available: 23.0.1 -> 26.3
+[notice] To update, run: python.exe -m pip install --upgrade pip
+onnxruntime CPU, 2 threads {"detect_ms_median": 97.1, "detect_ms_p95": 121.1, "detect_fps": 10.45, "machine_cpu_pct_back_to_back": 88.2, "full_count_ms_median": 361, "machine_cpu_pct_at_page_pace": 50.5, "people_found": 0, "engine": "YOLOX-Tiny (CPU, onnxruntime)"}
+onnxruntime CPU, 4 threads {"detect_ms_median": 152.8, "detect_ms_p95": 215.1, "detect_fps": 6.28, "machine_cpu_pct_back_to_back": 100.0, "full_count_ms_median": 565, "machine_cpu_pct_at_page_pace": 39.0, "people_found": 0, "engine": "YOLOX-Tiny (CPU, onnxruntime)"}
+OpenVINO CPU {"detect_ms_median": 92.0, "detect_ms_p95": 102.9, "detect_fps": 10.89, "machine_cpu_pct_back_to_back": 71.7, "full_count_ms_median": 288, "machine_cpu_pct_at_page_pace": 21.1, "people_found": 0, "engine": "YOLOX-Tiny (OpenVINO CPU: Intel(R) Core(TM) i7-7500U CPU @ 2.70GHz)"}
+OpenVINO GPU (HD 620) FAILED RuntimeError("Exception from src\\inference\\src\\cpp\\core.cpp:135:\nException from src\\inference\\src\\dev\\plugin.cpp:59:\nCheck 'false' failed at src\\plugins\\intel_gpu\\src\\plugin\\program_bui
+UGen300 (Hailo-10H) {"detect_ms_median": 11.0, "detect_ms_p95": 12.5, "detect_fps": 88.77, "machine_cpu_pct_back_to_back": 33.4, "full_count_ms_median": 61, "machine_cpu_pct_at_page_pace": 9.6, "people_found": 0, "engine": "YOLOX-Tiny (UGen300, Hailo-10H)"}
+--- hailortcli run yolox_tiny.hef (the chip alone, no host code) ---
+Running streaming inference (models/hailo/yolox_tiny.hef):
+  Transform data: true
+    Type:      auto
+    Quantized: true
+hailortcli : [HailoRT CLI] [error] CHECK failed - The "run" command is not supported for this device type! Use "run2" i
+nstead.
+At <repo>\tools\run_tonight_1202.ps1:44 char:5
++     hailortcli run models/hailo/yolox_tiny.hef --time-to-run 15 2>&1  ...
++     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: ([HailoRT CLI] [..."run2" instead.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+12-02 20:06 done: YOLOX on CPU / OpenVINO CPU / HD 620 / UGen300, and hailortcli run
+12-02 20:06 done

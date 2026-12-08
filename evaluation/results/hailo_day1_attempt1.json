@@ -1,0 +1,85 @@
+{
+  "date": "2026-11-29 18:12",
+  "host": "Windows-10-10.0.19045-SP0",
+  "steps": {
+    "device": {
+      "ok": true,
+      "identify": "Executing on device: usb/001:005\nIdentifying board\nControl Protocol Version: 2\nFirmware Version: 5.3.2 (release,app)\nLogger Version: 0\nDevice Architecture: HAILO10H",
+      "scan": "Hailo Devices:\n[-] Device: usb/001:005",
+      "hailo_platform": "5.3.2",
+      "seconds": 6.8
+    },
+    "bare_models": {
+      "ok": true,
+      "Whisper-Small.hef": {
+        "load_s": 8.6,
+        "first_call_s": 2.9
+      },
+      "Qwen2.5-1.5B-Instruct.hef": {
+        "load_s": 32.7,
+        "first_call_s": 1.0,
+        "context_bytes": 44336912,
+        "save_and_load_s": 2.14
+      },
+      "seconds": 51.2
+    },
+    "load": {
+      "ok": false,
+      "error": "ModuleNotFoundError(\"No module named 'llama_cpp'\")",
+      "trace": "save-dev\\tools\\hailo_day1.py\", line 122, in _load\n    BE['hb'] = HailoBackend(stt_hef=HEF / 'Whisper-Small.hef')  # a failed self-test keeps Whisper on the chip\n  File \"<repo>\\backends\\hailo.py\", line 202, in __init__\n    self._classifier_to_cpu(exc if isinstance(exc, SelfTestFailed) else SelfTestFailed(f'classifier start-up: {exc!r}'))\n  File \"<repo>\\backends\\hailo.py\", line 228, in _classifier_to_cpu\n    self.cpu_llm = self.make_cpu_llm()\n  File \"<repo>\\backends\\hailo.py\", line 172, in <lambda>\n    self.make_cpu_llm = make_cpu_llm or (lambda: importlib.import_module('backends.cpu').CpuBackend(threads=2, stt=False))\n  File \"<repo>\\backends\\cpu.py\", line 23, in __init__\n    from llama_cpp import Llama\nModuleNotFoundError: No module named 'llama_cpp'\n",
+      "seconds": 34.1
+    },
+    "context": {
+      "ok": false,
+      "error": "KeyError('hb')",
+      "trace": "Traceback (most recent call last):\n  File \"<repo>\\tools\\hailo_day1.py\", line 40, in wrap\n    report['steps'][name] = {'ok': True, **(fn() or {})}\n  File \"<repo>\\tools\\hailo_day1.py\", line 131, in _context\n    hb = BE['hb']\nKeyError: 'hb'\n",
+      "seconds": 0.0
+    },
+    "prompt_format": {
+      "ok": false,
+      "error": "KeyError('hb')",
+      "trace": "Traceback (most recent call last):\n  File \"<repo>\\tools\\hailo_day1.py\", line 40, in wrap\n    report['steps'][name] = {'ok': True, **(fn() or {})}\n  File \"<repo>\\tools\\hailo_day1.py\", line 165, in _prompt_format\n    hb = BE['hb']\nKeyError: 'hb'\n",
+      "seconds": 0.0
+    },
+    "speech": {
+      "ok": false,
+      "error": "KeyError('hb')",
+      "trace": "Traceback (most recent call last):\n  File \"<repo>\\tools\\hailo_day1.py\", line 40, in wrap\n    report['steps'][name] = {'ok': True, **(fn() or {})}\n  File \"<repo>\\tools\\hailo_day1.py\", line 197, in _speech\n    hb, out = BE['hb'], {}\nKeyError: 'hb'\n",
+      "seconds": 0.2
+    },
+    "abort": {
+      "ok": false,
+      "error": "KeyError('hb')",
+      "trace": "Traceback (most recent call last):\n  File \"<repo>\\tools\\hailo_day1.py\", line 40, in wrap\n    report['steps'][name] = {'ok': True, **(fn() or {})}\n  File \"<repo>\\tools\\hailo_day1.py\", line 235, in _abort\n    hb = BE['hb']\nKeyError: 'hb'\n",
+      "seconds": 0.0
+    },
+    "camera": {
+      "ok": false,
+      "error": "KeyError('hb')",
+      "trace": "Traceback (most recent call last):\n  File \"<repo>\\tools\\hailo_day1.py\", line 40, in wrap\n    report['steps'][name] = {'ok': True, **(fn() or {})}\n  File \"<repo>\\tools\\hailo_day1.py\", line 290, in _camera\n    hb = BE['hb']\nKeyError: 'hb'\n",
+      "seconds": 0.0
+    },
+    "host": {
+      "ok": false,
+      "error": "KeyError('hb')",
+      "trace": "Traceback (most recent call last):\n  File \"<repo>\\tools\\hailo_day1.py\", line 40, in wrap\n    report['steps'][name] = {'ok': True, **(fn() or {})}\n  File \"<repo>\\tools\\hailo_day1.py\", line 334, in _host\n    hb = BE['hb']\nKeyError: 'hb'\n",
+      "seconds": 0.0
+    }
+  },
+  "meta": {
+    "date": "2026-11-29 18:26:51 +0800",
+    "kind": "measured on this host with the UGen300 plugged in; not an estimate",
+    "host_model": "ASUSTeK COMPUTER INC. UX310UQK | Intel(R) Core(TM) i7-7500U CPU @ 2.70GHz | 11.9 GB RAM",
+    "host_note": "ASUS UX310UQ notebook (i7-7500U), weaker than the kit's Intel N150 box: host CPU numbers are for this notebook",
+    "os": "Windows-10-10.0.19045-SP0",
+    "python": "3.10.11",
+    "hailort_python": "5.3.2",
+    "hailortcli_version": "HailoRT-CLI version 5.3.2",
+    "firmware_version": "5.3.2 (release,app)",
+    "identify_exit_code": 0,
+    "usb_power_warning_verbatim": [
+      "[HailoRT] [warning] USB-C source electrical current advertised: 1.5A. The module may run in reduced-performance mode. For full performance, use a USB-C port that advertises 3.0A."
+    ],
+    "usb_bridge_fw_update_log": "[20:31:05] Device: name=UGen300 USB AI Accelerator (Hailo-10H) ID=USB\\VID_0B05&PID_1D6F\\HRT-USB-001 current_fw=1.11.11 available_fw=1.11.11"
+  }
+}

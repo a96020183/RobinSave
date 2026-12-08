@@ -1,0 +1,713 @@
+# Station window lines, hand-off 39 steps 2-4 and the step-9 first try (UX310UQ, 12-06, 9db97b6).
+# Taken from the laptop's station log (work/station_39.log, not pushed). Times are the laptop clock (HH:MM:SS.ss).
+# Left out because they repeat on every pull: 155 'USB-C source electrical current advertised: 1.5A' warnings,
+# 340 'CHECK_SUCCESS failed with status=HAILO_OUT_OF_PHYSICAL_DEVICES(74)' and 68 'not enough free devices' lines (each comes with a 'start-up failed ... 74' line kept below).
+
+2026-12-06T20:33:20 start, commit 9db97b6, Env:ROBINSAVE* = [], scenes work\burnin_scenes\scene_00.jpg,work\burnin_scenes\scene_01.jpg,work\burnin_scenes\scene_02.jpg,work\burnin_scenes\scene_03.jpg,work\burnin_scenes\scene_04.jpg,work\burnin_scenes\scene_05.jpg,work\burnin_scenes\scene_06.jpg,work\burnin_scenes\scene_07.jpg
+20:33:22.01 Room vote counter on: YOLOX-Tiny (CPU, onnxruntime) (counts only, no frames kept)
+20:33:22.10 Cards read by card YOLOX-Tiny v2 (CPU, onnxruntime) inside the same rules (card model v2).
+20:33:22.11 RobinSave: http://127.0.0.1:8873 | AUTO
+20:33:22.13 Loading local models (auto). No cloud inference.
+20:33:29.73 llama_context: n_ctx_seq (1536) < n_ctx_train (32768) -- the full capacity of the model will not be utilized
+20:33:53.75 Room camera on the UGen300 child process (CPU detector as spare).
+20:33:53.76 Card detector v2 on the UGen300 child process (CPU ONNX as spare).
+20:34:03.78 [HailoRT] [error] Operation 64 is not allowed when FW version in not supported. Host supported FW version is 5.3.2
+20:34:03.78 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_UNSUPPORTED_FW_VERSION(16) - 
+20:49:16.92 UGen300 child killed: the stick is off USB
+20:49:18.48 UGen300 child killed: start-up failed: HailoRTException: libhailort failed with error: 74 (HAILO_OUT_OF_PHYSICAL_DEVICES)
+20:49:18.49 accelerator restart failed, retrying in up to 10 s: RuntimeError('UGen300 start-up failed: HailoRTException: libhailort failed with error: 74 (HAILO_OUT_OF_PHYSICAL_DEVICES)')
+20:49:29.12 UGen300 child killed: start-up failed: HailoRTException: libhailort failed with error: 74 (HAILO_OUT_OF_PHYSICAL_DEVICES)
+20:49:29.13 accelerator restart failed, retrying in up to 20 s: RuntimeError('UGen300 start-up failed: HailoRTException: libhailort failed with error: 74 (HAILO_OUT_OF_PHYSICAL_DEVICES)')
+20:49:49.18 UGen300 is back on USB: restarting in 1.5 s
+20:49:51.33 [HailoRT] [error] CHECK failed - Failed to open USB device, libusb error: LIBUSB_ERROR_ACCESS
+20:49:51.33 [HailoRT] [error] CHECK failed - Failed to open USB device, libusb error: LIBUSB_ERROR_ACCESS
+20:49:51.33 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+20:49:51.33 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+20:49:51.33 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+20:49:51.34 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+20:49:51.34 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - Failed to connect to server
+20:49:51.34 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+20:49:51.34 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+20:49:51.35 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+20:49:51.35 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+20:49:51.35 UGen300 child killed: start-up failed: HailoRTException: libhailort failed with error: 98 (HAILO_LIBUSB_FAILURE)
+20:49:51.36 accelerator restart failed just after a re-plug, retrying in 2 s: RuntimeError('UGen300 start-up failed: HailoRTException: libhailort failed with error: 98 (HAILO_LIBUSB_FAILURE)')
+20:49:53.98 UGen300 child killed: start-up failed: HailoRTException: libhailort failed with error: 74 (HAILO_OUT_OF_PHYSICAL_DEVICES)
+20:49:54.00 accelerator restart failed, retrying in up to 10 s: RuntimeError('UGen300 start-up failed: HailoRTException: libhailort failed with error: 74 (HAILO_OUT_OF_PHYSICAL_DEVICES)')
+20:49:55.01 UGen300 is back on USB: restarting in 1.5 s
+20:50:03.53 accelerator back after 46.6 s (recovery 1)
+20:50:14.40 [HailoRT] [error] Operation 64 is not allowed when FW version in not supported. Host supported FW version is 5.3.2
+20:50:14.41 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_UNSUPPORTED_FW_VERSION(16) - 
+20:50:16.74 UGen300 child killed: the stick is off USB
+20:50:17.46 UGen300 child killed: start-up failed: HailoRTException: libhailort failed with error: 74 (HAILO_OUT_OF_PHYSICAL_DEVICES)
+20:50:17.47 accelerator restart failed, retrying in up to 10 s: RuntimeError('UGen300 start-up failed: HailoRTException: libhailort failed with error: 74 (HAILO_OUT_OF_PHYSICAL_DEVICES)')
+20:50:28.09 UGen300 child killed: start-up failed: HailoRTException: libhailort failed with error: 74 (HAILO_OUT_OF_PHYSICAL_DEVICES)
+20:50:28.10 accelerator restart failed, retrying in up to 20 s: RuntimeError('UGen300 start-up failed: HailoRTException: libhailort failed with error: 74 (HAILO_OUT_OF_PHYSICAL_DEVICES)')
+20:50:46.54 UGen300 is back on USB: restarting in 1.5 s
+20:50:48.67 [HailoRT] [error] CHECK failed - Failed to open USB device, libusb error: LIBUSB_ERROR_ACCESS
+20:50:48.68 [HailoRT] [error] CHECK failed - Failed to open USB device, libusb error: LIBUSB_ERROR_ACCESS
+20:50:48.68 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+20:50:48.68 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+20:50:48.68 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+20:50:48.69 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+20:50:48.69 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - Failed to connect to server
+20:50:48.69 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+20:50:48.69 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+20:50:48.69 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+20:50:48.70 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+20:50:48.70 UGen300 child killed: start-up failed: HailoRTException: libhailort failed with error: 98 (HAILO_LIBUSB_FAILURE)
+20:50:48.70 accelerator restart failed just after a re-plug, retrying in 2 s: RuntimeError('UGen300 start-up failed: HailoRTException: libhailort failed with error: 98 (HAILO_LIBUSB_FAILURE)')
+20:50:54.84 accelerator back after 38.1 s (recovery 2)
+20:51:04.52 [HailoRT] [error] Operation 64 is not allowed when FW version in not supported. Host supported FW version is 5.3.2
+20:51:04.53 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_UNSUPPORTED_FW_VERSION(16) - 
+20:51:06.42 UGen300 child killed: the stick is off USB
+20:51:07.12 UGen300 child killed: start-up failed: HailoRTException: libhailort failed with error: 74 (HAILO_OUT_OF_PHYSICAL_DEVICES)
+20:51:07.13 accelerator restart failed, retrying in up to 10 s: RuntimeError('UGen300 start-up failed: HailoRTException: libhailort failed with error: 74 (HAILO_OUT_OF_PHYSICAL_DEVICES)')
+20:51:17.75 UGen300 child killed: start-up failed: HailoRTException: libhailort failed with error: 74 (HAILO_OUT_OF_PHYSICAL_DEVICES)
+20:51:17.76 accelerator restart failed, retrying in up to 20 s: RuntimeError('UGen300 start-up failed: HailoRTException: libhailort failed with error: 74 (HAILO_OUT_OF_PHYSICAL_DEVICES)')
+20:51:37.79 UGen300 is back on USB: restarting in 1.5 s
+20:51:39.93 [HailoRT] [error] CHECK failed - Failed to open USB device, libusb error: LIBUSB_ERROR_ACCESS
+20:51:39.93 [HailoRT] [error] CHECK failed - Failed to open USB device, libusb error: LIBUSB_ERROR_ACCESS
+20:51:39.93 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+20:51:39.93 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+20:51:39.93 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+20:51:39.94 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+20:51:39.94 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - Failed to connect to server
+20:51:39.94 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+20:51:39.94 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+20:51:39.94 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+20:51:39.95 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+20:51:39.95 UGen300 child killed: start-up failed: HailoRTException: libhailort failed with error: 98 (HAILO_LIBUSB_FAILURE)
+20:51:39.95 accelerator restart failed just after a re-plug, retrying in 2 s: RuntimeError('UGen300 start-up failed: HailoRTException: libhailort failed with error: 98 (HAILO_LIBUSB_FAILURE)')
+20:51:46.12 accelerator back after 39.7 s (recovery 3)
+20:51:54.67 [HailoRT] [error] Operation 64 is not allowed when FW version in not supported. Host supported FW version is 5.3.2
+20:51:54.67 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_UNSUPPORTED_FW_VERSION(16) - 
+20:53:04.82 UGen300 child killed: the stick is off USB
+20:53:05.50 UGen300 child killed: start-up failed: HailoRTException: libhailort failed with error: 74 (HAILO_OUT_OF_PHYSICAL_DEVICES)
+20:53:05.51 accelerator restart failed, retrying in up to 10 s: RuntimeError('UGen300 start-up failed: HailoRTException: libhailort failed with error: 74 (HAILO_OUT_OF_PHYSICAL_DEVICES)')
+20:53:16.14 UGen300 child killed: start-up failed: HailoRTException: libhailort failed with error: 74 (HAILO_OUT_OF_PHYSICAL_DEVICES)
+20:53:16.15 accelerator restart failed, retrying in up to 20 s: RuntimeError('UGen300 start-up failed: HailoRTException: libhailort failed with error: 74 (HAILO_OUT_OF_PHYSICAL_DEVICES)')
+20:53:24.40 UGen300 is back on USB: restarting in 1.5 s
+20:53:26.52 [HailoRT] [error] CHECK failed - Failed to open USB device, libusb error: LIBUSB_ERROR_ACCESS
+20:53:26.53 [HailoRT] [error] CHECK failed - Failed to open USB device, libusb error: LIBUSB_ERROR_ACCESS
+20:53:26.53 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+20:53:26.53 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+20:53:26.53 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+20:53:26.53 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+20:53:26.54 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - Failed to connect to server
+20:53:26.54 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+20:53:26.54 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+20:53:26.54 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+20:53:26.54 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+20:53:26.55 UGen300 child killed: start-up failed: HailoRTException: libhailort failed with error: 98 (HAILO_LIBUSB_FAILURE)
+20:53:26.55 accelerator restart failed just after a re-plug, retrying in 2 s: RuntimeError('UGen300 start-up failed: HailoRTException: libhailort failed with error: 98 (HAILO_LIBUSB_FAILURE)')
+20:53:31.47 [HailoRT] [error] Failed to send request, status = HAILO_COMMUNICATION_CLOSED(62)
+20:53:31.48 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_COMMUNICATION_CLOSED(62) - 
+20:53:31.48 [HailoRT] [error] CHECK failed - Control transfer failed or partial LIBUSB_ERROR_IO: expected 5 bytes, got -1 (id: 0x02)
+20:53:31.50 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+20:53:31.50 [HailoRT] [error] Failed to send close message: HAILO_LIBUSB_FAILURE(98)
+20:53:31.51 [HailoRT] [error] Failed to close session, status = HAILO_LIBUSB_FAILURE(98)
+20:53:31.51 UGen300 child killed: start-up failed: HailoCommunicationClosedException: Communication closed failure. Check server-client connection
+20:53:31.59 accelerator restart failed, retrying in up to 10 s: RuntimeError('UGen300 start-up failed: HailoCommunicationClosedException: Communication closed failure. Check server-client connection')
+20:53:42.19 UGen300 child killed: start-up failed: HailoRTException: libhailort failed with error: 74 (HAILO_OUT_OF_PHYSICAL_DEVICES)
+20:53:42.20 accelerator restart failed, retrying in up to 20 s: RuntimeError('UGen300 start-up failed: HailoRTException: libhailort failed with error: 74 (HAILO_OUT_OF_PHYSICAL_DEVICES)')
+20:53:50.44 UGen300 is back on USB: restarting in 1.5 s
+20:53:52.58 [HailoRT] [error] CHECK failed - Failed to open USB device, libusb error: LIBUSB_ERROR_ACCESS
+20:53:52.58 [HailoRT] [error] CHECK failed - Failed to open USB device, libusb error: LIBUSB_ERROR_ACCESS
+20:53:52.58 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+20:53:52.58 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+20:53:52.59 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+20:53:52.59 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+20:53:52.59 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - Failed to connect to server
+20:53:52.59 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+20:53:52.59 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+20:53:52.60 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+20:53:52.60 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+20:53:52.60 UGen300 child killed: start-up failed: HailoRTException: libhailort failed with error: 98 (HAILO_LIBUSB_FAILURE)
+20:53:52.61 accelerator restart failed just after a re-plug, retrying in 2 s: RuntimeError('UGen300 start-up failed: HailoRTException: libhailort failed with error: 98 (HAILO_LIBUSB_FAILURE)')
+20:53:58.22 accelerator back after 53.4 s (recovery 4)
+20:54:06.33 [HailoRT] [error] Operation 64 is not allowed when FW version in not supported. Host supported FW version is 5.3.2
+20:54:06.33 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_UNSUPPORTED_FW_VERSION(16) - 
+20:54:06.41 [HailoRT] [error] CHECK failed - Control transfer failed or partial LIBUSB_ERROR_IO: expected 4 bytes, got -1 (id: 0x02)
+20:54:06.41 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+20:54:06.42 [HailoRT] [error] Failed to send close message: HAILO_LIBUSB_FAILURE(98)
+20:54:06.44 [HailoRT] [error] Failed to close session, status = HAILO_LIBUSB_FAILURE(98)
+20:54:07.64 UGen300 child killed: the stick is off USB
+20:54:08.35 UGen300 child killed: start-up failed: HailoRTException: libhailort failed with error: 74 (HAILO_OUT_OF_PHYSICAL_DEVICES)
+20:54:08.36 accelerator restart failed, retrying in up to 10 s: RuntimeError('UGen300 start-up failed: HailoRTException: libhailort failed with error: 74 (HAILO_OUT_OF_PHYSICAL_DEVICES)')
+20:54:19.02 UGen300 child killed: start-up failed: HailoRTException: libhailort failed with error: 74 (HAILO_OUT_OF_PHYSICAL_DEVICES)
+20:54:19.03 accelerator restart failed, retrying in up to 20 s: RuntimeError('UGen300 start-up failed: HailoRTException: libhailort failed with error: 74 (HAILO_OUT_OF_PHYSICAL_DEVICES)')
+20:54:27.25 UGen300 is back on USB: restarting in 1.5 s
+20:54:29.39 [HailoRT] [error] CHECK failed - Failed to open USB device, libusb error: LIBUSB_ERROR_ACCESS
+20:54:29.39 [HailoRT] [error] CHECK failed - Failed to open USB device, libusb error: LIBUSB_ERROR_ACCESS
+20:54:29.39 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+20:54:29.39 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+20:54:29.40 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+20:54:29.40 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+20:54:29.40 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - Failed to connect to server
+20:54:29.40 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+20:54:29.41 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+20:54:29.41 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+20:54:29.41 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+20:54:29.41 UGen300 child killed: start-up failed: HailoRTException: libhailort failed with error: 98 (HAILO_LIBUSB_FAILURE)
+20:54:29.42 accelerator restart failed just after a re-plug, retrying in 2 s: RuntimeError('UGen300 start-up failed: HailoRTException: libhailort failed with error: 98 (HAILO_LIBUSB_FAILURE)')
+20:54:35.26 accelerator back after 27.6 s (recovery 5)
+20:54:36.39 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_COMMUNICATION_CLOSED(62) - 
+20:54:36.42 Dolphin not loaded on the chip, the CPU Dolphin stays: HailoCommunicationClosedException('Communication closed failure. Check server-client connection')
+20:54:36.44 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_COMMUNICATION_CLOSED(62) - 
+20:54:36.46 [HailoRT] [error] CHECK failed - Control transfer failed or partial LIBUSB_ERROR_IO: expected 9 bytes, got -1 (id: 0x01)
+20:54:36.46 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+20:54:36.47 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+20:54:36.47 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+20:54:36.47 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+20:54:36.47 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - Failed to connect to server
+20:54:36.48 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+20:54:36.48 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+20:54:38.08 UGen300 child killed: the stick is off USB
+20:54:38.77 UGen300 child killed: start-up failed: HailoRTException: libhailort failed with error: 74 (HAILO_OUT_OF_PHYSICAL_DEVICES)
+20:54:38.79 accelerator restart failed, retrying in up to 10 s: RuntimeError('UGen300 start-up failed: HailoRTException: libhailort failed with error: 74 (HAILO_OUT_OF_PHYSICAL_DEVICES)')
+20:54:49.42 UGen300 child killed: start-up failed: HailoRTException: libhailort failed with error: 74 (HAILO_OUT_OF_PHYSICAL_DEVICES)
+20:54:49.43 accelerator restart failed, retrying in up to 20 s: RuntimeError('UGen300 start-up failed: HailoRTException: libhailort failed with error: 74 (HAILO_OUT_OF_PHYSICAL_DEVICES)')
+20:54:57.74 UGen300 is back on USB: restarting in 1.5 s
+20:54:59.87 [HailoRT] [error] CHECK failed - Failed to open USB device, libusb error: LIBUSB_ERROR_ACCESS
+20:54:59.87 [HailoRT] [error] CHECK failed - Failed to open USB device, libusb error: LIBUSB_ERROR_ACCESS
+20:54:59.87 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+20:54:59.87 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+20:54:59.88 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+20:54:59.88 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+20:54:59.88 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - Failed to connect to server
+20:54:59.88 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+20:54:59.88 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+20:54:59.89 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+20:54:59.89 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+20:54:59.89 UGen300 child killed: start-up failed: HailoRTException: libhailort failed with error: 98 (HAILO_LIBUSB_FAILURE)
+20:54:59.90 accelerator restart failed just after a re-plug, retrying in 2 s: RuntimeError('UGen300 start-up failed: HailoRTException: libhailort failed with error: 98 (HAILO_LIBUSB_FAILURE)')
+20:55:05.70 accelerator back after 27.6 s (recovery 6)
+20:55:16.50 [HailoRT] [error] CHECK failed - Control transfer failed or partial LIBUSB_ERROR_PIPE: expected 9 bytes, got -9 (id: 0x01)
+20:55:16.50 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+20:55:16.50 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+20:55:16.52 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+20:55:16.52 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+20:55:16.53 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - Failed to connect to server
+20:55:16.53 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+20:55:16.53 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+20:55:17.69 UGen300 child killed: the stick is off USB
+20:55:18.35 UGen300 child killed: start-up failed: HailoRTException: libhailort failed with error: 74 (HAILO_OUT_OF_PHYSICAL_DEVICES)
+20:55:18.36 accelerator restart failed, retrying in up to 10 s: RuntimeError('UGen300 start-up failed: HailoRTException: libhailort failed with error: 74 (HAILO_OUT_OF_PHYSICAL_DEVICES)')
+20:55:29.00 UGen300 child killed: start-up failed: HailoRTException: libhailort failed with error: 74 (HAILO_OUT_OF_PHYSICAL_DEVICES)
+20:55:29.01 accelerator restart failed, retrying in up to 20 s: RuntimeError('UGen300 start-up failed: HailoRTException: libhailort failed with error: 74 (HAILO_OUT_OF_PHYSICAL_DEVICES)')
+20:55:36.20 UGen300 is back on USB: restarting in 1.5 s
+20:55:38.33 [HailoRT] [error] CHECK failed - Failed to open USB device, libusb error: LIBUSB_ERROR_ACCESS
+20:55:38.34 [HailoRT] [error] CHECK failed - Failed to open USB device, libusb error: LIBUSB_ERROR_ACCESS
+20:55:38.34 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+20:55:38.34 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+20:55:38.34 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+20:55:38.34 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+20:55:38.35 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - Failed to connect to server
+20:55:38.35 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+20:55:38.35 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+20:55:38.35 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+20:55:38.35 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+20:55:38.36 UGen300 child killed: start-up failed: HailoRTException: libhailort failed with error: 98 (HAILO_LIBUSB_FAILURE)
+20:55:38.36 accelerator restart failed just after a re-plug, retrying in 2 s: RuntimeError('UGen300 start-up failed: HailoRTException: libhailort failed with error: 98 (HAILO_LIBUSB_FAILURE)')
+20:55:44.18 accelerator back after 26.5 s (recovery 7)
+20:55:52.18 UGen300 child killed: the stick is off USB
+20:55:52.90 UGen300 child killed: start-up failed: HailoRTException: libhailort failed with error: 74 (HAILO_OUT_OF_PHYSICAL_DEVICES)
+20:55:52.91 accelerator restart failed, retrying in up to 10 s: RuntimeError('UGen300 start-up failed: HailoRTException: libhailort failed with error: 74 (HAILO_OUT_OF_PHYSICAL_DEVICES)')
+20:56:03.55 UGen300 child killed: start-up failed: HailoRTException: libhailort failed with error: 74 (HAILO_OUT_OF_PHYSICAL_DEVICES)
+20:56:03.56 accelerator restart failed, retrying in up to 20 s: RuntimeError('UGen300 start-up failed: HailoRTException: libhailort failed with error: 74 (HAILO_OUT_OF_PHYSICAL_DEVICES)')
+20:56:14.84 UGen300 is back on USB: restarting in 1.5 s
+20:56:16.97 [HailoRT] [error] CHECK failed - Failed to open USB device, libusb error: LIBUSB_ERROR_ACCESS
+20:56:16.97 [HailoRT] [error] CHECK failed - Failed to open USB device, libusb error: LIBUSB_ERROR_ACCESS
+20:56:16.97 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+20:56:16.97 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+20:56:16.97 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+20:56:16.98 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+20:56:16.98 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - Failed to connect to server
+20:56:16.98 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+20:56:16.98 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+20:56:16.99 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+20:56:16.99 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+20:56:16.99 UGen300 child killed: start-up failed: HailoRTException: libhailort failed with error: 98 (HAILO_LIBUSB_FAILURE)
+20:56:17.00 accelerator restart failed just after a re-plug, retrying in 2 s: RuntimeError('UGen300 start-up failed: HailoRTException: libhailort failed with error: 98 (HAILO_LIBUSB_FAILURE)')
+20:56:23.06 accelerator back after 30.9 s (recovery 8)
+20:56:34.81 UGen300 child killed: the stick is off USB
+20:56:35.50 UGen300 child killed: start-up failed: HailoRTException: libhailort failed with error: 74 (HAILO_OUT_OF_PHYSICAL_DEVICES)
+20:56:35.52 accelerator restart failed, retrying in up to 10 s: RuntimeError('UGen300 start-up failed: HailoRTException: libhailort failed with error: 74 (HAILO_OUT_OF_PHYSICAL_DEVICES)')
+20:56:46.19 UGen300 child killed: start-up failed: HailoRTException: libhailort failed with error: 74 (HAILO_OUT_OF_PHYSICAL_DEVICES)
+20:56:46.20 accelerator restart failed, retrying in up to 20 s: RuntimeError('UGen300 start-up failed: HailoRTException: libhailort failed with error: 74 (HAILO_OUT_OF_PHYSICAL_DEVICES)')
+20:56:52.38 UGen300 is back on USB: restarting in 1.5 s
+20:56:54.52 [HailoRT] [error] CHECK failed - Failed to open USB device, libusb error: LIBUSB_ERROR_ACCESS
+20:56:54.52 [HailoRT] [error] CHECK failed - Failed to open USB device, libusb error: LIBUSB_ERROR_ACCESS
+20:56:54.52 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+20:56:54.52 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+20:56:54.52 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+20:56:54.53 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+20:56:54.53 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - Failed to connect to server
+20:56:54.53 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+20:56:54.53 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+20:56:54.54 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+20:56:54.54 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+20:56:54.54 UGen300 child killed: start-up failed: HailoRTException: libhailort failed with error: 98 (HAILO_LIBUSB_FAILURE)
+20:56:54.55 accelerator restart failed just after a re-plug, retrying in 2 s: RuntimeError('UGen300 start-up failed: HailoRTException: libhailort failed with error: 98 (HAILO_LIBUSB_FAILURE)')
+20:57:00.35 accelerator back after 25.5 s (recovery 9)
+20:57:05.23 UGen300 child killed: the stick is off USB
+20:57:05.94 UGen300 child killed: start-up failed: HailoRTException: libhailort failed with error: 74 (HAILO_OUT_OF_PHYSICAL_DEVICES)
+20:57:05.95 accelerator restart failed, retrying in up to 10 s: RuntimeError('UGen300 start-up failed: HailoRTException: libhailort failed with error: 74 (HAILO_OUT_OF_PHYSICAL_DEVICES)')
+20:57:16.57 UGen300 child killed: start-up failed: HailoRTException: libhailort failed with error: 74 (HAILO_OUT_OF_PHYSICAL_DEVICES)
+20:57:16.57 accelerator restart failed, retrying in up to 20 s: RuntimeError('UGen300 start-up failed: HailoRTException: libhailort failed with error: 74 (HAILO_OUT_OF_PHYSICAL_DEVICES)')
+20:57:23.73 UGen300 is back on USB: restarting in 1.5 s
+20:57:25.87 [HailoRT] [error] CHECK failed - Failed to open USB device, libusb error: LIBUSB_ERROR_ACCESS
+20:57:25.88 [HailoRT] [error] CHECK failed - Failed to open USB device, libusb error: LIBUSB_ERROR_ACCESS
+20:57:25.88 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+20:57:25.88 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+20:57:25.88 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+20:57:25.88 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+20:57:25.89 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - Failed to connect to server
+20:57:25.89 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+20:57:25.89 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+20:57:25.89 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+20:57:25.89 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+20:57:25.90 UGen300 child killed: start-up failed: HailoRTException: libhailort failed with error: 98 (HAILO_LIBUSB_FAILURE)
+20:57:25.90 accelerator restart failed just after a re-plug, retrying in 2 s: RuntimeError('UGen300 start-up failed: HailoRTException: libhailort failed with error: 98 (HAILO_LIBUSB_FAILURE)')
+20:57:31.86 accelerator back after 26.6 s (recovery 10)
+20:57:36.63 [HailoRT] [error] Operation 64 is not allowed when FW version in not supported. Host supported FW version is 5.3.2
+20:57:36.63 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_UNSUPPORTED_FW_VERSION(16) - 
+20:57:43.80 UGen300 child killed: the stick is off USB
+20:57:44.49 UGen300 child killed: start-up failed: HailoRTException: libhailort failed with error: 74 (HAILO_OUT_OF_PHYSICAL_DEVICES)
+20:57:44.49 accelerator restart failed, retrying in up to 10 s: RuntimeError('UGen300 start-up failed: HailoRTException: libhailort failed with error: 74 (HAILO_OUT_OF_PHYSICAL_DEVICES)')
+20:57:55.10 UGen300 child killed: start-up failed: HailoRTException: libhailort failed with error: 74 (HAILO_OUT_OF_PHYSICAL_DEVICES)
+20:57:55.11 accelerator restart failed, retrying in up to 20 s: RuntimeError('UGen300 start-up failed: HailoRTException: libhailort failed with error: 74 (HAILO_OUT_OF_PHYSICAL_DEVICES)')
+20:58:03.32 UGen300 is back on USB: restarting in 1.5 s
+20:58:05.44 [HailoRT] [error] CHECK failed - Failed to open USB device, libusb error: LIBUSB_ERROR_ACCESS
+20:58:05.45 [HailoRT] [error] CHECK failed - Failed to open USB device, libusb error: LIBUSB_ERROR_ACCESS
+20:58:05.45 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+20:58:05.45 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+20:58:05.45 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+20:58:05.45 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+20:58:05.46 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - Failed to connect to server
+20:58:05.46 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+20:58:05.46 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+20:58:05.46 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+20:58:05.46 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+20:58:05.47 UGen300 child killed: start-up failed: HailoRTException: libhailort failed with error: 98 (HAILO_LIBUSB_FAILURE)
+20:58:05.47 accelerator restart failed just after a re-plug, retrying in 2 s: RuntimeError('UGen300 start-up failed: HailoRTException: libhailort failed with error: 98 (HAILO_LIBUSB_FAILURE)')
+20:58:11.37 accelerator back after 27.6 s (recovery 11)
+20:58:16.23 UGen300 child killed: the stick is off USB
+20:58:16.94 UGen300 child killed: start-up failed: HailoRTException: libhailort failed with error: 74 (HAILO_OUT_OF_PHYSICAL_DEVICES)
+20:58:16.95 accelerator restart failed, retrying in up to 10 s: RuntimeError('UGen300 start-up failed: HailoRTException: libhailort failed with error: 74 (HAILO_OUT_OF_PHYSICAL_DEVICES)')
+20:58:27.60 UGen300 child killed: start-up failed: HailoRTException: libhailort failed with error: 74 (HAILO_OUT_OF_PHYSICAL_DEVICES)
+20:58:27.61 accelerator restart failed, retrying in up to 20 s: RuntimeError('UGen300 start-up failed: HailoRTException: libhailort failed with error: 74 (HAILO_OUT_OF_PHYSICAL_DEVICES)')
+20:58:33.79 UGen300 is back on USB: restarting in 1.5 s
+20:58:35.94 [HailoRT] [error] CHECK failed - Failed to open USB device, libusb error: LIBUSB_ERROR_ACCESS
+20:58:35.94 [HailoRT] [error] CHECK failed - Failed to open USB device, libusb error: LIBUSB_ERROR_ACCESS
+20:58:35.94 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+20:58:35.95 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+20:58:35.95 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+20:58:35.95 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+20:58:35.95 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - Failed to connect to server
+20:58:35.95 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+20:58:35.95 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+20:58:35.96 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+20:58:35.96 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+20:58:35.96 UGen300 child killed: start-up failed: HailoRTException: libhailort failed with error: 98 (HAILO_LIBUSB_FAILURE)
+20:58:35.97 accelerator restart failed just after a re-plug, retrying in 2 s: RuntimeError('UGen300 start-up failed: HailoRTException: libhailort failed with error: 98 (HAILO_LIBUSB_FAILURE)')
+20:58:41.90 accelerator back after 25.7 s (recovery 12)
+20:58:46.81 [HailoRT] [error] Operation 64 is not allowed when FW version in not supported. Host supported FW version is 5.3.2
+20:58:46.82 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_UNSUPPORTED_FW_VERSION(16) - 
+20:58:54.90 UGen300 child killed: the stick is off USB
+20:58:55.57 UGen300 child killed: start-up failed: HailoRTException: libhailort failed with error: 74 (HAILO_OUT_OF_PHYSICAL_DEVICES)
+20:58:55.58 accelerator restart failed, retrying in up to 10 s: RuntimeError('UGen300 start-up failed: HailoRTException: libhailort failed with error: 74 (HAILO_OUT_OF_PHYSICAL_DEVICES)')
+20:59:06.21 UGen300 child killed: start-up failed: HailoRTException: libhailort failed with error: 74 (HAILO_OUT_OF_PHYSICAL_DEVICES)
+20:59:06.22 accelerator restart failed, retrying in up to 20 s: RuntimeError('UGen300 start-up failed: HailoRTException: libhailort failed with error: 74 (HAILO_OUT_OF_PHYSICAL_DEVICES)')
+20:59:12.41 UGen300 is back on USB: restarting in 1.5 s
+20:59:14.54 [HailoRT] [error] CHECK failed - Failed to open USB device, libusb error: LIBUSB_ERROR_ACCESS
+20:59:14.54 [HailoRT] [error] CHECK failed - Failed to open USB device, libusb error: LIBUSB_ERROR_ACCESS
+20:59:14.55 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+20:59:14.55 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+20:59:14.55 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+20:59:14.55 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+20:59:14.56 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - Failed to connect to server
+20:59:14.56 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+20:59:14.56 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+20:59:14.56 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+20:59:14.56 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+20:59:14.57 UGen300 child killed: start-up failed: HailoRTException: libhailort failed with error: 98 (HAILO_LIBUSB_FAILURE)
+20:59:14.57 accelerator restart failed just after a re-plug, retrying in 2 s: RuntimeError('UGen300 start-up failed: HailoRTException: libhailort failed with error: 98 (HAILO_LIBUSB_FAILURE)')
+20:59:20.40 accelerator back after 25.5 s (recovery 13)
+20:59:25.30 UGen300 child killed: the stick is off USB
+20:59:26.00 UGen300 child killed: start-up failed: HailoRTException: libhailort failed with error: 74 (HAILO_OUT_OF_PHYSICAL_DEVICES)
+20:59:26.01 accelerator restart failed, retrying in up to 10 s: RuntimeError('UGen300 start-up failed: HailoRTException: libhailort failed with error: 74 (HAILO_OUT_OF_PHYSICAL_DEVICES)')
+20:59:36.64 UGen300 child killed: start-up failed: HailoRTException: libhailort failed with error: 74 (HAILO_OUT_OF_PHYSICAL_DEVICES)
+20:59:36.65 accelerator restart failed, retrying in up to 20 s: RuntimeError('UGen300 start-up failed: HailoRTException: libhailort failed with error: 74 (HAILO_OUT_OF_PHYSICAL_DEVICES)')
+20:59:43.84 UGen300 is back on USB: restarting in 1.5 s
+20:59:45.97 [HailoRT] [error] CHECK failed - Failed to open USB device, libusb error: LIBUSB_ERROR_ACCESS
+20:59:45.97 [HailoRT] [error] CHECK failed - Failed to open USB device, libusb error: LIBUSB_ERROR_ACCESS
+20:59:45.97 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+20:59:45.98 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+20:59:45.98 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+20:59:45.98 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+20:59:45.98 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - Failed to connect to server
+20:59:45.98 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+20:59:45.99 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+20:59:45.99 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+20:59:46.00 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+20:59:46.00 UGen300 child killed: start-up failed: HailoRTException: libhailort failed with error: 98 (HAILO_LIBUSB_FAILURE)
+20:59:46.00 accelerator restart failed just after a re-plug, retrying in 2 s: RuntimeError('UGen300 start-up failed: HailoRTException: libhailort failed with error: 98 (HAILO_LIBUSB_FAILURE)')
+20:59:51.80 accelerator back after 26.5 s (recovery 14)
+20:59:56.96 [HailoRT] [error] Operation 64 is not allowed when FW version in not supported. Host supported FW version is 5.3.2
+20:59:56.97 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_UNSUPPORTED_FW_VERSION(16) - 
+21:00:02.86 UGen300 child killed: the stick is off USB
+21:00:03.55 UGen300 child killed: start-up failed: HailoRTException: libhailort failed with error: 74 (HAILO_OUT_OF_PHYSICAL_DEVICES)
+21:00:03.56 accelerator restart failed, retrying in up to 10 s: RuntimeError('UGen300 start-up failed: HailoRTException: libhailort failed with error: 74 (HAILO_OUT_OF_PHYSICAL_DEVICES)')
+21:00:14.19 UGen300 child killed: start-up failed: HailoRTException: libhailort failed with error: 74 (HAILO_OUT_OF_PHYSICAL_DEVICES)
+21:00:14.20 accelerator restart failed, retrying in up to 20 s: RuntimeError('UGen300 start-up failed: HailoRTException: libhailort failed with error: 74 (HAILO_OUT_OF_PHYSICAL_DEVICES)')
+21:00:21.39 UGen300 is back on USB: restarting in 1.5 s
+21:00:23.48 [HailoRT] [error] CHECK failed - Failed to open USB device, libusb error: LIBUSB_ERROR_ACCESS
+21:00:23.48 [HailoRT] [error] CHECK failed - Failed to open USB device, libusb error: LIBUSB_ERROR_ACCESS
+21:00:23.48 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+21:00:23.49 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+21:00:23.49 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+21:00:23.49 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+21:00:23.49 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - Failed to connect to server
+21:00:23.50 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+21:00:23.50 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+21:00:23.50 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+21:00:23.50 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+21:00:23.51 UGen300 child killed: start-up failed: HailoRTException: libhailort failed with error: 98 (HAILO_LIBUSB_FAILURE)
+21:00:23.51 accelerator restart failed just after a re-plug, retrying in 2 s: RuntimeError('UGen300 start-up failed: HailoRTException: libhailort failed with error: 98 (HAILO_LIBUSB_FAILURE)')
+21:00:29.08 accelerator back after 26.2 s (recovery 15)
+21:00:31.61 [HailoRT] [error] Failed to send request, status = HAILO_LIBUSB_FAILURE(98)
+21:00:31.62 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_COMMUNICATION_CLOSED(62) - 
+21:00:33.33 UGen300 child killed: the stick is off USB
+21:00:34.12 UGen300 child killed: start-up failed: HailoRTException: libhailort failed with error: 74 (HAILO_OUT_OF_PHYSICAL_DEVICES)
+21:00:34.13 accelerator restart failed, retrying in up to 10 s: RuntimeError('UGen300 start-up failed: HailoRTException: libhailort failed with error: 74 (HAILO_OUT_OF_PHYSICAL_DEVICES)')
+21:00:45.00 UGen300 child killed: start-up failed: HailoRTException: libhailort failed with error: 74 (HAILO_OUT_OF_PHYSICAL_DEVICES)
+21:00:45.01 accelerator restart failed, retrying in up to 20 s: RuntimeError('UGen300 start-up failed: HailoRTException: libhailort failed with error: 74 (HAILO_OUT_OF_PHYSICAL_DEVICES)')
+21:00:51.16 UGen300 is back on USB: restarting in 1.5 s
+21:00:53.34 [HailoRT] [error] CHECK failed - Failed to open USB device, libusb error: LIBUSB_ERROR_ACCESS
+21:00:53.34 [HailoRT] [error] CHECK failed - Failed to open USB device, libusb error: LIBUSB_ERROR_ACCESS
+21:00:53.34 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+21:00:53.34 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+21:00:53.34 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+21:00:53.35 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+21:00:53.35 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - Failed to connect to server
+21:00:53.35 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+21:00:53.35 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+21:00:53.35 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+21:00:53.36 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+21:00:53.36 UGen300 child killed: start-up failed: HailoRTException: libhailort failed with error: 98 (HAILO_LIBUSB_FAILURE)
+21:00:53.37 accelerator restart failed just after a re-plug, retrying in 2 s: RuntimeError('UGen300 start-up failed: HailoRTException: libhailort failed with error: 98 (HAILO_LIBUSB_FAILURE)')
+21:00:59.32 accelerator back after 26.0 s (recovery 16)
+21:01:07.13 [HailoRT] [error] Operation 64 is not allowed when FW version in not supported. Host supported FW version is 5.3.2
+21:01:07.13 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_UNSUPPORTED_FW_VERSION(16) - 
+21:01:09.89 UGen300 child killed: the stick is off USB
+21:01:10.60 UGen300 child killed: start-up failed: HailoRTException: libhailort failed with error: 74 (HAILO_OUT_OF_PHYSICAL_DEVICES)
+21:01:10.62 accelerator restart failed, retrying in up to 10 s: RuntimeError('UGen300 start-up failed: HailoRTException: libhailort failed with error: 74 (HAILO_OUT_OF_PHYSICAL_DEVICES)')
+21:01:21.23 UGen300 child killed: start-up failed: HailoRTException: libhailort failed with error: 74 (HAILO_OUT_OF_PHYSICAL_DEVICES)
+21:01:21.24 accelerator restart failed, retrying in up to 20 s: RuntimeError('UGen300 start-up failed: HailoRTException: libhailort failed with error: 74 (HAILO_OUT_OF_PHYSICAL_DEVICES)')
+21:01:28.45 UGen300 is back on USB: restarting in 1.5 s
+21:01:30.58 [HailoRT] [error] CHECK failed - Failed to open USB device, libusb error: LIBUSB_ERROR_ACCESS
+21:01:30.58 [HailoRT] [error] CHECK failed - Failed to open USB device, libusb error: LIBUSB_ERROR_ACCESS
+21:01:30.58 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+21:01:30.58 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+21:01:30.59 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+21:01:30.59 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+21:01:30.59 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - Failed to connect to server
+21:01:30.59 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+21:01:30.60 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+21:01:30.60 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+21:01:30.60 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+21:01:30.60 UGen300 child killed: start-up failed: HailoRTException: libhailort failed with error: 98 (HAILO_LIBUSB_FAILURE)
+21:01:30.61 accelerator restart failed just after a re-plug, retrying in 2 s: RuntimeError('UGen300 start-up failed: HailoRTException: libhailort failed with error: 98 (HAILO_LIBUSB_FAILURE)')
+21:01:36.56 accelerator back after 26.7 s (recovery 17)
+21:01:38.90 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_COMMUNICATION_CLOSED(62) - 
+21:01:40.28 UGen300 child killed: the stick is off USB
+21:01:40.98 UGen300 child killed: start-up failed: HailoRTException: libhailort failed with error: 74 (HAILO_OUT_OF_PHYSICAL_DEVICES)
+21:01:40.99 accelerator restart failed, retrying in up to 10 s: RuntimeError('UGen300 start-up failed: HailoRTException: libhailort failed with error: 74 (HAILO_OUT_OF_PHYSICAL_DEVICES)')
+21:01:51.61 UGen300 child killed: start-up failed: HailoRTException: libhailort failed with error: 74 (HAILO_OUT_OF_PHYSICAL_DEVICES)
+21:01:51.62 accelerator restart failed, retrying in up to 20 s: RuntimeError('UGen300 start-up failed: HailoRTException: libhailort failed with error: 74 (HAILO_OUT_OF_PHYSICAL_DEVICES)')
+21:01:57.81 UGen300 is back on USB: restarting in 1.5 s
+21:01:59.91 [HailoRT] [error] CHECK failed - Failed to open USB device, libusb error: LIBUSB_ERROR_ACCESS
+21:01:59.91 [HailoRT] [error] CHECK failed - Failed to open USB device, libusb error: LIBUSB_ERROR_ACCESS
+21:01:59.91 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+21:01:59.92 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+21:01:59.92 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+21:01:59.92 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+21:01:59.92 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - Failed to connect to server
+21:01:59.92 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+21:01:59.93 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+21:01:59.93 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+21:01:59.93 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+21:01:59.93 UGen300 child killed: start-up failed: HailoRTException: libhailort failed with error: 98 (HAILO_LIBUSB_FAILURE)
+21:01:59.94 accelerator restart failed just after a re-plug, retrying in 2 s: RuntimeError('UGen300 start-up failed: HailoRTException: libhailort failed with error: 98 (HAILO_LIBUSB_FAILURE)')
+21:02:05.84 accelerator back after 25.6 s (recovery 18)
+21:02:14.85 UGen300 child killed: the stick is off USB
+21:02:15.54 UGen300 child killed: start-up failed: HailoRTException: libhailort failed with error: 74 (HAILO_OUT_OF_PHYSICAL_DEVICES)
+21:02:15.55 accelerator restart failed, retrying in up to 10 s: RuntimeError('UGen300 start-up failed: HailoRTException: libhailort failed with error: 74 (HAILO_OUT_OF_PHYSICAL_DEVICES)')
+21:02:26.17 UGen300 child killed: start-up failed: HailoRTException: libhailort failed with error: 74 (HAILO_OUT_OF_PHYSICAL_DEVICES)
+21:02:26.18 accelerator restart failed, retrying in up to 20 s: RuntimeError('UGen300 start-up failed: HailoRTException: libhailort failed with error: 74 (HAILO_OUT_OF_PHYSICAL_DEVICES)')
+21:02:31.36 UGen300 is back on USB: restarting in 1.5 s
+21:02:33.50 [HailoRT] [error] CHECK failed - Failed to open USB device, libusb error: LIBUSB_ERROR_ACCESS
+21:02:33.51 [HailoRT] [error] CHECK failed - Failed to open USB device, libusb error: LIBUSB_ERROR_ACCESS
+21:02:33.51 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+21:02:33.51 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+21:02:33.51 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+21:02:33.51 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+21:02:33.52 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - Failed to connect to server
+21:02:33.52 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+21:02:33.52 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+21:02:33.52 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+21:02:33.53 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+21:02:33.53 UGen300 child killed: start-up failed: HailoRTException: libhailort failed with error: 98 (HAILO_LIBUSB_FAILURE)
+21:02:33.53 accelerator restart failed just after a re-plug, retrying in 2 s: RuntimeError('UGen300 start-up failed: HailoRTException: libhailort failed with error: 98 (HAILO_LIBUSB_FAILURE)')
+21:02:39.29 accelerator back after 24.4 s (recovery 19)
+21:02:40.71 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_COMMUNICATION_CLOSED(62) - 
+21:02:40.73 Dolphin not loaded on the chip, the CPU Dolphin stays: HailoCommunicationClosedException('Communication closed failure. Check server-client connection')
+21:02:40.75 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_COMMUNICATION_CLOSED(62) - 
+21:02:42.20 UGen300 child killed: the stick is off USB
+21:02:42.89 UGen300 child killed: start-up failed: HailoRTException: libhailort failed with error: 74 (HAILO_OUT_OF_PHYSICAL_DEVICES)
+21:02:42.90 accelerator restart failed, retrying in up to 10 s: RuntimeError('UGen300 start-up failed: HailoRTException: libhailort failed with error: 74 (HAILO_OUT_OF_PHYSICAL_DEVICES)')
+21:02:53.51 UGen300 child killed: start-up failed: HailoRTException: libhailort failed with error: 74 (HAILO_OUT_OF_PHYSICAL_DEVICES)
+21:02:53.52 accelerator restart failed, retrying in up to 20 s: RuntimeError('UGen300 start-up failed: HailoRTException: libhailort failed with error: 74 (HAILO_OUT_OF_PHYSICAL_DEVICES)')
+21:02:58.66 UGen300 is back on USB: restarting in 1.5 s
+21:03:00.81 [HailoRT] [error] CHECK failed - Failed to open USB device, libusb error: LIBUSB_ERROR_ACCESS
+21:03:00.82 [HailoRT] [error] CHECK failed - Failed to open USB device, libusb error: LIBUSB_ERROR_ACCESS
+21:03:00.82 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+21:03:00.82 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+21:03:00.82 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+21:03:00.83 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+21:03:00.83 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - Failed to connect to server
+21:03:00.83 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+21:03:00.83 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+21:03:00.83 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+21:03:00.83 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+21:03:00.84 UGen300 child killed: start-up failed: HailoRTException: libhailort failed with error: 98 (HAILO_LIBUSB_FAILURE)
+21:03:00.84 accelerator restart failed just after a re-plug, retrying in 2 s: RuntimeError('UGen300 start-up failed: HailoRTException: libhailort failed with error: 98 (HAILO_LIBUSB_FAILURE)')
+21:03:03.51 UGen300 child killed: start-up failed: HailoRTException: libhailort failed with error: 74 (HAILO_OUT_OF_PHYSICAL_DEVICES)
+21:03:03.53 accelerator restart failed just after a re-plug, retrying in 2 s: RuntimeError('UGen300 start-up failed: HailoRTException: libhailort failed with error: 74 (HAILO_OUT_OF_PHYSICAL_DEVICES)')
+21:03:09.26 accelerator back after 27.1 s (recovery 20)
+21:03:17.35 [HailoRT] [error] CHECK failed - Control transfer failed or partial LIBUSB_ERROR_IO: expected 9 bytes, got -1 (id: 0x01)
+21:03:17.35 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+21:03:17.35 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+21:03:17.36 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+21:03:17.36 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+21:03:17.36 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - Failed to connect to server
+21:03:17.36 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+21:03:17.36 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+21:03:18.70 UGen300 child killed: the stick is off USB
+21:03:19.39 UGen300 child killed: start-up failed: HailoRTException: libhailort failed with error: 74 (HAILO_OUT_OF_PHYSICAL_DEVICES)
+21:03:19.40 accelerator restart failed, retrying in up to 10 s: RuntimeError('UGen300 start-up failed: HailoRTException: libhailort failed with error: 74 (HAILO_OUT_OF_PHYSICAL_DEVICES)')
+21:03:30.05 UGen300 child killed: start-up failed: HailoRTException: libhailort failed with error: 74 (HAILO_OUT_OF_PHYSICAL_DEVICES)
+21:03:30.06 accelerator restart failed, retrying in up to 20 s: RuntimeError('UGen300 start-up failed: HailoRTException: libhailort failed with error: 74 (HAILO_OUT_OF_PHYSICAL_DEVICES)')
+21:03:36.22 UGen300 is back on USB: restarting in 1.5 s
+21:03:38.42 [HailoRT] [error] CHECK failed - Failed to open USB device, libusb error: LIBUSB_ERROR_ACCESS
+21:03:38.43 [HailoRT] [error] CHECK failed - Failed to open USB device, libusb error: LIBUSB_ERROR_ACCESS
+21:03:38.43 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+21:03:38.43 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+21:03:38.43 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+21:03:38.43 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+21:03:38.44 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - Failed to connect to server
+21:03:38.44 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+21:03:38.44 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+21:03:38.44 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+21:03:38.44 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+21:03:38.45 UGen300 child killed: start-up failed: HailoRTException: libhailort failed with error: 98 (HAILO_LIBUSB_FAILURE)
+21:03:38.45 accelerator restart failed just after a re-plug, retrying in 2 s: RuntimeError('UGen300 start-up failed: HailoRTException: libhailort failed with error: 98 (HAILO_LIBUSB_FAILURE)')
+21:03:44.23 accelerator back after 25.5 s (recovery 21)
+21:03:45.75 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_COMMUNICATION_CLOSED(62) - 
+21:03:45.77 Dolphin not loaded on the chip, the CPU Dolphin stays: HailoCommunicationClosedException('Communication closed failure. Check server-client connection')
+21:03:45.79 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_COMMUNICATION_CLOSED(62) - 
+21:03:47.04 UGen300 child killed: the stick is off USB
+21:03:47.71 UGen300 child killed: start-up failed: HailoRTException: libhailort failed with error: 74 (HAILO_OUT_OF_PHYSICAL_DEVICES)
+21:03:47.72 accelerator restart failed, retrying in up to 10 s: RuntimeError('UGen300 start-up failed: HailoRTException: libhailort failed with error: 74 (HAILO_OUT_OF_PHYSICAL_DEVICES)')
+21:03:58.35 UGen300 child killed: start-up failed: HailoRTException: libhailort failed with error: 74 (HAILO_OUT_OF_PHYSICAL_DEVICES)
+21:03:58.37 accelerator restart failed, retrying in up to 20 s: RuntimeError('UGen300 start-up failed: HailoRTException: libhailort failed with error: 74 (HAILO_OUT_OF_PHYSICAL_DEVICES)')
+21:04:03.50 UGen300 is back on USB: restarting in 1.5 s
+21:04:05.62 [HailoRT] [error] CHECK failed - Failed to open USB device, libusb error: LIBUSB_ERROR_ACCESS
+21:04:05.62 [HailoRT] [error] CHECK failed - Failed to open USB device, libusb error: LIBUSB_ERROR_ACCESS
+21:04:05.62 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+21:04:05.62 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+21:04:05.62 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+21:04:05.63 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+21:04:05.63 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - Failed to connect to server
+21:04:05.63 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+21:04:05.63 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+21:04:05.64 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+21:04:05.64 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+21:04:05.64 UGen300 child killed: start-up failed: HailoRTException: libhailort failed with error: 98 (HAILO_LIBUSB_FAILURE)
+21:04:05.65 accelerator restart failed just after a re-plug, retrying in 2 s: RuntimeError('UGen300 start-up failed: HailoRTException: libhailort failed with error: 98 (HAILO_LIBUSB_FAILURE)')
+21:04:11.55 accelerator back after 24.5 s (recovery 22)
+21:04:17.42 [HailoRT] [error] Operation 64 is not allowed when FW version in not supported. Host supported FW version is 5.3.2
+21:04:17.42 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_UNSUPPORTED_FW_VERSION(16) - 
+21:04:21.58 UGen300 child killed: the stick is off USB
+21:04:22.27 UGen300 child killed: start-up failed: HailoRTException: libhailort failed with error: 74 (HAILO_OUT_OF_PHYSICAL_DEVICES)
+21:04:22.28 accelerator restart failed, retrying in up to 10 s: RuntimeError('UGen300 start-up failed: HailoRTException: libhailort failed with error: 74 (HAILO_OUT_OF_PHYSICAL_DEVICES)')
+21:04:32.92 UGen300 child killed: start-up failed: HailoRTException: libhailort failed with error: 74 (HAILO_OUT_OF_PHYSICAL_DEVICES)
+21:04:32.93 accelerator restart failed, retrying in up to 20 s: RuntimeError('UGen300 start-up failed: HailoRTException: libhailort failed with error: 74 (HAILO_OUT_OF_PHYSICAL_DEVICES)')
+21:04:38.06 UGen300 is back on USB: restarting in 1.5 s
+21:04:40.17 [HailoRT] [error] CHECK failed - Failed to open USB device, libusb error: LIBUSB_ERROR_ACCESS
+21:04:40.17 [HailoRT] [error] CHECK failed - Failed to open USB device, libusb error: LIBUSB_ERROR_ACCESS
+21:04:40.17 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+21:04:40.18 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+21:04:40.18 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+21:04:40.18 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+21:04:40.18 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - Failed to connect to server
+21:04:40.18 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+21:04:40.19 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+21:04:40.19 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+21:04:40.19 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+21:04:40.19 UGen300 child killed: start-up failed: HailoRTException: libhailort failed with error: 98 (HAILO_LIBUSB_FAILURE)
+21:04:40.20 accelerator restart failed just after a re-plug, retrying in 2 s: RuntimeError('UGen300 start-up failed: HailoRTException: libhailort failed with error: 98 (HAILO_LIBUSB_FAILURE)')
+21:04:46.07 accelerator back after 24.5 s (recovery 23)
+21:04:47.12 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_COMMUNICATION_CLOSED(62) - 
+21:04:47.15 Dolphin not loaded on the chip, the CPU Dolphin stays: HailoCommunicationClosedException('Communication closed failure. Check server-client connection')
+21:04:47.17 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_COMMUNICATION_CLOSED(62) - 
+21:04:47.54 [HailoRT] [error] CHECK failed - Control transfer failed or partial LIBUSB_ERROR_IO: expected 9 bytes, got -1 (id: 0x01)
+21:04:47.55 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+21:04:47.55 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+21:04:47.55 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+21:04:47.55 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+21:04:47.55 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - Failed to connect to server
+21:04:47.55 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+21:04:47.56 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+21:04:48.93 UGen300 child killed: the stick is off USB
+21:04:49.62 UGen300 child killed: start-up failed: HailoRTException: libhailort failed with error: 74 (HAILO_OUT_OF_PHYSICAL_DEVICES)
+21:04:49.63 accelerator restart failed, retrying in up to 10 s: RuntimeError('UGen300 start-up failed: HailoRTException: libhailort failed with error: 74 (HAILO_OUT_OF_PHYSICAL_DEVICES)')
+21:05:00.31 UGen300 child killed: start-up failed: HailoRTException: libhailort failed with error: 74 (HAILO_OUT_OF_PHYSICAL_DEVICES)
+21:05:00.32 accelerator restart failed, retrying in up to 20 s: RuntimeError('UGen300 start-up failed: HailoRTException: libhailort failed with error: 74 (HAILO_OUT_OF_PHYSICAL_DEVICES)')
+21:05:05.43 UGen300 is back on USB: restarting in 1.5 s
+21:05:07.56 [HailoRT] [error] CHECK failed - Failed to open USB device, libusb error: LIBUSB_ERROR_ACCESS
+21:05:07.56 [HailoRT] [error] CHECK failed - Failed to open USB device, libusb error: LIBUSB_ERROR_ACCESS
+21:05:07.57 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+21:05:07.57 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+21:05:07.57 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+21:05:07.57 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+21:05:07.57 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - Failed to connect to server
+21:05:07.58 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+21:05:07.58 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+21:05:07.58 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+21:05:07.58 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+21:05:07.59 UGen300 child killed: start-up failed: HailoRTException: libhailort failed with error: 98 (HAILO_LIBUSB_FAILURE)
+21:05:07.59 accelerator restart failed just after a re-plug, retrying in 2 s: RuntimeError('UGen300 start-up failed: HailoRTException: libhailort failed with error: 98 (HAILO_LIBUSB_FAILURE)')
+21:05:13.63 accelerator back after 24.7 s (recovery 24)
+21:05:17.57 [HailoRT] [error] Operation 64 is not allowed when FW version in not supported. Host supported FW version is 5.3.2
+21:05:17.58 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_UNSUPPORTED_FW_VERSION(16) - 
+21:05:23.44 UGen300 child killed: the stick is off USB
+21:05:24.13 UGen300 child killed: start-up failed: HailoRTException: libhailort failed with error: 74 (HAILO_OUT_OF_PHYSICAL_DEVICES)
+21:05:24.14 accelerator restart failed, retrying in up to 10 s: RuntimeError('UGen300 start-up failed: HailoRTException: libhailort failed with error: 74 (HAILO_OUT_OF_PHYSICAL_DEVICES)')
+21:05:34.75 UGen300 child killed: start-up failed: HailoRTException: libhailort failed with error: 74 (HAILO_OUT_OF_PHYSICAL_DEVICES)
+21:05:34.76 accelerator restart failed, retrying in up to 20 s: RuntimeError('UGen300 start-up failed: HailoRTException: libhailort failed with error: 74 (HAILO_OUT_OF_PHYSICAL_DEVICES)')
+21:05:39.88 UGen300 is back on USB: restarting in 1.5 s
+21:05:42.16 [HailoRT] [error] CHECK failed - Failed to open USB device, libusb error: LIBUSB_ERROR_ACCESS
+21:05:42.17 [HailoRT] [error] CHECK failed - Failed to open USB device, libusb error: LIBUSB_ERROR_ACCESS
+21:05:42.17 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+21:05:42.17 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+21:05:42.17 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+21:05:42.17 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+21:05:42.18 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - Failed to connect to server
+21:05:42.18 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+21:05:42.18 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+21:05:42.18 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+21:05:42.19 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+21:05:42.19 UGen300 child killed: start-up failed: HailoRTException: libhailort failed with error: 98 (HAILO_LIBUSB_FAILURE)
+21:05:42.20 accelerator restart failed just after a re-plug, retrying in 2 s: RuntimeError('UGen300 start-up failed: HailoRTException: libhailort failed with error: 98 (HAILO_LIBUSB_FAILURE)')
+21:05:47.84 accelerator back after 24.4 s (recovery 25)
+21:05:57.70 [HailoRT] [error] Operation 64 is not allowed when FW version in not supported. Host supported FW version is 5.3.2
+21:05:57.70 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_UNSUPPORTED_FW_VERSION(16) - 
+21:12:25.57 UGen300 child killed: the stick is off USB
+21:12:26.29 UGen300 child killed: start-up failed: HailoRTException: libhailort failed with error: 74 (HAILO_OUT_OF_PHYSICAL_DEVICES)
+21:12:26.30 accelerator restart failed, retrying in up to 10 s: RuntimeError('UGen300 start-up failed: HailoRTException: libhailort failed with error: 74 (HAILO_OUT_OF_PHYSICAL_DEVICES)')
+21:12:36.95 UGen300 child killed: start-up failed: HailoRTException: libhailort failed with error: 74 (HAILO_OUT_OF_PHYSICAL_DEVICES)
+21:12:36.97 accelerator restart failed, retrying in up to 20 s: RuntimeError('UGen300 start-up failed: HailoRTException: libhailort failed with error: 74 (HAILO_OUT_OF_PHYSICAL_DEVICES)')
+21:12:42.08 UGen300 is back on USB: restarting in 1.5 s
+21:12:44.23 [HailoRT] [error] CHECK failed - Failed to open USB device, libusb error: LIBUSB_ERROR_ACCESS
+21:12:44.23 [HailoRT] [error] CHECK failed - Failed to open USB device, libusb error: LIBUSB_ERROR_ACCESS
+21:12:44.24 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+21:12:44.24 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+21:12:44.24 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+21:12:44.24 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+21:12:44.24 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - Failed to connect to server
+21:12:44.25 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+21:12:44.25 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+21:12:44.25 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+21:12:44.25 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+21:12:44.25 UGen300 child killed: start-up failed: HailoRTException: libhailort failed with error: 98 (HAILO_LIBUSB_FAILURE)
+21:12:44.26 accelerator restart failed just after a re-plug, retrying in 2 s: RuntimeError('UGen300 start-up failed: HailoRTException: libhailort failed with error: 98 (HAILO_LIBUSB_FAILURE)')
+21:12:47.06 UGen300 child killed: start-up failed: HailoRTException: libhailort failed with error: 74 (HAILO_OUT_OF_PHYSICAL_DEVICES)
+21:12:47.07 accelerator restart failed, retrying in up to 10 s: RuntimeError('UGen300 start-up failed: HailoRTException: libhailort failed with error: 74 (HAILO_OUT_OF_PHYSICAL_DEVICES)')
+21:12:57.74 UGen300 child killed: start-up failed: HailoRTException: libhailort failed with error: 74 (HAILO_OUT_OF_PHYSICAL_DEVICES)
+21:12:57.75 accelerator restart failed, retrying in up to 20 s: RuntimeError('UGen300 start-up failed: HailoRTException: libhailort failed with error: 74 (HAILO_OUT_OF_PHYSICAL_DEVICES)')
+21:13:03.89 UGen300 is back on USB: restarting in 1.5 s
+21:13:06.03 [HailoRT] [error] CHECK failed - Failed to open USB device, libusb error: LIBUSB_ERROR_ACCESS
+21:13:06.03 [HailoRT] [error] CHECK failed - Failed to open USB device, libusb error: LIBUSB_ERROR_ACCESS
+21:13:06.03 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+21:13:06.03 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+21:13:06.03 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+21:13:06.04 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+21:13:06.04 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - Failed to connect to server
+21:13:06.04 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+21:13:06.04 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+21:13:06.05 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+21:13:06.05 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+21:13:06.05 UGen300 child killed: start-up failed: HailoRTException: libhailort failed with error: 98 (HAILO_LIBUSB_FAILURE)
+21:13:06.06 accelerator restart failed just after a re-plug, retrying in 2 s: RuntimeError('UGen300 start-up failed: HailoRTException: libhailort failed with error: 98 (HAILO_LIBUSB_FAILURE)')
+21:13:12.27 accelerator back after 46.7 s (recovery 26)
+21:13:16.27 [HailoRT] [error] Operation 64 is not allowed when FW version in not supported. Host supported FW version is 5.3.2
+21:13:16.28 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_UNSUPPORTED_FW_VERSION(16) - 
+21:13:52.13 UGen300 child killed: the stick is off USB
+21:13:52.82 UGen300 child killed: start-up failed: HailoRTException: libhailort failed with error: 74 (HAILO_OUT_OF_PHYSICAL_DEVICES)
+21:13:52.83 accelerator restart failed, retrying in up to 10 s: RuntimeError('UGen300 start-up failed: HailoRTException: libhailort failed with error: 74 (HAILO_OUT_OF_PHYSICAL_DEVICES)')
+21:14:03.45 UGen300 child killed: start-up failed: HailoRTException: libhailort failed with error: 74 (HAILO_OUT_OF_PHYSICAL_DEVICES)
+21:14:03.46 accelerator restart failed, retrying in up to 20 s: RuntimeError('UGen300 start-up failed: HailoRTException: libhailort failed with error: 74 (HAILO_OUT_OF_PHYSICAL_DEVICES)')
+21:14:24.11 UGen300 child killed: start-up failed: HailoRTException: libhailort failed with error: 74 (HAILO_OUT_OF_PHYSICAL_DEVICES)
+21:14:24.11 accelerator restart failed, retrying in up to 40 s: RuntimeError('UGen300 start-up failed: HailoRTException: libhailort failed with error: 74 (HAILO_OUT_OF_PHYSICAL_DEVICES)')
+21:15:04.73 UGen300 child killed: start-up failed: HailoRTException: libhailort failed with error: 74 (HAILO_OUT_OF_PHYSICAL_DEVICES)
+21:15:04.74 accelerator restart failed, retrying in up to 80 s: RuntimeError('UGen300 start-up failed: HailoRTException: libhailort failed with error: 74 (HAILO_OUT_OF_PHYSICAL_DEVICES)')
+21:16:25.34 UGen300 child killed: start-up failed: HailoRTException: libhailort failed with error: 74 (HAILO_OUT_OF_PHYSICAL_DEVICES)
+21:16:25.35 accelerator restart failed, retrying in up to 160 s: RuntimeError('UGen300 start-up failed: HailoRTException: libhailort failed with error: 74 (HAILO_OUT_OF_PHYSICAL_DEVICES)')
+21:17:06.37 UGen300 is back on USB: restarting in 1.5 s
+21:17:08.50 [HailoRT] [error] CHECK failed - Failed to open USB device, libusb error: LIBUSB_ERROR_ACCESS
+21:17:08.50 [HailoRT] [error] CHECK failed - Failed to open USB device, libusb error: LIBUSB_ERROR_ACCESS
+21:17:08.50 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+21:17:08.50 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+21:17:08.50 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+21:17:08.51 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+21:17:08.51 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - Failed to connect to server
+21:17:08.51 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+21:17:08.51 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+21:17:08.51 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+21:17:08.52 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+21:17:08.52 UGen300 child killed: start-up failed: HailoRTException: libhailort failed with error: 98 (HAILO_LIBUSB_FAILURE)
+21:17:08.53 accelerator restart failed just after a re-plug, retrying in 2 s: RuntimeError('UGen300 start-up failed: HailoRTException: libhailort failed with error: 98 (HAILO_LIBUSB_FAILURE)')
+21:17:14.94 accelerator back after 202.8 s (recovery 27)
+21:17:26.70 UGen300 child killed: the stick is off USB
+21:17:27.42 UGen300 child killed: start-up failed: HailoRTException: libhailort failed with error: 74 (HAILO_OUT_OF_PHYSICAL_DEVICES)
+21:17:27.43 accelerator restart failed, retrying in up to 10 s: RuntimeError('UGen300 start-up failed: HailoRTException: libhailort failed with error: 74 (HAILO_OUT_OF_PHYSICAL_DEVICES)')
+21:17:38.02 UGen300 child killed: start-up failed: HailoRTException: libhailort failed with error: 74 (HAILO_OUT_OF_PHYSICAL_DEVICES)
+21:17:38.03 accelerator restart failed, retrying in up to 20 s: RuntimeError('UGen300 start-up failed: HailoRTException: libhailort failed with error: 74 (HAILO_OUT_OF_PHYSICAL_DEVICES)')
+21:17:58.70 UGen300 child killed: start-up failed: HailoRTException: libhailort failed with error: 74 (HAILO_OUT_OF_PHYSICAL_DEVICES)
+21:17:58.71 accelerator restart failed, retrying in up to 40 s: RuntimeError('UGen300 start-up failed: HailoRTException: libhailort failed with error: 74 (HAILO_OUT_OF_PHYSICAL_DEVICES)')
+21:18:39.30 UGen300 child killed: start-up failed: HailoRTException: libhailort failed with error: 74 (HAILO_OUT_OF_PHYSICAL_DEVICES)
+21:18:39.31 accelerator restart failed, retrying in up to 80 s: RuntimeError('UGen300 start-up failed: HailoRTException: libhailort failed with error: 74 (HAILO_OUT_OF_PHYSICAL_DEVICES)')
+21:19:59.92 UGen300 child killed: start-up failed: HailoRTException: libhailort failed with error: 74 (HAILO_OUT_OF_PHYSICAL_DEVICES)
+21:19:59.93 accelerator restart failed, retrying in up to 160 s: RuntimeError('UGen300 start-up failed: HailoRTException: libhailort failed with error: 74 (HAILO_OUT_OF_PHYSICAL_DEVICES)')
+21:22:40.56 UGen300 child killed: start-up failed: HailoRTException: libhailort failed with error: 74 (HAILO_OUT_OF_PHYSICAL_DEVICES)
+21:22:40.58 accelerator restart failed, retrying in up to 300 s: RuntimeError('UGen300 start-up failed: HailoRTException: libhailort failed with error: 74 (HAILO_OUT_OF_PHYSICAL_DEVICES)')
+21:26:04.66 UGen300 is back on USB: restarting in 1.5 s
+21:26:07.40 [HailoRT] [error] CHECK failed - Failed to open USB device, libusb error: LIBUSB_ERROR_ACCESS
+21:26:07.40 [HailoRT] [error] CHECK failed - Failed to open USB device, libusb error: LIBUSB_ERROR_ACCESS
+21:26:07.41 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+21:26:07.41 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+21:26:07.41 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+21:26:07.41 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+21:26:07.41 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - Failed to connect to server
+21:26:07.41 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+21:26:07.42 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+21:26:07.42 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+21:26:07.42 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_LIBUSB_FAILURE(98) - 
+21:26:07.42 UGen300 child killed: start-up failed: HailoRTException: libhailort failed with error: 98 (HAILO_LIBUSB_FAILURE)
+21:26:07.43 accelerator restart failed just after a re-plug, retrying in 2 s: RuntimeError('UGen300 start-up failed: HailoRTException: libhailort failed with error: 98 (HAILO_LIBUSB_FAILURE)')
+21:26:16.81 accelerator back after 530.1 s (recovery 28)
+21:26:27.50 [HailoRT] [error] Operation 64 is not allowed when FW version in not supported. Host supported FW version is 5.3.2
+21:26:27.52 [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_UNSUPPORTED_FW_VERSION(16) - 

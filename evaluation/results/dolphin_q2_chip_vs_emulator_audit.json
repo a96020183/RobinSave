@@ -1,0 +1,41 @@
+{
+ "what": "Dolphin-base q2 on the UGen300 against the desktop DFC emulator (SDK_QUANTIZED, the HAR the HEF was compiled from), and the emulator against itself with its input moved by at most one 8-bit step (uniform noise of +-0.5 input step, step 0.031022 = the HEF input quantization). Chip texts: hailo_dolphin_hef_dolphin_base_q2.json (unmasked) and ..._masked_elders.json (script mask). Same normalisation as the bench (norm_zh, t2s). Computed on the desktop 12-04.",
+ "host_checks": {
+  "features": "chip host path (backends/dolphin_hef.py: av decode, trim_silence, kaldi fbank, mean/invstd, silence-row pad, NHWC 80x1027x1) equals the emulator input on all 131 clips: max abs diff 0 on Linux; on Windows kaldi fbank <= 3.4e-4 = 16 of 3,475,120 8-bit input values move by 1 step",
+  "input_range": "HEF input quantization [-2.730, 5.181] covers every feature value (min -2.712, max 4.526): no clipping",
+  "output": "one output dolphin_base/conv106 (1, 256, 40002), 8-bit, scale 0.179: no split or reorder of the vocabulary",
+  "pack": "q2 pack.json frames, mean, invstd, silence_row identical to the q0 pack the emulator features used",
+  "emulator_repeat": "the 12-04 emulator repeat reproduces the 12-03 refs on 131/131 clips",
+  "notebook_features": "the 12-03 refs were emulated on Linux-fbank features; the notebook (Windows) differs by 1-2 input values on 15 clips, and that alone changed the emulator text on 10 of them. Refs now come from the notebook features (chip_vs_emu); the 12-03 number is chip_vs_emu_12_03_linux_features"
+ },
+ "taiwanese_60": {
+  "chip_vs_emu_12_03_linux_features": 0.1746,
+  "chip_vs_emu": 0.168,
+  "chip_vs_emu_identical_clips": 17,
+  "chip_masked_vs_emu_masked": 0.1598,
+  "emu_vs_emu_1lsb_input": 0.1615,
+  "emu_vs_emu_1lsb_identical_clips": 21,
+  "cer_vs_reference": {
+   "chip": 0.7858,
+   "emu": 0.7809,
+   "emu_1lsb_input": 0.7748
+  },
+  "clips": 60,
+  "reference": "teacher (Taiwanese) / the script (Mandarin)"
+ },
+ "mandarin_71": {
+  "chip_vs_emu_12_03_linux_features": 0.0614,
+  "chip_vs_emu": 0.0556,
+  "chip_vs_emu_identical_clips": 53,
+  "chip_masked_vs_emu_masked": 0.0556,
+  "emu_vs_emu_1lsb_input": 0.0766,
+  "emu_vs_emu_1lsb_identical_clips": 49,
+  "cer_vs_reference": {
+   "chip": 0.1923,
+   "emu": 0.1776,
+   "emu_1lsb_input": 0.1909
+  },
+  "clips": 71,
+  "reference": "teacher (Taiwanese) / the script (Mandarin)"
+ }
+}

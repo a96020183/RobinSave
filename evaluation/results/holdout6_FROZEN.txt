@@ -1,0 +1,1 @@
+rules frozen at 4c2e2bbcba8720d81c605fbecab00ec606404d57 on 2026-12-08T12:27:36+08:00, before holdout6 existed

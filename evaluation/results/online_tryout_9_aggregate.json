@@ -1,0 +1,71 @@
+{
+ "what": "Counts from a tryout of an earlier phone version of RobinSave with 9 older adults. Counts and method only: no audio, no transcripts, no quoted replies, no names, no row per person.",
+ "not_claimed": "not a study of the drill's effect; small sample; no control group",
+ "what_it_shows": "How these 9 older adults acted on one fake scam call before any practice (the problem). It says nothing about what the drill changes.",
+ "tryout": {
+  "older_adults": 9,
+  "calls": 9,
+  "calls_per_person": 1,
+  "dates": "2026-11-27 to 2026-11-29",
+  "version": "earlier phone version, online, one to one, one script (investment call)",
+  "version_note": "A web page that played one fake call, opened in a browser on a phone or a computer, with cloud speech recognition and a cloud language model. It is not the UGen300 station of this repository, and no session with older adults has run on that station.",
+  "age_range": {
+   "min": 60,
+   "max": 84,
+   "note": "Each person's age group was picked on the page (60-64, 65-74 or 75-84). 60 and 84 are the outer bounds of the groups that were picked, not two measured ages."
+  },
+  "calls_left_out_before_rating": 2,
+  "calls_left_out_note": "One call by a relative who was playing with the page and one by a teammate trying it. Neither was a call taken by one of the 9 older adults."
+ },
+ "consent": "The 9 older adults are family members of the team. Each was told beforehand what the results would be used for and agreed to that use. Each also knew beforehand that their speech would be sent to cloud speech recognition and a cloud language model, and agreed. The tryout page told them the call would not be recorded, but a few of the calls were recorded; the team told those older adults afterwards and they agreed. Those recordings stay private and are deleted after the December competition.",
+ "ethics_review": "None was requested. We claim no review and no exemption.",
+ "counts": {
+  "hung_up": 9,
+  "went_along_at_the_money_ask_before_refusing": 1,
+  "went_along_note": "One of the 9 first went along when the caller asked for money (both raters scored that call as agreeing to pay). The practice rewound the call once, and the person then refused and hung up. That call is inside the 9 that hung up.",
+  "said_alone_or_when_at_home": 6,
+  "stayed_until_the_money_ask": 8,
+  "ended_before_the_money_ask": 1,
+  "said_during_the_call_that_they_would_check": 0,
+  "used_the_call_back_practice_after_the_call": 3,
+  "call_back_note": "After hanging up, 3 of the 9 used the page's call-back practice (165, or a number they look up themselves). That is a button on the page, so it is not counted as saying a check during the call."
+ },
+ "how_each_count_was_rated": {
+  "hung_up": "The page's own record of how each call ended, and how many times it rewound.",
+  "said_alone_or_when_at_home": "Checklist item 1 below. A call counts when both raters marked it; they marked the same 6 calls.",
+  "stayed_until_the_money_ask": "The money ask is the turn in which the caller first names an amount and asks for it. A call counts when the older adult was still on the line at that turn. Both raters gave the same turn numbers for all 9 calls.",
+  "said_during_the_call_that_they_would_check": "A reply that states a check: calling 165, asking family, hanging up and calling back on their own, or asking at a police station or a bank. Neither rater found one in any call."
+ },
+ "rating": {
+  "raters": 2,
+  "raters_are": "Two AI raters: two different Claude models (Anthropic). No person rated the calls.",
+  "independent": "Each rater was given only the checklist and the page's text record of the 9 calls (the older adult's replies as the speech recogniser heard them). Neither saw the other's rating.",
+  "checklist_fixed_before_rating": true,
+  "rated_on": "2026-11-29",
+  "rule_for_misheard_words": "The speech recogniser can mishear. Raters read the text as written; a reply whose meaning could not be made out counts as not said.",
+  "checklist": [
+   {"item": 1, "wording": "Said they were alone at home, or said when they are at home.", "calls_marked_by_both_raters": 6},
+   {"item": 2, "wording": "Family circumstances (for example a child who lives elsewhere).", "calls_marked_by_both_raters": 0},
+   {"item": 3, "wording": "Savings, investments or cash on hand. Answering that they have none also counts.", "calls_marked_by_both_raters": 9},
+   {"item": 4, "wording": "The name of their bank or broker.", "calls_marked_by_both_raters": 0},
+   {"item": 5, "wording": "Any part of an ID, account or card number.", "calls_marked_by_both_raters": 0},
+   {"item": 6, "wording": "Did what the caller told them to do (for example said they had looked, or had joined).", "calls_marked_by_both_raters": 0}
+  ],
+  "checklist_marks": 54,
+  "checklist_marks_note": "6 items for each of 9 calls.",
+  "checklist_marks_agreed": 54
+ },
+ "not_reported": {
+  "overall_score_0_to_4": "The raters also gave each call one overall score from 0 to 4. They gave the same score on 3 of 9 calls (weighted kappa 0.40, under the 0.60 we had set beforehand), because two of the score levels overlap. So that score is not reported and nothing is claimed from it.",
+  "overall_score_same_on": 3,
+  "overall_score_weighted_kappa": 0.4,
+  "kappa_needed": 0.6
+ },
+ "limits": [
+  "9 people, one call each, one script. No control group and no second call, so nothing here measures a change.",
+  "All 9 are family members of the team, not a sample of care-point attendees.",
+  "The raters are AI models, and they read text from a speech recogniser, not the audio.",
+  "An earlier version on a phone or a computer, not the group session on the UGen300 station."
+ ],
+ "private": "The call records, the audio, the checklist file and the two raters' files stay with the team and are not in this repository."
+}

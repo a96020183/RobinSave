@@ -1,0 +1,23 @@
+{
+  "what": "Intent labeller and YES/NO check, Qwen2.5-1.5B Q4_K_M, 2 threads, two pinned physical cores",
+  "calls": 14,
+  "switches": 8,
+  "background_cpu_percent_before": 19.5,
+  "two_contexts": {
+    "median_s": 0.29,
+    "max_s": 0.47,
+    "after_a_switch_s": 0.26
+  },
+  "one_context": {
+    "median_s": 5.49,
+    "max_s": 11.09,
+    "after_a_switch_s": 8.21
+  },
+  "one_context_ram_cache": {
+    "median_s": 0.58,
+    "max_s": 3.07,
+    "after_a_switch_s": 0.66
+  },
+  "date": "2026-10-21 02:05",
+  "note": "Desktop i5 cores, not a kit; the Hailo path keeps the same two prefixes as on-device context snapshots."
+}

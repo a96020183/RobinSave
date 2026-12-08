@@ -1,0 +1,164 @@
+﻿12-03 02:22 start (tufa16, python: .venv-hailo\Scripts\python.exe)
+12-03 02:29 done: host facts
+
+chip mandarin {"secs": {"n": 71, "median": 0.259, "p95": 0.343, "max": 0.399}, "enc_s": {"n": 71, "median": 0.087, "p95
+": 0.089, "max": 0.104}, "dec_s": {"n": 71, "median": 0.158, "p95": 0.245, "max": 0.301}, "machine_cpu_pct": 18.2, "cer
+": 0.1068}
+chip taigi_public {"secs": {"n": 60, "median": 0.276, "p95": 0.366, "max": 0.567}, "enc_s": {"n": 60, "median": 0.087, 
+"p95": 0.088, "max": 0.088}, "dec_s": {"n": 60, "median": 0.178, "p95": 0.269, "max": 0.467}, "machine_cpu_pct": 16.9, 
+"cer": 0.4492}
+cpu mandarin {"secs": {"n": 71, "median": 0.365, "p95": 0.462, "max": 0.487}, "enc_s": {"n": 71, "median": 0.204, "p95"
+: 0.224, "max": 0.231}, "dec_s": {"n": 71, "median": 0.154, "p95": 0.239, "max": 0.269}, "machine_cpu_pct": 23.3, "cer"
+: 0.1108}
+cpu taigi_public {"secs": {"n": 60, "median": 0.389, "p95": 0.479, "max": 0.685}, "enc_s": {"n": 60, "median": 0.209, "
+p95": 0.241, "max": 0.249}, "dec_s": {"n": 60, "median": 0.176, "p95": 0.27, "max": 0.471}, "machine_cpu_pct": 23.0, "c
+er": 0.4468}
+ov-cpu mandarin {"secs": {"n": 71, "median": 0.28, "p95": 0.361, "max": 0.437}, "enc_s": {"n": 71, "median": 0.113, "p9
+5": 0.138, "max": 0.165}, "dec_s": {"n": 71, "median": 0.149, "p95": 0.245, "max": 0.284}, "machine_cpu_pct": 23.5, "ce
+r": 0.1108}
+ov-cpu taigi_public {"secs": {"n": 60, "median": 0.285, "p95": 0.39, "max": 0.618}, "enc_s": {"n": 60, "median": 0.1, "
+p95": 0.127, "max": 0.137}, "dec_s": {"n": 60, "median": 0.175, "p95": 0.281, "max": 0.48}, "machine_cpu_pct": 27.0, "c
+er": 0.448}
+Dolphin not loaded, Paraformer alone: IndexError('list index out of range')
+mandarin {"now": {"right_rewinds": 1, "wrong_rewinds": 0, "person_checks": 15, "missed_agreements": 0}, "chip agrees ->
+ rewind": {"right_rewinds": 11, "wrong_rewinds": 4, "person_checks": 1, "missed_agreements": 0}}
+
+
+12-03 02:33 done: Taiwanese ear, encoder on chip / CPU / OpenVINO CPU
+onnxruntime CPU, 2 threads {"detect_ms_median": 82.0, "detect_ms_p95": 98.8, "detect_fps": 11.88, "machine_cpu_pct_back_to_back": 21.1, "full_count_ms_median": 265, "machine_cpu_pct_at_page_pace": 10.0, "people_found": 0, "engine": "YOLOX-Tiny (CPU, onnxruntime)"}
+onnxruntime CPU, 4 threads {"detect_ms_median": 60.3, "detect_ms_p95": 66.4, "detect_fps": 16.91, "machine_cpu_pct_back_to_back": 34.8, "full_count_ms_median": 175, "machine_cpu_pct_at_page_pace": 8.8, "people_found": 0, "engine": "YOLOX-Tiny (CPU, onnxruntime)"}
+OpenVINO CPU {"detect_ms_median": 41.3, "detect_ms_p95": 54.8, "detect_fps": 23.5, "machine_cpu_pct_back_to_back": 20.7, "full_count_ms_median": 109, "machine_cpu_pct_at_page_pace": 5.4, "people_found": 0, "engine": "YOLOX-Tiny (OpenVINO CPU: AMD Ryzen 7 7445HS w/ Radeon 740M Graphics     )"}
+python.exe : 105 warnings generated.
+At <repo>\tools\run_host_compare.ps1:62 char:1
++ & $py tools/igpu_yolox_bench.py --only 'CPU,OpenVINO,UGen300' --out " ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (105 warnings generated.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+105 warnings generated.
+105 warnings generated.
+105 warnings generated.
+107 warnings generated.
+105 warnings generated.
+105 warnings generated.
+105 warnings generated.
+105 warnings generated.
+109 warnings generated.
+105 warnings generated.
+105 warnings generated.
+OpenVINO GPU (HD 620) {"detect_ms_median": 41.8, "detect_ms_p95": 44.3, "detect_fps": 23.74, "machine_cpu_pct_back_to_back": 13.6, "full_count_ms_median": 152, "machine_cpu_pct_at_page_pace": 5.8, "people_found": 0, "engine": "YOLOX-Tiny (OpenVINO GPU: NVIDIA GeForce RTX 4050 Laptop GPU (dGPU))"}
+<inline asm>:1:2: error: unknown directive
+        .decl AA0 v_type=G type=ud num_elts=1
+        ^
+<inline asm>:2:1: error: unknown directive
+.decl AA1 v_type=G type=ud num_elts=1
+^
+<inline asm>:3:1: error: unknown directive
+.implicit_PSEUDO_INPUT AA0 offset=256 size=4
+^
+<inline asm>:4:1: error: unknown directive
+.implicit_PSEUDO_INPUT AA1 offset=256 size=4
+^
+<inline asm>:5:1: error: invalid instruction
+mov (M1_NM,1) AA0(0,0)<1> AA1(0,0)<0;1,0>
+^
+OpenVINO GPU.1 (second GPU, e.g. GeForce 940MX) {"detect_ms_median": 36.5, "detect_ms_p95": 39.2, "detect_fps": 27.11, "machine_cpu_pct_back_to_back": 6.5, "full_count_ms_median": 202, "machine_cpu_pct_at_page_pace": 4.2, "people_found": 0, "engine": "YOLOX-Tiny (OpenVINO GPU.1: gfx1103 (iGPU))"}
+UGen300 (Hailo-10H) {"detect_ms_median": 10.0, "detect_ms_p95": 11.4, "detect_fps": 97.1, "machine_cpu_pct_back_to_back": 6.3, "full_count_ms_median": 55, "machine_cpu_pct_at_page_pace": 5.1, "people_found": 0, "engine": "YOLOX-Tiny (UGen300, Hailo-10H)"}
+12-03 02:37 done: YOLOX person detector on CPU / OpenVINO / UGen300
+chip {"engine": "card YOLOX-Tiny v2 (UGen300, Hailo-10H)", "speed": {"frame": "1920x1080", "network_passes_per_frame": 9, "frame_ms_median": 147.1, "frame_ms_p95": 150.9, "frames_per_s": 6.79, "one_pass_ms_median": 15.4, "machine_cpu_pct_back_to_back": 4.0, "machine_cpu_pct_at_page_pace": 4.4, "frame_ms_median_at_page_pace": 146.9, "five_frames_a_count_ms": 736}, "photos": {"v2": {"photos": 14, "cards_raised_truth": 213, "cards_reported": 154, "cards_counted_right_pct": 61.0, "photos_every_card_right": 1, "majority_right": 13, "photos_with_a_clear_majority": 14, "cards_missed": 71, "extra_cards": 12, "should_be_0": {"photos": 5, "cards_reported": 19, "photos_with_any_card": 3}}, "in_v1_rules": {"photos": 14, "cards_raised_truth": 213, "cards_reported": 78, "cards_counted_right_pct": 31.9, "photos_every_card_right": 0, "majority_right": 14, "photos_with_a_clear_majority": 14, "cards_missed": 140, "extra_cards": 5, "should_be_0": {"photos": 5, "cards_reported": 11, "photos_with_any_card": 3}}}}
+cpu {"engine": "card YOLOX-Tiny v2 (CPU, onnxruntime)", "speed": {"frame": "1920x1080", "network_passes_per_frame": 9, "frame_ms_median": 1622.6, "frame_ms_p95": 1675.7, "frames_per_s": 0.61, "one_pass_ms_median": 175.3, "machine_cpu_pct_back_to_back": 20.9, "machine_cpu_pct_at_page_pace": 19.6, "frame_ms_median_at_page_pace": 1625.5, "five_frames_a_count_ms": 8113}, "photos": {"v2": {"photos": 14, "cards_raised_truth": 213, "cards_reported": 144, "cards_counted_right_pct": 57.3, "photos_every_card_right": 0, "majority_right": 13, "photos_with_a_clear_majority": 14, "cards_missed": 80, "extra_cards": 11, "should_be_0": {"photos": 5, "cards_reported": 17, "photos_with_any_card": 3}}, "in_v1_rules": {"photos": 14, "cards_raised_truth": 213, "cards_reported": 72, "cards_counted_right_pct": 31.0, "photos_every_card_right": 0, "majority_right": 14, "photos_with_a_clear_majority": 14, "cards_missed": 144, "extra_cards": 3, "should_be_0": {"photos": 5, "cards_reported": 10, "photos_with_any_card": 2}}}}
+cpu4 {"engine": "card YOLOX-Tiny v2 (CPU, onnxruntime)", "speed": {"frame": "1920x1080", "network_passes_per_frame": 9, "frame_ms_median": 1109.4, "frame_ms_p95": 1237.7, "frames_per_s": 0.89, "one_pass_ms_median": 119.1, "machine_cpu_pct_back_to_back": 37.6, "machine_cpu_pct_at_page_pace": 29.8, "frame_ms_median_at_page_pace": 1180.0, "five_frames_a_count_ms": 5547}, "photos": {"v2": {"photos": 14, "cards_raised_truth": 213, "cards_reported": 144, "cards_counted_right_pct": 57.3, "photos_every_card_right": 0, "majority_right": 13, "photos_with_a_clear_majority": 14, "cards_missed": 80, "extra_cards": 11, "should_be_0": {"photos": 5, "cards_reported": 17, "photos_with_any_card": 3}}, "in_v1_rules": {"photos": 14, "cards_raised_truth": 213, "cards_reported": 72, "cards_counted_right_pct": 31.0, "photos_every_card_right": 0, "majority_right": 14, "photos_with_a_clear_majority": 14, "cards_missed": 144, "extra_cards": 3, "should_be_0": {"photos": 5, "cards_reported": 10, "photos_with_any_card": 2}}}}
+wrote evaluation/results/card_v2_bench_tufa16.json
+12-03 02:43 done: card detector v2 on chip / CPU
+
+Dolphin not loaded, Paraformer alone: IndexError('list index out of range')
+cpu0 label {'n': 30, 'median': 0.569, 'p95': 0.793, 'max': 0.794} cpu {'mean_pct': 8.5, 'peak_pct': 100.0, 'speaking_me
+an_pct': 7.6, 'working_mean_pct': 23.6, 'idle_mean_pct': 8.0} cam 0.66 second in time None
+Wrote <repo>\evaluation\results\tw_second_ear_arms_tufa16.json cpu0
+
+
+12-03 02:54 done: take the chip away, cpu0
+
+Dolphin not loaded, Paraformer alone: IndexError('list index out of range')
+cpu-tw label {'n': 30, 'median': 0.675, 'p95': 0.938, 'max': 1.055} cpu {'mean_pct': 9.6, 'peak_pct': 100.0, 'speaking_
+mean_pct': 7.4, 'working_mean_pct': 38.9, 'idle_mean_pct': 8.7} cam 0.66 second in time 30/30
+Wrote <repo>\evaluation\results\tw_second_ear_arms_tufa16.json cpu-tw
+
+
+12-03 03:04 done: take the chip away, cpu-tw
+
+Dolphin not loaded, Paraformer alone: IndexError('list index out of range')
+[HailoRT] [error] Operation 64 is not allowed when FW version in not supported. Host supported FW version is 5.3.2
+[HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_UNSUPPORTED_FW_VERSION(16) - 
+chip-tw label {'n': 30, 'median': 0.629, 'p95': 0.8, 'max': 1.021} cpu {'mean_pct': 6.8, 'peak_pct': 100.0, 'speaking_m
+ean_pct': 4.9, 'working_mean_pct': 28.4, 'idle_mean_pct': 6.5} cam 0.66 second in time 30/30
+Wrote <repo>\evaluation\results\tw_second_ear_arms_tufa16.json chip-tw
+
+
+12-03 03:14 done: take the chip away, chip-tw
+providers: ['DmlExecutionProvider', 'CPUExecutionProvider']
+dml0 {"engine": "card YOLOX-Tiny v2 (GPU 0, onnxruntime DirectML)", "speed": {"frame": "1920x1080", "network_passes_per_frame": 9, "frame_ms_median": 275.7, "frame_ms_p95": 280.4, "frames_per_s": 3.6, "one_pass_ms_median": 29.6, "machine_cpu_pct_back_to_back": 12.6, "machine_cpu_pct_at_page_pace": 5.6, "frame_ms_median_at_page_pace": 345.0, "five_frames_a_count_ms": 1379}, "photos": {"v2": {"photos": 14, "cards_raised_truth": 213, "cards_reported": 144, "cards_counted_right_pct": 57.3, "photos_every_card_right": 0, "majority_right": 13, "photos_with_a_clear_majority": 14, "cards_missed": 80, "extra_cards": 11, "should_be_0": {"photos": 5, "cards_reported": 17, "photos_with_any_card": 3}}, "in_v1_rules": {"photos": 14, "cards_raised_truth": 213, "cards_reported": 72, "cards_counted_right_pct": 31.0, "photos_every_card_right": 0, "majority_right": 14, "photos_with_a_clear_majority": 14, "cards_missed": 144, "extra_cards": 3, "should_be_0": {"photos": 5, "cards_reported": 10, "photos_with_any_card": 2}}}}
+dml1 {"engine": "card YOLOX-Tiny v2 (GPU 1, onnxruntime DirectML)", "speed": {"frame": "1920x1080", "network_passes_per_frame": 9, "frame_ms_median": 111.2, "frame_ms_p95": 130.1, "frames_per_s": 8.8, "one_pass_ms_median": 10.9, "machine_cpu_pct_back_to_back": 15.5, "machine_cpu_pct_at_page_pace": 4.9, "frame_ms_median_at_page_pace": 216.8, "five_frames_a_count_ms": 556}, "photos": {"v2": {"photos": 14, "cards_raised_truth": 213, "cards_reported": 144, "cards_counted_right_pct": 57.3, "photos_every_card_right": 0, "majority_right": 13, "photos_with_a_clear_majority": 14, "cards_missed": 80, "extra_cards": 11, "should_be_0": {"photos": 5, "cards_reported": 17, "photos_with_any_card": 3}}, "in_v1_rules": {"photos": 14, "cards_raised_truth": 213, "cards_reported": 72, "cards_counted_right_pct": 31.0, "photos_every_card_right": 0, "majority_right": 14, "photos_with_a_clear_majority": 14, "cards_missed": 144, "extra_cards": 3, "should_be_0": {"photos": 5, "cards_reported": 10, "photos_with_any_card": 2}}}}
+wrote evaluation/results/card_v2_bench_tufa16_dml.json
+OpenVINO GPU (HD 620) {"detect_ms_median": 41.5, "detect_ms_p95": 43.2, "detect_fps": 23.94, "machine_cpu_pct_back_to_back": 13.1, "full_count_ms_median": 150, "machine_cpu_pct_at_page_pace": 6.6, "people_found": 0, "engine": "YOLOX-Tiny (OpenVINO GPU: NVIDIA GeForce RTX 4050 Laptop GPU (dGPU))"}
+python.exe : <inline asm>:1:2: error: unknown directive
+At <repo>\tools\run_host_compare.ps1:88 char:5
++     & $dml tools/igpu_yolox_bench.py --only 'DirectML,OpenVINO GPU' - ...
++     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (<inline asm>:1:...known directive:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+        .decl AA0 v_type=G type=ud num_elts=1
+        ^
+<inline asm>:2:1: error: unknown directive
+.decl AA1 v_type=G type=ud num_elts=1
+^
+<inline asm>:3:1: error: unknown directive
+.implicit_PSEUDO_INPUT AA0 offset=256 size=4
+^
+<inline asm>:4:1: error: unknown directive
+.implicit_PSEUDO_INPUT AA1 offset=256 size=4
+^
+<inline asm>:5:1: error: invalid instruction
+mov (M1_NM,1) AA0(0,0)<1> AA1(0,0)<0;1,0>
+^
+OpenVINO GPU.1 (second GPU, e.g. GeForce 940MX) {"detect_ms_median": 36.4, "detect_ms_p95": 41.6, "detect_fps": 26.89, "machine_cpu_pct_back_to_back": 5.9, "full_count_ms_median": 190, "machine_cpu_pct_at_page_pace": 4.6, "people_found": 0, "engine": "YOLOX-Tiny (OpenVINO GPU.1: gfx1103 (iGPU))"}
+onnxruntime DirectML GPU 0 {"detect_ms_median": 12.7, "detect_ms_p95": 15.1, "detect_fps": 76.21, "machine_cpu_pct_back_to_back": 13.9, "full_count_ms_median": 65, "machine_cpu_pct_at_page_pace": 5.3, "people_found": 0, "engine": "YOLOX-Tiny (GPU 0, onnxruntime DirectML)"}
+onnxruntime DirectML GPU 1 {"detect_ms_median": 27.6, "detect_ms_p95": 30.0, "detect_fps": 35.91, "machine_cpu_pct_back_to_back": 12.6, "full_count_ms_median": 143, "machine_cpu_pct_at_page_pace": 6.7, "people_found": 0, "engine": "YOLOX-Tiny (GPU 1, onnxruntime DirectML)"}
+
+dml0 mandarin {"secs": {"n": 71, "median": 0.281, "p95": 0.373, "max": 0.399}, "enc_s": {"n": 71, "median": 0.114, "p95
+": 0.115, "max": 0.12}, "dec_s": {"n": 71, "median": 0.159, "p95": 0.249, "max": 0.275}, "machine_cpu_pct": 18.4, "cer"
+: 0.1108}
+dml0 taigi_public {"secs": {"n": 60, "median": 0.305, "p95": 0.405, "max": 0.622}, "enc_s": {"n": 60, "median": 0.114, 
+"p95": 0.116, "max": 0.121}, "dec_s": {"n": 60, "median": 0.179, "p95": 0.28, "max": 0.496}, "machine_cpu_pct": 19.8, "
+cer": 0.4468}
+dml1 mandarin {"secs": {"n": 71, "median": 0.228, "p95": 0.313, "max": 0.365}, "enc_s": {"n": 71, "median": 0.081, "p95
+": 0.085, "max": 0.086}, "dec_s": {"n": 71, "median": 0.152, "p95": 0.246, "max": 0.273}, "machine_cpu_pct": 20.8, "cer
+": 0.1108}
+dml1 taigi_public {"secs": {"n": 60, "median": 0.269, "p95": 0.365, "max": 0.574}, "enc_s": {"n": 60, "median": 0.083, 
+"p95": 0.087, "max": 0.095}, "dec_s": {"n": 60, "median": 0.18, "p95": 0.274, "max": 0.478}, "machine_cpu_pct": 21.1, "
+cer": 0.4468}
+<inline asm>:1:2: error: unknown directive
+        .decl AA0 v_type=G type=ud num_elts=1
+        ^
+<inline asm>:2:1: error: unknown directive
+.decl AA1 v_type=G type=ud num_elts=1
+^
+<inline asm>:3:1: error: unknown directive
+.implicit_PSEUDO_INPUT AA0 offset=256 size=4
+^
+<inline asm>:4:1: error: unknown directive
+.implicit_PSEUDO_INPUT AA1 offset=256 size=4
+^
+<inline asm>:5:1: error: invalid instruction
+mov (M1_NM,1) AA0(0,0)<1> AA1(0,0)<0;1,0>
+^
+ov-gpu FAILED RuntimeError("Exception from src\\inference\\src\\cpp\\core.cpp:120:\nException from src\\inference\\src\
+\dev\\plugin.cpp:54:\nCheck 'false' failed at src\\plugins\\intel_gpu\\src\\plugin\\program_bui
+Dolphin not loaded, Paraformer alone: IndexError('list index out of range')
+mandarin {"now": {"right_rewinds": 1, "wrong_rewinds": 0, "person_checks": 15, "missed_agreements": 0}, "chip agrees ->
+ rewind": {"right_rewinds": 11, "wrong_rewinds": 4, "person_checks": 1, "missed_agreements": 0}}
+
+
+12-03 03:22 done: the same models on this host's GPUs (DirectML, OpenVINO GPU)
+12-03 03:22 done

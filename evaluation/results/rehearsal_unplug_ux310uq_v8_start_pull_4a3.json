@@ -1,0 +1,361 @@
+{
+ "what": "judge-mode rehearsal: chip state changes while the team pulls and replugs the UGen300",
+ "note": "step 4a, third run (the second 4a run pulled after the chip was up): hand pull about 5 s after restarting",
+ "pulls": [
+  {
+   "unplugged_at": 11.34,
+   "replugged_at": 28.03,
+   "up_at": 57.69,
+   "out_s": 16.7,
+   "after_replug_s": 29.7,
+   "off_chip_s_seen": 46.3,
+   "station_last_recovery_s": 46.7,
+   "all_models_at": 61.09,
+   "all_models_after_replug_s": 33.1,
+   "cards_on_chip_now_then": true
+  }
+ ],
+ "pull_in_progress": null,
+ "n_pulls": 1,
+ "after_replug_s_median": 29.7,
+ "poll_errors": 0,
+ "contradictions": [],
+ "summary": {
+  "minutes": 1.0,
+  "polls": 118,
+  "poll_errors": 0,
+  "states_seen": [
+   "restarting",
+   "unplugged",
+   "up"
+  ],
+  "recoveries_max": 26,
+  "heartbeat_found_dead_max": 0,
+  "usb_scan_found_pulled_max": 26,
+  "gave_up_seen": false,
+  "health_s_max": 0.31,
+  "health_answers_over_1_s": []
+ },
+ "events": [
+  {
+   "t": 0.01,
+   "clock": "21:12:14",
+   "state": "up",
+   "snap": {
+    "state": "up",
+    "serving": "UGen300",
+    "last_recovery_s": 24.4,
+    "recoveries": 25,
+    "job_where": {
+     "people": "chip",
+     "cards": "chip"
+    },
+    "job_ms": {
+     "people": 28.4,
+     "cards": 295.7
+    },
+    "host_cpu_pct": 6.2,
+    "dolphin": "UGen300",
+    "cards_by": {
+     "chip": 1
+    },
+    "restarting": false,
+    "gave_up": false,
+    "primary_failed": false,
+    "last_failure": [
+     "21:05:23",
+     "ChipGone('UGen300 not on USB (scan)')"
+    ],
+    "process_alive": true,
+    "process_loading": false,
+    "why_dead": null,
+    "speech_on_chip": true,
+    "ears_on_chip": true,
+    "ears_why_off": null,
+    "cards_on_chip_now": true,
+    "heartbeat_found_dead": 0,
+    "usb_scan_found_pulled": 25
+   }
+  },
+  {
+   "t": 11.34,
+   "clock": "21:12:26",
+   "state": "unplugged",
+   "snap": {
+    "state": "unplugged",
+    "serving": "host CPU",
+    "last_recovery_s": 24.4,
+    "recoveries": 25,
+    "job_where": {
+     "people": "chip",
+     "cards": "chip"
+    },
+    "job_ms": {
+     "people": 28.4,
+     "cards": 295.7
+    },
+    "host_cpu_pct": 20.0,
+    "dolphin": "host CPU",
+    "cards_by": {
+     "chip": 1
+    },
+    "restarting": true,
+    "gave_up": false,
+    "primary_failed": true,
+    "last_failure": [
+     "21:12:25",
+     "ChipGone('UGen300 not on USB (scan)')"
+    ],
+    "process_alive": false,
+    "process_loading": false,
+    "why_dead": "the stick is off USB",
+    "speech_on_chip": false,
+    "ears_on_chip": false,
+    "ears_why_off": "chip down",
+    "cards_on_chip_now": false,
+    "heartbeat_found_dead": 0,
+    "usb_scan_found_pulled": 26
+   }
+  },
+  {
+   "t": 28.03,
+   "clock": "21:12:42",
+   "state": "restarting",
+   "snap": {
+    "state": "restarting",
+    "serving": "host CPU",
+    "last_recovery_s": 24.4,
+    "recoveries": 25,
+    "job_where": {
+     "people": "chip",
+     "cards": "chip"
+    },
+    "job_ms": {
+     "people": 28.4,
+     "cards": 295.7
+    },
+    "host_cpu_pct": 7.6,
+    "dolphin": "host CPU",
+    "cards_by": {
+     "chip": 1
+    },
+    "restarting": true,
+    "gave_up": false,
+    "primary_failed": true,
+    "last_failure": [
+     "21:12:25",
+     "ChipGone('UGen300 not on USB (scan)')"
+    ],
+    "process_alive": false,
+    "process_loading": false,
+    "why_dead": "the stick is off USB",
+    "speech_on_chip": false,
+    "ears_on_chip": false,
+    "ears_why_off": "chip down",
+    "cards_on_chip_now": false,
+    "heartbeat_found_dead": 0,
+    "usb_scan_found_pulled": 26
+   }
+  },
+  {
+   "t": 32.21,
+   "clock": "21:12:46",
+   "state": "unplugged",
+   "snap": {
+    "state": "unplugged",
+    "serving": "host CPU",
+    "last_recovery_s": 24.4,
+    "recoveries": 25,
+    "job_where": {
+     "people": "chip",
+     "cards": "chip"
+    },
+    "job_ms": {
+     "people": 28.4,
+     "cards": 295.7
+    },
+    "host_cpu_pct": 22.1,
+    "dolphin": "host CPU",
+    "cards_by": {
+     "chip": 1
+    },
+    "restarting": true,
+    "gave_up": false,
+    "primary_failed": true,
+    "last_failure": [
+     "21:12:25",
+     "ChipGone('UGen300 not on USB (scan)')"
+    ],
+    "process_alive": false,
+    "process_loading": false,
+    "why_dead": "the stick is off USB",
+    "speech_on_chip": false,
+    "ears_on_chip": false,
+    "ears_why_off": "chip down",
+    "cards_on_chip_now": false,
+    "heartbeat_found_dead": 0,
+    "usb_scan_found_pulled": 26
+   }
+  },
+  {
+   "t": 50.92,
+   "clock": "21:13:05",
+   "state": "restarting",
+   "snap": {
+    "state": "restarting",
+    "serving": "host CPU",
+    "last_recovery_s": 24.4,
+    "recoveries": 25,
+    "job_where": {
+     "people": "chip",
+     "cards": "chip"
+    },
+    "job_ms": {
+     "people": 28.4,
+     "cards": 295.7
+    },
+    "host_cpu_pct": 12.4,
+    "dolphin": "host CPU",
+    "cards_by": {
+     "chip": 1
+    },
+    "restarting": true,
+    "gave_up": false,
+    "primary_failed": true,
+    "last_failure": [
+     "21:12:25",
+     "ChipGone('UGen300 not on USB (scan)')"
+    ],
+    "process_alive": false,
+    "process_loading": false,
+    "why_dead": "the stick is off USB",
+    "speech_on_chip": false,
+    "ears_on_chip": false,
+    "ears_why_off": "chip down",
+    "cards_on_chip_now": false,
+    "heartbeat_found_dead": 0,
+    "usb_scan_found_pulled": 26
+   }
+  },
+  {
+   "t": 57.69,
+   "clock": "21:13:12",
+   "state": "up",
+   "snap": {
+    "state": "up",
+    "serving": "UGen300",
+    "last_recovery_s": 46.7,
+    "recoveries": 26,
+    "job_where": {
+     "people": "chip",
+     "cards": "chip"
+    },
+    "job_ms": {
+     "people": 28.4,
+     "cards": 295.7
+    },
+    "host_cpu_pct": 35.3,
+    "dolphin": "host CPU",
+    "cards_by": {
+     "chip": 1
+    },
+    "restarting": false,
+    "gave_up": false,
+    "primary_failed": false,
+    "last_failure": [
+     "21:12:25",
+     "ChipGone('UGen300 not on USB (scan)')"
+    ],
+    "process_alive": true,
+    "process_loading": true,
+    "why_dead": null,
+    "speech_on_chip": true,
+    "ears_on_chip": true,
+    "ears_why_off": null,
+    "cards_on_chip_now": false,
+    "heartbeat_found_dead": 0,
+    "usb_scan_found_pulled": 26
+   }
+  },
+  {
+   "t": 60.58,
+   "clock": "21:13:15",
+   "state": "up",
+   "snap": {
+    "state": "up",
+    "serving": "UGen300",
+    "last_recovery_s": 46.7,
+    "recoveries": 26,
+    "job_where": {
+     "people": "chip",
+     "cards": "chip"
+    },
+    "job_ms": {
+     "people": 28.4,
+     "cards": 295.7
+    },
+    "host_cpu_pct": 11.9,
+    "dolphin": "UGen300",
+    "cards_by": {
+     "chip": 1
+    },
+    "restarting": false,
+    "gave_up": false,
+    "primary_failed": false,
+    "last_failure": [
+     "21:12:25",
+     "ChipGone('UGen300 not on USB (scan)')"
+    ],
+    "process_alive": true,
+    "process_loading": true,
+    "why_dead": null,
+    "speech_on_chip": true,
+    "ears_on_chip": true,
+    "ears_why_off": null,
+    "cards_on_chip_now": false,
+    "heartbeat_found_dead": 0,
+    "usb_scan_found_pulled": 26
+   }
+  },
+  {
+   "t": 61.09,
+   "clock": "21:13:15",
+   "state": "up",
+   "snap": {
+    "state": "up",
+    "serving": "UGen300",
+    "last_recovery_s": 46.7,
+    "recoveries": 26,
+    "job_where": {
+     "people": "chip",
+     "cards": "chip"
+    },
+    "job_ms": {
+     "people": 28.4,
+     "cards": 295.7
+    },
+    "host_cpu_pct": 11.9,
+    "dolphin": "UGen300",
+    "cards_by": {
+     "chip": 1
+    },
+    "restarting": false,
+    "gave_up": false,
+    "primary_failed": false,
+    "last_failure": [
+     "21:12:25",
+     "ChipGone('UGen300 not on USB (scan)')"
+    ],
+    "process_alive": true,
+    "process_loading": false,
+    "why_dead": null,
+    "speech_on_chip": true,
+    "ears_on_chip": true,
+    "ears_why_off": null,
+    "cards_on_chip_now": true,
+    "heartbeat_found_dead": 0,
+    "usb_scan_found_pulled": 26
+   }
+  }
+ ]
+}

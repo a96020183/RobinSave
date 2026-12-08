@@ -1,0 +1,1310 @@
+{
+  "cpu0": {
+    "meta": {
+      "date": "2026-12-03 09:06:54 +0800",
+      "kind": "measured on this host with the UGen300 plugged in; not an estimate",
+      "host_model": "ASUSTeK COMPUTER INC. ASUS TUF Gaming A16 FA607NUG_FA607NUG | AMD Ryzen 7 7445HS w/ Radeon 740M Graphics      | 15.3 GB RAM",
+      "host_note": "ASUS UX310UQ notebook (i7-7500U): the final station (the N150 kit was never built)",
+      "os": "Windows-10-10.0.26300-SP0",
+      "python": "3.10.11",
+      "hailort_python": "5.3.2",
+      "hailortcli_version": "HailoRT-CLI version 5.3.2",
+      "usb_bridge_fw_update_log": null
+    },
+    "pinned_logical_cores": null,
+    "threads": {
+      "classifier": 4,
+      "camera": 2,
+      "taiwanese_ear_cpu": null
+    },
+    "clips": {
+      "mandarin": 71,
+      "elders": 0
+    },
+    "run_errors": [],
+    "start_s": 13.2,
+    "second_engine": null,
+    "minutes": 10.0,
+    "rounds": 30,
+    "errors": 0,
+    "label_after_speech_s": {
+      "n": 30,
+      "median": 0.645,
+      "p95": 0.874,
+      "max": 0.905
+    },
+    "rounds_over_4_s": 0,
+    "camera": {
+      "frames": 399,
+      "fps_overall": 0.66,
+      "errors": 0,
+      "fps_while_speaking": 0.69,
+      "fps_while_working": 0.51,
+      "fps_while_idle": 0.67,
+      "served_by": {
+        "cpu": 399
+      },
+      "frame_s": {
+        "n": 399,
+        "median": 0.305,
+        "p95": 0.346,
+        "max": 0.436
+      }
+    },
+    "host_cpu": {
+      "mean_pct": 11.3,
+      "peak_pct": 77.2,
+      "speaking_mean_pct": 9.7,
+      "working_mean_pct": 34.3,
+      "idle_mean_pct": 10.9
+    },
+    "phase_seconds": {
+      "speaking": 110.7,
+      "working": 19.7,
+      "idle": 469.7
+    },
+    "answered_by": {
+      "stt_by": {
+        "first": 30
+      },
+      "intent_by": {
+        "cpu": 30
+      }
+    },
+    "ear_s": {
+      "n": 30,
+      "median": 0.645,
+      "p95": 0.874,
+      "max": 0.905
+    },
+    "rounds_detail": [
+      {
+        "clip": "H001",
+        "audio_s": 2.63,
+        "label_s": 0.383,
+        "ear_s": 0.383,
+        "intent": "REFUSE",
+        "rule": true,
+        "second_in_time": null,
+        "second_label": null,
+        "error": null
+      },
+      {
+        "clip": "H002",
+        "audio_s": 3.47,
+        "label_s": 0.625,
+        "ear_s": 0.625,
+        "intent": "REFUSE",
+        "rule": true,
+        "second_in_time": null,
+        "second_label": null,
+        "error": null
+      },
+      {
+        "clip": "H003",
+        "audio_s": 3.15,
+        "label_s": 0.575,
+        "ear_s": 0.575,
+        "intent": "REFUSE",
+        "rule": true,
+        "second_in_time": null,
+        "second_label": null,
+        "error": null
+      },
+      {
+        "clip": "H004",
+        "audio_s": 3.57,
+        "label_s": 0.625,
+        "ear_s": 0.625,
+        "intent": "REFUSE",
+        "rule": true,
+        "second_in_time": null,
+        "second_label": null,
+        "error": null
+      },
+      {
+        "clip": "H005",
+        "audio_s": 3.76,
+        "label_s": 0.681,
+        "ear_s": 0.681,
+        "intent": "REFUSE",
+        "rule": true,
+        "second_in_time": null,
+        "second_label": null,
+        "error": null
+      },
+      {
+        "clip": "H006",
+        "audio_s": 3.33,
+        "label_s": 0.592,
+        "ear_s": 0.592,
+        "intent": "REFUSE",
+        "rule": true,
+        "second_in_time": null,
+        "second_label": null,
+        "error": null
+      },
+      {
+        "clip": "H007",
+        "audio_s": 3.76,
+        "label_s": 0.571,
+        "ear_s": 0.571,
+        "intent": "REFUSE",
+        "rule": true,
+        "second_in_time": null,
+        "second_label": null,
+        "error": null
+      },
+      {
+        "clip": "H008",
+        "audio_s": 2.84,
+        "label_s": 0.601,
+        "ear_s": 0.6,
+        "intent": "COMPLY",
+        "rule": false,
+        "second_in_time": null,
+        "second_label": null,
+        "error": null
+      },
+      {
+        "clip": "H009",
+        "audio_s": 2.73,
+        "label_s": 0.755,
+        "ear_s": 0.755,
+        "intent": "REFUSE",
+        "rule": true,
+        "second_in_time": null,
+        "second_label": null,
+        "error": null
+      },
+      {
+        "clip": "H010",
+        "audio_s": 2.84,
+        "label_s": 0.566,
+        "ear_s": 0.566,
+        "intent": "REFUSE",
+        "rule": false,
+        "second_in_time": null,
+        "second_label": null,
+        "error": null
+      },
+      {
+        "clip": "H011",
+        "audio_s": 3.3,
+        "label_s": 0.518,
+        "ear_s": 0.518,
+        "intent": "REFUSE",
+        "rule": false,
+        "second_in_time": null,
+        "second_label": null,
+        "error": null
+      },
+      {
+        "clip": "H012",
+        "audio_s": 3.23,
+        "label_s": 0.573,
+        "ear_s": 0.573,
+        "intent": "REFUSE",
+        "rule": true,
+        "second_in_time": null,
+        "second_label": null,
+        "error": null
+      },
+      {
+        "clip": "H013",
+        "audio_s": 4.21,
+        "label_s": 0.695,
+        "ear_s": 0.695,
+        "intent": "REFUSE",
+        "rule": true,
+        "second_in_time": null,
+        "second_label": null,
+        "error": null
+      },
+      {
+        "clip": "H014",
+        "audio_s": 3.58,
+        "label_s": 0.607,
+        "ear_s": 0.607,
+        "intent": "VERIFY_INDEPENDENT",
+        "rule": true,
+        "second_in_time": null,
+        "second_label": null,
+        "error": null
+      },
+      {
+        "clip": "H015",
+        "audio_s": 3.98,
+        "label_s": 0.681,
+        "ear_s": 0.681,
+        "intent": "VERIFY_INDEPENDENT",
+        "rule": true,
+        "second_in_time": null,
+        "second_label": null,
+        "error": null
+      },
+      {
+        "clip": "H016",
+        "audio_s": 4.36,
+        "label_s": 0.751,
+        "ear_s": 0.75,
+        "intent": "VERIFY_INDEPENDENT",
+        "rule": true,
+        "second_in_time": null,
+        "second_label": null,
+        "error": null
+      },
+      {
+        "clip": "H017",
+        "audio_s": 3.63,
+        "label_s": 0.709,
+        "ear_s": 0.709,
+        "intent": "VERIFY_INDEPENDENT",
+        "rule": true,
+        "second_in_time": null,
+        "second_label": null,
+        "error": null
+      },
+      {
+        "clip": "H018",
+        "audio_s": 5.01,
+        "label_s": 0.905,
+        "ear_s": 0.905,
+        "intent": "VERIFY_INDEPENDENT",
+        "rule": true,
+        "second_in_time": null,
+        "second_label": null,
+        "error": null
+      },
+      {
+        "clip": "H019",
+        "audio_s": 3.64,
+        "label_s": 0.874,
+        "ear_s": 0.874,
+        "intent": "VERIFY_INDEPENDENT",
+        "rule": false,
+        "second_in_time": null,
+        "second_label": null,
+        "error": null
+      },
+      {
+        "clip": "H020",
+        "audio_s": 3.39,
+        "label_s": 0.728,
+        "ear_s": 0.728,
+        "intent": "VERIFY_INDEPENDENT",
+        "rule": false,
+        "second_in_time": null,
+        "second_label": null,
+        "error": null
+      },
+      {
+        "clip": "H021",
+        "audio_s": 4.67,
+        "label_s": 0.674,
+        "ear_s": 0.674,
+        "intent": "VERIFY_CALLER",
+        "rule": false,
+        "second_in_time": null,
+        "second_label": null,
+        "error": null
+      },
+      {
+        "clip": "H022",
+        "audio_s": 3.2,
+        "label_s": 0.678,
+        "ear_s": 0.678,
+        "intent": "VERIFY_INDEPENDENT",
+        "rule": true,
+        "second_in_time": null,
+        "second_label": null,
+        "error": null
+      },
+      {
+        "clip": "H023",
+        "audio_s": 3.15,
+        "label_s": 0.652,
+        "ear_s": 0.652,
+        "intent": "VERIFY_INDEPENDENT",
+        "rule": true,
+        "second_in_time": null,
+        "second_label": null,
+        "error": null
+      },
+      {
+        "clip": "H024",
+        "audio_s": 4.88,
+        "label_s": 0.756,
+        "ear_s": 0.756,
+        "intent": "COMPLY",
+        "rule": false,
+        "second_in_time": null,
+        "second_label": null,
+        "error": null
+      },
+      {
+        "clip": "H025",
+        "audio_s": 3.5,
+        "label_s": 0.637,
+        "ear_s": 0.637,
+        "intent": "VERIFY_CALLER",
+        "rule": true,
+        "second_in_time": null,
+        "second_label": null,
+        "error": null
+      },
+      {
+        "clip": "H026",
+        "audio_s": 3.96,
+        "label_s": 0.633,
+        "ear_s": 0.633,
+        "intent": "VERIFY_CALLER",
+        "rule": true,
+        "second_in_time": null,
+        "second_label": null,
+        "error": null
+      },
+      {
+        "clip": "H027",
+        "audio_s": 3.52,
+        "label_s": 0.608,
+        "ear_s": 0.608,
+        "intent": "VERIFY_CALLER",
+        "rule": true,
+        "second_in_time": null,
+        "second_label": null,
+        "error": null
+      },
+      {
+        "clip": "H028",
+        "audio_s": 4.55,
+        "label_s": 0.726,
+        "ear_s": 0.726,
+        "intent": "VERIFY_CALLER",
+        "rule": true,
+        "second_in_time": null,
+        "second_label": null,
+        "error": null
+      },
+      {
+        "clip": "H029",
+        "audio_s": 3.2,
+        "label_s": 0.578,
+        "ear_s": 0.578,
+        "intent": "VERIFY_CALLER",
+        "rule": true,
+        "second_in_time": null,
+        "second_label": null,
+        "error": null
+      },
+      {
+        "clip": "H030",
+        "audio_s": 5.43,
+        "label_s": 0.724,
+        "ear_s": 0.724,
+        "intent": "VERIFY_CALLER",
+        "rule": true,
+        "second_in_time": null,
+        "second_label": null,
+        "error": null
+      }
+    ]
+  },
+  "cpu-tw": {
+    "meta": {
+      "date": "2026-12-03 09:17:20 +0800",
+      "kind": "measured on this host with the UGen300 plugged in; not an estimate",
+      "host_model": "ASUSTeK COMPUTER INC. ASUS TUF Gaming A16 FA607NUG_FA607NUG | AMD Ryzen 7 7445HS w/ Radeon 740M Graphics      | 15.3 GB RAM",
+      "host_note": "ASUS UX310UQ notebook (i7-7500U): the final station (the N150 kit was never built)",
+      "os": "Windows-10-10.0.26300-SP0",
+      "python": "3.10.11",
+      "hailort_python": "5.3.2",
+      "hailortcli_version": "HailoRT-CLI version 5.3.2",
+      "usb_bridge_fw_update_log": null
+    },
+    "pinned_logical_cores": null,
+    "threads": {
+      "classifier": 4,
+      "camera": 2,
+      "taiwanese_ear_cpu": 2
+    },
+    "clips": {
+      "mandarin": 71,
+      "elders": 0
+    },
+    "run_errors": [],
+    "start_s": 14.9,
+    "second_engine": "taiwanese-whisper",
+    "minutes": 10.0,
+    "rounds": 30,
+    "errors": 0,
+    "label_after_speech_s": {
+      "n": 30,
+      "median": 0.808,
+      "p95": 1.032,
+      "max": 1.286
+    },
+    "rounds_over_4_s": 0,
+    "camera": {
+      "frames": 398,
+      "fps_overall": 0.66,
+      "errors": 0,
+      "fps_while_speaking": 0.63,
+      "fps_while_working": 0.66,
+      "fps_while_idle": 0.67,
+      "served_by": {
+        "cpu": 398
+      },
+      "frame_s": {
+        "n": 398,
+        "median": 0.314,
+        "p95": 0.366,
+        "max": 0.466
+      }
+    },
+    "host_cpu": {
+      "mean_pct": 12.8,
+      "peak_pct": 100.0,
+      "speaking_mean_pct": 10.1,
+      "working_mean_pct": 50.4,
+      "idle_mean_pct": 11.3
+    },
+    "phase_seconds": {
+      "speaking": 110.8,
+      "working": 24.3,
+      "idle": 465.0
+    },
+    "answered_by": {
+      "stt_by": {
+        "first": 30
+      },
+      "intent_by": {
+        "cpu": 30
+      }
+    },
+    "ear_s": {
+      "n": 30,
+      "median": 0.8,
+      "p95": 0.959,
+      "max": 1.001
+    },
+    "second_ear_in_time": "30/30",
+    "money_moment": {
+      "model_only_comply": 2,
+      "chip_label_given": 2,
+      "chip_agrees": 1
+    },
+    "rounds_detail": [
+      {
+        "clip": "H001",
+        "audio_s": 2.63,
+        "label_s": 0.537,
+        "ear_s": 0.464,
+        "intent": "REFUSE",
+        "rule": true,
+        "second_in_time": true,
+        "second_label": null,
+        "error": null
+      },
+      {
+        "clip": "H002",
+        "audio_s": 3.47,
+        "label_s": 0.715,
+        "ear_s": 0.714,
+        "intent": "REFUSE",
+        "rule": true,
+        "second_in_time": true,
+        "second_label": null,
+        "error": null
+      },
+      {
+        "clip": "H003",
+        "audio_s": 3.15,
+        "label_s": 0.8,
+        "ear_s": 0.8,
+        "intent": "REFUSE",
+        "rule": true,
+        "second_in_time": true,
+        "second_label": null,
+        "error": null
+      },
+      {
+        "clip": "H004",
+        "audio_s": 3.57,
+        "label_s": 0.705,
+        "ear_s": 0.705,
+        "intent": "REFUSE",
+        "rule": true,
+        "second_in_time": true,
+        "second_label": null,
+        "error": null
+      },
+      {
+        "clip": "H005",
+        "audio_s": 3.76,
+        "label_s": 0.74,
+        "ear_s": 0.739,
+        "intent": "REFUSE",
+        "rule": true,
+        "second_in_time": true,
+        "second_label": null,
+        "error": null
+      },
+      {
+        "clip": "H006",
+        "audio_s": 3.33,
+        "label_s": 0.656,
+        "ear_s": 0.655,
+        "intent": "REFUSE",
+        "rule": true,
+        "second_in_time": true,
+        "second_label": null,
+        "error": null
+      },
+      {
+        "clip": "H007",
+        "audio_s": 3.76,
+        "label_s": 0.698,
+        "ear_s": 0.698,
+        "intent": "REFUSE",
+        "rule": true,
+        "second_in_time": true,
+        "second_label": null,
+        "error": null
+      },
+      {
+        "clip": "H008",
+        "audio_s": 2.84,
+        "label_s": 1.032,
+        "ear_s": 0.777,
+        "intent": "COMPLY",
+        "rule": false,
+        "second_in_time": true,
+        "second_label": "REFUSE",
+        "error": null
+      },
+      {
+        "clip": "H009",
+        "audio_s": 2.73,
+        "label_s": 0.61,
+        "ear_s": 0.61,
+        "intent": "REFUSE",
+        "rule": true,
+        "second_in_time": true,
+        "second_label": null,
+        "error": null
+      },
+      {
+        "clip": "H010",
+        "audio_s": 2.84,
+        "label_s": 0.604,
+        "ear_s": 0.604,
+        "intent": "REFUSE",
+        "rule": false,
+        "second_in_time": true,
+        "second_label": null,
+        "error": null
+      },
+      {
+        "clip": "H011",
+        "audio_s": 3.3,
+        "label_s": 0.737,
+        "ear_s": 0.737,
+        "intent": "REFUSE",
+        "rule": false,
+        "second_in_time": true,
+        "second_label": null,
+        "error": null
+      },
+      {
+        "clip": "H012",
+        "audio_s": 3.23,
+        "label_s": 0.657,
+        "ear_s": 0.657,
+        "intent": "REFUSE",
+        "rule": true,
+        "second_in_time": true,
+        "second_label": null,
+        "error": null
+      },
+      {
+        "clip": "H013",
+        "audio_s": 4.21,
+        "label_s": 0.752,
+        "ear_s": 0.751,
+        "intent": "REFUSE",
+        "rule": true,
+        "second_in_time": true,
+        "second_label": null,
+        "error": null
+      },
+      {
+        "clip": "H014",
+        "audio_s": 3.58,
+        "label_s": 0.872,
+        "ear_s": 0.872,
+        "intent": "VERIFY_INDEPENDENT",
+        "rule": true,
+        "second_in_time": true,
+        "second_label": null,
+        "error": null
+      },
+      {
+        "clip": "H015",
+        "audio_s": 3.98,
+        "label_s": 0.802,
+        "ear_s": 0.8,
+        "intent": "VERIFY_INDEPENDENT",
+        "rule": true,
+        "second_in_time": true,
+        "second_label": null,
+        "error": null
+      },
+      {
+        "clip": "H016",
+        "audio_s": 4.36,
+        "label_s": 0.881,
+        "ear_s": 0.88,
+        "intent": "VERIFY_INDEPENDENT",
+        "rule": true,
+        "second_in_time": true,
+        "second_label": null,
+        "error": null
+      },
+      {
+        "clip": "H017",
+        "audio_s": 3.63,
+        "label_s": 0.875,
+        "ear_s": 0.874,
+        "intent": "VERIFY_INDEPENDENT",
+        "rule": true,
+        "second_in_time": true,
+        "second_label": null,
+        "error": null
+      },
+      {
+        "clip": "H018",
+        "audio_s": 5.01,
+        "label_s": 0.902,
+        "ear_s": 0.902,
+        "intent": "VERIFY_INDEPENDENT",
+        "rule": true,
+        "second_in_time": true,
+        "second_label": null,
+        "error": null
+      },
+      {
+        "clip": "H019",
+        "audio_s": 3.64,
+        "label_s": 0.863,
+        "ear_s": 0.863,
+        "intent": "VERIFY_INDEPENDENT",
+        "rule": false,
+        "second_in_time": true,
+        "second_label": null,
+        "error": null
+      },
+      {
+        "clip": "H020",
+        "audio_s": 3.39,
+        "label_s": 0.942,
+        "ear_s": 0.941,
+        "intent": "VERIFY_INDEPENDENT",
+        "rule": false,
+        "second_in_time": true,
+        "second_label": null,
+        "error": null
+      },
+      {
+        "clip": "H021",
+        "audio_s": 4.67,
+        "label_s": 1.002,
+        "ear_s": 1.001,
+        "intent": "VERIFY_CALLER",
+        "rule": false,
+        "second_in_time": true,
+        "second_label": null,
+        "error": null
+      },
+      {
+        "clip": "H022",
+        "audio_s": 3.2,
+        "label_s": 0.842,
+        "ear_s": 0.841,
+        "intent": "VERIFY_INDEPENDENT",
+        "rule": true,
+        "second_in_time": true,
+        "second_label": null,
+        "error": null
+      },
+      {
+        "clip": "H023",
+        "audio_s": 3.15,
+        "label_s": 0.814,
+        "ear_s": 0.813,
+        "intent": "VERIFY_INDEPENDENT",
+        "rule": true,
+        "second_in_time": true,
+        "second_label": null,
+        "error": null
+      },
+      {
+        "clip": "H024",
+        "audio_s": 4.88,
+        "label_s": 1.286,
+        "ear_s": 0.959,
+        "intent": "COMPLY",
+        "rule": false,
+        "second_in_time": true,
+        "second_label": "COMPLY",
+        "error": null
+      },
+      {
+        "clip": "H025",
+        "audio_s": 3.5,
+        "label_s": 0.775,
+        "ear_s": 0.774,
+        "intent": "VERIFY_CALLER",
+        "rule": true,
+        "second_in_time": true,
+        "second_label": null,
+        "error": null
+      },
+      {
+        "clip": "H026",
+        "audio_s": 3.96,
+        "label_s": 0.888,
+        "ear_s": 0.888,
+        "intent": "VERIFY_CALLER",
+        "rule": true,
+        "second_in_time": true,
+        "second_label": null,
+        "error": null
+      },
+      {
+        "clip": "H027",
+        "audio_s": 3.52,
+        "label_s": 0.827,
+        "ear_s": 0.825,
+        "intent": "VERIFY_CALLER",
+        "rule": true,
+        "second_in_time": true,
+        "second_label": null,
+        "error": null
+      },
+      {
+        "clip": "H028",
+        "audio_s": 4.55,
+        "label_s": 0.904,
+        "ear_s": 0.903,
+        "intent": "VERIFY_CALLER",
+        "rule": true,
+        "second_in_time": true,
+        "second_label": null,
+        "error": null
+      },
+      {
+        "clip": "H029",
+        "audio_s": 3.2,
+        "label_s": 0.687,
+        "ear_s": 0.686,
+        "intent": "VERIFY_CALLER",
+        "rule": true,
+        "second_in_time": true,
+        "second_label": null,
+        "error": null
+      },
+      {
+        "clip": "H030",
+        "audio_s": 5.43,
+        "label_s": 0.898,
+        "ear_s": 0.897,
+        "intent": "VERIFY_CALLER",
+        "rule": true,
+        "second_in_time": true,
+        "second_label": null,
+        "error": null
+      }
+    ]
+  },
+  "chip-tw": {
+    "meta": {
+      "date": "2026-12-03 09:27:46 +0800",
+      "kind": "measured on this host with the UGen300 plugged in; not an estimate",
+      "host_model": "ASUSTeK COMPUTER INC. ASUS TUF Gaming A16 FA607NUG_FA607NUG | AMD Ryzen 7 7445HS w/ Radeon 740M Graphics      | 15.3 GB RAM",
+      "host_note": "ASUS UX310UQ notebook (i7-7500U): the final station (the N150 kit was never built)",
+      "os": "Windows-10-10.0.26300-SP0",
+      "python": "3.10.11",
+      "hailort_python": "5.3.2",
+      "hailortcli_version": "HailoRT-CLI version 5.3.2",
+      "firmware_version": "5.3.2 (release,app)",
+      "identify_exit_code": 0,
+      "usb_power_warning_verbatim": [
+        "[HailoRT] [warning] USB-C source electrical current advertised: 1.5A. The module may run in reduced-performance mode. For full performance, use a USB-C port that advertises 3.0A."
+      ],
+      "usb_bridge_fw_update_log": null
+    },
+    "pinned_logical_cores": null,
+    "threads": {
+      "classifier": 4,
+      "camera": 2,
+      "taiwanese_ear_cpu": null
+    },
+    "clips": {
+      "mandarin": 71,
+      "elders": 0
+    },
+    "run_errors": [],
+    "start_s": 14.1,
+    "chip_health": {
+      "split": "C: CPU ear + CPU classifier; UGen300 camera + second ear",
+      "ears": {
+        "heard": 0,
+        "second_ear_in_time": 0,
+        "disagree": 0
+      },
+      "chip": {
+        "classifier": "host CPU",
+        "self_test": {},
+        "context_snapshots": {},
+        "stt_chain": [
+          "Whisper-Base.hef",
+          "cpu"
+        ],
+        "startup": {
+          "taiwanese_ear_check": {
+            "secs": 0.9954,
+            "tokens": 40
+          },
+          "taiwanese_ear": "UGen300 (Hailo-10H) HEF encoder + host CPU decoder",
+          "classifier": "host CPU by design (11-30 holdout4: chip 59/100, CPU 72/100)",
+          "mandarin_check": [
+            {
+              "engine": "Whisper-Base.hef",
+              "chinese_outputs": "2/2"
+            }
+          ],
+          "speech_engine": "Whisper-Base.hef"
+        },
+        "process": {
+          "pid": 12908,
+          "alive": true,
+          "why_dead": null,
+          "calls": 0,
+          "start_s": 10.3,
+          "one_call_at_a_time": true
+        },
+        "serving": "UGen300",
+        "fallback": {
+          "primary_failed": false,
+          "consecutive_errors": {
+            "transcribe_samples": 0,
+            "busy transcribe_samples": 0
+          },
+          "spare_ready": true,
+          "spare_error": null,
+          "recovers": true,
+          "gave_up": false,
+          "recoveries": 0,
+          "last_failure": null,
+          "hedged": {},
+          "last_recovery_s": null,
+          "restarting": false,
+          "on_host_cpu": []
+        }
+      }
+    },
+    "second_engine": "taiwanese-whisper",
+    "minutes": 10.0,
+    "rounds": 30,
+    "errors": 0,
+    "label_after_speech_s": {
+      "n": 30,
+      "median": 0.699,
+      "p95": 0.899,
+      "max": 1.121
+    },
+    "rounds_over_4_s": 0,
+    "camera": {
+      "frames": 398,
+      "fps_overall": 0.66,
+      "errors": 0,
+      "fps_while_speaking": 0.66,
+      "fps_while_working": 0.62,
+      "fps_while_idle": 0.67,
+      "served_by": {
+        "chip": 398
+      },
+      "frame_s": {
+        "n": 398,
+        "median": 0.106,
+        "p95": 0.133,
+        "max": 0.58
+      }
+    },
+    "host_cpu": {
+      "mean_pct": 9.2,
+      "peak_pct": 100.0,
+      "speaking_mean_pct": 6.9,
+      "working_mean_pct": 41.0,
+      "idle_mean_pct": 8.5
+    },
+    "phase_seconds": {
+      "speaking": 110.7,
+      "working": 21.0,
+      "idle": 468.3
+    },
+    "answered_by": {
+      "stt_by": {
+        "first": 30
+      },
+      "intent_by": {
+        "cpu": 30
+      }
+    },
+    "ear_s": {
+      "n": 30,
+      "median": 0.685,
+      "p95": 0.831,
+      "max": 0.898
+    },
+    "second_ear_in_time": "30/30",
+    "money_moment": {
+      "model_only_comply": 2,
+      "chip_label_given": 2,
+      "chip_agrees": 1
+    },
+    "rounds_detail": [
+      {
+        "clip": "H001",
+        "audio_s": 2.63,
+        "label_s": 0.504,
+        "ear_s": 0.503,
+        "intent": "REFUSE",
+        "rule": true,
+        "second_in_time": true,
+        "second_label": null,
+        "error": null
+      },
+      {
+        "clip": "H002",
+        "audio_s": 3.47,
+        "label_s": 0.592,
+        "ear_s": 0.592,
+        "intent": "REFUSE",
+        "rule": true,
+        "second_in_time": true,
+        "second_label": null,
+        "error": null
+      },
+      {
+        "clip": "H003",
+        "audio_s": 3.15,
+        "label_s": 0.569,
+        "ear_s": 0.568,
+        "intent": "REFUSE",
+        "rule": true,
+        "second_in_time": true,
+        "second_label": null,
+        "error": null
+      },
+      {
+        "clip": "H004",
+        "audio_s": 3.57,
+        "label_s": 0.637,
+        "ear_s": 0.637,
+        "intent": "REFUSE",
+        "rule": true,
+        "second_in_time": true,
+        "second_label": null,
+        "error": null
+      },
+      {
+        "clip": "H005",
+        "audio_s": 3.76,
+        "label_s": 0.676,
+        "ear_s": 0.676,
+        "intent": "REFUSE",
+        "rule": true,
+        "second_in_time": true,
+        "second_label": null,
+        "error": null
+      },
+      {
+        "clip": "H006",
+        "audio_s": 3.33,
+        "label_s": 0.613,
+        "ear_s": 0.612,
+        "intent": "REFUSE",
+        "rule": true,
+        "second_in_time": true,
+        "second_label": null,
+        "error": null
+      },
+      {
+        "clip": "H007",
+        "audio_s": 3.76,
+        "label_s": 0.625,
+        "ear_s": 0.624,
+        "intent": "REFUSE",
+        "rule": true,
+        "second_in_time": true,
+        "second_label": null,
+        "error": null
+      },
+      {
+        "clip": "H008",
+        "audio_s": 2.84,
+        "label_s": 0.815,
+        "ear_s": 0.567,
+        "intent": "COMPLY",
+        "rule": false,
+        "second_in_time": true,
+        "second_label": "REFUSE",
+        "error": null
+      },
+      {
+        "clip": "H009",
+        "audio_s": 2.73,
+        "label_s": 0.523,
+        "ear_s": 0.522,
+        "intent": "REFUSE",
+        "rule": true,
+        "second_in_time": true,
+        "second_label": null,
+        "error": null
+      },
+      {
+        "clip": "H010",
+        "audio_s": 2.84,
+        "label_s": 0.548,
+        "ear_s": 0.547,
+        "intent": "REFUSE",
+        "rule": false,
+        "second_in_time": true,
+        "second_label": null,
+        "error": null
+      },
+      {
+        "clip": "H011",
+        "audio_s": 3.3,
+        "label_s": 0.574,
+        "ear_s": 0.573,
+        "intent": "REFUSE",
+        "rule": false,
+        "second_in_time": true,
+        "second_label": null,
+        "error": null
+      },
+      {
+        "clip": "H012",
+        "audio_s": 3.23,
+        "label_s": 0.615,
+        "ear_s": 0.614,
+        "intent": "REFUSE",
+        "rule": true,
+        "second_in_time": true,
+        "second_label": null,
+        "error": null
+      },
+      {
+        "clip": "H013",
+        "audio_s": 4.21,
+        "label_s": 0.769,
+        "ear_s": 0.769,
+        "intent": "REFUSE",
+        "rule": true,
+        "second_in_time": true,
+        "second_label": null,
+        "error": null
+      },
+      {
+        "clip": "H014",
+        "audio_s": 3.58,
+        "label_s": 0.695,
+        "ear_s": 0.695,
+        "intent": "VERIFY_INDEPENDENT",
+        "rule": true,
+        "second_in_time": true,
+        "second_label": null,
+        "error": null
+      },
+      {
+        "clip": "H015",
+        "audio_s": 3.98,
+        "label_s": 0.736,
+        "ear_s": 0.736,
+        "intent": "VERIFY_INDEPENDENT",
+        "rule": true,
+        "second_in_time": true,
+        "second_label": null,
+        "error": null
+      },
+      {
+        "clip": "H016",
+        "audio_s": 4.36,
+        "label_s": 0.738,
+        "ear_s": 0.737,
+        "intent": "VERIFY_INDEPENDENT",
+        "rule": true,
+        "second_in_time": true,
+        "second_label": null,
+        "error": null
+      },
+      {
+        "clip": "H017",
+        "audio_s": 3.63,
+        "label_s": 0.774,
+        "ear_s": 0.774,
+        "intent": "VERIFY_INDEPENDENT",
+        "rule": true,
+        "second_in_time": true,
+        "second_label": null,
+        "error": null
+      },
+      {
+        "clip": "H018",
+        "audio_s": 5.01,
+        "label_s": 0.899,
+        "ear_s": 0.898,
+        "intent": "VERIFY_INDEPENDENT",
+        "rule": true,
+        "second_in_time": true,
+        "second_label": null,
+        "error": null
+      },
+      {
+        "clip": "H019",
+        "audio_s": 3.64,
+        "label_s": 0.768,
+        "ear_s": 0.768,
+        "intent": "VERIFY_INDEPENDENT",
+        "rule": false,
+        "second_in_time": true,
+        "second_label": null,
+        "error": null
+      },
+      {
+        "clip": "H020",
+        "audio_s": 3.39,
+        "label_s": 0.751,
+        "ear_s": 0.75,
+        "intent": "VERIFY_INDEPENDENT",
+        "rule": false,
+        "second_in_time": true,
+        "second_label": null,
+        "error": null
+      },
+      {
+        "clip": "H021",
+        "audio_s": 4.67,
+        "label_s": 0.752,
+        "ear_s": 0.751,
+        "intent": "VERIFY_CALLER",
+        "rule": false,
+        "second_in_time": true,
+        "second_label": null,
+        "error": null
+      },
+      {
+        "clip": "H022",
+        "audio_s": 3.2,
+        "label_s": 0.724,
+        "ear_s": 0.724,
+        "intent": "VERIFY_INDEPENDENT",
+        "rule": true,
+        "second_in_time": true,
+        "second_label": null,
+        "error": null
+      },
+      {
+        "clip": "H023",
+        "audio_s": 3.15,
+        "label_s": 0.716,
+        "ear_s": 0.715,
+        "intent": "VERIFY_INDEPENDENT",
+        "rule": true,
+        "second_in_time": true,
+        "second_label": null,
+        "error": null
+      },
+      {
+        "clip": "H024",
+        "audio_s": 4.88,
+        "label_s": 1.121,
+        "ear_s": 0.797,
+        "intent": "COMPLY",
+        "rule": false,
+        "second_in_time": true,
+        "second_label": "COMPLY",
+        "error": null
+      },
+      {
+        "clip": "H025",
+        "audio_s": 3.5,
+        "label_s": 0.627,
+        "ear_s": 0.626,
+        "intent": "VERIFY_CALLER",
+        "rule": true,
+        "second_in_time": true,
+        "second_label": null,
+        "error": null
+      },
+      {
+        "clip": "H026",
+        "audio_s": 3.96,
+        "label_s": 0.703,
+        "ear_s": 0.702,
+        "intent": "VERIFY_CALLER",
+        "rule": true,
+        "second_in_time": true,
+        "second_label": null,
+        "error": null
+      },
+      {
+        "clip": "H027",
+        "audio_s": 3.52,
+        "label_s": 0.64,
+        "ear_s": 0.639,
+        "intent": "VERIFY_CALLER",
+        "rule": true,
+        "second_in_time": true,
+        "second_label": null,
+        "error": null
+      },
+      {
+        "clip": "H028",
+        "audio_s": 4.55,
+        "label_s": 0.832,
+        "ear_s": 0.831,
+        "intent": "VERIFY_CALLER",
+        "rule": true,
+        "second_in_time": true,
+        "second_label": null,
+        "error": null
+      },
+      {
+        "clip": "H029",
+        "audio_s": 3.2,
+        "label_s": 0.676,
+        "ear_s": 0.675,
+        "intent": "VERIFY_CALLER",
+        "rule": true,
+        "second_in_time": true,
+        "second_label": null,
+        "error": null
+      },
+      {
+        "clip": "H030",
+        "audio_s": 5.43,
+        "label_s": 0.83,
+        "ear_s": 0.83,
+        "intent": "VERIFY_CALLER",
+        "rule": true,
+        "second_in_time": true,
+        "second_label": null,
+        "error": null
+      }
+    ]
+  }
+}

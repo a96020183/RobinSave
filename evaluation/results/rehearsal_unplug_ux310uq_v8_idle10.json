@@ -1,0 +1,63 @@
+{
+ "what": "judge-mode rehearsal: chip state changes while the team pulls and replugs the UGen300",
+ "note": "step 2: 10 idle minutes, no pull",
+ "pulls": [],
+ "pull_in_progress": null,
+ "n_pulls": 0,
+ "after_replug_s_median": null,
+ "poll_errors": 0,
+ "contradictions": [],
+ "summary": {
+  "minutes": 10.0,
+  "polls": 1153,
+  "poll_errors": 0,
+  "states_seen": [
+   "up"
+  ],
+  "recoveries_max": 0,
+  "heartbeat_found_dead_max": 0,
+  "usb_scan_found_pulled_max": 0,
+  "gave_up_seen": false,
+  "health_s_max": 0.05,
+  "health_answers_over_1_s": []
+ },
+ "events": [
+  {
+   "t": 0.01,
+   "clock": "20:38:47",
+   "state": "up",
+   "snap": {
+    "state": "up",
+    "serving": "UGen300",
+    "last_recovery_s": null,
+    "recoveries": 0,
+    "job_where": {
+     "people": "chip",
+     "cards": "chip"
+    },
+    "job_ms": {
+     "people": 28.4,
+     "cards": 295.7
+    },
+    "host_cpu_pct": 6.5,
+    "dolphin": "UGen300",
+    "cards_by": {
+     "chip": 1
+    },
+    "restarting": false,
+    "gave_up": false,
+    "primary_failed": false,
+    "last_failure": null,
+    "process_alive": true,
+    "process_loading": false,
+    "why_dead": null,
+    "speech_on_chip": true,
+    "ears_on_chip": true,
+    "ears_why_off": null,
+    "cards_on_chip_now": true,
+    "heartbeat_found_dead": 0,
+    "usb_scan_found_pulled": 0
+   }
+  }
+ ]
+}

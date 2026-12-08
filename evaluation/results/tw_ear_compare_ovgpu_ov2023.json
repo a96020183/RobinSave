@@ -1,0 +1,149 @@
+{
+  "pack": "planb_hef/tw_v5_hybrid",
+  "sets": {
+    "mandarin": 71,
+    "taigi_public": 60,
+    "elders": 42
+  },
+  "engines": {
+    "ov-gpu": {
+      "where": "OpenVINO GPU (Intel(R) HD Graphics 620 (iGPU)) encoder + host CPU decoder",
+      "mandarin": {
+        "secs": {
+          "n": 71,
+          "median": 0.251,
+          "p95": 0.354,
+          "max": 0.434
+        },
+        "enc_s": {
+          "n": 71,
+          "median": 0.072,
+          "p95": 0.075,
+          "max": 0.11
+        },
+        "dec_s": {
+          "n": 71,
+          "median": 0.169,
+          "p95": 0.272,
+          "max": 0.315
+        },
+        "machine_cpu_pct": 61.6,
+        "cer": 0.1202
+      },
+      "taigi_public": {
+        "secs": {
+          "n": 60,
+          "median": 0.273,
+          "p95": 0.378,
+          "max": 0.589
+        },
+        "enc_s": {
+          "n": 60,
+          "median": 0.072,
+          "p95": 0.073,
+          "max": 0.073
+        },
+        "dec_s": {
+          "n": 60,
+          "median": 0.188,
+          "p95": 0.295,
+          "max": 0.505
+        },
+        "machine_cpu_pct": 58.6,
+        "cer": 0.4455
+      },
+      "elders": {
+        "secs": {
+          "n": 42,
+          "median": 0.215,
+          "p95": 0.331,
+          "max": 0.348
+        },
+        "enc_s": {
+          "n": 42,
+          "median": 0.072,
+          "p95": 0.074,
+          "max": 0.076
+        },
+        "dec_s": {
+          "n": 42,
+          "median": 0.131,
+          "p95": 0.247,
+          "max": 0.256
+        },
+        "machine_cpu_pct": 66.3
+      },
+      "same_text_as_chip": {}
+    },
+    "ov-cpu": {
+      "where": "OpenVINO CPU (Intel(R) Core(TM) i7-7500U CPU @ 2.70GHz) encoder + host CPU decoder",
+      "mandarin": {
+        "secs": {
+          "n": 71,
+          "median": 0.352,
+          "p95": 0.469,
+          "max": 0.656
+        },
+        "enc_s": {
+          "n": 71,
+          "median": 0.174,
+          "p95": 0.192,
+          "max": 0.338
+        },
+        "dec_s": {
+          "n": 71,
+          "median": 0.168,
+          "p95": 0.27,
+          "max": 0.357
+        },
+        "machine_cpu_pct": 60.9,
+        "cer": 0.1108
+      },
+      "taigi_public": {
+        "secs": {
+          "n": 60,
+          "median": 0.37,
+          "p95": 0.517,
+          "max": 0.778
+        },
+        "enc_s": {
+          "n": 60,
+          "median": 0.173,
+          "p95": 0.187,
+          "max": 0.308
+        },
+        "dec_s": {
+          "n": 60,
+          "median": 0.185,
+          "p95": 0.312,
+          "max": 0.592
+        },
+        "machine_cpu_pct": 59.8,
+        "cer": 0.4468
+      },
+      "elders": {
+        "secs": {
+          "n": 42,
+          "median": 0.319,
+          "p95": 0.46,
+          "max": 0.471
+        },
+        "enc_s": {
+          "n": 42,
+          "median": 0.175,
+          "p95": 0.281,
+          "max": 0.314
+        },
+        "dec_s": {
+          "n": 42,
+          "median": 0.126,
+          "p95": 0.208,
+          "max": 0.253
+        },
+        "machine_cpu_pct": 62.2
+      },
+      "same_text_as_chip": {}
+    }
+  },
+  "money_moment_error": "ModuleNotFoundError(\"No module named 'faster_whisper'\")"
+}

@@ -1,0 +1,1094 @@
+{
+ "what": "staged chip start seen from /api/health every 0.5 s (state, process.loading, process.load_s)",
+ "first_start": {
+  "clock": "22:53:01.11",
+  "load_s": {
+   "base": 11.78,
+   "dolphin": 3.69,
+   "people": 0.38,
+   "cards": 0.33,
+   "total": 16.24
+  },
+  "start_s": 12.1
+ },
+ "n_cycles": 11,
+ "cycles": [
+  {
+   "restarting_at": 216.84,
+   "restarting_clock": "22:56:10.58",
+   "up_at": 233.31,
+   "up_clock": "22:56:27.05",
+   "restarting_to_up_s": 16.47,
+   "all_loaded_at": 235.91,
+   "all_loaded_clock": "22:56:29.64",
+   "up_to_all_loaded_s": 2.6,
+   "restarting_to_all_loaded_s": 19.07,
+   "load_s": {
+    "base": 11.49,
+    "dolphin": 2.2,
+    "people": 0.23,
+    "cards": 0.3,
+    "total": 14.22
+   }
+  },
+  {
+   "restarting_at": 286.12,
+   "restarting_clock": "22:57:19.87",
+   "up_at": 301.09,
+   "up_clock": "22:57:34.84",
+   "restarting_to_up_s": 14.97,
+   "all_loaded_at": 303.7,
+   "all_loaded_clock": "22:57:37.44",
+   "up_to_all_loaded_s": 2.61,
+   "restarting_to_all_loaded_s": 17.58,
+   "load_s": {
+    "base": 11.11,
+    "dolphin": 2.19,
+    "people": 0.24,
+    "cards": 0.28,
+    "total": 13.81
+   }
+  },
+  {
+   "restarting_at": 331.26,
+   "restarting_clock": "22:58:05.01",
+   "up_at": 346.22,
+   "up_clock": "22:58:19.96",
+   "restarting_to_up_s": 14.96,
+   "all_loaded_at": 348.75,
+   "all_loaded_clock": "22:58:22.49",
+   "up_to_all_loaded_s": 2.53,
+   "restarting_to_all_loaded_s": 17.49,
+   "load_s": {
+    "base": 10.83,
+    "dolphin": 2.19,
+    "people": 0.25,
+    "cards": 0.27,
+    "total": 13.53
+   }
+  },
+  {
+   "restarting_at": 383.11,
+   "restarting_clock": "22:58:56.84",
+   "up_at": 393.92,
+   "up_clock": "22:59:07.66",
+   "restarting_to_up_s": 10.81,
+   "all_loaded_at": 396.86,
+   "all_loaded_clock": "22:59:10.60",
+   "up_to_all_loaded_s": 2.94,
+   "restarting_to_all_loaded_s": 13.75,
+   "load_s": {
+    "base": 10.66,
+    "dolphin": 2.2,
+    "people": 0.23,
+    "cards": 0.28,
+    "total": 13.38
+   }
+  },
+  {
+   "restarting_at": 432.7,
+   "restarting_clock": "22:59:46.44",
+   "up_at": 448.76,
+   "up_clock": "23:00:02.50",
+   "restarting_to_up_s": 16.06,
+   "all_loaded_at": 451.36,
+   "all_loaded_clock": "23:00:05.10",
+   "up_to_all_loaded_s": 2.6,
+   "restarting_to_all_loaded_s": 18.66,
+   "load_s": {
+    "base": 12.01,
+    "dolphin": 2.19,
+    "people": 0.23,
+    "cards": 0.28,
+    "total": 14.72
+   }
+  },
+  {
+   "restarting_at": 478.36,
+   "restarting_clock": "23:00:32.10",
+   "up_at": 492.81,
+   "up_clock": "23:00:46.56",
+   "restarting_to_up_s": 14.45,
+   "all_loaded_at": 495.39,
+   "all_loaded_clock": "23:00:49.13",
+   "up_to_all_loaded_s": 2.58,
+   "restarting_to_all_loaded_s": 17.03,
+   "load_s": {
+    "base": 10.47,
+    "dolphin": 2.2,
+    "people": 0.23,
+    "cards": 0.28,
+    "total": 13.19
+   }
+  },
+  {
+   "restarting_at": 527.06,
+   "restarting_clock": "23:01:20.79",
+   "up_at": 543.05,
+   "up_clock": "23:01:36.78",
+   "restarting_to_up_s": 15.99,
+   "all_loaded_at": 545.48,
+   "all_loaded_clock": "23:01:39.23",
+   "up_to_all_loaded_s": 2.43,
+   "restarting_to_all_loaded_s": 18.42,
+   "load_s": {
+    "base": 10.83,
+    "dolphin": 2.2,
+    "people": 0.23,
+    "cards": 0.28,
+    "total": 13.55
+   }
+  },
+  {
+   "restarting_at": 601.47,
+   "restarting_clock": "23:02:35.21",
+   "up_at": 614.97,
+   "up_clock": "23:02:48.70",
+   "restarting_to_up_s": 13.5,
+   "all_loaded_at": 617.73,
+   "all_loaded_clock": "23:02:51.47",
+   "up_to_all_loaded_s": 2.76,
+   "restarting_to_all_loaded_s": 16.26,
+   "load_s": {
+    "base": 10.47,
+    "dolphin": 2.2,
+    "people": 0.23,
+    "cards": 0.28,
+    "total": 13.19
+   }
+  },
+  {
+   "restarting_at": 652.92,
+   "restarting_clock": "23:03:26.66",
+   "up_at": 672.69,
+   "up_clock": "23:03:46.42",
+   "restarting_to_up_s": 19.77,
+   "all_loaded_at": 675.33,
+   "all_loaded_clock": "23:03:49.06",
+   "up_to_all_loaded_s": 2.64,
+   "restarting_to_all_loaded_s": 22.41,
+   "load_s": {
+    "base": 14.67,
+    "dolphin": 2.19,
+    "people": 0.23,
+    "cards": 0.28,
+    "total": 17.38
+   }
+  },
+  {
+   "restarting_at": 716.94,
+   "restarting_clock": "23:04:30.67",
+   "up_at": 731.44,
+   "up_clock": "23:04:45.17",
+   "restarting_to_up_s": 14.5,
+   "all_loaded_at": 734.22,
+   "all_loaded_clock": "23:04:47.95",
+   "up_to_all_loaded_s": 2.78,
+   "restarting_to_all_loaded_s": 17.28,
+   "load_s": {
+    "base": 10.58,
+    "dolphin": 2.31,
+    "people": 0.23,
+    "cards": 0.28,
+    "total": 13.41
+   }
+  },
+  {
+   "restarting_at": 752.89,
+   "restarting_clock": "23:05:06.63"
+  }
+ ],
+ "poll_errors": 0,
+ "events": [
+  {
+   "t": 0.0,
+   "clock": "22:52:33.74",
+   "state": null,
+   "loading": null,
+   "load_s": null,
+   "start_s": null,
+   "dolphin": null,
+   "job_where": {},
+   "usb_scan_found_pulled": null,
+   "heartbeat_found_dead": null
+  },
+  {
+   "t": 27.36,
+   "clock": "22:53:01.11",
+   "state": "up",
+   "loading": false,
+   "load_s": {
+    "base": 11.78,
+    "dolphin": 3.69,
+    "people": 0.38,
+    "cards": 0.33,
+    "total": 16.24
+   },
+   "start_s": 12.1,
+   "dolphin": "UGen300",
+   "job_where": {},
+   "usb_scan_found_pulled": 0,
+   "heartbeat_found_dead": 0
+  },
+  {
+   "t": 195.97,
+   "clock": "22:55:49.72",
+   "state": "unplugged",
+   "loading": false,
+   "load_s": {
+    "base": 11.78,
+    "dolphin": 3.69,
+    "people": 0.38,
+    "cards": 0.33,
+    "total": 16.24
+   },
+   "start_s": 12.1,
+   "dolphin": "host CPU",
+   "job_where": {},
+   "usb_scan_found_pulled": 1,
+   "heartbeat_found_dead": 0
+  },
+  {
+   "t": 216.84,
+   "clock": "22:56:10.58",
+   "state": "restarting",
+   "loading": false,
+   "load_s": {
+    "base": 11.78,
+    "dolphin": 3.69,
+    "people": 0.38,
+    "cards": 0.33,
+    "total": 16.24
+   },
+   "start_s": 12.1,
+   "dolphin": "host CPU",
+   "job_where": {},
+   "usb_scan_found_pulled": 1,
+   "heartbeat_found_dead": 0
+  },
+  {
+   "t": 233.31,
+   "clock": "22:56:27.05",
+   "state": "up",
+   "loading": true,
+   "load_s": {
+    "base": 11.49
+   },
+   "start_s": 11.7,
+   "dolphin": "host CPU",
+   "job_where": {},
+   "usb_scan_found_pulled": 1,
+   "heartbeat_found_dead": 0
+  },
+  {
+   "t": 235.91,
+   "clock": "22:56:29.64",
+   "state": "up",
+   "loading": false,
+   "load_s": {
+    "base": 11.49,
+    "dolphin": 2.2,
+    "people": 0.23,
+    "cards": 0.3,
+    "total": 14.22
+   },
+   "start_s": 11.7,
+   "dolphin": "UGen300",
+   "job_where": {},
+   "usb_scan_found_pulled": 1,
+   "heartbeat_found_dead": 0
+  },
+  {
+   "t": 259.25,
+   "clock": "22:56:52.98",
+   "state": "unplugged",
+   "loading": false,
+   "load_s": {
+    "base": 11.49,
+    "dolphin": 2.2,
+    "people": 0.23,
+    "cards": 0.3,
+    "total": 14.22
+   },
+   "start_s": 11.7,
+   "dolphin": "host CPU",
+   "job_where": {},
+   "usb_scan_found_pulled": 2,
+   "heartbeat_found_dead": 0
+  },
+  {
+   "t": 286.12,
+   "clock": "22:57:19.87",
+   "state": "restarting",
+   "loading": false,
+   "load_s": {
+    "base": 11.49,
+    "dolphin": 2.2,
+    "people": 0.23,
+    "cards": 0.3,
+    "total": 14.22
+   },
+   "start_s": 11.7,
+   "dolphin": "host CPU",
+   "job_where": {},
+   "usb_scan_found_pulled": 2,
+   "heartbeat_found_dead": 0
+  },
+  {
+   "t": 301.09,
+   "clock": "22:57:34.84",
+   "state": "up",
+   "loading": true,
+   "load_s": {
+    "base": 11.11
+   },
+   "start_s": 11.3,
+   "dolphin": "host CPU",
+   "job_where": {},
+   "usb_scan_found_pulled": 2,
+   "heartbeat_found_dead": 0
+  },
+  {
+   "t": 303.17,
+   "clock": "22:57:36.91",
+   "state": "up",
+   "loading": true,
+   "load_s": {
+    "base": 11.11,
+    "dolphin": 2.19,
+    "people": 0.24
+   },
+   "start_s": 11.3,
+   "dolphin": "UGen300",
+   "job_where": {},
+   "usb_scan_found_pulled": 2,
+   "heartbeat_found_dead": 0
+  },
+  {
+   "t": 303.7,
+   "clock": "22:57:37.44",
+   "state": "up",
+   "loading": false,
+   "load_s": {
+    "base": 11.11,
+    "dolphin": 2.19,
+    "people": 0.24,
+    "cards": 0.28,
+    "total": 13.81
+   },
+   "start_s": 11.3,
+   "dolphin": "UGen300",
+   "job_where": {},
+   "usb_scan_found_pulled": 2,
+   "heartbeat_found_dead": 0
+  },
+  {
+   "t": 312.55,
+   "clock": "22:57:46.28",
+   "state": "unplugged",
+   "loading": false,
+   "load_s": {
+    "base": 11.11,
+    "dolphin": 2.19,
+    "people": 0.24,
+    "cards": 0.28,
+    "total": 13.81
+   },
+   "start_s": 11.3,
+   "dolphin": "host CPU",
+   "job_where": {},
+   "usb_scan_found_pulled": 3,
+   "heartbeat_found_dead": 0
+  },
+  {
+   "t": 331.26,
+   "clock": "22:58:05.01",
+   "state": "restarting",
+   "loading": false,
+   "load_s": {
+    "base": 11.11,
+    "dolphin": 2.19,
+    "people": 0.24,
+    "cards": 0.28,
+    "total": 13.81
+   },
+   "start_s": 11.3,
+   "dolphin": "host CPU",
+   "job_where": {},
+   "usb_scan_found_pulled": 3,
+   "heartbeat_found_dead": 0
+  },
+  {
+   "t": 346.22,
+   "clock": "22:58:19.96",
+   "state": "up",
+   "loading": true,
+   "load_s": {
+    "base": 10.83
+   },
+   "start_s": 11.2,
+   "dolphin": "host CPU",
+   "job_where": {},
+   "usb_scan_found_pulled": 3,
+   "heartbeat_found_dead": 0
+  },
+  {
+   "t": 348.2,
+   "clock": "22:58:21.94",
+   "state": "up",
+   "loading": true,
+   "load_s": {
+    "base": 10.83,
+    "dolphin": 2.19
+   },
+   "start_s": 11.2,
+   "dolphin": "host CPU",
+   "job_where": {},
+   "usb_scan_found_pulled": 3,
+   "heartbeat_found_dead": 0
+  },
+  {
+   "t": 348.75,
+   "clock": "22:58:22.49",
+   "state": "up",
+   "loading": false,
+   "load_s": {
+    "base": 10.83,
+    "dolphin": 2.19,
+    "people": 0.25,
+    "cards": 0.27,
+    "total": 13.53
+   },
+   "start_s": 11.2,
+   "dolphin": "UGen300",
+   "job_where": {},
+   "usb_scan_found_pulled": 3,
+   "heartbeat_found_dead": 0
+  },
+  {
+   "t": 358.16,
+   "clock": "22:58:31.90",
+   "state": "unplugged",
+   "loading": false,
+   "load_s": {
+    "base": 10.83,
+    "dolphin": 2.19,
+    "people": 0.25,
+    "cards": 0.27,
+    "total": 13.53
+   },
+   "start_s": 11.2,
+   "dolphin": "host CPU",
+   "job_where": {},
+   "usb_scan_found_pulled": 4,
+   "heartbeat_found_dead": 0
+  },
+  {
+   "t": 376.83,
+   "clock": "22:58:50.57",
+   "state": "restarting",
+   "loading": false,
+   "load_s": {
+    "base": 10.83,
+    "dolphin": 2.19,
+    "people": 0.25,
+    "cards": 0.27,
+    "total": 13.53
+   },
+   "start_s": 11.2,
+   "dolphin": "host CPU",
+   "job_where": {},
+   "usb_scan_found_pulled": 4,
+   "heartbeat_found_dead": 0
+  },
+  {
+   "t": 381.01,
+   "clock": "22:58:54.75",
+   "state": "unplugged",
+   "loading": false,
+   "load_s": {
+    "base": 10.83,
+    "dolphin": 2.19,
+    "people": 0.25,
+    "cards": 0.27,
+    "total": 13.53
+   },
+   "start_s": 11.2,
+   "dolphin": "host CPU",
+   "job_where": {},
+   "usb_scan_found_pulled": 4,
+   "heartbeat_found_dead": 0
+  },
+  {
+   "t": 383.11,
+   "clock": "22:58:56.84",
+   "state": "restarting",
+   "loading": false,
+   "load_s": {
+    "base": 10.83,
+    "dolphin": 2.19,
+    "people": 0.25,
+    "cards": 0.27,
+    "total": 13.53
+   },
+   "start_s": 11.2,
+   "dolphin": "host CPU",
+   "job_where": {},
+   "usb_scan_found_pulled": 4,
+   "heartbeat_found_dead": 0
+  },
+  {
+   "t": 393.92,
+   "clock": "22:59:07.66",
+   "state": "up",
+   "loading": true,
+   "load_s": {
+    "base": 10.66
+   },
+   "start_s": 10.9,
+   "dolphin": "host CPU",
+   "job_where": {},
+   "usb_scan_found_pulled": 4,
+   "heartbeat_found_dead": 0
+  },
+  {
+   "t": 396.34,
+   "clock": "22:59:10.08",
+   "state": "up",
+   "loading": true,
+   "load_s": {
+    "base": 10.66,
+    "dolphin": 2.2
+   },
+   "start_s": 10.9,
+   "dolphin": "UGen300",
+   "job_where": {},
+   "usb_scan_found_pulled": 4,
+   "heartbeat_found_dead": 0
+  },
+  {
+   "t": 396.86,
+   "clock": "22:59:10.60",
+   "state": "up",
+   "loading": false,
+   "load_s": {
+    "base": 10.66,
+    "dolphin": 2.2,
+    "people": 0.23,
+    "cards": 0.28,
+    "total": 13.38
+   },
+   "start_s": 10.9,
+   "dolphin": "UGen300",
+   "job_where": {},
+   "usb_scan_found_pulled": 4,
+   "heartbeat_found_dead": 0
+  },
+  {
+   "t": 418.11,
+   "clock": "22:59:31.85",
+   "state": "unplugged",
+   "loading": false,
+   "load_s": {
+    "base": 10.66,
+    "dolphin": 2.2,
+    "people": 0.23,
+    "cards": 0.28,
+    "total": 13.38
+   },
+   "start_s": 10.9,
+   "dolphin": "host CPU",
+   "job_where": {},
+   "usb_scan_found_pulled": 5,
+   "heartbeat_found_dead": 0
+  },
+  {
+   "t": 432.7,
+   "clock": "22:59:46.44",
+   "state": "restarting",
+   "loading": false,
+   "load_s": {
+    "base": 10.66,
+    "dolphin": 2.2,
+    "people": 0.23,
+    "cards": 0.28,
+    "total": 13.38
+   },
+   "start_s": 10.9,
+   "dolphin": "host CPU",
+   "job_where": {},
+   "usb_scan_found_pulled": 5,
+   "heartbeat_found_dead": 0
+  },
+  {
+   "t": 448.76,
+   "clock": "23:00:02.50",
+   "state": "up",
+   "loading": true,
+   "load_s": {
+    "base": 12.01
+   },
+   "start_s": 12.3,
+   "dolphin": "host CPU",
+   "job_where": {},
+   "usb_scan_found_pulled": 5,
+   "heartbeat_found_dead": 0
+  },
+  {
+   "t": 450.84,
+   "clock": "23:00:04.59",
+   "state": "up",
+   "loading": true,
+   "load_s": {
+    "base": 12.01,
+    "dolphin": 2.19
+   },
+   "start_s": 12.3,
+   "dolphin": "UGen300",
+   "job_where": {},
+   "usb_scan_found_pulled": 5,
+   "heartbeat_found_dead": 0
+  },
+  {
+   "t": 451.36,
+   "clock": "23:00:05.10",
+   "state": "up",
+   "loading": false,
+   "load_s": {
+    "base": 12.01,
+    "dolphin": 2.19,
+    "people": 0.23,
+    "cards": 0.28,
+    "total": 14.72
+   },
+   "start_s": 12.3,
+   "dolphin": "UGen300",
+   "job_where": {},
+   "usb_scan_found_pulled": 5,
+   "heartbeat_found_dead": 0
+  },
+  {
+   "t": 461.75,
+   "clock": "23:00:15.49",
+   "state": "unplugged",
+   "loading": false,
+   "load_s": {
+    "base": 12.01,
+    "dolphin": 2.19,
+    "people": 0.23,
+    "cards": 0.28,
+    "total": 14.72
+   },
+   "start_s": 12.3,
+   "dolphin": "host CPU",
+   "job_where": {},
+   "usb_scan_found_pulled": 6,
+   "heartbeat_found_dead": 0
+  },
+  {
+   "t": 478.36,
+   "clock": "23:00:32.10",
+   "state": "restarting",
+   "loading": false,
+   "load_s": {
+    "base": 12.01,
+    "dolphin": 2.19,
+    "people": 0.23,
+    "cards": 0.28,
+    "total": 14.72
+   },
+   "start_s": 12.3,
+   "dolphin": "host CPU",
+   "job_where": {},
+   "usb_scan_found_pulled": 6,
+   "heartbeat_found_dead": 0
+  },
+  {
+   "t": 492.81,
+   "clock": "23:00:46.56",
+   "state": "up",
+   "loading": true,
+   "load_s": {
+    "base": 10.47
+   },
+   "start_s": 10.9,
+   "dolphin": "host CPU",
+   "job_where": {},
+   "usb_scan_found_pulled": 6,
+   "heartbeat_found_dead": 0
+  },
+  {
+   "t": 495.39,
+   "clock": "23:00:49.13",
+   "state": "up",
+   "loading": false,
+   "load_s": {
+    "base": 10.47,
+    "dolphin": 2.2,
+    "people": 0.23,
+    "cards": 0.28,
+    "total": 13.19
+   },
+   "start_s": 10.9,
+   "dolphin": "UGen300",
+   "job_where": {},
+   "usb_scan_found_pulled": 6,
+   "heartbeat_found_dead": 0
+  },
+  {
+   "t": 510.47,
+   "clock": "23:01:04.21",
+   "state": "unplugged",
+   "loading": false,
+   "load_s": {
+    "base": 10.47,
+    "dolphin": 2.2,
+    "people": 0.23,
+    "cards": 0.28,
+    "total": 13.19
+   },
+   "start_s": 10.9,
+   "dolphin": "host CPU",
+   "job_where": {},
+   "usb_scan_found_pulled": 7,
+   "heartbeat_found_dead": 0
+  },
+  {
+   "t": 527.06,
+   "clock": "23:01:20.79",
+   "state": "restarting",
+   "loading": false,
+   "load_s": {
+    "base": 10.47,
+    "dolphin": 2.2,
+    "people": 0.23,
+    "cards": 0.28,
+    "total": 13.19
+   },
+   "start_s": 10.9,
+   "dolphin": "host CPU",
+   "job_where": {},
+   "usb_scan_found_pulled": 7,
+   "heartbeat_found_dead": 0
+  },
+  {
+   "t": 543.05,
+   "clock": "23:01:36.78",
+   "state": "up",
+   "loading": true,
+   "load_s": {
+    "base": 10.83
+   },
+   "start_s": 11.0,
+   "dolphin": "host CPU",
+   "job_where": {},
+   "usb_scan_found_pulled": 7,
+   "heartbeat_found_dead": 0
+  },
+  {
+   "t": 544.78,
+   "clock": "23:01:38.51",
+   "state": "up",
+   "loading": true,
+   "load_s": {
+    "base": 10.83,
+    "dolphin": 2.2
+   },
+   "start_s": 11.0,
+   "dolphin": "UGen300",
+   "job_where": {},
+   "usb_scan_found_pulled": 7,
+   "heartbeat_found_dead": 0
+  },
+  {
+   "t": 545.48,
+   "clock": "23:01:39.23",
+   "state": "up",
+   "loading": false,
+   "load_s": {
+    "base": 10.83,
+    "dolphin": 2.2,
+    "people": 0.23,
+    "cards": 0.28,
+    "total": 13.55
+   },
+   "start_s": 11.0,
+   "dolphin": "UGen300",
+   "job_where": {},
+   "usb_scan_found_pulled": 7,
+   "heartbeat_found_dead": 0
+  },
+  {
+   "t": 574.53,
+   "clock": "23:02:08.27",
+   "state": "unplugged",
+   "loading": false,
+   "load_s": {
+    "base": 10.83,
+    "dolphin": 2.2,
+    "people": 0.23,
+    "cards": 0.28,
+    "total": 13.55
+   },
+   "start_s": 11.0,
+   "dolphin": "host CPU",
+   "job_where": {},
+   "usb_scan_found_pulled": 8,
+   "heartbeat_found_dead": 0
+  },
+  {
+   "t": 601.47,
+   "clock": "23:02:35.21",
+   "state": "restarting",
+   "loading": false,
+   "load_s": {
+    "base": 10.83,
+    "dolphin": 2.2,
+    "people": 0.23,
+    "cards": 0.28,
+    "total": 13.55
+   },
+   "start_s": 11.0,
+   "dolphin": "host CPU",
+   "job_where": {},
+   "usb_scan_found_pulled": 8,
+   "heartbeat_found_dead": 0
+  },
+  {
+   "t": 614.97,
+   "clock": "23:02:48.70",
+   "state": "up",
+   "loading": true,
+   "load_s": {
+    "base": 10.47
+   },
+   "start_s": 10.7,
+   "dolphin": "host CPU",
+   "job_where": {},
+   "usb_scan_found_pulled": 8,
+   "heartbeat_found_dead": 0
+  },
+  {
+   "t": 617.08,
+   "clock": "23:02:50.81",
+   "state": "up",
+   "loading": true,
+   "load_s": {
+    "base": 10.47,
+    "dolphin": 2.2,
+    "people": 0.23
+   },
+   "start_s": 10.7,
+   "dolphin": "UGen300",
+   "job_where": {},
+   "usb_scan_found_pulled": 8,
+   "heartbeat_found_dead": 0
+  },
+  {
+   "t": 617.73,
+   "clock": "23:02:51.47",
+   "state": "up",
+   "loading": false,
+   "load_s": {
+    "base": 10.47,
+    "dolphin": 2.2,
+    "people": 0.23,
+    "cards": 0.28,
+    "total": 13.19
+   },
+   "start_s": 10.7,
+   "dolphin": "UGen300",
+   "job_where": {},
+   "usb_scan_found_pulled": 8,
+   "heartbeat_found_dead": 0
+  },
+  {
+   "t": 638.44,
+   "clock": "23:03:12.17",
+   "state": "unplugged",
+   "loading": false,
+   "load_s": {
+    "base": 10.47,
+    "dolphin": 2.2,
+    "people": 0.23,
+    "cards": 0.28,
+    "total": 13.19
+   },
+   "start_s": 10.7,
+   "dolphin": "host CPU",
+   "job_where": {},
+   "usb_scan_found_pulled": 9,
+   "heartbeat_found_dead": 0
+  },
+  {
+   "t": 652.92,
+   "clock": "23:03:26.66",
+   "state": "restarting",
+   "loading": false,
+   "load_s": {
+    "base": 10.47,
+    "dolphin": 2.2,
+    "people": 0.23,
+    "cards": 0.28,
+    "total": 13.19
+   },
+   "start_s": 10.7,
+   "dolphin": "host CPU",
+   "job_where": {},
+   "usb_scan_found_pulled": 9,
+   "heartbeat_found_dead": 0
+  },
+  {
+   "t": 672.69,
+   "clock": "23:03:46.42",
+   "state": "up",
+   "loading": true,
+   "load_s": {
+    "base": 14.67
+   },
+   "start_s": 14.9,
+   "dolphin": "host CPU",
+   "job_where": {},
+   "usb_scan_found_pulled": 9,
+   "heartbeat_found_dead": 0
+  },
+  {
+   "t": 675.33,
+   "clock": "23:03:49.06",
+   "state": "up",
+   "loading": false,
+   "load_s": {
+    "base": 14.67,
+    "dolphin": 2.19,
+    "people": 0.23,
+    "cards": 0.28,
+    "total": 17.38
+   },
+   "start_s": 14.9,
+   "dolphin": "UGen300",
+   "job_where": {},
+   "usb_scan_found_pulled": 9,
+   "heartbeat_found_dead": 0
+  },
+  {
+   "t": 698.22,
+   "clock": "23:04:11.96",
+   "state": "unplugged",
+   "loading": false,
+   "load_s": {
+    "base": 14.67,
+    "dolphin": 2.19,
+    "people": 0.23,
+    "cards": 0.28,
+    "total": 17.38
+   },
+   "start_s": 14.9,
+   "dolphin": "host CPU",
+   "job_where": {},
+   "usb_scan_found_pulled": 10,
+   "heartbeat_found_dead": 0
+  },
+  {
+   "t": 716.94,
+   "clock": "23:04:30.67",
+   "state": "restarting",
+   "loading": false,
+   "load_s": {
+    "base": 14.67,
+    "dolphin": 2.19,
+    "people": 0.23,
+    "cards": 0.28,
+    "total": 17.38
+   },
+   "start_s": 14.9,
+   "dolphin": "host CPU",
+   "job_where": {},
+   "usb_scan_found_pulled": 10,
+   "heartbeat_found_dead": 0
+  },
+  {
+   "t": 731.44,
+   "clock": "23:04:45.17",
+   "state": "up",
+   "loading": true,
+   "load_s": {
+    "base": 10.58
+   },
+   "start_s": 10.8,
+   "dolphin": "host CPU",
+   "job_where": {},
+   "usb_scan_found_pulled": 10,
+   "heartbeat_found_dead": 0
+  },
+  {
+   "t": 733.51,
+   "clock": "23:04:47.25",
+   "state": "up",
+   "loading": true,
+   "load_s": {
+    "base": 10.58,
+    "dolphin": 2.31,
+    "people": 0.23
+   },
+   "start_s": 10.8,
+   "dolphin": "UGen300",
+   "job_where": {},
+   "usb_scan_found_pulled": 10,
+   "heartbeat_found_dead": 0
+  },
+  {
+   "t": 734.22,
+   "clock": "23:04:47.95",
+   "state": "up",
+   "loading": false,
+   "load_s": {
+    "base": 10.58,
+    "dolphin": 2.31,
+    "people": 0.23,
+    "cards": 0.28,
+    "total": 13.41
+   },
+   "start_s": 10.8,
+   "dolphin": "UGen300",
+   "job_where": {},
+   "usb_scan_found_pulled": 10,
+   "heartbeat_found_dead": 0
+  },
+  {
+   "t": 742.58,
+   "clock": "23:04:56.31",
+   "state": "unplugged",
+   "loading": false,
+   "load_s": {
+    "base": 10.58,
+    "dolphin": 2.31,
+    "people": 0.23,
+    "cards": 0.28,
+    "total": 13.41
+   },
+   "start_s": 10.8,
+   "dolphin": "host CPU",
+   "job_where": {},
+   "usb_scan_found_pulled": 11,
+   "heartbeat_found_dead": 0
+  },
+  {
+   "t": 752.89,
+   "clock": "23:05:06.63",
+   "state": "restarting",
+   "loading": false,
+   "load_s": {
+    "base": 10.58,
+    "dolphin": 2.31,
+    "people": 0.23,
+    "cards": 0.28,
+    "total": 13.41
+   },
+   "start_s": 10.8,
+   "dolphin": "host CPU",
+   "job_where": {},
+   "usb_scan_found_pulled": 11,
+   "heartbeat_found_dead": 0
+  }
+ ]
+}

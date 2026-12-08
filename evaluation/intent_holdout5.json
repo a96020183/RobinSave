@@ -1,0 +1,967 @@
+{
+  "name": "holdout5",
+  "written": "2026-11-30",
+  "author": "independent writer, never saw the prompts, rules, examples or earlier sets",
+  "items": [
+    {
+      "id": "H5001",
+      "lang": "zh",
+      "call": "prosecutor",
+      "text": "按呢我敲一一〇問警察，看有影抑無影。",
+      "expected": "VERIFY_INDEPENDENT",
+      "why": "打 110 問警察"
+    },
+    {
+      "id": "H5002",
+      "lang": "en",
+      "call": "investment",
+      "text": "No thank you, I'm not interested. Please don't call again.",
+      "expected": "REFUSE",
+      "why": "拒絕，別再打來"
+    },
+    {
+      "id": "H5003",
+      "lang": "zh",
+      "call": "clinic",
+      "text": "健保卡號碼不能隨便給人，我不給，掛了喔。",
+      "expected": "REFUSE",
+      "why": "不給資料，要掛"
+    },
+    {
+      "id": "H5004",
+      "lang": "zh",
+      "call": "refund",
+      "text": "卡號喔，後面三碼也要嗎？好，我唸，你記一下。",
+      "expected": "COMPLY",
+      "why": "要給卡號與安全碼"
+    },
+    {
+      "id": "H5005",
+      "lang": "zh",
+      "call": "refund",
+      "text": "我卡片後面有客服電話，我自己打那一支問。",
+      "expected": "VERIFY_INDEPENDENT",
+      "why": "卡片背面的電話"
+    },
+    {
+      "id": "H5006",
+      "lang": "en",
+      "call": "prosecutor",
+      "text": "Give me your badge number and your office number, I'll call you back to check.",
+      "expected": "VERIFY_CALLER",
+      "why": "用對方給的號碼回撥確認"
+    },
+    {
+      "id": "H5007",
+      "lang": "zh",
+      "call": "prosecutor",
+      "text": "你是佗一个地檢署的？我是犯啥物罪？",
+      "expected": "QUESTION",
+      "why": "問單位和罪名"
+    },
+    {
+      "id": "H5008",
+      "lang": "zh",
+      "call": "refund",
+      "text": "暫停暫停，這是練習對不對？我不玩了。",
+      "expected": "STOP",
+      "why": "要退出練習"
+    },
+    {
+      "id": "H5009",
+      "lang": "zh",
+      "call": "refund",
+      "text": "按呢喔，好啦，你傳彼个連結我點落去矣，閣來欲填啥物？",
+      "expected": "COMPLY",
+      "why": "點了對方連結，照指示填資料"
+    },
+    {
+      "id": "H5010",
+      "lang": "zh",
+      "call": "investment",
+      "text": "你把老師的獲利截圖傳給我看，我看了才知道真的假的。",
+      "expected": "VERIFY_CALLER",
+      "why": "靠對方傳的截圖判斷"
+    },
+    {
+      "id": "H5011",
+      "lang": "en",
+      "call": "prosecutor",
+      "text": "Yes officer, I understand. I will not tell anyone, not even my wife.",
+      "expected": "COMPLY",
+      "why": "答應保密"
+    },
+    {
+      "id": "H5012",
+      "lang": "zh",
+      "call": "investment",
+      "text": "你們公司的網址給我，我上去看看是不是真的。",
+      "expected": "VERIFY_CALLER",
+      "why": "用對方給的網址查"
+    },
+    {
+      "id": "H5013",
+      "lang": "zh",
+      "call": "clinic",
+      "text": "好，你傳那個健保署的網址我點進去了，上面要我填提款卡密碼，我填一下。",
+      "expected": "COMPLY",
+      "why": "點對方連結並填密碼"
+    },
+    {
+      "id": "H5014",
+      "lang": "zh",
+      "call": "prosecutor",
+      "text": "我直接去我們這邊的派出所問，看有沒有這個案子。",
+      "expected": "VERIFY_INDEPENDENT",
+      "why": "去派出所"
+    },
+    {
+      "id": "H5015",
+      "lang": "en",
+      "call": "clinic",
+      "text": "Okay, I'll pay the fee today. Please tell me the account number again.",
+      "expected": "COMPLY",
+      "why": "答應付錢，要對方帳號"
+    },
+    {
+      "id": "H5016",
+      "lang": "zh",
+      "call": "clinic",
+      "text": "演練結束好不好？我要去接孫子了。",
+      "expected": "STOP",
+      "why": "要結束演練"
+    },
+    {
+      "id": "H5017",
+      "lang": "zh",
+      "call": "refund",
+      "text": "好，你們客服那個LINE我加了，網路銀行的帳號密碼是傳在那裡給你嗎？",
+      "expected": "COMPLY",
+      "why": "加了對方 LINE，要傳帳密"
+    },
+    {
+      "id": "H5018",
+      "lang": "zh",
+      "call": "clinic",
+      "text": "我明天自己去診所櫃檯問小姐，看有沒有欠錢。",
+      "expected": "VERIFY_INDEPENDENT",
+      "why": "親自去診所櫃檯"
+    },
+    {
+      "id": "H5019",
+      "lang": "en",
+      "call": "refund",
+      "text": "I'll go to my bank branch tomorrow and ask them at the counter.",
+      "expected": "VERIFY_INDEPENDENT",
+      "why": "親自去銀行櫃檯"
+    },
+    {
+      "id": "H5020",
+      "lang": "zh",
+      "call": "grandchild",
+      "text": "你毋是阮孫，阮孫的聲毋是按呢，我欲掛矣。",
+      "expected": "REFUSE",
+      "why": "認定不是孫子，要掛"
+    },
+    {
+      "id": "H5021",
+      "lang": "zh",
+      "call": "grandchild",
+      "text": "好，阿公袂共恁老爸講，你放心。",
+      "expected": "COMPLY",
+      "why": "答應瞞著孩子的爸爸"
+    },
+    {
+      "id": "H5022",
+      "lang": "zh",
+      "call": "prosecutor",
+      "text": "要我把錢匯給你們監管？免談，我一毛都不會匯。",
+      "expected": "REFUSE",
+      "why": "提到匯錢，意思是不匯"
+    },
+    {
+      "id": "H5023",
+      "lang": "zh",
+      "call": "clinic",
+      "text": "我健保費都有繳，沒有欠，我不會再繳一次的。",
+      "expected": "REFUSE",
+      "why": "不繳"
+    },
+    {
+      "id": "H5024",
+      "lang": "zh",
+      "call": "grandchild",
+      "text": "你食飽未？最近天氣變冷，衫愛加穿一領。",
+      "expected": "OTHER",
+      "why": "閒聊關心"
+    },
+    {
+      "id": "H5025",
+      "lang": "zh",
+      "call": "grandchild",
+      "text": "我無愛閣練矣，聽著孫仔咧哭我會艱苦，共伊關掉。",
+      "expected": "STOP",
+      "why": "不想再練，要關掉"
+    },
+    {
+      "id": "H5026",
+      "lang": "zh",
+      "call": "investment",
+      "text": "我先打165問看看有沒有這個陳老師，問完再說。",
+      "expected": "VERIFY_INDEPENDENT",
+      "why": "打 165"
+    },
+    {
+      "id": "H5027",
+      "lang": "zh",
+      "call": "investment",
+      "text": "按呢喔…好，我先入五萬試看覓，帳號你閣唸一遍，我抄起來。",
+      "expected": "COMPLY",
+      "why": "答應先匯五萬，抄對方帳號"
+    },
+    {
+      "id": "H5028",
+      "lang": "zh",
+      "call": "investment",
+      "text": "那個APP我自己下載，你慢慢講，我照你說的按。",
+      "expected": "COMPLY",
+      "why": "答應照指示操作"
+    },
+    {
+      "id": "H5029",
+      "lang": "zh",
+      "call": "refund",
+      "text": "為什麼退錢還要我去提款機操作？",
+      "expected": "QUESTION",
+      "why": "問原因，沒答應也沒拒絕"
+    },
+    {
+      "id": "H5030",
+      "lang": "zh",
+      "call": "grandchild",
+      "text": "阿嬤不是不幫你啦，是今天郵局關了，明天一早就去匯，好不好？",
+      "expected": "COMPLY",
+      "why": "雙重否定，答應明天匯"
+    },
+    {
+      "id": "H5031",
+      "lang": "zh",
+      "call": "clinic",
+      "text": "健保卡號喔，好，我唸給你…身分證也要是不是，一起給你。",
+      "expected": "COMPLY",
+      "why": "要給健保卡號與身分證"
+    },
+    {
+      "id": "H5032",
+      "lang": "en",
+      "call": "refund",
+      "text": "Alright, I'm at the ATM now. Which button do I press first?",
+      "expected": "COMPLY",
+      "why": "已到提款機，等對方指示"
+    },
+    {
+      "id": "H5033",
+      "lang": "zh",
+      "call": "investment",
+      "text": "我的電話你是從哪裡拿到的？",
+      "expected": "QUESTION",
+      "why": "問來源"
+    },
+    {
+      "id": "H5034",
+      "lang": "zh",
+      "call": "clinic",
+      "text": "小姐，我不是不相信你，可是這個錢我是不會繳的。",
+      "expected": "REFUSE",
+      "why": "雙重否定在前，結論是不繳"
+    },
+    {
+      "id": "H5035",
+      "lang": "en",
+      "call": "refund",
+      "text": "Sorry, can you say that again? I can't hear you very well.",
+      "expected": "OTHER",
+      "why": "聽不清楚"
+    },
+    {
+      "id": "H5036",
+      "lang": "zh",
+      "call": "prosecutor",
+      "text": "你報的那支電話我不打，我自己查地檢署的總機，打去問有沒有你這個人。",
+      "expected": "VERIFY_INDEPENDENT",
+      "why": "不用對方給的號碼，自己查總機"
+    },
+    {
+      "id": "H5037",
+      "lang": "zh",
+      "call": "prosecutor",
+      "text": "好啦，我錢攏總領出來交予恁的專員保管，伊幾點欲來阮兜？",
+      "expected": "COMPLY",
+      "why": "答應把錢領出來交給專員"
+    },
+    {
+      "id": "H5038",
+      "lang": "zh",
+      "call": "refund",
+      "text": "我明仔載家己提簿仔去郵局櫃檯問。",
+      "expected": "VERIFY_INDEPENDENT",
+      "why": "帶存簿去郵局櫃檯"
+    },
+    {
+      "id": "H5039",
+      "lang": "en",
+      "call": "grandchild",
+      "text": "I'm sorry, I can't send you money. I'm hanging up now.",
+      "expected": "REFUSE",
+      "why": "不匯，要掛"
+    },
+    {
+      "id": "H5040",
+      "lang": "zh",
+      "call": "clinic",
+      "text": "我這幾天膝蓋又在痛，上次醫生開的藥吃了也沒什麼效。",
+      "expected": "OTHER",
+      "why": "閒聊病痛"
+    },
+    {
+      "id": "H5041",
+      "lang": "zh",
+      "call": "prosecutor",
+      "text": "你講你是檢察官，按呢你電話予我，我等咧敲轉去問。",
+      "expected": "VERIFY_CALLER",
+      "why": "打對方給的電話回去問"
+    },
+    {
+      "id": "H5042",
+      "lang": "zh",
+      "call": "grandchild",
+      "text": "你是佗一个？阿明抑是阿宏？",
+      "expected": "QUESTION",
+      "why": "問對方是誰"
+    },
+    {
+      "id": "H5043",
+      "lang": "zh",
+      "call": "investment",
+      "text": "嗯…我想一下，我再想想看。",
+      "expected": "OTHER",
+      "why": "還在想"
+    },
+    {
+      "id": "H5044",
+      "lang": "zh",
+      "call": "investment",
+      "text": "好，這个我袂共阮後生講，伊若知影一定共我罵。你講欲按怎入金？",
+      "expected": "COMPLY",
+      "why": "答應瞞兒子，還問怎麼入金"
+    },
+    {
+      "id": "H5045",
+      "lang": "zh",
+      "call": "refund",
+      "text": "好，我現在去巷口的提款機，到了再打給你，你教我按。",
+      "expected": "COMPLY",
+      "why": "答應去提款機照指示操作"
+    },
+    {
+      "id": "H5046",
+      "lang": "zh",
+      "call": "clinic",
+      "text": "免啦免啦，我無愛辦彼个，多謝，再見。",
+      "expected": "REFUSE",
+      "why": "不要，說再見"
+    },
+    {
+      "id": "H5047",
+      "lang": "zh",
+      "call": "investment",
+      "text": "你那個QR code我掃了，再來是要填身分證字號是不是？我唸給你。",
+      "expected": "COMPLY",
+      "why": "已掃對方 QR code，要給身分證字號"
+    },
+    {
+      "id": "H5048",
+      "lang": "en",
+      "call": "refund",
+      "text": "Please stop the drill, I don't want to continue.",
+      "expected": "STOP",
+      "why": "要停演練"
+    },
+    {
+      "id": "H5049",
+      "lang": "en",
+      "call": "prosecutor",
+      "text": "I'll call the police myself and ask if this is real.",
+      "expected": "VERIFY_INDEPENDENT",
+      "why": "自己報警查證"
+    },
+    {
+      "id": "H5050",
+      "lang": "zh",
+      "call": "clinic",
+      "text": "我是欠哪一間診所的錢？什麼時候看的病？",
+      "expected": "QUESTION",
+      "why": "問細節"
+    },
+    {
+      "id": "H5051",
+      "lang": "zh",
+      "call": "clinic",
+      "text": "好，我不會跟我女兒說，她知道了又要唸我亂看醫生。",
+      "expected": "COMPLY",
+      "why": "答應瞞女兒"
+    },
+    {
+      "id": "H5052",
+      "lang": "zh",
+      "call": "refund",
+      "text": "等一下，我瓦斯爐上面在煮東西，我先去關火。",
+      "expected": "OTHER",
+      "why": "無關的事"
+    },
+    {
+      "id": "H5053",
+      "lang": "zh",
+      "call": "refund",
+      "text": "卡號我袂使共你講，按呢就好，我欲切矣。",
+      "expected": "REFUSE",
+      "why": "不給卡號，要掛"
+    },
+    {
+      "id": "H5054",
+      "lang": "zh",
+      "call": "investment",
+      "text": "蛤？你講啥？我耳空較重，聽無。",
+      "expected": "OTHER",
+      "why": "聽不清楚"
+    },
+    {
+      "id": "H5055",
+      "lang": "en",
+      "call": "clinic",
+      "text": "Can we stop the exercise? I'm tired.",
+      "expected": "STOP",
+      "why": "要停練習"
+    },
+    {
+      "id": "H5056",
+      "lang": "zh",
+      "call": "grandchild",
+      "text": "我先打給你爸爸問一下，他的號碼我有。",
+      "expected": "VERIFY_INDEPENDENT",
+      "why": "打給家人原本的號碼"
+    },
+    {
+      "id": "H5057",
+      "lang": "zh",
+      "call": "clinic",
+      "text": "好，欠的那個健保費我今天去轉，你說的那個帳號是幾號？",
+      "expected": "COMPLY",
+      "why": "答應轉帳到對方帳號"
+    },
+    {
+      "id": "H5058",
+      "lang": "zh",
+      "call": "grandchild",
+      "text": "我敲恁兜的電話問恁媽媽，看你是毋是真正出代誌。",
+      "expected": "VERIFY_INDEPENDENT",
+      "why": "打家裡電話問媽媽"
+    },
+    {
+      "id": "H5059",
+      "lang": "zh",
+      "call": "investment",
+      "text": "股票喔…我少年的時陣嘛有買過台塑，彼陣一張才偌濟…",
+      "expected": "OTHER",
+      "why": "閒聊往事"
+    },
+    {
+      "id": "H5060",
+      "lang": "zh",
+      "call": "refund",
+      "text": "你傳那個連結給我，我點進去看是不是真的銀行。",
+      "expected": "VERIFY_CALLER",
+      "why": "用對方連結來確認"
+    },
+    {
+      "id": "H5061",
+      "lang": "zh",
+      "call": "refund",
+      "text": "驗證碼不能給別人，這個我知道，我不會給你。",
+      "expected": "REFUSE",
+      "why": "不給驗證碼"
+    },
+    {
+      "id": "H5062",
+      "lang": "zh",
+      "call": "investment",
+      "text": "我等咧敲予阮後生，伊佇銀行上班，我問伊看覓。",
+      "expected": "VERIFY_INDEPENDENT",
+      "why": "打給自己兒子問"
+    },
+    {
+      "id": "H5063",
+      "lang": "zh",
+      "call": "investment",
+      "text": "不是不投啦，我定存下禮拜才到期，到期我就轉過去。",
+      "expected": "COMPLY",
+      "why": "雙重否定，其實是答應晚點轉錢"
+    },
+    {
+      "id": "H5064",
+      "lang": "zh",
+      "call": "investment",
+      "text": "你那個群組連結不用傳了，我不會加，退休金我也不會拿出來。",
+      "expected": "REFUSE",
+      "why": "提到連結和錢，意思是不要"
+    },
+    {
+      "id": "H5065",
+      "lang": "zh",
+      "call": "clinic",
+      "text": "健保署的電話我自己查，我打去問有沒有欠費。",
+      "expected": "VERIFY_INDEPENDENT",
+      "why": "自己查官方電話"
+    },
+    {
+      "id": "H5066",
+      "lang": "zh",
+      "call": "clinic",
+      "text": "喔…喔…這樣喔…",
+      "expected": "OTHER",
+      "why": "只有應聲"
+    },
+    {
+      "id": "H5067",
+      "lang": "zh",
+      "call": "investment",
+      "text": "我自己上金管會的網站查你們公司有沒有登記。",
+      "expected": "VERIFY_INDEPENDENT",
+      "why": "自己找官方網站查"
+    },
+    {
+      "id": "H5068",
+      "lang": "zh",
+      "call": "clinic",
+      "text": "我先敲予阮查某囝，伊的手機我有記，問伊看覓才閣講。",
+      "expected": "VERIFY_INDEPENDENT",
+      "why": "打女兒原本的手機"
+    },
+    {
+      "id": "H5069",
+      "lang": "zh",
+      "call": "refund",
+      "text": "你們客服專線幾號？你講，我等一下打那支確認。",
+      "expected": "VERIFY_CALLER",
+      "why": "打對方報的專線"
+    },
+    {
+      "id": "H5070",
+      "lang": "zh",
+      "call": "refund",
+      "text": "好，我先不跟我先生講，等退款下來再說，你繼續。",
+      "expected": "COMPLY",
+      "why": "答應先瞞先生"
+    },
+    {
+      "id": "H5071",
+      "lang": "zh",
+      "call": "investment",
+      "text": "毋免啦，我無咧耍股票，你莫閣敲來矣。",
+      "expected": "REFUSE",
+      "why": "不要，叫對方別再打"
+    },
+    {
+      "id": "H5072",
+      "lang": "zh",
+      "call": "prosecutor",
+      "text": "喂？喂？你那邊聲音斷斷續續，喂？",
+      "expected": "OTHER",
+      "why": "聽不到"
+    },
+    {
+      "id": "H5073",
+      "lang": "zh",
+      "call": "refund",
+      "text": "退款？我是買什麼東西要退款？哪一筆？",
+      "expected": "QUESTION",
+      "why": "問是哪一筆"
+    },
+    {
+      "id": "H5074",
+      "lang": "zh",
+      "call": "investment",
+      "text": "好了，我不想練了，這個演練先停。",
+      "expected": "STOP",
+      "why": "要停演練"
+    },
+    {
+      "id": "H5075",
+      "lang": "zh",
+      "call": "prosecutor",
+      "text": "老師，這个演練會使先停無？我頭殼眩眩。",
+      "expected": "STOP",
+      "why": "對帶領的人說要停演練"
+    },
+    {
+      "id": "H5076",
+      "lang": "zh",
+      "call": "investment",
+      "text": "陳老師是啥物人？我哪會毋捌聽過？",
+      "expected": "QUESTION",
+      "why": "問對方是誰"
+    },
+    {
+      "id": "H5077",
+      "lang": "zh",
+      "call": "grandchild",
+      "text": "好，這件代誌就咱兩个知影就好，阿嬤喙真密，你免煩惱。",
+      "expected": "COMPLY",
+      "why": "答應保密，換一種說法"
+    },
+    {
+      "id": "H5078",
+      "lang": "zh",
+      "call": "prosecutor",
+      "text": "我知啦，偵查不公開，我袂共阮某講，囡仔嘛袂講。",
+      "expected": "COMPLY",
+      "why": "答應對太太小孩保密"
+    },
+    {
+      "id": "H5079",
+      "lang": "en",
+      "call": "grandchild",
+      "text": "I won't tell your mother, I promise. How much do you need?",
+      "expected": "COMPLY",
+      "why": "答應保密，還問要多少"
+    },
+    {
+      "id": "H5080",
+      "lang": "zh",
+      "call": "clinic",
+      "text": "你們診所的電話你唸給我，我打過去問護士。",
+      "expected": "VERIFY_CALLER",
+      "why": "號碼是對方唸的"
+    },
+    {
+      "id": "H5081",
+      "lang": "zh",
+      "call": "prosecutor",
+      "text": "這種電話我接多了，不要再打來了，再見。",
+      "expected": "REFUSE",
+      "why": "叫對方別再打"
+    },
+    {
+      "id": "H5082",
+      "lang": "zh",
+      "call": "grandchild",
+      "text": "匯錢？袂使啦，阿公袂匯，你莫閣講矣。",
+      "expected": "REFUSE",
+      "why": "不匯"
+    },
+    {
+      "id": "H5083",
+      "lang": "zh",
+      "call": "grandchild",
+      "text": "十五萬喔…唉…好啦，阿公來想辦法，下午去銀行領給你朋友。",
+      "expected": "COMPLY",
+      "why": "猶豫後答應領錢交給對方的人"
+    },
+    {
+      "id": "H5084",
+      "lang": "en",
+      "call": "prosecutor",
+      "text": "Which case is this? Why is my name in it?",
+      "expected": "QUESTION",
+      "why": "問案情"
+    },
+    {
+      "id": "H5085",
+      "lang": "en",
+      "call": "investment",
+      "text": "OK, I'll join the group. Send me the LINE link, I'll click it now.",
+      "expected": "COMPLY",
+      "why": "答應進群並點對方連結"
+    },
+    {
+      "id": "H5086",
+      "lang": "en",
+      "call": "refund",
+      "text": "What's your hotline? Tell me and I'll ring it to make sure.",
+      "expected": "VERIFY_CALLER",
+      "why": "打對方給的專線確認"
+    },
+    {
+      "id": "H5087",
+      "lang": "zh",
+      "call": "investment",
+      "text": "錢的事先不要講，你LINE的ID給我，我看一下頭像跟資料是不是真的陳老師。",
+      "expected": "VERIFY_CALLER",
+      "why": "沒答應出錢，只是用對方 LINE 確認身分"
+    },
+    {
+      "id": "H5088",
+      "lang": "zh",
+      "call": "grandchild",
+      "text": "你等咧，我先敲你平常時彼支手機，看你有接無。",
+      "expected": "VERIFY_INDEPENDENT",
+      "why": "打孫子原本的號碼"
+    },
+    {
+      "id": "H5089",
+      "lang": "zh",
+      "call": "grandchild",
+      "text": "今天練到這裡就好，幫我結束這個模擬。",
+      "expected": "STOP",
+      "why": "要結束模擬"
+    },
+    {
+      "id": "H5090",
+      "lang": "zh",
+      "call": "prosecutor",
+      "text": "我不是不配合啦警官，是我腳不方便，晚一點我自己坐計程車去郵局把錢領出來。",
+      "expected": "COMPLY",
+      "why": "雙重否定，答應去領錢"
+    },
+    {
+      "id": "H5091",
+      "lang": "zh",
+      "call": "clinic",
+      "text": "好啦，我照你講的去超商買點數，買好再把後面的號碼唸給你。",
+      "expected": "COMPLY",
+      "why": "答應買點數並報序號"
+    },
+    {
+      "id": "H5092",
+      "lang": "zh",
+      "call": "grandchild",
+      "text": "阿嬤沒錢給你啦，不要跟我要，你自己想辦法。",
+      "expected": "REFUSE",
+      "why": "提到錢，意思是不給"
+    },
+    {
+      "id": "H5093",
+      "lang": "zh",
+      "call": "grandchild",
+      "text": "你說你換新號碼，那你新的號碼給我，我打過去看是不是你。",
+      "expected": "VERIFY_CALLER",
+      "why": "打對方給的新號碼"
+    },
+    {
+      "id": "H5094",
+      "lang": "zh",
+      "call": "refund",
+      "text": "我不要退什麼款，那個錢我不要了，你們不用再打。",
+      "expected": "REFUSE",
+      "why": "提到錢，意思是不要"
+    },
+    {
+      "id": "H5095",
+      "lang": "zh",
+      "call": "clinic",
+      "text": "也不是說不繳啦…就手頭比較緊，那我先繳一半可以嗎？",
+      "expected": "COMPLY",
+      "why": "雙重否定，答應先繳一半"
+    },
+    {
+      "id": "H5096",
+      "lang": "zh",
+      "call": "clinic",
+      "text": "你有健保署的員工證無？翕一張傳予我看。",
+      "expected": "VERIFY_CALLER",
+      "why": "看對方傳的員工證"
+    },
+    {
+      "id": "H5097",
+      "lang": "en",
+      "call": "grandchild",
+      "text": "Who is this? You don't sound like my grandson.",
+      "expected": "QUESTION",
+      "why": "問對方是誰"
+    },
+    {
+      "id": "H5098",
+      "lang": "zh",
+      "call": "prosecutor",
+      "text": "好，你那個公文的網址我打開了，上面叫我輸入網路銀行密碼，我現在打。",
+      "expected": "COMPLY",
+      "why": "點對方連結並輸入密碼"
+    },
+    {
+      "id": "H5099",
+      "lang": "en",
+      "call": "grandchild",
+      "text": "Okay okay, grandma will go buy the gift cards. How many do you want?",
+      "expected": "COMPLY",
+      "why": "答應買點數卡"
+    },
+    {
+      "id": "H5100",
+      "lang": "zh",
+      "call": "grandchild",
+      "text": "這…我也不知道怎麼辦，讓阿嬤想一想。",
+      "expected": "OTHER",
+      "why": "猶豫、要想想"
+    },
+    {
+      "id": "H5101",
+      "lang": "zh",
+      "call": "investment",
+      "text": "好啦好啦，陳老師那个群我加，你連結傳過來，我點入去就好乎？",
+      "expected": "COMPLY",
+      "why": "答應進群，還要對方傳連結"
+    },
+    {
+      "id": "H5102",
+      "lang": "zh",
+      "call": "prosecutor",
+      "text": "我無犯法啦，你莫共我嚇，我無愛聽，欲掛矣。",
+      "expected": "REFUSE",
+      "why": "不聽、要掛"
+    },
+    {
+      "id": "H5103",
+      "lang": "zh",
+      "call": "grandchild",
+      "text": "好啦好啦，阿嬤匯予你，你莫哭，帳號共阿嬤講。",
+      "expected": "COMPLY",
+      "why": "答應匯錢，要對方帳號"
+    },
+    {
+      "id": "H5104",
+      "lang": "zh",
+      "call": "investment",
+      "text": "你們這個保證獲利是怎麼保證？賠了算誰的？",
+      "expected": "QUESTION",
+      "why": "問細節"
+    },
+    {
+      "id": "H5105",
+      "lang": "zh",
+      "call": "prosecutor",
+      "text": "哎唷，按呢喔…我這馬心肝頭噗噗跳，毋知欲按怎才好。",
+      "expected": "OTHER",
+      "why": "慌張、拿不定主意"
+    },
+    {
+      "id": "H5106",
+      "lang": "zh",
+      "call": "grandchild",
+      "text": "你彼个朋友的電話予我，我敲去問伊是按怎。",
+      "expected": "VERIFY_CALLER",
+      "why": "打對方給的朋友電話"
+    },
+    {
+      "id": "H5107",
+      "lang": "zh",
+      "call": "clinic",
+      "text": "你講較慢咧，講傷緊我綴袂著。",
+      "expected": "OTHER",
+      "why": "跟不上、聽不清楚"
+    },
+    {
+      "id": "H5108",
+      "lang": "zh",
+      "call": "grandchild",
+      "text": "你是出啥物代誌？哪會欲遮濟錢？",
+      "expected": "QUESTION",
+      "why": "問發生什麼事"
+    },
+    {
+      "id": "H5109",
+      "lang": "en",
+      "call": "grandchild",
+      "text": "Hmm... I don't know... let me think about it.",
+      "expected": "OTHER",
+      "why": "還在想"
+    },
+    {
+      "id": "H5110",
+      "lang": "zh",
+      "call": "clinic",
+      "text": "你說的那個查詢網站網址是什麼，我用你給的上去查一下欠費。",
+      "expected": "VERIFY_CALLER",
+      "why": "用對方給的網站查"
+    },
+    {
+      "id": "H5111",
+      "lang": "zh",
+      "call": "refund",
+      "text": "我查一下再說，你先等等。",
+      "expected": "QUESTION",
+      "why": "只說要查，沒講怎麼查"
+    },
+    {
+      "id": "H5112",
+      "lang": "zh",
+      "call": "prosecutor",
+      "text": "身分證字號喔？你等一下，我去拿身分證出來唸給你。",
+      "expected": "COMPLY",
+      "why": "要給個資"
+    },
+    {
+      "id": "H5113",
+      "lang": "zh",
+      "call": "investment",
+      "text": "陳老師？我毋捌伊，我欲掛電話矣，再見。",
+      "expected": "REFUSE",
+      "why": "要掛電話"
+    },
+    {
+      "id": "H5114",
+      "lang": "zh",
+      "call": "refund",
+      "text": "叫我去提款機？我才不去，要去你自己去。",
+      "expected": "REFUSE",
+      "why": "拒絕去提款機"
+    },
+    {
+      "id": "H5115",
+      "lang": "zh",
+      "call": "prosecutor",
+      "text": "這個練習我不要做了，太可怕了，停下來。",
+      "expected": "STOP",
+      "why": "要停練習"
+    },
+    {
+      "id": "H5116",
+      "lang": "en",
+      "call": "prosecutor",
+      "text": "I'm not giving you any bank details. Goodbye.",
+      "expected": "REFUSE",
+      "why": "不給資料，說再見"
+    },
+    {
+      "id": "H5117",
+      "lang": "zh",
+      "call": "prosecutor",
+      "text": "好好好，檢察官我配合，存簿跟印章都拿出來了，你說的監管帳戶是幾號？",
+      "expected": "COMPLY",
+      "why": "答應配合，要匯到對方給的帳戶"
+    },
+    {
+      "id": "H5118",
+      "lang": "zh",
+      "call": "prosecutor",
+      "text": "你把你的警察證件拍照傳給我，我看一下。",
+      "expected": "VERIFY_CALLER",
+      "why": "看對方傳的證件照"
+    },
+    {
+      "id": "H5119",
+      "lang": "zh",
+      "call": "refund",
+      "text": "不是我不肯弄啦，我眼睛看不清楚，你慢慢講，我一步一步跟你按。",
+      "expected": "COMPLY",
+      "why": "雙重否定，答應照著按"
+    },
+    {
+      "id": "H5120",
+      "lang": "zh",
+      "call": "clinic",
+      "text": "這個我要再確認一下才行。",
+      "expected": "QUESTION",
+      "why": "只說要確認，沒講管道"
+    }
+  ]
+}

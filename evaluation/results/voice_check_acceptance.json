@@ -1,7 +1,7 @@
 {
-  "date": "2026-10-07 15:45",
+  "date": "2026-11-23 12:18",
   "kind": "automated check with synthetic voices; not older adults",
-  "summary": "共 1 位、6 句：錯字率 Base 0.0%，Small 0.0%；意圖判讀正確 6/6。",
+  "summary": "已經念完 1 位，錄了 6 句。",
   "csv_columns": [
     "code",
     "age",
@@ -11,12 +11,20 @@
     "expected",
     "cer_base",
     "cer_small",
+    "cer_paraformer",
     "ms_base",
     "ms_small",
+    "ms_paraformer",
     "intent_got",
     "intent_ok",
     "skipped",
-    "error"
+    "error",
+    "recorded",
+    "text_base",
+    "text_small",
+    "text_paraformer"
   ],
+  "saved_to_kit_folder": true,
+  "recordings": 6,
   "passed": true
 }

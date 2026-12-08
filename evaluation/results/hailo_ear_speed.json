@@ -1,0 +1,142 @@
+{
+  "meta": {
+    "date": "2026-12-01 12:01:45 +0800",
+    "kind": "measured on this host with the UGen300 plugged in; not an estimate",
+    "host_model": "ASUSTeK COMPUTER INC. UX310UQK | Intel(R) Core(TM) i7-7500U CPU @ 2.70GHz | 11.9 GB RAM",
+    "host_note": "ASUS UX310UQ notebook (i7-7500U), weaker than the kit's Intel N150 box: host CPU numbers are for this notebook",
+    "os": "Windows-10-10.0.19045-SP0",
+    "python": "3.10.11",
+    "hailort_python": "5.3.2",
+    "hailortcli_version": "HailoRT-CLI version 5.3.2",
+    "usb_bridge_fw_update_log": "[20:31:05] Device: name=UGen300 USB AI Accelerator (Hailo-10H) ID=USB\\VID_0B05&PID_1D6F\\HRT-USB-001 current_fw=1.11.11 available_fw=1.11.11"
+  },
+  "what": "71 Mandarin clips, each ear once per thread count; nothing else running",
+  "clip_seconds": {
+    "n": 71,
+    "median": 3.301,
+    "p95": 4.67,
+    "max": 5.435
+  },
+  "runs": [
+    {
+      "ear": "paraformer",
+      "threads": 2,
+      "load_s": 4.2,
+      "rss_added_mb": 289,
+      "model": "Paraformer-zh · int8 (host)",
+      "reply_s": {
+        "n": 71,
+        "median": 0.234,
+        "p95": 0.344,
+        "max": 0.392
+      },
+      "seconds_per_audio_second": 0.072,
+      "host_cpu": {
+        "mean_pct": 76.8,
+        "peak_pct": 100.0
+      },
+      "mandarin_cer": 0.0668,
+      "clips": 71
+    },
+    {
+      "ear": "paraformer",
+      "threads": 4,
+      "load_s": 3.0,
+      "rss_added_mb": 268,
+      "model": "Paraformer-zh · int8 (host)",
+      "reply_s": {
+        "n": 71,
+        "median": 0.151,
+        "p95": 0.221,
+        "max": 0.293
+      },
+      "seconds_per_audio_second": 0.047,
+      "host_cpu": {
+        "mean_pct": 100.0,
+        "peak_pct": 100.0
+      },
+      "mandarin_cer": 0.0668,
+      "clips": 71
+    },
+    {
+      "ear": "qwen3",
+      "threads": 2,
+      "load_s": 7.1,
+      "rss_added_mb": 1009,
+      "model": "Qwen3-ASR-0.6B · int8 (host, Mandarin + Taiwanese)",
+      "reply_s": {
+        "n": 71,
+        "median": 1.833,
+        "p95": 2.408,
+        "max": 2.477
+      },
+      "seconds_per_audio_second": 0.544,
+      "host_cpu": {
+        "mean_pct": 77.0,
+        "peak_pct": 100.0
+      },
+      "mandarin_cer": 0.0507,
+      "clips": 71
+    },
+    {
+      "ear": "qwen3",
+      "threads": 4,
+      "load_s": 7.0,
+      "rss_added_mb": 1009,
+      "model": "Qwen3-ASR-0.6B · int8 (host, Mandarin + Taiwanese)",
+      "reply_s": {
+        "n": 71,
+        "median": 1.563,
+        "p95": 1.96,
+        "max": 2.087
+      },
+      "seconds_per_audio_second": 0.46,
+      "host_cpu": {
+        "mean_pct": 99.4,
+        "peak_pct": 100.0
+      },
+      "mandarin_cer": 0.0507,
+      "clips": 71
+    },
+    {
+      "ear": "dolphin",
+      "threads": 2,
+      "load_s": 1.6,
+      "rss_added_mb": 288,
+      "model": "Dolphin-small · int8 (host, Mandarin + Taiwanese)",
+      "reply_s": {
+        "n": 71,
+        "median": 0.36,
+        "p95": 0.613,
+        "max": 0.747
+      },
+      "seconds_per_audio_second": 0.114,
+      "host_cpu": {
+        "mean_pct": 59.5,
+        "peak_pct": 77.9
+      },
+      "mandarin_cer": 0.1015,
+      "clips": 71
+    },
+    {
+      "ear": "dolphin",
+      "threads": 4,
+      "load_s": 1.3,
+      "rss_added_mb": 286,
+      "model": "Dolphin-small · int8 (host, Mandarin + Taiwanese)",
+      "reply_s": {
+        "n": 71,
+        "median": 0.303,
+        "p95": 0.425,
+        "max": 0.624
+      },
+      "seconds_per_audio_second": 0.092,
+      "host_cpu": {
+        "mean_pct": 100.0,
+        "peak_pct": 100.0
+      },
+      "mandarin_cer": 0.1015,
+      "clips": 71
+    }
+  ]
+}

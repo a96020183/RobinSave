@@ -1,10 +1,15 @@
-# Optional authoring/test tools; the station itself needs none of these.
-# Tested on Windows / Python 3.9; PowerPoint desktop is required for PDF export.
-python-pptx==1.0.2
-PyMuPDF==1.26.5
-Pillow==11.3.0
+# Optional test and authoring tools; the station itself needs none of these.
+# Browser checks (tools/test_judge.py, tools/test_prototype.py, tools/test_rule_conflict.py); after installing run
+#   python -m playwright install chromium
 playwright==1.48.0
+# Caller clips (tools/make_audio.py). The clips are in prototype/assets/audio already (Mandarin made with ElevenLabs,
+# see NOTICE.txt section 5): nobody has to make them again to run the station. make_audio.py renders all of them
+# again with offline voices. Windows voices through pywin32, mp3 through the bundled ffmpeg. The English clips are spoken
+# by Piper, which the script runs from a second environment it expects at work/piper_venv (a new venv with
+# `pip install piper-tts`), with the voice files that tools/tts_piper.py names in work/piper_voices. The work/
+# folder is not in git.
 pywin32>=302; sys_platform == "win32"
 imageio-ffmpeg==0.6.0
 numpy>=1.24,<2.1
-# English voices and narration are rendered in a separate venv (work/piper_venv): pip install piper-tts
+# Reading phone photos (tools/team_card_photos.py)
+Pillow==11.3.0

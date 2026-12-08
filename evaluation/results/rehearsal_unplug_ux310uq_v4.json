@@ -1,0 +1,824 @@
+{
+ "what": "judge-mode rehearsal: chip state changes while the team pulls and replugs the UGen300",
+ "pulls": [
+  {
+   "unplugged_at": 165.3,
+   "replugged_at": 185.96,
+   "up_at": 202.44,
+   "out_s": 20.7,
+   "after_replug_s": 16.5,
+   "off_chip_s_seen": 37.1,
+   "station_last_recovery_s": 37.0
+  },
+  {
+   "unplugged_at": 228.28,
+   "replugged_at": 255.26,
+   "up_at": 270.22,
+   "out_s": 27.0,
+   "after_replug_s": 15.0,
+   "off_chip_s_seen": 41.9,
+   "station_last_recovery_s": 41.9
+  },
+  {
+   "unplugged_at": 281.92,
+   "replugged_at": 300.52,
+   "up_at": 315.56,
+   "out_s": 18.6,
+   "after_replug_s": 15.0,
+   "off_chip_s_seen": 33.6,
+   "station_last_recovery_s": 33.5
+  },
+  {
+   "unplugged_at": 327.62,
+   "replugged_at": 346.14,
+   "up_at": 363.07,
+   "out_s": 18.5,
+   "after_replug_s": 16.9,
+   "off_chip_s_seen": 35.4,
+   "station_last_recovery_s": 35.7
+  },
+  {
+   "unplugged_at": 387.18,
+   "replugged_at": 401.66,
+   "up_at": 419.3,
+   "out_s": 14.5,
+   "after_replug_s": 17.6,
+   "off_chip_s_seen": 32.1,
+   "station_last_recovery_s": 30.5
+  },
+  {
+   "unplugged_at": 430.75,
+   "replugged_at": 447.34,
+   "up_at": 463.44,
+   "out_s": 16.6,
+   "after_replug_s": 16.1,
+   "off_chip_s_seen": 32.7,
+   "station_last_recovery_s": 31.1
+  },
+  {
+   "unplugged_at": 479.48,
+   "replugged_at": 496.0,
+   "up_at": 512.14,
+   "out_s": 16.5,
+   "after_replug_s": 16.1,
+   "off_chip_s_seen": 32.7,
+   "station_last_recovery_s": 32.3
+  },
+  {
+   "unplugged_at": 543.72,
+   "replugged_at": 570.56,
+   "up_at": 583.94,
+   "out_s": 26.8,
+   "after_replug_s": 13.4,
+   "off_chip_s_seen": 40.2,
+   "station_last_recovery_s": 40.3
+  },
+  {
+   "unplugged_at": 607.27,
+   "replugged_at": 621.8,
+   "up_at": 641.86,
+   "out_s": 14.5,
+   "after_replug_s": 20.1,
+   "off_chip_s_seen": 34.6,
+   "station_last_recovery_s": 34.6
+  },
+  {
+   "unplugged_at": 667.35,
+   "replugged_at": 686.08,
+   "up_at": 701.23,
+   "out_s": 18.7,
+   "after_replug_s": 15.1,
+   "off_chip_s_seen": 33.9,
+   "station_last_recovery_s": 33.2
+  }
+ ],
+ "pull_in_progress": {
+  "unplugged_at": 711.7,
+  "replugged_at": 722.0
+ },
+ "n_pulls": 10,
+ "after_replug_s_median": 16.1,
+ "poll_errors": 0,
+ "events": [
+  {
+   "t": 0.01,
+   "clock": "22:53:04",
+   "state": "up",
+   "snap": {
+    "state": "up",
+    "serving": "UGen300",
+    "last_recovery_s": null,
+    "recoveries": 0,
+    "job_where": {},
+    "job_ms": {},
+    "host_cpu_pct": 40.8,
+    "dolphin": "UGen300",
+    "cards_by": {}
+   }
+  },
+  {
+   "t": 165.3,
+   "clock": "22:55:49",
+   "state": "unplugged",
+   "snap": {
+    "state": "unplugged",
+    "serving": "host CPU",
+    "last_recovery_s": null,
+    "recoveries": 0,
+    "job_where": {},
+    "job_ms": {},
+    "host_cpu_pct": 2.6,
+    "dolphin": "host CPU",
+    "cards_by": {}
+   }
+  },
+  {
+   "t": 185.96,
+   "clock": "22:56:10",
+   "state": "restarting",
+   "snap": {
+    "state": "restarting",
+    "serving": "host CPU",
+    "last_recovery_s": null,
+    "recoveries": 0,
+    "job_where": {},
+    "job_ms": {},
+    "host_cpu_pct": 4.2,
+    "dolphin": "host CPU",
+    "cards_by": {}
+   }
+  },
+  {
+   "t": 202.44,
+   "clock": "22:56:27",
+   "state": "up",
+   "snap": {
+    "state": "up",
+    "serving": "UGen300",
+    "last_recovery_s": 37.0,
+    "recoveries": 1,
+    "job_where": {},
+    "job_ms": {},
+    "host_cpu_pct": 6.9,
+    "dolphin": "host CPU",
+    "cards_by": {}
+   }
+  },
+  {
+   "t": 204.52,
+   "clock": "22:56:29",
+   "state": "up",
+   "snap": {
+    "state": "up",
+    "serving": "UGen300",
+    "last_recovery_s": 37.0,
+    "recoveries": 1,
+    "job_where": {},
+    "job_ms": {},
+    "host_cpu_pct": 4.5,
+    "dolphin": "UGen300",
+    "cards_by": {}
+   }
+  },
+  {
+   "t": 228.28,
+   "clock": "22:56:52",
+   "state": "unplugged",
+   "snap": {
+    "state": "unplugged",
+    "serving": "host CPU",
+    "last_recovery_s": 37.0,
+    "recoveries": 1,
+    "job_where": {},
+    "job_ms": {},
+    "host_cpu_pct": 3.1,
+    "dolphin": "host CPU",
+    "cards_by": {}
+   }
+  },
+  {
+   "t": 255.26,
+   "clock": "22:57:19",
+   "state": "restarting",
+   "snap": {
+    "state": "restarting",
+    "serving": "host CPU",
+    "last_recovery_s": 37.0,
+    "recoveries": 1,
+    "job_where": {},
+    "job_ms": {},
+    "host_cpu_pct": 3.0,
+    "dolphin": "host CPU",
+    "cards_by": {}
+   }
+  },
+  {
+   "t": 270.22,
+   "clock": "22:57:34",
+   "state": "up",
+   "snap": {
+    "state": "up",
+    "serving": "UGen300",
+    "last_recovery_s": 41.9,
+    "recoveries": 2,
+    "job_where": {},
+    "job_ms": {},
+    "host_cpu_pct": 8.0,
+    "dolphin": "host CPU",
+    "cards_by": {}
+   }
+  },
+  {
+   "t": 272.52,
+   "clock": "22:57:37",
+   "state": "up",
+   "snap": {
+    "state": "up",
+    "serving": "UGen300",
+    "last_recovery_s": 41.9,
+    "recoveries": 2,
+    "job_where": {},
+    "job_ms": {},
+    "host_cpu_pct": 7.2,
+    "dolphin": "UGen300",
+    "cards_by": {}
+   }
+  },
+  {
+   "t": 281.92,
+   "clock": "22:57:46",
+   "state": "unplugged",
+   "snap": {
+    "state": "unplugged",
+    "serving": "host CPU",
+    "last_recovery_s": 41.9,
+    "recoveries": 2,
+    "job_where": {},
+    "job_ms": {},
+    "host_cpu_pct": 9.2,
+    "dolphin": "host CPU",
+    "cards_by": {}
+   }
+  },
+  {
+   "t": 300.52,
+   "clock": "22:58:05",
+   "state": "restarting",
+   "snap": {
+    "state": "restarting",
+    "serving": "host CPU",
+    "last_recovery_s": 41.9,
+    "recoveries": 2,
+    "job_where": {},
+    "job_ms": {},
+    "host_cpu_pct": 3.8,
+    "dolphin": "host CPU",
+    "cards_by": {}
+   }
+  },
+  {
+   "t": 315.56,
+   "clock": "22:58:20",
+   "state": "up",
+   "snap": {
+    "state": "up",
+    "serving": "UGen300",
+    "last_recovery_s": 33.5,
+    "recoveries": 3,
+    "job_where": {},
+    "job_ms": {},
+    "host_cpu_pct": 7.7,
+    "dolphin": "host CPU",
+    "cards_by": {}
+   }
+  },
+  {
+   "t": 317.8,
+   "clock": "22:58:22",
+   "state": "up",
+   "snap": {
+    "state": "up",
+    "serving": "UGen300",
+    "last_recovery_s": 33.5,
+    "recoveries": 3,
+    "job_where": {},
+    "job_ms": {},
+    "host_cpu_pct": 6.7,
+    "dolphin": "UGen300",
+    "cards_by": {}
+   }
+  },
+  {
+   "t": 327.62,
+   "clock": "22:58:32",
+   "state": "unplugged",
+   "snap": {
+    "state": "unplugged",
+    "serving": "host CPU",
+    "last_recovery_s": 33.5,
+    "recoveries": 3,
+    "job_where": {},
+    "job_ms": {},
+    "host_cpu_pct": 5.7,
+    "dolphin": "host CPU",
+    "cards_by": {}
+   }
+  },
+  {
+   "t": 346.14,
+   "clock": "22:58:50",
+   "state": "restarting",
+   "snap": {
+    "state": "restarting",
+    "serving": "host CPU",
+    "last_recovery_s": 33.5,
+    "recoveries": 3,
+    "job_where": {},
+    "job_ms": {},
+    "host_cpu_pct": 3.5,
+    "dolphin": "host CPU",
+    "cards_by": {}
+   }
+  },
+  {
+   "t": 350.21,
+   "clock": "22:58:54",
+   "state": "unplugged",
+   "snap": {
+    "state": "unplugged",
+    "serving": "host CPU",
+    "last_recovery_s": 33.5,
+    "recoveries": 3,
+    "job_where": {},
+    "job_ms": {},
+    "host_cpu_pct": 18.6,
+    "dolphin": "host CPU",
+    "cards_by": {}
+   }
+  },
+  {
+   "t": 352.27,
+   "clock": "22:58:56",
+   "state": "restarting",
+   "snap": {
+    "state": "restarting",
+    "serving": "host CPU",
+    "last_recovery_s": 33.5,
+    "recoveries": 3,
+    "job_where": {},
+    "job_ms": {},
+    "host_cpu_pct": 5.7,
+    "dolphin": "host CPU",
+    "cards_by": {}
+   }
+  },
+  {
+   "t": 363.07,
+   "clock": "22:59:07",
+   "state": "up",
+   "snap": {
+    "state": "up",
+    "serving": "UGen300",
+    "last_recovery_s": 35.7,
+    "recoveries": 4,
+    "job_where": {},
+    "job_ms": {},
+    "host_cpu_pct": 8.4,
+    "dolphin": "host CPU",
+    "cards_by": {}
+   }
+  },
+  {
+   "t": 365.85,
+   "clock": "22:59:10",
+   "state": "up",
+   "snap": {
+    "state": "up",
+    "serving": "UGen300",
+    "last_recovery_s": 35.7,
+    "recoveries": 4,
+    "job_where": {},
+    "job_ms": {},
+    "host_cpu_pct": 5.0,
+    "dolphin": "UGen300",
+    "cards_by": {}
+   }
+  },
+  {
+   "t": 387.18,
+   "clock": "22:59:31",
+   "state": "unplugged",
+   "snap": {
+    "state": "unplugged",
+    "serving": "host CPU",
+    "last_recovery_s": 35.7,
+    "recoveries": 4,
+    "job_where": {},
+    "job_ms": {},
+    "host_cpu_pct": 3.1,
+    "dolphin": "host CPU",
+    "cards_by": {}
+   }
+  },
+  {
+   "t": 401.66,
+   "clock": "22:59:46",
+   "state": "restarting",
+   "snap": {
+    "state": "restarting",
+    "serving": "host CPU",
+    "last_recovery_s": 35.7,
+    "recoveries": 4,
+    "job_where": {},
+    "job_ms": {},
+    "host_cpu_pct": 7.9,
+    "dolphin": "host CPU",
+    "cards_by": {}
+   }
+  },
+  {
+   "t": 419.3,
+   "clock": "23:00:03",
+   "state": "up",
+   "snap": {
+    "state": "up",
+    "serving": "UGen300",
+    "last_recovery_s": 30.5,
+    "recoveries": 5,
+    "job_where": {},
+    "job_ms": {},
+    "host_cpu_pct": 6.9,
+    "dolphin": "host CPU",
+    "cards_by": {}
+   }
+  },
+  {
+   "t": 420.38,
+   "clock": "23:00:05",
+   "state": "up",
+   "snap": {
+    "state": "up",
+    "serving": "UGen300",
+    "last_recovery_s": 30.5,
+    "recoveries": 5,
+    "job_where": {},
+    "job_ms": {},
+    "host_cpu_pct": 8.0,
+    "dolphin": "UGen300",
+    "cards_by": {}
+   }
+  },
+  {
+   "t": 430.75,
+   "clock": "23:00:15",
+   "state": "unplugged",
+   "snap": {
+    "state": "unplugged",
+    "serving": "host CPU",
+    "last_recovery_s": 30.5,
+    "recoveries": 5,
+    "job_where": {},
+    "job_ms": {},
+    "host_cpu_pct": 5.3,
+    "dolphin": "host CPU",
+    "cards_by": {}
+   }
+  },
+  {
+   "t": 447.34,
+   "clock": "23:00:31",
+   "state": "restarting",
+   "snap": {
+    "state": "restarting",
+    "serving": "host CPU",
+    "last_recovery_s": 30.5,
+    "recoveries": 5,
+    "job_where": {},
+    "job_ms": {},
+    "host_cpu_pct": 4.2,
+    "dolphin": "host CPU",
+    "cards_by": {}
+   }
+  },
+  {
+   "t": 463.44,
+   "clock": "23:00:48",
+   "state": "up",
+   "snap": {
+    "state": "up",
+    "serving": "UGen300",
+    "last_recovery_s": 31.1,
+    "recoveries": 6,
+    "job_where": {},
+    "job_ms": {},
+    "host_cpu_pct": 5.3,
+    "dolphin": "host CPU",
+    "cards_by": {}
+   }
+  },
+  {
+   "t": 464.47,
+   "clock": "23:00:49",
+   "state": "up",
+   "snap": {
+    "state": "up",
+    "serving": "UGen300",
+    "last_recovery_s": 31.1,
+    "recoveries": 6,
+    "job_where": {},
+    "job_ms": {},
+    "host_cpu_pct": 3.8,
+    "dolphin": "UGen300",
+    "cards_by": {}
+   }
+  },
+  {
+   "t": 479.48,
+   "clock": "23:01:04",
+   "state": "unplugged",
+   "snap": {
+    "state": "unplugged",
+    "serving": "host CPU",
+    "last_recovery_s": 31.1,
+    "recoveries": 6,
+    "job_where": {},
+    "job_ms": {},
+    "host_cpu_pct": 6.5,
+    "dolphin": "host CPU",
+    "cards_by": {}
+   }
+  },
+  {
+   "t": 496.0,
+   "clock": "23:01:20",
+   "state": "restarting",
+   "snap": {
+    "state": "restarting",
+    "serving": "host CPU",
+    "last_recovery_s": 31.1,
+    "recoveries": 6,
+    "job_where": {},
+    "job_ms": {},
+    "host_cpu_pct": 1.9,
+    "dolphin": "host CPU",
+    "cards_by": {}
+   }
+  },
+  {
+   "t": 512.14,
+   "clock": "23:01:36",
+   "state": "up",
+   "snap": {
+    "state": "up",
+    "serving": "UGen300",
+    "last_recovery_s": 32.3,
+    "recoveries": 7,
+    "job_where": {},
+    "job_ms": {},
+    "host_cpu_pct": 9.6,
+    "dolphin": "host CPU",
+    "cards_by": {}
+   }
+  },
+  {
+   "t": 514.37,
+   "clock": "23:01:39",
+   "state": "up",
+   "snap": {
+    "state": "up",
+    "serving": "UGen300",
+    "last_recovery_s": 32.3,
+    "recoveries": 7,
+    "job_where": {},
+    "job_ms": {},
+    "host_cpu_pct": 4.5,
+    "dolphin": "UGen300",
+    "cards_by": {}
+   }
+  },
+  {
+   "t": 543.72,
+   "clock": "23:02:08",
+   "state": "unplugged",
+   "snap": {
+    "state": "unplugged",
+    "serving": "host CPU",
+    "last_recovery_s": 32.3,
+    "recoveries": 7,
+    "job_where": {},
+    "job_ms": {},
+    "host_cpu_pct": 5.8,
+    "dolphin": "host CPU",
+    "cards_by": {}
+   }
+  },
+  {
+   "t": 570.56,
+   "clock": "23:02:35",
+   "state": "restarting",
+   "snap": {
+    "state": "restarting",
+    "serving": "host CPU",
+    "last_recovery_s": 32.3,
+    "recoveries": 7,
+    "job_where": {},
+    "job_ms": {},
+    "host_cpu_pct": 8.8,
+    "dolphin": "host CPU",
+    "cards_by": {}
+   }
+  },
+  {
+   "t": 583.94,
+   "clock": "23:02:48",
+   "state": "up",
+   "snap": {
+    "state": "up",
+    "serving": "UGen300",
+    "last_recovery_s": 40.3,
+    "recoveries": 8,
+    "job_where": {},
+    "job_ms": {},
+    "host_cpu_pct": 4.7,
+    "dolphin": "host CPU",
+    "cards_by": {}
+   }
+  },
+  {
+   "t": 586.53,
+   "clock": "23:02:51",
+   "state": "up",
+   "snap": {
+    "state": "up",
+    "serving": "UGen300",
+    "last_recovery_s": 40.3,
+    "recoveries": 8,
+    "job_where": {},
+    "job_ms": {},
+    "host_cpu_pct": 3.0,
+    "dolphin": "UGen300",
+    "cards_by": {}
+   }
+  },
+  {
+   "t": 607.27,
+   "clock": "23:03:11",
+   "state": "unplugged",
+   "snap": {
+    "state": "unplugged",
+    "serving": "host CPU",
+    "last_recovery_s": 40.3,
+    "recoveries": 8,
+    "job_where": {},
+    "job_ms": {},
+    "host_cpu_pct": 4.3,
+    "dolphin": "host CPU",
+    "cards_by": {}
+   }
+  },
+  {
+   "t": 621.8,
+   "clock": "23:03:26",
+   "state": "restarting",
+   "snap": {
+    "state": "restarting",
+    "serving": "host CPU",
+    "last_recovery_s": 40.3,
+    "recoveries": 8,
+    "job_where": {},
+    "job_ms": {},
+    "host_cpu_pct": 11.7,
+    "dolphin": "host CPU",
+    "cards_by": {}
+   }
+  },
+  {
+   "t": 641.86,
+   "clock": "23:03:46",
+   "state": "up",
+   "snap": {
+    "state": "up",
+    "serving": "UGen300",
+    "last_recovery_s": 34.6,
+    "recoveries": 9,
+    "job_where": {},
+    "job_ms": {},
+    "host_cpu_pct": 3.4,
+    "dolphin": "host CPU",
+    "cards_by": {}
+   }
+  },
+  {
+   "t": 644.13,
+   "clock": "23:03:48",
+   "state": "up",
+   "snap": {
+    "state": "up",
+    "serving": "UGen300",
+    "last_recovery_s": 34.6,
+    "recoveries": 9,
+    "job_where": {},
+    "job_ms": {},
+    "host_cpu_pct": 2.6,
+    "dolphin": "UGen300",
+    "cards_by": {}
+   }
+  },
+  {
+   "t": 667.35,
+   "clock": "23:04:11",
+   "state": "unplugged",
+   "snap": {
+    "state": "unplugged",
+    "serving": "host CPU",
+    "last_recovery_s": 34.6,
+    "recoveries": 9,
+    "job_where": {},
+    "job_ms": {},
+    "host_cpu_pct": 1.9,
+    "dolphin": "host CPU",
+    "cards_by": {}
+   }
+  },
+  {
+   "t": 686.08,
+   "clock": "23:04:30",
+   "state": "restarting",
+   "snap": {
+    "state": "restarting",
+    "serving": "host CPU",
+    "last_recovery_s": 34.6,
+    "recoveries": 9,
+    "job_where": {},
+    "job_ms": {},
+    "host_cpu_pct": 2.7,
+    "dolphin": "host CPU",
+    "cards_by": {}
+   }
+  },
+  {
+   "t": 701.23,
+   "clock": "23:04:45",
+   "state": "up",
+   "snap": {
+    "state": "up",
+    "serving": "UGen300",
+    "last_recovery_s": 33.2,
+    "recoveries": 10,
+    "job_where": {},
+    "job_ms": {},
+    "host_cpu_pct": 4.9,
+    "dolphin": "host CPU",
+    "cards_by": {}
+   }
+  },
+  {
+   "t": 703.34,
+   "clock": "23:04:47",
+   "state": "up",
+   "snap": {
+    "state": "up",
+    "serving": "UGen300",
+    "last_recovery_s": 33.2,
+    "recoveries": 10,
+    "job_where": {},
+    "job_ms": {},
+    "host_cpu_pct": 4.7,
+    "dolphin": "UGen300",
+    "cards_by": {}
+   }
+  },
+  {
+   "t": 711.7,
+   "clock": "23:04:56",
+   "state": "unplugged",
+   "snap": {
+    "state": "unplugged",
+    "serving": "host CPU",
+    "last_recovery_s": 33.2,
+    "recoveries": 10,
+    "job_where": {},
+    "job_ms": {},
+    "host_cpu_pct": 21.2,
+    "dolphin": "host CPU",
+    "cards_by": {}
+   }
+  },
+  {
+   "t": 722.0,
+   "clock": "23:05:06",
+   "state": "restarting",
+   "snap": {
+    "state": "restarting",
+    "serving": "host CPU",
+    "last_recovery_s": 33.2,
+    "recoveries": 10,
+    "job_where": {},
+    "job_ms": {},
+    "host_cpu_pct": 9.8,
+    "dolphin": "host CPU",
+    "cards_by": {}
+   }
+  }
+ ]
+}

@@ -1,0 +1,96 @@
+{
+  "meta": {
+    "date": "2026-11-29 22:46:43 +0800",
+    "kind": "measured on this host with the UGen300 plugged in; not an estimate",
+    "host_model": "ASUSTeK COMPUTER INC. UX310UQK | Intel(R) Core(TM) i7-7500U CPU @ 2.70GHz | 11.9 GB RAM",
+    "host_note": "ASUS UX310UQ notebook (i7-7500U), weaker than the kit's Intel N150 box: host CPU numbers are for this notebook",
+    "os": "Windows-10-10.0.19045-SP0",
+    "python": "3.10.11",
+    "hailort_python": "5.3.2",
+    "hailortcli_version": "HailoRT-CLI version 5.3.2",
+    "firmware_version": "5.3.2 (release,app)",
+    "identify_exit_code": 0,
+    "usb_power_warning_verbatim": [
+      "[HailoRT] [warning] USB-C source electrical current advertised: 1.5A. The module may run in reduced-performance mode. For full performance, use a USB-C port that advertises 3.0A."
+    ],
+    "usb_bridge_fw_update_log": "[20:31:05] Device: name=UGen300 USB AI Accelerator (Hailo-10H) ID=USB\\VID_0B05&PID_1D6F\\HRT-USB-001 current_fw=1.11.11 available_fw=1.11.11"
+  },
+  "direct": {
+    "physical_devices": 1,
+    "control_methods": [
+      "core_identify",
+      "get_chip_temperature",
+      "get_power_measurement",
+      "get_throttling_state",
+      "identify",
+      "power_measurement",
+      "set_power_measurement",
+      "set_throttling_state",
+      "start_power_measurement",
+      "stop_power_measurement"
+    ],
+    "get_chip_temperature": {
+      "type": "TemperatureInfo",
+      "repr": "<hailo_platform.pyhailort._pyhailort.TemperatureInfo object at 0x00000203DB7A2070>",
+      "fields": {
+        "sample_count": "1",
+        "ts0_temperature": "38.529998779296875",
+        "ts1_temperature": "38.277000427246094"
+      },
+      "seconds": 0.001
+    },
+    "get_throttling_state": {
+      "error": "HailoRTException('libhailort failed with error: 16 (HAILO_UNSUPPORTED_FW_VERSION)')",
+      "seconds": 0.0
+    },
+    "get_health_information": "not in this pyHailoRT",
+    "identify": {
+      "type": "BoardInformation",
+      "repr": "Control Protocol Version: 2\nFirmware Version: 5.3.2 (release,app)\nLogger Version: 0\nDevice Architecture: HAILO10H\nSerial Number: <N/A>\nPart Number: <N/A>\nProduct Name: <N/A>\n",
+      "fields": {
+        "board_name": "''",
+        "device_architecture": "<DeviceArchitectureTypes.HAILO10H: 6>",
+        "firmware_version": "<hailo_platform.pyhailort.pyhailort.HailoFirmwareVersion object at 0x00000203DBB",
+        "is_release": "True",
+        "logger_version": "0",
+        "part_number": "'\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00'",
+        "product_name": "''",
+        "protocol_version": "2",
+        "serial_number": "''"
+      },
+      "seconds": 0.002
+    }
+  },
+  "chip_process_thermal": {
+    "child_start_s": 32.2,
+    "child_info": {
+      "pid": 8828,
+      "llm_model": "Qwen2.5-1.5B · host CPU (failed its self-test on the chip)",
+      "stt_model": "Whisper-Small · HEF",
+      "camera": false
+    },
+    "readings": [
+      {
+        "at": "2026-11-29 22:47:17",
+        "ts0_c": 40.7,
+        "ts1_c": 40.0,
+        "max_c": 40.7,
+        "throttling_error": "HailoRTException('libhailort failed with error: 16 (HAILO_UNSUPPORTED_FW_VERSION)')"
+      },
+      {
+        "at": "2026-11-29 22:47:18",
+        "ts0_c": 40.0,
+        "ts1_c": 39.5,
+        "max_c": 40.0,
+        "throttling_error": "not supported by this firmware: HailoRTException('libhailort failed with error: 16 (HAILO_UNSUPPORTED_FW_VERSION)')"
+      },
+      {
+        "at": "2026-11-29 22:47:20",
+        "ts0_c": 40.0,
+        "ts1_c": 39.4,
+        "max_c": 40.0,
+        "throttling_error": "not supported by this firmware: HailoRTException('libhailort failed with error: 16 (HAILO_UNSUPPORTED_FW_VERSION)')"
+      }
+    ]
+  }
+}

@@ -1,0 +1,466 @@
+{
+ "what": "Held-out public photos of raised voting cards that may be copied (CC BY / CC BY-SA). The held-out photos under NC or ND licences stay on the desktop. Truth = cards raised per colour, counted by hand twice (desktop: work/room_public_photos).",
+ "made": "2026-12-02 23:35",
+ "photos": [
+  {
+   "file": "c_cdc2012_a.jpg",
+   "set": "main",
+   "truth": {
+    "red": 0,
+    "yellow": 0,
+    "green": 31
+   },
+   "people_visible_approx": 80,
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0",
+   "author": "Convergència Democràtica de CatalunyaFoto: CDC / Jordi Play",
+   "source": "https://commons.wikimedia.org/wiki/File:Flickr_-_Converg%C3%A8ncia_Democr%C3%A0tica_de_Catalunya_-_16%C3%A8_Congr%C3%A9s_de_Converg%C3%A8ncia_a_Reus_(35).jpg",
+   "download": {
+    "kind": "commons_rendering",
+    "title": "File:Flickr - Convergència Democràtica de Catalunya - 16è Congrés de Convergència a Reus (35).jpg",
+    "width": 1920
+   },
+   "width": 1920,
+   "height": 1280,
+   "sha256": "61ae4b3004e3a5ec8a1f4aac392c34e210a07c71452579894b6fcf5c2e0fa667"
+  },
+  {
+   "file": "c_cdc2012_b.jpg",
+   "set": "main",
+   "truth": {
+    "red": 0,
+    "yellow": 0,
+    "green": 15
+   },
+   "people_visible_approx": 24,
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0",
+   "author": "Convergència Democràtica de CatalunyaFoto: CDC / Jordi Play",
+   "source": "https://commons.wikimedia.org/wiki/File:Flickr_-_Converg%C3%A8ncia_Democr%C3%A0tica_de_Catalunya_-_16%C3%A8_Congr%C3%A9s_de_Converg%C3%A8ncia_a_Reus_(46).jpg",
+   "download": {
+    "kind": "commons_rendering",
+    "title": "File:Flickr - Convergència Democràtica de Catalunya - 16è Congrés de Convergència a Reus (46).jpg",
+    "width": 1920
+   },
+   "width": 1920,
+   "height": 1280,
+   "sha256": "15e53dad00cdd23f6586af2983c8be33198ce8104cc394bdc328cf47493b67bb"
+  },
+  {
+   "file": "c_dosb_a.jpg",
+   "set": "main",
+   "truth": {
+    "red": 8,
+    "yellow": 0,
+    "green": 0
+   },
+   "people_visible_approx": 6,
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "author": "Deutscher Olympischer Sportbund",
+   "source": "https://commons.wikimedia.org/wiki/File:Abstimmung_Delegierte_Frankfurter_Erkl%C3%A4rung.jpg",
+   "download": {
+    "kind": "url",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Abstimmung_Delegierte_Frankfurter_Erkl%C3%A4rung.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "width": 4000,
+   "height": 2667,
+   "sha256": "950190f54393da2081f469be08286804ce7367ad043731192c61b57625d9be8a"
+  },
+  {
+   "file": "c_fdp_th2017_a.jpg",
+   "set": "zero",
+   "truth": {
+    "red": 0,
+    "yellow": 0,
+    "green": 0
+   },
+   "people_visible_approx": 72,
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "author": "FDP Thüringen",
+   "source": "https://commons.wikimedia.org/wiki/File:Plenum-FDP-Landesparteitag-2017.jpg",
+   "download": {
+    "kind": "commons_rendering",
+    "title": "File:Plenum-FDP-Landesparteitag-2017.jpg",
+    "width": 3840
+   },
+   "width": 3840,
+   "height": 2560,
+   "sha256": "67150814e38dcb2d44b5a8592ac0d771d6dd83c7d3a34d7cfa28dba37656fd72"
+  },
+  {
+   "file": "c_labour_sw2019_a.jpg",
+   "set": "main",
+   "truth": {
+    "red": 0,
+    "yellow": 11,
+    "green": 28
+   },
+   "people_visible_approx": 100,
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "author": "Rwendland",
+   "source": "https://commons.wikimedia.org/wiki/File:2019_Labour_South_West_Regional_Conference,_delegates_voting.jpg",
+   "download": {
+    "kind": "url",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6c/2019_Labour_South_West_Regional_Conference%2C_delegates_voting.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "width": 5820,
+   "height": 3274,
+   "sha256": "fa4ceea8e444aa011eca2a298f1f330953a39f9029f6309bdde1d9291a77ecd7"
+  },
+  {
+   "file": "c_libdem2010_a.jpg",
+   "set": "main",
+   "truth": {
+    "red": 0,
+    "yellow": 3,
+    "green": 0
+   },
+   "people_visible_approx": 32,
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0",
+   "author": "NCVO London",
+   "source": "https://commons.wikimedia.org/wiki/File:A_delegate_voting_on_a_motion_at_Liberal_Democrat_Conference_(6168738549).jpg",
+   "download": {
+    "kind": "commons_rendering",
+    "title": "File:A delegate voting on a motion at Liberal Democrat Conference (6168738549).jpg",
+    "width": 1920
+   },
+   "width": 1920,
+   "height": 2560,
+   "sha256": "92f772d2312358023cf4dfc17c0228adcfd2d462ac262833b92fa9ad1ec5cb72"
+  },
+  {
+   "file": "c_linke2022_a.jpg",
+   "set": "main",
+   "truth": {
+    "red": 8,
+    "yellow": 0,
+    "green": 0
+   },
+   "people_visible_approx": 18,
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "author": "Steffen Prößdorf",
+   "source": "https://commons.wikimedia.org/wiki/File:2022-06-26_Politik,_News,_Bundesparteitag_Die_Linke_1DX_1112_by_Stepro.jpg",
+   "download": {
+    "kind": "url",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/2022-06-26_Politik%2C_News%2C_Bundesparteitag_Die_Linke_1DX_1112_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "width": 3873,
+   "height": 2582,
+   "sha256": "17721340012c94922e6dbd09e7e70fb8ffc31b8936853ccdfc7808ac529ec362"
+  },
+  {
+   "file": "c_piraten2012_a.jpg",
+   "set": "main",
+   "truth": {
+    "red": 0,
+    "yellow": 6,
+    "green": 0
+   },
+   "people_visible_approx": 40,
+   "licence": "CC BY-SA 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "author": "Joachim S. Müller",
+   "source": "https://commons.wikimedia.org/wiki/File:Piraten_Bundesparteitag_2012_Bochum3.jpg",
+   "download": {
+    "kind": "url",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/08/Piraten_Bundesparteitag_2012_Bochum3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "width": 1800,
+   "height": 1200,
+   "sha256": "b8841f6ce1db99e33a51357d7a8a722ff568c5180041923b3aa92a3788372f36"
+  },
+  {
+   "file": "c_spd2018_b.jpg",
+   "set": "main",
+   "truth": {
+    "red": 5,
+    "yellow": 0,
+    "green": 0
+   },
+   "people_visible_approx": 25,
+   "licence": "CC BY-SA 3.0 de",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+   "author": "Olaf Kosinsky",
+   "source": "https://commons.wikimedia.org/wiki/File:2018-04-22_SPD_Bundesparteitag_2018_Wiesbaden-6692.jpg",
+   "download": {
+    "kind": "url",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/2018-04-22_SPD_Bundesparteitag_2018_Wiesbaden-6692.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "width": 3805,
+   "height": 2618,
+   "sha256": "b042ccd8592ea0efb4499ab3607c3978fe73c42e726fb1fbd6681c57fc66b41c"
+  },
+  {
+   "file": "c_wmpl2017_white_a.jpg",
+   "set": "zero",
+   "truth": {
+    "red": 0,
+    "yellow": 0,
+    "green": 0
+   },
+   "people_visible_approx": 20,
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "author": "Robert Drózd",
+   "source": "https://commons.wikimedia.org/wiki/File:Wikimedia_Polska_2017_Bydgoszcz_RD_35.jpg",
+   "download": {
+    "kind": "commons_rendering",
+    "title": "File:Wikimedia Polska 2017 Bydgoszcz RD 35.jpg",
+    "width": 3840
+   },
+   "width": 3840,
+   "height": 2265,
+   "sha256": "3c854ad3e86fcc4f4b751e74a972bac5a8d2d59a073cf0fcd80b4afdbfcda829"
+  },
+  {
+   "file": "f_linke_bpt_a.jpg",
+   "set": "main",
+   "truth": {
+    "red": 7,
+    "yellow": 0,
+    "green": 0
+   },
+   "people_visible_approx": 10,
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+   "author": "DIE LINKE",
+   "source": "https://www.flickr.com/photos/34289572@N06/35101859101",
+   "download": {
+    "kind": "url",
+    "url": "https://live.staticflickr.com/4256/35101859101_0449b810a4_b.jpg"
+   },
+   "width": 1023,
+   "height": 555,
+   "sha256": "f987a7c877b4cd5b5b9fb8afeffadee50f76aae04f6783f6aa9b5bb174dc071c"
+  },
+  {
+   "file": "f_linke_sn2013_a.jpg",
+   "set": "main",
+   "truth": {
+    "red": 32,
+    "yellow": 0,
+    "green": 0
+   },
+   "people_visible_approx": 100,
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+   "author": "DIE LINKE. Sachsen",
+   "source": "https://www.flickr.com/photos/35701146@N06/9633486901",
+   "download": {
+    "kind": "url",
+    "url": "https://live.staticflickr.com/3781/9633486901_0fc735dbf6_b.jpg"
+   },
+   "width": 1023,
+   "height": 683,
+   "sha256": "6b1e7bd9e93ed2489bcfb180e6b2af6efa5e8eed645ebc8b0f14cb77da6589bd"
+  },
+  {
+   "file": "f_piraten2009_a.jpg",
+   "set": "zero",
+   "truth": {
+    "red": 0,
+    "yellow": 0,
+    "green": 0
+   },
+   "people_visible_approx": 60,
+   "licence": "CC BY-SA 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+   "author": "thomsson",
+   "source": "https://www.flickr.com/photos/23443577@N02/3694820647",
+   "download": {
+    "kind": "url",
+    "url": "https://live.staticflickr.com/3600/3694820647_e11bf84c18_b.jpg"
+   },
+   "width": 1024,
+   "height": 768,
+   "sha256": "81aa6e06707751693a8c02c0087e608663d81229b46fd24be1758e0040358b66"
+  },
+  {
+   "file": "f_piraten_a.jpg",
+   "set": "main",
+   "truth": {
+    "red": 12,
+    "yellow": 0,
+    "green": 0
+   },
+   "people_visible_approx": 40,
+   "licence": "CC BY-SA 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+   "author": "Joachim S. Müller",
+   "source": "https://www.flickr.com/photos/74743437@N00/8256159614",
+   "download": {
+    "kind": "url",
+    "url": "https://live.staticflickr.com/8502/8256159614_ef3224210c_b.jpg"
+   },
+   "width": 1024,
+   "height": 683,
+   "sha256": "e016660d8c2fad7c4b1a20c88695fe3e16f6b1876747c0d7c656bf262f1f000f"
+  },
+  {
+   "file": "f_piraten_blue_b.jpg",
+   "set": "zero",
+   "truth": {
+    "red": 0,
+    "yellow": 0,
+    "green": 0
+   },
+   "people_visible_approx": 8,
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+   "author": "stefan.kottas",
+   "source": "https://www.flickr.com/photos/27871066@N04/42730133604",
+   "download": {
+    "kind": "url",
+    "url": "https://live.staticflickr.com/835/42730133604_2544b6bcbb_b.jpg"
+   },
+   "width": 1024,
+   "height": 683,
+   "sha256": "e7bd77b784f1436f699c14b2d94932a889414cdacac31024129b1088bea206f7"
+  },
+  {
+   "file": "f_piraten_by_a.jpg",
+   "set": "main",
+   "truth": {
+    "red": 0,
+    "yellow": 30,
+    "green": 0
+   },
+   "people_visible_approx": 65,
+   "licence": "CC BY-SA 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+   "author": "Piratenpartei Bayern",
+   "source": "https://www.flickr.com/photos/89132814@N07/8271258789",
+   "download": {
+    "kind": "url",
+    "url": "https://live.staticflickr.com/8223/8271258789_dd269ef950_b.jpg"
+   },
+   "width": 1024,
+   "height": 683,
+   "sha256": "76f4b6b9f93e79d62cf2bcc51d66b1a7a9005ae85cc4ecd9c22757ff2fe55900"
+  },
+  {
+   "file": "f_spd_d_a.jpg",
+   "set": "zero",
+   "truth": {
+    "red": 0,
+    "yellow": 0,
+    "green": 0
+   },
+   "people_visible_approx": 55,
+   "licence": "CC BY-SA 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+   "author": "JanSchmidt",
+   "source": "https://www.flickr.com/photos/42154456@N00/1790169294",
+   "download": {
+    "kind": "url",
+    "url": "https://live.staticflickr.com/2020/1790169294_1d85502802_b.jpg"
+   },
+   "width": 1024,
+   "height": 768,
+   "sha256": "e496a2acbfd59008c471cc294f5178be23beb53da3a46f9e33c7e70939d80712"
+  },
+  {
+   "file": "f_spd_sh_b.jpg",
+   "set": "main",
+   "truth": {
+    "red": 6,
+    "yellow": 0,
+    "green": 0
+   },
+   "people_visible_approx": 45,
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+   "author": "SPD-Schleswig-Holstein",
+   "source": "https://www.flickr.com/photos/38110379@N06/27719502399",
+   "download": {
+    "kind": "url",
+    "url": "https://live.staticflickr.com/4682/27719502399_0119df2eb2_b.jpg"
+   },
+   "width": 1024,
+   "height": 576,
+   "sha256": "3875ebaf30c897246bd6bd6acab5d1641a5922f598d3ae8ed39c9e971594222b"
+  },
+  {
+   "file": "f_spd_sh_c.jpg",
+   "set": "main",
+   "truth": {
+    "red": 0,
+    "yellow": 0,
+    "green": 11
+   },
+   "people_visible_approx": 38,
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+   "author": "SPD-Schleswig-Holstein",
+   "source": "https://www.flickr.com/photos/38110379@N06/3777739626",
+   "download": {
+    "kind": "url",
+    "url": "https://live.staticflickr.com/3520/3777739626_f17e86dd4f_b.jpg"
+   },
+   "width": 1024,
+   "height": 683,
+   "sha256": "744ffbdab3f8bb057015aa99614e6d3ac883e67e2a50611993136a3f6c109986"
+  }
+ ],
+ "files": {
+  "card_yolox_tiny_640.onnx": {
+   "bytes": 20169487,
+   "sha256": "be324cae92d4da44de078c5f03031519656389b3bfc27f3eb4dc90ca7291b184"
+  }
+ },
+ "desktop_reference": {
+  "float_onnx_host_decode": {
+   "v2": {
+    "cards_counted_right_pct": 57.3,
+    "majority_right": 13,
+    "photos_with_a_clear_majority": 14,
+    "photos": 14,
+    "cards_raised_truth": 213,
+    "cards_missed": 80,
+    "extra_cards": 11,
+    "should_be_0": {
+     "photos": 5,
+     "cards_reported": 17,
+     "photos_with_any_card": 3
+    }
+   },
+   "in_v1_rules": {
+    "cards_counted_right_pct": 31.0,
+    "majority_right": 14,
+    "photos_with_a_clear_majority": 14,
+    "photos": 14,
+    "cards_raised_truth": 213,
+    "cards_missed": 144,
+    "extra_cards": 3,
+    "should_be_0": {
+     "photos": 5,
+     "cards_reported": 10,
+     "photos_with_any_card": 2
+    }
+   }
+  },
+  "dfc_quantized_emulation": {
+   "v2": {
+    "cards_counted_right_pct": 59.2,
+    "majority_right": 13,
+    "photos_with_a_clear_majority": 14,
+    "photos": 14,
+    "cards_raised_truth": 213,
+    "cards_missed": 73,
+    "extra_cards": 14,
+    "should_be_0": {
+     "photos": 5,
+     "cards_reported": 19,
+     "photos_with_any_card": 4
+    }
+   },
+   "note": "Hailo DFC 5.3.0 SDK_QUANTIZED emulation of card_yolox_tiny_640.hef, same tiling and rules (badge veto); all 23 held-out photos: 59.4% (float 57.2%)"
+  }
+ },
+ "desktop_per_photo_quantized_emulation": {}
+}

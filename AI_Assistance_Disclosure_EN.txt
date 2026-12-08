@@ -1,33 +1,58 @@
-AI-assisted development disclosure — RobinSave
+AI-assisted development disclosure - RobinSave
 
-The entrant supplied the RobinSave concept, the ASUS competition objective, the
-privacy and platform concerns, and the direction toward disclosed practice at fixed
-community sites.
+The team supplied the concept, the competition objective, the privacy and platform
+concerns, and the decisions: what to build, which split of work to keep, which numbers
+may be quoted, and what goes on stage. Team members also did the parts that need hands:
+plugging and pulling the UGen300, printing and photographing the vote cards, running the
+online trial, and recording older adults with their consent.
 
 AI coding assistants did substantial work:
-  v1 (2026-10-03): an OpenAI Codex assistant drafted and implemented the first
+  Stage I, v1 (2026-10-03): an OpenAI Codex assistant drafted and implemented the first
      prototype, scenario variants, deck, narration and packaging.
-  v2 (2026-10-07): Anthropic Claude (Claude Code) redesigned the product as a scam-call
-     simulator (scripts, UI, scenario engine), wrote the backend layer including the
-     Hailo-10H adapter and its tests, authored the evaluation sets, ran the benchmarks,
-     researched public sources, and rebuilt the deck, video and documentation.
-  v3 (2026-10-07): after an entrant-requested feasibility review, Claude added the
-     group-session mode, the LINE-call scenario, the portable-kit plan and files, the
-     per-session business model and pilot plan, and hardened the Hailo adapter. The
-     pricing, kit costs and venue assumptions are AI-drafted hypotheses for the team
-     to test with real venues and sponsors.
+  Stage I, v2 and v3 (2026-10-07 onward): Anthropic Claude (Claude Code) redesigned the
+     product as a scam-call simulator (scripts, UI, scenario engine), wrote the backend
+     layer and its tests, authored evaluation sets, ran the benchmarks, researched public
+     sources, and rebuilt the deck, video and documentation. It added the group-session
+     mode, more scenarios and the portable-kit plan.
+  Stage II (2026-11-29 to the submission): Claude Code wrote the Stage II code under the team's
+     direction: the port to the UGen300, the chip child process and watchdog, the build
+     of the Taiwanese ear, the fix for the Dolphin-base conversion, the training of the
+     card detector, and this documentation. It ran the measurements in
+     evaluation/results/ on a desktop and on the notebooks that hold the UGen300.
 
-This project must not be represented as wholly hand-written by the registered team.
-Team members are responsible for reviewing the code and content, understanding and
-explaining it, verifying rights and citations, and taking responsibility for the entry.
+This project must not be represented as wholly hand-written by the team. Team members
+are responsible for reviewing the code and content, understanding and explaining it,
+verifying rights and citations, and taking responsibility for the entry.
 
-All measured figures come from executed code in this repository; none are AI estimates.
-Evaluation replies were authored with AI assistance and are labelled as such. Demo
-speech is synthetic. The demo narration is ElevenLabs text-to-speech in a team member's
-cloned voice, made with that member's consent from the team's own paid account and played
-at 1.25x speed; caller voices are Windows and Piper synthetic voices. No participant outcome, accelerator measurement,
-customer, partner or contract is claimed.
+All measured figures come from code that was run; none are AI estimates. Each headline
+number is tied to its result file by docs/FACTS.md and tests/test_facts.py.
 
-The official authorization form includes personal-creation and originality
-statements. Whether AI-assisted development fits them is for the organizer to
-interpret; ask before signing anything you cannot affirm.
+The counts of the online tryout with 9 older adults
+(evaluation/results/online_tryout_9_aggregate.json) are the one set of figures that is
+not a machine measurement: two AI models, each working alone from a checklist fixed
+beforehand, rated the text record of each call. No person rated the calls. The file
+says so, and lists what it does not show.
+
+Evaluation replies in sets dev and 1-3 were written with AI assistance and are labelled
+as such. Sets 4 and 5 were written by a separate AI model instance (Claude), given only the
+label spec; it never saw the prompts, rules, examples or earlier sets. No person wrote them,
+so they test the rules against unseen wording, not against real older adults' speech.
+
+Speech in the demo is synthetic. The Mandarin caller clips, on the station at the final and
+in the public repository alike, were generated once with ElevenLabs text-to-speech from our
+own fictional scripts (tools/make_audio_eleven.py). One voice is a team member's consented
+clone. In the caller clips it is used only for the 165 anti-fraud hotline lines; the Stage I
+demo video narration also used it (below). She agreed to its use and to the clips being
+published. All scam roles are ElevenLabs stock voices (per the team's casting; the voice
+used for each line was not recorded). No clip has been generated
+with ElevenLabs since ElevenLabs sent the account a policy notice on 2026-11-24.
+tools/make_audio.py renders every line again with offline Windows and Piper voices, for
+anyone who prefers no cloud-made audio.
+English caller clips are Piper and Windows voices rendered on a PC (tools/make_audio.py).
+The Stage I demo video narration is ElevenLabs text-to-speech in the same member's
+cloned voice. Test clips in evaluation/clips are Windows synthetic voices.
+
+No participant outcome, customer, partner or contract is claimed.
+
+The official authorization form includes personal-creation and originality statements.
+Whether AI-assisted development fits them is for the organiser to interpret.

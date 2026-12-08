@@ -1,0 +1,196 @@
+{
+  "current": {
+    "meta": {
+      "date": "2026-11-29 18:48:47 +0800",
+      "kind": "measured on this host with the UGen300 plugged in; not an estimate",
+      "host_model": "ASUSTeK COMPUTER INC. UX310UQK | Intel(R) Core(TM) i7-7500U CPU @ 2.70GHz | 11.9 GB RAM",
+      "host_note": "ASUS UX310UQ notebook (i7-7500U), weaker than the kit's Intel N150 box: host CPU numbers are for this notebook",
+      "os": "Windows-10-10.0.19045-SP0",
+      "python": "3.10.11",
+      "hailort_python": "5.3.2",
+      "hailortcli_version": "HailoRT-CLI version 5.3.2",
+      "firmware_version": "5.3.2 (release,app)",
+      "identify_exit_code": 0,
+      "usb_power_warning_verbatim": [
+        "[HailoRT] [warning] USB-C source electrical current advertised: 1.5A. The module may run in reduced-performance mode. For full performance, use a USB-C port that advertises 3.0A."
+      ],
+      "usb_bridge_fw_update_log": "[20:31:05] Device: name=UGen300 USB AI Accelerator (Hailo-10H) ID=USB\\VID_0B05&PID_1D6F\\HRT-USB-001 current_fw=1.11.11 available_fw=1.11.11"
+    },
+    "rounds_planned": 100,
+    "device_before": {
+      "status": "OK",
+      "name": "UGen300 USB AI Accelerator (Hailo-10H)",
+      "id": "USB\\VID_0B05&PID_1D6F\\HRT-USB-001"
+    },
+    "load": {
+      "load_s": 58.5,
+      "start_up_gate": [
+        "prefill for confirm: expected NO, got 'even\\nYES'",
+        "self-test: SelfTestFailed('Hailo self-test failed: intent 4/9, confirm 0/4')"
+      ],
+      "snapshots": [
+        "intent"
+      ],
+      "llm_on_chip": true,
+      "stt_on_chip": true,
+      "camera_lock": {
+        "mode": "shared",
+        "counts": 4,
+        "frames_per_count": 5,
+        "labels_unchanged": false,
+        "budget_s_per_count": 0.9,
+        "speech_window_checked": true,
+        "count_median_s": 3.115,
+        "count_max_s": 6.012
+      }
+    },
+    "progress": {
+      "rounds_done": 100,
+      "errors": {
+        "transcribe": 0,
+        "intent": 0,
+        "count": 0
+      }
+    },
+    "release_s": 3.6,
+    "rounds_done": 100,
+    "wall_s": 482.3,
+    "latency": {
+      "transcribe": {
+        "n": 100,
+        "median_s": 1.411,
+        "p95_s": 2.182,
+        "max_s": 2.831
+      },
+      "intent": {
+        "n": 100,
+        "median_s": 2.513,
+        "p95_s": 2.779,
+        "max_s": 4.858
+      },
+      "count": null
+    },
+    "errors": {
+      "transcribe": 0,
+      "intent": 0,
+      "count": 0
+    },
+    "error_samples": {},
+    "busy_refusals": {
+      "transcribe": 0,
+      "intent": 0,
+      "count": 100
+    },
+    "restarts": [],
+    "same_clip_different_label": {},
+    "count_results_seen": [],
+    "device_after": {
+      "status": "OK",
+      "name": "UGen300 USB AI Accelerator (Hailo-10H)",
+      "id": "USB\\VID_0B05&PID_1D6F\\HRT-USB-001"
+    },
+    "kernel_pnp_1010": [],
+    "kernel_pnp_all_for_stick": [],
+    "disconnects": 0
+  },
+  "serial": {
+    "meta": {
+      "date": "2026-11-29 18:57:20 +0800",
+      "kind": "measured on this host with the UGen300 plugged in; not an estimate",
+      "host_model": "ASUSTeK COMPUTER INC. UX310UQK | Intel(R) Core(TM) i7-7500U CPU @ 2.70GHz | 11.9 GB RAM",
+      "host_note": "ASUS UX310UQ notebook (i7-7500U), weaker than the kit's Intel N150 box: host CPU numbers are for this notebook",
+      "os": "Windows-10-10.0.19045-SP0",
+      "python": "3.10.11",
+      "hailort_python": "5.3.2",
+      "hailortcli_version": "HailoRT-CLI version 5.3.2",
+      "firmware_version": "5.3.2 (release,app)",
+      "identify_exit_code": 0,
+      "usb_power_warning_verbatim": [
+        "[HailoRT] [warning] USB-C source electrical current advertised: 1.5A. The module may run in reduced-performance mode. For full performance, use a USB-C port that advertises 3.0A."
+      ],
+      "usb_bridge_fw_update_log": "[20:31:05] Device: name=UGen300 USB AI Accelerator (Hailo-10H) ID=USB\\VID_0B05&PID_1D6F\\HRT-USB-001 current_fw=1.11.11 available_fw=1.11.11"
+    },
+    "rounds_planned": 100,
+    "device_before": {
+      "status": "OK",
+      "name": "UGen300 USB AI Accelerator (Hailo-10H)",
+      "id": "USB\\VID_0B05&PID_1D6F\\HRT-USB-001"
+    },
+    "load": {
+      "load_s": 54.6,
+      "start_up_gate": [
+        "prefill for confirm: expected NO, got 'even\\nYES'",
+        "self-test: SelfTestFailed('Hailo self-test failed: intent 4/9, confirm 0/4')"
+      ],
+      "snapshots": [
+        "intent"
+      ],
+      "llm_on_chip": true,
+      "stt_on_chip": true,
+      "camera_lock": {
+        "mode": "shared",
+        "why": "serial mode: one call at a time"
+      }
+    },
+    "progress": {
+      "rounds_done": 100,
+      "errors": {
+        "transcribe": 0,
+        "intent": 0,
+        "count": 0
+      }
+    },
+    "release_s": 3.6,
+    "rounds_done": 100,
+    "wall_s": 484.7,
+    "latency": {
+      "transcribe": {
+        "n": 100,
+        "median_s": 1.406,
+        "p95_s": 2.173,
+        "max_s": 2.819
+      },
+      "intent": {
+        "n": 100,
+        "median_s": 2.564,
+        "p95_s": 3.097,
+        "max_s": 5.099
+      },
+      "count": {
+        "n": 100,
+        "median_s": 0.142,
+        "p95_s": 0.189,
+        "max_s": 0.235
+      }
+    },
+    "errors": {
+      "transcribe": 0,
+      "intent": 0,
+      "count": 0
+    },
+    "error_samples": {},
+    "busy_refusals": {
+      "transcribe": 0,
+      "intent": 0,
+      "count": 0
+    },
+    "restarts": [],
+    "same_clip_different_label": {},
+    "count_results_seen": [
+      {
+        "green": 0,
+        "people": 0,
+        "red": 0,
+        "yellow": 0
+      }
+    ],
+    "device_after": {
+      "status": "OK",
+      "name": "UGen300 USB AI Accelerator (Hailo-10H)",
+      "id": "USB\\VID_0B05&PID_1D6F\\HRT-USB-001"
+    },
+    "kernel_pnp_1010": [],
+    "kernel_pnp_all_for_stick": [],
+    "disconnects": 0
+  }
+}

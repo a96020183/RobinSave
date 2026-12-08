@@ -1,0 +1,166 @@
+{
+ "source": "31 phone photos (4284x5712 after EXIF turn) by the team on 2026-12-04 in one room, our printed cards; answer sheet by the team. Distance 3 m unless said; cards on the bed in some photos are not held and must not count. Photos: kept privately by the team, not in this repository.",
+ "photos": {
+  "IMG_2627.JPG": {
+   "green": 1,
+   "test": "distance",
+   "situation": "2 m, standing, card upright at the chest"
+  },
+  "IMG_2628.JPG": {
+   "green": 1,
+   "test": "distance",
+   "situation": "3 m, standing, at the chest"
+  },
+  "IMG_2629.JPG": {
+   "green": 1,
+   "test": "distance",
+   "situation": "4 m, standing, at the chest"
+  },
+  "IMG_2630.JPG": {
+   "green": 1,
+   "test": "finger on a corner",
+   "situation": "finger on a corner"
+  },
+  "IMG_2631.JPG": {
+   "red": 1,
+   "test": "finger on a corner",
+   "situation": "finger on a corner"
+  },
+  "IMG_2632.JPG": {
+   "yellow": 1,
+   "test": "finger on a corner",
+   "situation": "finger on a corner"
+  },
+  "IMG_2633.JPG": {
+   "yellow": 1,
+   "test": "hand and angle",
+   "situation": "whole hand, finger on a corner"
+  },
+  "IMG_2634.JPG": {
+   "yellow": 1,
+   "test": "hand and angle",
+   "situation": "whole hand"
+  },
+  "IMG_2635.JPG": {
+   "yellow": 1,
+   "test": "hand and angle",
+   "situation": "whole hand, card tilted"
+  },
+  "IMG_2636.JPG": {
+   "yellow": 1,
+   "test": "hand and angle",
+   "situation": "whole hand, card tilted a lot"
+  },
+  "IMG_2637.JPG": {
+   "yellow": 1,
+   "test": "hand and angle",
+   "situation": "whole hand"
+  },
+  "IMG_2638.JPG": {
+   "yellow": 1,
+   "test": "hand and angle",
+   "situation": "whole hand, card sideways"
+  },
+  "IMG_2639.JPG": {
+   "yellow": 1,
+   "test": "hand and angle",
+   "situation": "upright, no finger on the face"
+  },
+  "IMG_2640.JPG": {
+   "yellow": 1,
+   "test": "hand and angle",
+   "situation": "held at the edge, sideways"
+  },
+  "IMG_2641.JPG": {
+   "yellow": 1,
+   "test": "hand and angle",
+   "situation": "tilted, not facing the camera"
+  },
+  "IMG_2642.JPG": {
+   "yellow": 1,
+   "test": "hand and angle",
+   "situation": "no finger on the face, not facing the camera"
+  },
+  "IMG_2643.JPG": {
+   "test": "clothes of a card colour",
+   "situation": "green top, no card held; cards lying on the bed"
+  },
+  "IMG_2644.JPG": {
+   "test": "clothes of a card colour",
+   "situation": "green top, no card held; cards lying on the bed"
+  },
+  "IMG_2645.JPG": {
+   "test": "clothes of a card colour",
+   "situation": "red top, no card held; cards lying on the bed"
+  },
+  "IMG_2646.JPG": {
+   "test": "clothes of a card colour",
+   "situation": "red top, no card held; cards lying on the bed"
+  },
+  "IMG_2647.JPG": {
+   "yellow": 1,
+   "test": "dim, sitting, hand and angle",
+   "situation": "dim light, sitting, nothing on the face"
+  },
+  "IMG_2648.JPG": {
+   "yellow": 1,
+   "test": "dim, sitting, hand and angle",
+   "situation": "not facing the camera"
+  },
+  "IMG_2649.JPG": {
+   "yellow": 1,
+   "test": "dim, sitting, hand and angle",
+   "situation": "finger slightly on a corner"
+  },
+  "IMG_2650.JPG": {
+   "yellow": 1,
+   "test": "dim, sitting, hand and angle",
+   "situation": "sitting, whole hand, not facing the camera"
+  },
+  "IMG_2651.JPG": {
+   "yellow": 1,
+   "test": "dim, sitting, hand and angle",
+   "situation": "whole hand, sideways"
+  },
+  "IMG_2652.JPG": {
+   "yellow": 1,
+   "test": "dim, sitting, hand and angle",
+   "situation": "hand on a corner, not facing the camera"
+  },
+  "IMG_2653.JPG": {
+   "green": 1,
+   "yellow": 1,
+   "people": 2,
+   "test": "two people, two colours",
+   "situation": "two people, nothing covered"
+  },
+  "IMG_2654.JPG": {
+   "green": 1,
+   "yellow": 1,
+   "people": 2,
+   "test": "two people, two colours",
+   "situation": "green at the chest, yellow above the shoulder"
+  },
+  "IMG_2655.JPG": {
+   "green": 1,
+   "yellow": 1,
+   "people": 2,
+   "test": "two people, two colours",
+   "situation": "whole hands; the yellow covers the mark"
+  },
+  "IMG_2656.JPG": {
+   "green": 1,
+   "yellow": 1,
+   "people": 2,
+   "test": "two people, two colours",
+   "situation": "both partly covered and turned"
+  },
+  "IMG_2657.JPG": {
+   "green": 1,
+   "yellow": 1,
+   "people": 2,
+   "test": "two people, two colours",
+   "situation": "nothing covered, yellow turned"
+  }
+ }
+}

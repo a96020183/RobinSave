@@ -1,0 +1,1522 @@
+{
+ "date": "2026-12-02 22:14",
+ "split": {
+  "frozen_at": "2026-12-02 18:54:43",
+  "dev_groups": [
+   "ap2017",
+   "caucus2008",
+   "eurodoc",
+   "graz1997",
+   "gruene",
+   "iaea",
+   "osce",
+   "spoe2014",
+   "wmde",
+   "zieloni2018"
+  ],
+  "heldout_groups": [
+   "cdc2012",
+   "dosb",
+   "edgreens",
+   "fdp",
+   "labour_sw2019",
+   "libdem",
+   "linke",
+   "piraten",
+   "spd",
+   "wmpl2017"
+  ],
+  "dev_stats": {
+   "red": 144,
+   "yellow": 60,
+   "green": 91,
+   "main": 22,
+   "zero": 6,
+   "amb": 5,
+   "mixed": 1,
+   "hard": 10
+  },
+  "heldout_stats": {
+   "red": 130,
+   "yellow": 57,
+   "green": 91,
+   "main": 23,
+   "zero": 7,
+   "amb": 0,
+   "mixed": 2,
+   "hard": 10
+  }
+ },
+ "frozen_v2_settings": {
+  "frozen_at": "2026-12-02 19:52:07",
+  "chosen_on": "dev photos, out-of-fold (2 folds by organisation)",
+  "rule": "max(cards counted right % - 1.0 x cards reported on dev should-be-0 photos)",
+  "cfg": {
+   "to_width": 1920,
+   "whole": true,
+   "whole_min": 100,
+   "contain": 0.0,
+   "nms": 0.45,
+   "badge_veto": true,
+   "conf": 0.4
+  },
+  "dev_oof": {
+   "cfg": {
+    "to_width": 1920,
+    "whole": true,
+    "whole_min": 100,
+    "contain": 0.0,
+    "nms": 0.45,
+    "badge_veto": true,
+    "conf": 0.4
+   },
+   "cards_right": 62.7,
+   "exact": 3,
+   "majority": 21,
+   "extra": 19,
+   "missed": 91,
+   "zero_cards": 8,
+   "zero_photos": 5
+  }
+ },
+ "heldout_real_photos": {
+  "note": "public photos of real hands; not our cards, bigger halls; still images, no pre-vote baseline. Primary = v2. The other rows were run after it, with nothing tuned on held-out.",
+  "v1_product_counter_unchanged": {
+   "photos": 23,
+   "cards_raised": 278,
+   "cards_counted_right_pct": 9.7,
+   "photos_every_card_right": 1,
+   "photos_within_1_card": 2,
+   "majority_right": "12/23",
+   "cards_missed": 226,
+   "extra_cards": 25,
+   "extra_cards_per_photo_colourwise": 1.09,
+   "mixed_colour_photos": {
+    "photos": 2,
+    "cards_counted_right_pct": -6.4,
+    "majority_right": "0/2"
+   },
+   "should_be_0_photos": "5 cards on 3 of 7 photos"
+  },
+  "v2a_rule_fixes_only": {
+   "cards_counted_right_pct": 18.0,
+   "photos_every_card_right": 3,
+   "majority_right": 15,
+   "cards_missed": 194,
+   "extra_cards": 34,
+   "should_be_0_photos": {
+    "photos": 7,
+    "cards_reported": 10,
+    "photos_with_any_card": 5
+   }
+  },
+  "v2_trained_card_detector_PRIMARY": {
+   "photos": 23,
+   "cards_raised": 278,
+   "cards_counted_right_pct": 60.4,
+   "photos_every_card_right": 2,
+   "photos_within_1_card": 5,
+   "majority_right": "22/23",
+   "cards_missed": 90,
+   "extra_cards": 20,
+   "extra_cards_per_photo_colourwise": 0.87,
+   "mixed_colour_photos": {
+    "photos": 2,
+    "cards_counted_right_pct": 55.3,
+    "majority_right": "1/2"
+   },
+   "should_be_0_photos": "29 cards on 6 of 7 photos"
+  },
+  "v2_subset_up_to_30_people_visible": {
+   "photos": 10,
+   "cards_raised_truth": 73,
+   "cards_counted_right_pct": 64.4,
+   "majority_right": 9,
+   "extra_cards": 9,
+   "cards_missed": 17
+  },
+  "v1_subset_up_to_30_people_visible": {
+   "photos": 10,
+   "cards_raised_truth": 73,
+   "cards_counted_right_pct": 23.3,
+   "majority_right": 6,
+   "extra_cards": 2,
+   "cards_missed": 54
+  },
+  "v2_boxes_inside_v1_person_rule": {
+   "photos": 23,
+   "cards_raised": 278,
+   "cards_counted_right_pct": 37.4,
+   "photos_every_card_right": 0,
+   "photos_within_1_card": 2,
+   "majority_right": "21/23",
+   "cards_missed": 170,
+   "extra_cards": 4,
+   "extra_cards_per_photo_colourwise": 0.17,
+   "mixed_colour_photos": {
+    "photos": 2,
+    "cards_counted_right_pct": 23.4,
+    "majority_right": "1/2"
+   },
+   "should_be_0_photos": "20 cards on 5 of 7 photos"
+  },
+  "v2_trained_on_synthetic_only": {
+   "photos": 23,
+   "cards_raised": 278,
+   "cards_counted_right_pct": 26.3,
+   "photos_every_card_right": 0,
+   "photos_within_1_card": 3,
+   "majority_right": "19/23",
+   "cards_missed": 193,
+   "extra_cards": 12,
+   "extra_cards_per_photo_colourwise": 0.52,
+   "mixed_colour_photos": {
+    "photos": 2,
+    "cards_counted_right_pct": 38.3,
+    "majority_right": "1/2"
+   },
+   "should_be_0_photos": "10 cards on 6 of 7 photos"
+  },
+  "v2_trained_without_NC_ND_photos": {
+   "photos": 23,
+   "cards_raised": 278,
+   "cards_counted_right_pct": 57.2,
+   "photos_every_card_right": 1,
+   "photos_within_1_card": 8,
+   "majority_right": "20/23",
+   "cards_missed": 101,
+   "extra_cards": 18,
+   "extra_cards_per_photo_colourwise": 0.78,
+   "mixed_colour_photos": {
+    "photos": 2,
+    "cards_counted_right_pct": 48.9,
+    "majority_right": "1/2"
+   },
+   "should_be_0_photos": "22 cards on 5 of 7 photos"
+  }
+ },
+ "dev_real_photos": {
+  "v1": {
+   "photos": 22,
+   "cards_raised": 295,
+   "cards_counted_right_pct": 9.5,
+   "photos_every_card_right": 0,
+   "photos_within_1_card": 1,
+   "majority_right": "18/22",
+   "cards_missed": 250,
+   "extra_cards": 17,
+   "extra_cards_per_photo_colourwise": 0.77,
+   "mixed_colour_photos": {
+    "photos": 1,
+    "cards_counted_right_pct": 15.4,
+    "majority_right": "1/1"
+   },
+   "should_be_0_photos": "6 cards on 2 of 6 photos"
+  },
+  "v2_out_of_fold": {
+   "photos": 22,
+   "cards_raised": 295,
+   "cards_counted_right_pct": 62.7,
+   "photos_every_card_right": 3,
+   "photos_within_1_card": 5,
+   "majority_right": "21/22",
+   "cards_missed": 91,
+   "extra_cards": 19,
+   "extra_cards_per_photo_colourwise": 0.86,
+   "mixed_colour_photos": {
+    "photos": 1,
+    "cards_counted_right_pct": 61.5,
+    "majority_right": "1/1"
+   },
+   "should_be_0_photos": "8 cards on 5 of 6 photos"
+  },
+  "v2a_rule_fixes_in_sample": {
+   "cfg": {
+    "hsv": "v1",
+    "min_area": 0.0001,
+    "fill": 0.7,
+    "aspect": 7.0,
+    "mode": "person_or_upper",
+    "upper": 0.6,
+    "size_band": 4.0
+   },
+   "cards_right": 19.7,
+   "majority": 17,
+   "exact": 0,
+   "extra": 34,
+   "missed": 203,
+   "zero_cards": 5
+  },
+  "v2_trained_on_synthetic_only_never_saw_dev": {
+   "photos": 22,
+   "cards_raised": 295,
+   "cards_counted_right_pct": 49.8,
+   "photos_every_card_right": 4,
+   "photos_within_1_card": 5,
+   "majority_right": "21/22",
+   "cards_missed": 140,
+   "extra_cards": 8,
+   "extra_cards_per_photo_colourwise": 0.36,
+   "mixed_colour_photos": {
+    "photos": 1,
+    "cards_counted_right_pct": 84.6,
+    "majority_right": "1/1"
+   },
+   "should_be_0_photos": "6 cards on 3 of 6 photos"
+  },
+  "v2_boxes_inside_v1_person_rule_out_of_fold": {
+   "photos": 22,
+   "cards_raised": 295,
+   "cards_counted_right_pct": 40.3,
+   "photos_every_card_right": 3,
+   "photos_within_1_card": 4,
+   "majority_right": "20/22",
+   "cards_missed": 172,
+   "extra_cards": 4,
+   "extra_cards_per_photo_colourwise": 0.18,
+   "mixed_colour_photos": {
+    "photos": 1,
+    "cards_counted_right_pct": 38.5,
+    "majority_right": "0/1"
+   },
+   "should_be_0_photos": "2 cards on 2 of 6 photos"
+  }
+ },
+ "synthetic_our_current_card_old_benchmark_style": {
+  "note": "SYNTHETIC check of OUR A5 card design, the old benchmark's way: tools/room_bench.py (imported read-only) pastes our\ncards at head height next to people its detector finds, half the scenes with same-colour shirt patches, on real\ngroup photos that were kept out of v2's training (data/bg_extra/heldback.txt). v1 and v2 count the same scenes.\nThis is not a real-hand test: flat pasted cards, no hands. It only answers \"does v2 still read our own card design\".",
+  "scenes": 110,
+  "cards": 535,
+  "v1_plain": {
+   "cards_counted_right_pct": 78.3,
+   "scenes_exact_pct": 44.5,
+   "majority_right_pct": 81.3,
+   "scenes_with_a_majority": 75,
+   "extra_counts_in_clothes_scenes": 0.73
+  },
+  "v1_baseline": {
+   "cards_counted_right_pct": 91.0,
+   "scenes_exact_pct": 64.5,
+   "majority_right_pct": 88.0,
+   "scenes_with_a_majority": 75,
+   "extra_counts_in_clothes_scenes": 0.07
+  },
+  "v2_plain": {
+   "cards_counted_right_pct": 45.6,
+   "scenes_exact_pct": 36.4,
+   "majority_right_pct": 80.0,
+   "scenes_with_a_majority": 75,
+   "extra_counts_in_clothes_scenes": 4.78
+  },
+  "v2_baseline": {
+   "cards_counted_right_pct": 97.0,
+   "scenes_exact_pct": 87.3,
+   "majority_right_pct": 94.7,
+   "scenes_with_a_majority": 75,
+   "extra_counts_in_clothes_scenes": 0.09
+  },
+  "v2_boxes_in_v1_rules_plain": {
+   "cards_counted_right_pct": 85.8,
+   "scenes_exact_pct": 65.5,
+   "majority_right_pct": 90.7,
+   "scenes_with_a_majority": 75,
+   "extra_counts_in_clothes_scenes": 1.11
+  },
+  "v2_boxes_in_v1_rules_baseline": {
+   "cards_counted_right_pct": 98.7,
+   "scenes_exact_pct": 93.6,
+   "majority_right_pct": 97.3,
+   "scenes_with_a_majority": 75,
+   "extra_counts_in_clothes_scenes": 0.02
+  },
+  "scenes_with_shirt_patches": {
+   "v1_plain": {
+    "cards_counted_right_pct": 72.1,
+    "scenes_exact_pct": 30.9,
+    "majority_right_pct": 77.1,
+    "scenes_with_a_majority": 35,
+    "extra_counts_in_clothes_scenes": 0.73
+   },
+   "v1_baseline": {
+    "cards_counted_right_pct": 89.5,
+    "scenes_exact_pct": 60.0,
+    "majority_right_pct": 82.9,
+    "scenes_with_a_majority": 35,
+    "extra_counts_in_clothes_scenes": 0.07
+   },
+   "v2_plain": {
+    "cards_counted_right_pct": 4.7,
+    "scenes_exact_pct": 5.5,
+    "majority_right_pct": 62.9,
+    "scenes_with_a_majority": 35,
+    "extra_counts_in_clothes_scenes": 4.78
+   },
+   "v2_baseline": {
+    "cards_counted_right_pct": 96.7,
+    "scenes_exact_pct": 87.3,
+    "majority_right_pct": 91.4,
+    "scenes_with_a_majority": 35,
+    "extra_counts_in_clothes_scenes": 0.09
+   },
+   "v2_boxes_in_v1_rules_plain": {
+    "cards_counted_right_pct": 75.7,
+    "scenes_exact_pct": 47.3,
+    "majority_right_pct": 82.9,
+    "scenes_with_a_majority": 35,
+    "extra_counts_in_clothes_scenes": 1.11
+   },
+   "v2_boxes_in_v1_rules_baseline": {
+    "cards_counted_right_pct": 98.6,
+    "scenes_exact_pct": 92.7,
+    "majority_right_pct": 97.1,
+    "scenes_with_a_majority": 35,
+    "extra_counts_in_clothes_scenes": 0.02
+   }
+  },
+  "scenes_without_shirt_patches": {
+   "v1_plain": {
+    "cards_counted_right_pct": 84.9,
+    "scenes_exact_pct": 58.2,
+    "majority_right_pct": 85.0,
+    "scenes_with_a_majority": 40,
+    "extra_counts_in_clothes_scenes": 0.0
+   },
+   "v1_baseline": {
+    "cards_counted_right_pct": 92.7,
+    "scenes_exact_pct": 69.1,
+    "majority_right_pct": 92.5,
+    "scenes_with_a_majority": 40,
+    "extra_counts_in_clothes_scenes": 0.0
+   },
+   "v2_plain": {
+    "cards_counted_right_pct": 89.2,
+    "scenes_exact_pct": 67.3,
+    "majority_right_pct": 95.0,
+    "scenes_with_a_majority": 40,
+    "extra_counts_in_clothes_scenes": 0.0
+   },
+   "v2_baseline": {
+    "cards_counted_right_pct": 97.3,
+    "scenes_exact_pct": 87.3,
+    "majority_right_pct": 97.5,
+    "scenes_with_a_majority": 40,
+    "extra_counts_in_clothes_scenes": 0.0
+   },
+   "v2_boxes_in_v1_rules_plain": {
+    "cards_counted_right_pct": 96.5,
+    "scenes_exact_pct": 83.6,
+    "majority_right_pct": 97.5,
+    "scenes_with_a_majority": 40,
+    "extra_counts_in_clothes_scenes": 0.0
+   },
+   "v2_boxes_in_v1_rules_baseline": {
+    "cards_counted_right_pct": 98.8,
+    "scenes_exact_pct": 94.5,
+    "majority_right_pct": 97.5,
+    "scenes_with_a_majority": 40,
+    "extra_counts_in_clothes_scenes": 0.0
+   }
+  },
+  "model_trained_without_NC_ND_photos": {
+   "v2_plain": {
+    "cards_counted_right_pct": 39.1,
+    "scenes_exact_pct": 24.5,
+    "majority_right_pct": 77.3,
+    "scenes_with_a_majority": 75,
+    "extra_counts_in_clothes_scenes": 5.09
+   },
+   "v2_baseline": {
+    "cards_counted_right_pct": 94.4,
+    "scenes_exact_pct": 73.6,
+    "majority_right_pct": 93.3,
+    "scenes_with_a_majority": 75,
+    "extra_counts_in_clothes_scenes": 0.25
+   },
+   "v2_boxes_in_v1_rules_plain": {
+    "cards_counted_right_pct": 87.1,
+    "scenes_exact_pct": 70.9,
+    "majority_right_pct": 90.7,
+    "scenes_with_a_majority": 75,
+    "extra_counts_in_clothes_scenes": 1.09
+   },
+   "v2_boxes_in_v1_rules_baseline": {
+    "cards_counted_right_pct": 98.7,
+    "scenes_exact_pct": 93.6,
+    "majority_right_pct": 97.3,
+    "scenes_with_a_majority": 75,
+    "extra_counts_in_clothes_scenes": 0.04
+   }
+  }
+ },
+ "track_c_marker_false_cards_on_63_real_public_photos": {
+  "photos": 63,
+  "false_cards": 2,
+  "photos_with_a_false_card": 2,
+  "ms_per_photo_median": 179
+ },
+ "track_c_marker_card_synthetic_test": {
+  "thumb": {
+   "hand_model": "fingers behind the card, only the thumb (about 2 x 5 cm) on the face",
+   "scenes": 110,
+   "cards_raised": 475,
+   "lap_cards": 193,
+   "all_scenes": {
+    "v1_plain": {
+     "cards_counted_right_pct": 63.4,
+     "photos_every_card_right": 32,
+     "majority_right_pct": 63.0,
+     "extra_cards": 93,
+     "cards_missed": 81
+    },
+    "v1_baseline": {
+     "cards_counted_right_pct": 78.5,
+     "photos_every_card_right": 49,
+     "majority_right_pct": 74.0,
+     "extra_cards": 2,
+     "cards_missed": 100
+    },
+    "marker": {
+     "cards_counted_right_pct": 59.6,
+     "photos_every_card_right": 18,
+     "majority_right_pct": 68.5,
+     "extra_cards": 13,
+     "cards_missed": 179
+    },
+    "marker_baseline": {
+     "cards_counted_right_pct": 60.4,
+     "photos_every_card_right": 21,
+     "majority_right_pct": 69.9,
+     "extra_cards": 9,
+     "cards_missed": 179
+    },
+    "v2_in_v1_rules_plain": {
+     "cards_counted_right_pct": 81.7,
+     "photos_every_card_right": 68,
+     "majority_right_pct": 94.5,
+     "extra_cards": 82,
+     "cards_missed": 5
+    },
+    "v2_in_v1_rules_baseline": {
+     "cards_counted_right_pct": 98.7,
+     "photos_every_card_right": 104,
+     "majority_right_pct": 98.6,
+     "extra_cards": 2,
+     "cards_missed": 4
+    }
+   },
+   "with_shirt_patches_cards_right_pct": {
+    "v1_plain": 56.4,
+    "v1_baseline": 77.5,
+    "marker": 60.6,
+    "marker_baseline": 61.0,
+    "v2_in_v1_rules_plain": 68.6,
+    "v2_in_v1_rules_baseline": 97.5
+   },
+   "marker_per_raised_card": {
+    "cards": 475,
+    "found_pct": 64.0,
+    "right_colour_pct": 60.8,
+    "wrong_colour_of_found_pct": 4.9,
+    "read_from_3_marks_pct_of_found": 41.4,
+    "by_card_size": [
+     {
+      "card_height_px": "50-65",
+      "distance_on_a_70deg_1080p_webcam": "about 4.5-5.8 m",
+      "cards": 156,
+      "found_pct": 57.7,
+      "right_colour_pct": 55.1
+     },
+     {
+      "card_height_px": "65-85",
+      "distance_on_a_70deg_1080p_webcam": "about 3.4-4.5 m",
+      "cards": 109,
+      "found_pct": 66.1,
+      "right_colour_pct": 62.4
+     },
+     {
+      "card_height_px": "85-120",
+      "distance_on_a_70deg_1080p_webcam": "about 2.4-3.4 m",
+      "cards": 109,
+      "found_pct": 74.3,
+      "right_colour_pct": 71.6
+     },
+     {
+      "card_height_px": "120-180",
+      "distance_on_a_70deg_1080p_webcam": "about 1.6-2.4 m",
+      "cards": 60,
+      "found_pct": 78.3,
+      "right_colour_pct": 73.3
+     },
+     {
+      "card_height_px": "180-999",
+      "distance_on_a_70deg_1080p_webcam": "nearer than 1.6 m",
+      "cards": 41,
+      "found_pct": 34.1,
+      "right_colour_pct": 31.7
+     }
+    ],
+    "cards_turned_less_than_about_50deg": {
+     "cards": 438,
+     "right_colour_pct": 66.0
+    }
+   },
+   "marker_cards_before_the_vote": 4,
+   "unread_cards_by_marks_seen": {
+    "0": 84,
+    "1": 29,
+    "2": 46,
+    "3": 7,
+    "4": 5
+   },
+   "ms_per_frame_cpu": {
+    "v1_cards_only_people_given": 52,
+    "marker_detector": 214
+   }
+  },
+  "palm": {
+   "hand_model": "whole hand in front of the lower edge, 77-124 mm wide, anywhere along it (pessimistic: often hides one or both lower marks)",
+   "scenes": 110,
+   "cards_raised": 473,
+   "lap_cards": 193,
+   "all_scenes": {
+    "v1_plain": {
+     "cards_counted_right_pct": 63.8,
+     "photos_every_card_right": 35,
+     "majority_right_pct": 69.9,
+     "extra_cards": 92,
+     "cards_missed": 79
+    },
+    "v1_baseline": {
+     "cards_counted_right_pct": 79.7,
+     "photos_every_card_right": 53,
+     "majority_right_pct": 76.7,
+     "extra_cards": 5,
+     "cards_missed": 91
+    },
+    "marker": {
+     "cards_counted_right_pct": 55.8,
+     "photos_every_card_right": 20,
+     "majority_right_pct": 63.0,
+     "extra_cards": 4,
+     "cards_missed": 205
+    },
+    "marker_baseline": {
+     "cards_counted_right_pct": 56.7,
+     "photos_every_card_right": 22,
+     "majority_right_pct": 63.0,
+     "extra_cards": 0,
+     "cards_missed": 205
+    },
+    "v2_in_v1_rules_plain": {
+     "cards_counted_right_pct": 82.2,
+     "photos_every_card_right": 69,
+     "majority_right_pct": 94.5,
+     "extra_cards": 81,
+     "cards_missed": 3
+    },
+    "v2_in_v1_rules_baseline": {
+     "cards_counted_right_pct": 99.4,
+     "photos_every_card_right": 107,
+     "majority_right_pct": 100.0,
+     "extra_cards": 1,
+     "cards_missed": 2
+    }
+   },
+   "with_shirt_patches_cards_right_pct": {
+    "v1_plain": 57.4,
+    "v1_baseline": 80.4,
+    "marker": 57.9,
+    "marker_baseline": 58.3,
+    "v2_in_v1_rules_plain": 69.8,
+    "v2_in_v1_rules_baseline": 99.1
+   },
+   "marker_per_raised_card": {
+    "cards": 473,
+    "found_pct": 56.7,
+    "right_colour_pct": 55.8,
+    "wrong_colour_of_found_pct": 1.5,
+    "read_from_3_marks_pct_of_found": 69.4,
+    "by_card_size": [
+     {
+      "card_height_px": "50-65",
+      "distance_on_a_70deg_1080p_webcam": "about 4.5-5.8 m",
+      "cards": 156,
+      "found_pct": 50.0,
+      "right_colour_pct": 50.0
+     },
+     {
+      "card_height_px": "65-85",
+      "distance_on_a_70deg_1080p_webcam": "about 3.4-4.5 m",
+      "cards": 109,
+      "found_pct": 59.6,
+      "right_colour_pct": 59.6
+     },
+     {
+      "card_height_px": "85-120",
+      "distance_on_a_70deg_1080p_webcam": "about 2.4-3.4 m",
+      "cards": 109,
+      "found_pct": 67.9,
+      "right_colour_pct": 64.2
+     },
+     {
+      "card_height_px": "120-180",
+      "distance_on_a_70deg_1080p_webcam": "about 1.6-2.4 m",
+      "cards": 60,
+      "found_pct": 61.7,
+      "right_colour_pct": 61.7
+     },
+     {
+      "card_height_px": "180-999",
+      "distance_on_a_70deg_1080p_webcam": "nearer than 1.6 m",
+      "cards": 39,
+      "found_pct": 35.9,
+      "right_colour_pct": 35.9
+     }
+    ],
+    "cards_turned_less_than_about_50deg": {
+     "cards": 439,
+     "right_colour_pct": 60.1
+    }
+   },
+   "marker_cards_before_the_vote": 4,
+   "unread_cards_by_marks_seen": {
+    "0": 69,
+    "1": 36,
+    "2": 76,
+    "3": 22,
+    "4": 2
+   },
+   "ms_per_frame_cpu": {
+    "v1_cards_only_people_given": 47,
+    "marker_detector": 187
+   }
+  }
+ },
+ "track_c_clean_card_selftest": {
+  "camera": "1080p, 70 deg horizontal: 1 mm at 4 m = 0.343 px; mark (44 mm) = 15.1 px; card height (210 mm) = 72 px",
+  "rows": [
+   {
+    "distance_m": 1.5,
+    "card_px": 192,
+    "mark_px": 40.2,
+    "turned_deg": 0,
+    "blur_sigma_px": 0,
+    "read_right_pct": 100
+   },
+   {
+    "distance_m": 1.5,
+    "card_px": 192,
+    "mark_px": 40.2,
+    "turned_deg": 0,
+    "blur_sigma_px": 1.0,
+    "read_right_pct": 100
+   },
+   {
+    "distance_m": 1.5,
+    "card_px": 192,
+    "mark_px": 40.2,
+    "turned_deg": 0,
+    "blur_sigma_px": 2.0,
+    "read_right_pct": 100
+   },
+   {
+    "distance_m": 1.5,
+    "card_px": 192,
+    "mark_px": 40.2,
+    "turned_deg": 30,
+    "blur_sigma_px": 0,
+    "read_right_pct": 100
+   },
+   {
+    "distance_m": 1.5,
+    "card_px": 192,
+    "mark_px": 40.2,
+    "turned_deg": 30,
+    "blur_sigma_px": 1.0,
+    "read_right_pct": 100
+   },
+   {
+    "distance_m": 1.5,
+    "card_px": 192,
+    "mark_px": 40.2,
+    "turned_deg": 30,
+    "blur_sigma_px": 2.0,
+    "read_right_pct": 100
+   },
+   {
+    "distance_m": 1.5,
+    "card_px": 192,
+    "mark_px": 40.2,
+    "turned_deg": 45,
+    "blur_sigma_px": 0,
+    "read_right_pct": 100
+   },
+   {
+    "distance_m": 1.5,
+    "card_px": 192,
+    "mark_px": 40.2,
+    "turned_deg": 45,
+    "blur_sigma_px": 1.0,
+    "read_right_pct": 100
+   },
+   {
+    "distance_m": 1.5,
+    "card_px": 192,
+    "mark_px": 40.2,
+    "turned_deg": 45,
+    "blur_sigma_px": 2.0,
+    "read_right_pct": 100
+   },
+   {
+    "distance_m": 1.5,
+    "card_px": 192,
+    "mark_px": 40.2,
+    "turned_deg": 55,
+    "blur_sigma_px": 0,
+    "read_right_pct": 17
+   },
+   {
+    "distance_m": 1.5,
+    "card_px": 192,
+    "mark_px": 40.2,
+    "turned_deg": 55,
+    "blur_sigma_px": 1.0,
+    "read_right_pct": 28
+   },
+   {
+    "distance_m": 1.5,
+    "card_px": 192,
+    "mark_px": 40.2,
+    "turned_deg": 55,
+    "blur_sigma_px": 2.0,
+    "read_right_pct": 50
+   },
+   {
+    "distance_m": 1.5,
+    "card_px": 192,
+    "mark_px": 40.2,
+    "turned_deg": 65,
+    "blur_sigma_px": 0,
+    "read_right_pct": 0
+   },
+   {
+    "distance_m": 1.5,
+    "card_px": 192,
+    "mark_px": 40.2,
+    "turned_deg": 65,
+    "blur_sigma_px": 1.0,
+    "read_right_pct": 0
+   },
+   {
+    "distance_m": 1.5,
+    "card_px": 192,
+    "mark_px": 40.2,
+    "turned_deg": 65,
+    "blur_sigma_px": 2.0,
+    "read_right_pct": 0
+   },
+   {
+    "distance_m": 2,
+    "card_px": 144,
+    "mark_px": 30.2,
+    "turned_deg": 0,
+    "blur_sigma_px": 0,
+    "read_right_pct": 100
+   },
+   {
+    "distance_m": 2,
+    "card_px": 144,
+    "mark_px": 30.2,
+    "turned_deg": 0,
+    "blur_sigma_px": 1.0,
+    "read_right_pct": 100
+   },
+   {
+    "distance_m": 2,
+    "card_px": 144,
+    "mark_px": 30.2,
+    "turned_deg": 0,
+    "blur_sigma_px": 2.0,
+    "read_right_pct": 100
+   },
+   {
+    "distance_m": 2,
+    "card_px": 144,
+    "mark_px": 30.2,
+    "turned_deg": 30,
+    "blur_sigma_px": 0,
+    "read_right_pct": 100
+   },
+   {
+    "distance_m": 2,
+    "card_px": 144,
+    "mark_px": 30.2,
+    "turned_deg": 30,
+    "blur_sigma_px": 1.0,
+    "read_right_pct": 100
+   },
+   {
+    "distance_m": 2,
+    "card_px": 144,
+    "mark_px": 30.2,
+    "turned_deg": 30,
+    "blur_sigma_px": 2.0,
+    "read_right_pct": 100
+   },
+   {
+    "distance_m": 2,
+    "card_px": 144,
+    "mark_px": 30.2,
+    "turned_deg": 45,
+    "blur_sigma_px": 0,
+    "read_right_pct": 100
+   },
+   {
+    "distance_m": 2,
+    "card_px": 144,
+    "mark_px": 30.2,
+    "turned_deg": 45,
+    "blur_sigma_px": 1.0,
+    "read_right_pct": 100
+   },
+   {
+    "distance_m": 2,
+    "card_px": 144,
+    "mark_px": 30.2,
+    "turned_deg": 45,
+    "blur_sigma_px": 2.0,
+    "read_right_pct": 100
+   },
+   {
+    "distance_m": 2,
+    "card_px": 144,
+    "mark_px": 30.2,
+    "turned_deg": 55,
+    "blur_sigma_px": 0,
+    "read_right_pct": 6
+   },
+   {
+    "distance_m": 2,
+    "card_px": 144,
+    "mark_px": 30.2,
+    "turned_deg": 55,
+    "blur_sigma_px": 1.0,
+    "read_right_pct": 11
+   },
+   {
+    "distance_m": 2,
+    "card_px": 144,
+    "mark_px": 30.2,
+    "turned_deg": 55,
+    "blur_sigma_px": 2.0,
+    "read_right_pct": 17
+   },
+   {
+    "distance_m": 2,
+    "card_px": 144,
+    "mark_px": 30.2,
+    "turned_deg": 65,
+    "blur_sigma_px": 0,
+    "read_right_pct": 0
+   },
+   {
+    "distance_m": 2,
+    "card_px": 144,
+    "mark_px": 30.2,
+    "turned_deg": 65,
+    "blur_sigma_px": 1.0,
+    "read_right_pct": 0
+   },
+   {
+    "distance_m": 2,
+    "card_px": 144,
+    "mark_px": 30.2,
+    "turned_deg": 65,
+    "blur_sigma_px": 2.0,
+    "read_right_pct": 0
+   },
+   {
+    "distance_m": 3,
+    "card_px": 96,
+    "mark_px": 20.1,
+    "turned_deg": 0,
+    "blur_sigma_px": 0,
+    "read_right_pct": 100
+   },
+   {
+    "distance_m": 3,
+    "card_px": 96,
+    "mark_px": 20.1,
+    "turned_deg": 0,
+    "blur_sigma_px": 1.0,
+    "read_right_pct": 100
+   },
+   {
+    "distance_m": 3,
+    "card_px": 96,
+    "mark_px": 20.1,
+    "turned_deg": 0,
+    "blur_sigma_px": 2.0,
+    "read_right_pct": 100
+   },
+   {
+    "distance_m": 3,
+    "card_px": 96,
+    "mark_px": 20.1,
+    "turned_deg": 30,
+    "blur_sigma_px": 0,
+    "read_right_pct": 100
+   },
+   {
+    "distance_m": 3,
+    "card_px": 96,
+    "mark_px": 20.1,
+    "turned_deg": 30,
+    "blur_sigma_px": 1.0,
+    "read_right_pct": 100
+   },
+   {
+    "distance_m": 3,
+    "card_px": 96,
+    "mark_px": 20.1,
+    "turned_deg": 30,
+    "blur_sigma_px": 2.0,
+    "read_right_pct": 100
+   },
+   {
+    "distance_m": 3,
+    "card_px": 96,
+    "mark_px": 20.1,
+    "turned_deg": 45,
+    "blur_sigma_px": 0,
+    "read_right_pct": 100
+   },
+   {
+    "distance_m": 3,
+    "card_px": 96,
+    "mark_px": 20.1,
+    "turned_deg": 45,
+    "blur_sigma_px": 1.0,
+    "read_right_pct": 100
+   },
+   {
+    "distance_m": 3,
+    "card_px": 96,
+    "mark_px": 20.1,
+    "turned_deg": 45,
+    "blur_sigma_px": 2.0,
+    "read_right_pct": 83
+   },
+   {
+    "distance_m": 3,
+    "card_px": 96,
+    "mark_px": 20.1,
+    "turned_deg": 55,
+    "blur_sigma_px": 0,
+    "read_right_pct": 28
+   },
+   {
+    "distance_m": 3,
+    "card_px": 96,
+    "mark_px": 20.1,
+    "turned_deg": 55,
+    "blur_sigma_px": 1.0,
+    "read_right_pct": 11
+   },
+   {
+    "distance_m": 3,
+    "card_px": 96,
+    "mark_px": 20.1,
+    "turned_deg": 55,
+    "blur_sigma_px": 2.0,
+    "read_right_pct": 33
+   },
+   {
+    "distance_m": 3,
+    "card_px": 96,
+    "mark_px": 20.1,
+    "turned_deg": 65,
+    "blur_sigma_px": 0,
+    "read_right_pct": 0
+   },
+   {
+    "distance_m": 3,
+    "card_px": 96,
+    "mark_px": 20.1,
+    "turned_deg": 65,
+    "blur_sigma_px": 1.0,
+    "read_right_pct": 0
+   },
+   {
+    "distance_m": 3,
+    "card_px": 96,
+    "mark_px": 20.1,
+    "turned_deg": 65,
+    "blur_sigma_px": 2.0,
+    "read_right_pct": 0
+   },
+   {
+    "distance_m": 4,
+    "card_px": 72,
+    "mark_px": 15.1,
+    "turned_deg": 0,
+    "blur_sigma_px": 0,
+    "read_right_pct": 100
+   },
+   {
+    "distance_m": 4,
+    "card_px": 72,
+    "mark_px": 15.1,
+    "turned_deg": 0,
+    "blur_sigma_px": 1.0,
+    "read_right_pct": 100
+   },
+   {
+    "distance_m": 4,
+    "card_px": 72,
+    "mark_px": 15.1,
+    "turned_deg": 0,
+    "blur_sigma_px": 2.0,
+    "read_right_pct": 100
+   },
+   {
+    "distance_m": 4,
+    "card_px": 72,
+    "mark_px": 15.1,
+    "turned_deg": 30,
+    "blur_sigma_px": 0,
+    "read_right_pct": 100
+   },
+   {
+    "distance_m": 4,
+    "card_px": 72,
+    "mark_px": 15.1,
+    "turned_deg": 30,
+    "blur_sigma_px": 1.0,
+    "read_right_pct": 100
+   },
+   {
+    "distance_m": 4,
+    "card_px": 72,
+    "mark_px": 15.1,
+    "turned_deg": 30,
+    "blur_sigma_px": 2.0,
+    "read_right_pct": 100
+   },
+   {
+    "distance_m": 4,
+    "card_px": 72,
+    "mark_px": 15.1,
+    "turned_deg": 45,
+    "blur_sigma_px": 0,
+    "read_right_pct": 100
+   },
+   {
+    "distance_m": 4,
+    "card_px": 72,
+    "mark_px": 15.1,
+    "turned_deg": 45,
+    "blur_sigma_px": 1.0,
+    "read_right_pct": 100
+   },
+   {
+    "distance_m": 4,
+    "card_px": 72,
+    "mark_px": 15.1,
+    "turned_deg": 45,
+    "blur_sigma_px": 2.0,
+    "read_right_pct": 61
+   },
+   {
+    "distance_m": 4,
+    "card_px": 72,
+    "mark_px": 15.1,
+    "turned_deg": 55,
+    "blur_sigma_px": 0,
+    "read_right_pct": 0
+   },
+   {
+    "distance_m": 4,
+    "card_px": 72,
+    "mark_px": 15.1,
+    "turned_deg": 55,
+    "blur_sigma_px": 1.0,
+    "read_right_pct": 22
+   },
+   {
+    "distance_m": 4,
+    "card_px": 72,
+    "mark_px": 15.1,
+    "turned_deg": 55,
+    "blur_sigma_px": 2.0,
+    "read_right_pct": 33
+   },
+   {
+    "distance_m": 4,
+    "card_px": 72,
+    "mark_px": 15.1,
+    "turned_deg": 65,
+    "blur_sigma_px": 0,
+    "read_right_pct": 0
+   },
+   {
+    "distance_m": 4,
+    "card_px": 72,
+    "mark_px": 15.1,
+    "turned_deg": 65,
+    "blur_sigma_px": 1.0,
+    "read_right_pct": 0
+   },
+   {
+    "distance_m": 4,
+    "card_px": 72,
+    "mark_px": 15.1,
+    "turned_deg": 65,
+    "blur_sigma_px": 2.0,
+    "read_right_pct": 0
+   },
+   {
+    "distance_m": 5,
+    "card_px": 58,
+    "mark_px": 12.1,
+    "turned_deg": 0,
+    "blur_sigma_px": 0,
+    "read_right_pct": 100
+   },
+   {
+    "distance_m": 5,
+    "card_px": 58,
+    "mark_px": 12.1,
+    "turned_deg": 0,
+    "blur_sigma_px": 1.0,
+    "read_right_pct": 100
+   },
+   {
+    "distance_m": 5,
+    "card_px": 58,
+    "mark_px": 12.1,
+    "turned_deg": 0,
+    "blur_sigma_px": 2.0,
+    "read_right_pct": 67
+   },
+   {
+    "distance_m": 5,
+    "card_px": 58,
+    "mark_px": 12.1,
+    "turned_deg": 30,
+    "blur_sigma_px": 0,
+    "read_right_pct": 100
+   },
+   {
+    "distance_m": 5,
+    "card_px": 58,
+    "mark_px": 12.1,
+    "turned_deg": 30,
+    "blur_sigma_px": 1.0,
+    "read_right_pct": 100
+   },
+   {
+    "distance_m": 5,
+    "card_px": 58,
+    "mark_px": 12.1,
+    "turned_deg": 30,
+    "blur_sigma_px": 2.0,
+    "read_right_pct": 44
+   },
+   {
+    "distance_m": 5,
+    "card_px": 58,
+    "mark_px": 12.1,
+    "turned_deg": 45,
+    "blur_sigma_px": 0,
+    "read_right_pct": 83
+   },
+   {
+    "distance_m": 5,
+    "card_px": 58,
+    "mark_px": 12.1,
+    "turned_deg": 45,
+    "blur_sigma_px": 1.0,
+    "read_right_pct": 78
+   },
+   {
+    "distance_m": 5,
+    "card_px": 58,
+    "mark_px": 12.1,
+    "turned_deg": 45,
+    "blur_sigma_px": 2.0,
+    "read_right_pct": 33
+   },
+   {
+    "distance_m": 5,
+    "card_px": 58,
+    "mark_px": 12.1,
+    "turned_deg": 55,
+    "blur_sigma_px": 0,
+    "read_right_pct": 6
+   },
+   {
+    "distance_m": 5,
+    "card_px": 58,
+    "mark_px": 12.1,
+    "turned_deg": 55,
+    "blur_sigma_px": 1.0,
+    "read_right_pct": 28
+   },
+   {
+    "distance_m": 5,
+    "card_px": 58,
+    "mark_px": 12.1,
+    "turned_deg": 55,
+    "blur_sigma_px": 2.0,
+    "read_right_pct": 6
+   },
+   {
+    "distance_m": 5,
+    "card_px": 58,
+    "mark_px": 12.1,
+    "turned_deg": 65,
+    "blur_sigma_px": 0,
+    "read_right_pct": 0
+   },
+   {
+    "distance_m": 5,
+    "card_px": 58,
+    "mark_px": 12.1,
+    "turned_deg": 65,
+    "blur_sigma_px": 1.0,
+    "read_right_pct": 0
+   },
+   {
+    "distance_m": 5,
+    "card_px": 58,
+    "mark_px": 12.1,
+    "turned_deg": 65,
+    "blur_sigma_px": 2.0,
+    "read_right_pct": 0
+   },
+   {
+    "distance_m": 6,
+    "card_px": 48,
+    "mark_px": 10.1,
+    "turned_deg": 0,
+    "blur_sigma_px": 0,
+    "read_right_pct": 100
+   },
+   {
+    "distance_m": 6,
+    "card_px": 48,
+    "mark_px": 10.1,
+    "turned_deg": 0,
+    "blur_sigma_px": 1.0,
+    "read_right_pct": 100
+   },
+   {
+    "distance_m": 6,
+    "card_px": 48,
+    "mark_px": 10.1,
+    "turned_deg": 0,
+    "blur_sigma_px": 2.0,
+    "read_right_pct": 33
+   },
+   {
+    "distance_m": 6,
+    "card_px": 48,
+    "mark_px": 10.1,
+    "turned_deg": 30,
+    "blur_sigma_px": 0,
+    "read_right_pct": 100
+   },
+   {
+    "distance_m": 6,
+    "card_px": 48,
+    "mark_px": 10.1,
+    "turned_deg": 30,
+    "blur_sigma_px": 1.0,
+    "read_right_pct": 100
+   },
+   {
+    "distance_m": 6,
+    "card_px": 48,
+    "mark_px": 10.1,
+    "turned_deg": 30,
+    "blur_sigma_px": 2.0,
+    "read_right_pct": 28
+   },
+   {
+    "distance_m": 6,
+    "card_px": 48,
+    "mark_px": 10.1,
+    "turned_deg": 45,
+    "blur_sigma_px": 0,
+    "read_right_pct": 78
+   },
+   {
+    "distance_m": 6,
+    "card_px": 48,
+    "mark_px": 10.1,
+    "turned_deg": 45,
+    "blur_sigma_px": 1.0,
+    "read_right_pct": 67
+   },
+   {
+    "distance_m": 6,
+    "card_px": 48,
+    "mark_px": 10.1,
+    "turned_deg": 45,
+    "blur_sigma_px": 2.0,
+    "read_right_pct": 11
+   },
+   {
+    "distance_m": 6,
+    "card_px": 48,
+    "mark_px": 10.1,
+    "turned_deg": 55,
+    "blur_sigma_px": 0,
+    "read_right_pct": 6
+   },
+   {
+    "distance_m": 6,
+    "card_px": 48,
+    "mark_px": 10.1,
+    "turned_deg": 55,
+    "blur_sigma_px": 1.0,
+    "read_right_pct": 22
+   },
+   {
+    "distance_m": 6,
+    "card_px": 48,
+    "mark_px": 10.1,
+    "turned_deg": 55,
+    "blur_sigma_px": 2.0,
+    "read_right_pct": 0
+   },
+   {
+    "distance_m": 6,
+    "card_px": 48,
+    "mark_px": 10.1,
+    "turned_deg": 65,
+    "blur_sigma_px": 0,
+    "read_right_pct": 0
+   },
+   {
+    "distance_m": 6,
+    "card_px": 48,
+    "mark_px": 10.1,
+    "turned_deg": 65,
+    "blur_sigma_px": 1.0,
+    "read_right_pct": 0
+   },
+   {
+    "distance_m": 6,
+    "card_px": 48,
+    "mark_px": 10.1,
+    "turned_deg": 65,
+    "blur_sigma_px": 2.0,
+    "read_right_pct": 0
+   }
+  ]
+ },
+ "cpu_timing": {
+  "frame": "1920x1080",
+  "cpu": "this desktop, onnxruntime CPU",
+  "frames_timed": 8,
+  "v2_onnx_2_threads": {
+   "one_640_tile_ms": 140,
+   "frozen_config": {
+    "network_passes": 9,
+    "ms_per_frame": 1217
+   },
+   "tiles_only_no_whole_pass": {
+    "network_passes": 8,
+    "ms_per_frame": 1073
+   },
+   "frame_at_1280_wide": {
+    "network_passes": 7,
+    "ms_per_frame": 953
+   },
+   "whole_frame_only_1_pass": {
+    "network_passes": 1,
+    "ms_per_frame": 138
+   }
+  },
+  "v2_onnx_6_threads": {
+   "one_640_tile_ms": 97,
+   "frozen_config": {
+    "network_passes": 9,
+    "ms_per_frame": 1102
+   },
+   "tiles_only_no_whole_pass": {
+    "network_passes": 8,
+    "ms_per_frame": 899
+   },
+   "frame_at_1280_wide": {
+    "network_passes": 7,
+    "ms_per_frame": 684
+   },
+   "whole_frame_only_1_pass": {
+    "network_passes": 1,
+    "ms_per_frame": 97
+   }
+  },
+  "v1_ms_per_frame_2_threads": 228
+ },
+ "onnx": {
+  "onnx": "card_yolox_tiny_640.onnx",
+  "size_mb": 20.2,
+  "output_shape": [
+   1,
+   8400,
+   8
+  ],
+  "max_abs_diff_torch_vs_onnxruntime": 1.5616416931152344e-05,
+  "ops": {
+   "Constant": 40,
+   "Slice": 9,
+   "Concat": 21,
+   "Conv": 83,
+   "Sigmoid": 80,
+   "Mul": 74,
+   "Add": 7,
+   "MaxPool": 3,
+   "Resize": 2,
+   "Shape": 3,
+   "Reshape": 3,
+   "Transpose": 1
+  },
+  "product_yolox_tiny_hailo_ops": {
+   "Slice": 8,
+   "Concat": 18,
+   "Conv": 83,
+   "Sigmoid": 80,
+   "Mul": 74,
+   "Add": 7,
+   "MaxPool": 3,
+   "Resize": 2,
+   "Reshape": 3,
+   "Transpose": 1
+  },
+  "ops_not_in_product_model": [
+   "Constant",
+   "Shape"
+  ],
+  "ops_only_in_product_model": [],
+  "head_end_convs": [
+   "/head/cls_preds.0/Conv",
+   "/head/reg_preds.0/Conv",
+   "/head/obj_preds.0/Conv",
+   "/head/cls_preds.1/Conv",
+   "/head/reg_preds.1/Conv",
+   "/head/obj_preds.1/Conv",
+   "/head/cls_preds.2/Conv",
+   "/head/reg_preds.2/Conv",
+   "/head/obj_preds.2/Conv"
+  ]
+ },
+ "licences": {
+  "detector": "YOLOX-Tiny, Megvii (Apache-2.0), official COCO weights yolox_tiny.pth (Apache-2.0), installed in ./venv only",
+  "marker_detector": "OpenCV (Apache-2.0) and NumPy (BSD-3) only",
+  "pdf": "PyMuPDF (AGPL-3.0) is used only to WRITE kit/vote_cards_v3_A5.pdf on this desktop; it is not part of the product",
+  "training_photos": "dev half of work/room_public_photos (sources.csv). models/final was trained with 7 NC / ND photos in it (f_caucus2008_a/b, f_gruene_a/b, f_gruene_st2012_a/b, f_osce_a): LOCAL TESTING ONLY, do not ship. models/final_free leaves them out.",
+  "synthetic_backgrounds": "data/bg_extra/bg_sources.csv: 55 Commons photos, public domain / CC BY / CC BY-SA only, adults only (screened by eye on thumbnails)"
+ }
+}

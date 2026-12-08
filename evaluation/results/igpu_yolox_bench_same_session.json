@@ -1,0 +1,38 @@
+{
+ "image": "group_tv_room_count.jpg",
+ "n": 100,
+ "openvino": "2026.4.1-22982-e213a147257-releases/2026/4",
+ "note": "same-session re-run with .venv-hailo, right after igpu_yolox_bench_hd620_ov2023.json",
+ "engines": {
+  "onnxruntime CPU, 2 threads": {
+   "detect_ms_median": 68.5,
+   "detect_ms_p95": 88.1,
+   "detect_fps": 14.06,
+   "machine_cpu_pct_back_to_back": 61.7,
+   "full_count_ms_median": 225,
+   "machine_cpu_pct_at_page_pace": 15.6,
+   "people_found": 0,
+   "engine": "YOLOX-Tiny (CPU, onnxruntime)"
+  },
+  "OpenVINO 2026.4 CPU": {
+   "detect_ms_median": 61.1,
+   "detect_ms_p95": 69.4,
+   "detect_fps": 16.19,
+   "machine_cpu_pct_back_to_back": 52.7,
+   "full_count_ms_median": 208,
+   "machine_cpu_pct_at_page_pace": 14.0,
+   "people_found": 0,
+   "engine": "YOLOX-Tiny (OpenVINO CPU: Intel(R) Core(TM) i7-7500U CPU @ 2.70GHz)"
+  },
+  "UGen300 (Hailo-10H)": {
+   "detect_ms_median": 11.2,
+   "detect_ms_p95": 11.8,
+   "detect_fps": 88.94,
+   "machine_cpu_pct_back_to_back": 10.0,
+   "full_count_ms_median": 61,
+   "machine_cpu_pct_at_page_pace": 8.0,
+   "people_found": 0,
+   "engine": "YOLOX-Tiny (UGen300, Hailo-10H)"
+  }
+ }
+}

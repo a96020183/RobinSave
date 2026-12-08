@@ -1,0 +1,137 @@
+{
+ "source": "27 phone photos (RAW, converted to 2316x3088 JPG) by a teammate on 2026-12-05 in one room, one person, our printed cards. Labels written by the team from the photos (one card or none in each, clearly visible). Distance near/middle/far as seen; not measured. Photos kept privately by the team, not in this repository.",
+ "photos": {
+  "IMG_7375.jpg": {
+   "green": 1,
+   "test": "distance",
+   "situation": "near, standing, at the chest"
+  },
+  "IMG_7376.jpg": {
+   "green": 1,
+   "test": "distance",
+   "situation": "middle, standing, at the chest"
+  },
+  "IMG_7377.jpg": {
+   "green": 1,
+   "test": "distance",
+   "situation": "far, standing, at the chest"
+  },
+  "IMG_7378.jpg": {
+   "green": 1,
+   "test": "over the face",
+   "situation": "far, held over the face, turned sideways"
+  },
+  "IMG_7379.jpg": {
+   "green": 1,
+   "test": "over the face",
+   "situation": "far, over the face"
+  },
+  "IMG_7380.jpg": {
+   "green": 1,
+   "test": "over the face",
+   "situation": "far, over the face, small"
+  },
+  "IMG_7381.jpg": {
+   "yellow": 1,
+   "test": "distance",
+   "situation": "middle, at the chest"
+  },
+  "IMG_7382.jpg": {
+   "yellow": 1,
+   "test": "distance",
+   "situation": "far, at the chest"
+  },
+  "IMG_7383.jpg": {
+   "yellow": 1,
+   "test": "distance",
+   "situation": "near, at the chest"
+  },
+  "IMG_7384.jpg": {
+   "yellow": 1,
+   "test": "over the face",
+   "situation": "near, over the face"
+  },
+  "IMG_7385.jpg": {
+   "yellow": 1,
+   "test": "sideways",
+   "situation": "near, landscape, at the chin"
+  },
+  "IMG_7386.jpg": {
+   "yellow": 1,
+   "test": "sideways",
+   "situation": "middle, landscape, at the face"
+  },
+  "IMG_7387.jpg": {
+   "yellow": 1,
+   "test": "over the face",
+   "situation": "far, over the face"
+  },
+  "IMG_7388.jpg": {
+   "yellow": 1,
+   "test": "sideways",
+   "situation": "far, landscape, at the face"
+  },
+  "IMG_7389.jpg": {
+   "yellow": 1,
+   "test": "over the face",
+   "situation": "far, over the face, small"
+  },
+  "IMG_7390.jpg": {
+   "red": 1,
+   "test": "distance",
+   "situation": "near, at the chest"
+  },
+  "IMG_7391.jpg": {
+   "red": 1,
+   "test": "distance",
+   "situation": "middle, at the chest"
+  },
+  "IMG_7392.jpg": {
+   "red": 1,
+   "test": "distance",
+   "situation": "far, at the chest"
+  },
+  "IMG_7393.jpg": {
+   "red": 1,
+   "test": "sideways",
+   "situation": "far, landscape, at the chest"
+  },
+  "IMG_7394.jpg": {
+   "red": 1,
+   "test": "over the face",
+   "situation": "far, over the face"
+  },
+  "IMG_7395.jpg": {
+   "red": 1,
+   "test": "over the face",
+   "situation": "far, over the face"
+  },
+  "IMG_7396.jpg": {
+   "green": 1,
+   "test": "sitting",
+   "situation": "sitting, at the chest"
+  },
+  "IMG_7397.jpg": {
+   "green": 1,
+   "test": "sitting",
+   "situation": "sitting, landscape, at the face"
+  },
+  "IMG_7398.jpg": {
+   "green": 1,
+   "test": "sitting",
+   "situation": "sitting, over the face"
+  },
+  "IMG_7399.jpg": {
+   "test": "clothes",
+   "situation": "no card, dark red shirt, thumbs up"
+  },
+  "IMG_7400.jpg": {
+   "test": "clothes",
+   "situation": "no card, dark red shirt"
+  },
+  "IMG_7401.jpg": {
+   "test": "clothes",
+   "situation": "no card, pale green shirt"
+  }
+ }
+}

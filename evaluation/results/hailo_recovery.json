@@ -1,0 +1,457 @@
+{
+  "meta": {
+    "date": "2026-11-29 21:59:51 +0800",
+    "kind": "measured on this host with the UGen300 plugged in; not an estimate",
+    "host_model": "ASUSTeK COMPUTER INC. UX310UQK | Intel(R) Core(TM) i7-7500U CPU @ 2.70GHz | 11.9 GB RAM",
+    "host_note": "ASUS UX310UQ notebook (i7-7500U), weaker than the kit's Intel N150 box: host CPU numbers are for this notebook",
+    "os": "Windows-10-10.0.19045-SP0",
+    "python": "3.10.11",
+    "hailort_python": "5.3.2",
+    "hailortcli_version": "HailoRT-CLI version 5.3.2",
+    "firmware_version": "5.3.2 (release,app)",
+    "identify_exit_code": 0,
+    "usb_power_warning_verbatim": [
+      "[HailoRT] [warning] USB-C source electrical current advertised: 1.5A. The module may run in reduced-performance mode. For full performance, use a USB-C port that advertises 3.0A."
+    ],
+    "usb_bridge_fw_update_log": "[20:31:05] Device: name=UGen300 USB AI Accelerator (Hailo-10H) ID=USB\\VID_0B05&PID_1D6F\\HRT-USB-001 current_fw=1.11.11 available_fw=1.11.11"
+  },
+  "settings": {
+    "ROBINSAVE_CHIP_PROCESS": "1",
+    "ROBINSAVE_CHIP_FAKE": "hailo_harness:chip_qwen",
+    "ROBINSAVE_CHIP_MAX_RESTARTS": "50"
+  },
+  "kill_after_s": 1.2,
+  "errors": [],
+  "start": {
+    "load_backend_s": 65.9,
+    "child": {
+      "pid": 7772,
+      "start_s": 65.8,
+      "llm_model": "Qwen2.5-1.5B-Instruct · HEF",
+      "stt_model": "Whisper-Small · HEF",
+      "camera": true,
+      "camera_error": null
+    },
+    "spare_ready_after_s": 34.3,
+    "first_count": {
+      "served_by": "YOLOX-Tiny (UGen300, Hailo-10H, child process)",
+      "s": 0.08
+    }
+  },
+  "kill": [
+    {
+      "run": 1,
+      "time": "22:01:34",
+      "waited_for_chip_s": 0.0,
+      "call_running_when_killed": true,
+      "killed_pid": 7772,
+      "kill_at_s": 1.22,
+      "turn": {
+        "answered_by": "cpu",
+        "stt_engine": null,
+        "text": null,
+        "intent": "COMPLY",
+        "turn_s": 2.52
+      },
+      "count_while_down": {
+        "served_by": "YOLOX-Tiny (CPU, onnxruntime) (UGen300 busy)",
+        "s": 0.12
+      },
+      "back_on_chip_after_kill_s": 72.4,
+      "fallback": {
+        "primary_failed": false,
+        "recoveries": 1,
+        "last_recovery_s": 72.2,
+        "last_failure": [
+          "22:01:36",
+          "ChipGone('UGen300 process ended (EOFError()); released')"
+        ],
+        "hedged": {},
+        "gave_up": false,
+        "restarting": false
+      },
+      "count_after": {
+        "served_by": "YOLOX-Tiny (UGen300, Hailo-10H, child process)",
+        "s": 0.08
+      },
+      "camera_back_on_chip": true,
+      "device": {
+        "status": "OK",
+        "name": "UGen300 USB AI Accelerator (Hailo-10H)",
+        "id": "USB\\VID_0B05&PID_1D6F\\HRT-USB-001"
+      }
+    },
+    {
+      "run": 2,
+      "time": "22:02:51",
+      "waited_for_chip_s": 0.0,
+      "call_running_when_killed": true,
+      "killed_pid": 13440,
+      "kill_at_s": 1.21,
+      "turn": {
+        "answered_by": "cpu",
+        "stt_engine": null,
+        "text": null,
+        "intent": "COMPLY",
+        "turn_s": 2.01
+      },
+      "count_while_down": {
+        "served_by": "YOLOX-Tiny (CPU, onnxruntime) (UGen300 busy)",
+        "s": 0.13
+      },
+      "back_on_chip_after_kill_s": 72.2,
+      "fallback": {
+        "primary_failed": false,
+        "recoveries": 2,
+        "last_recovery_s": 72.1,
+        "last_failure": [
+          "22:02:52",
+          "ChipGone('UGen300 process ended (EOFError()); released')"
+        ],
+        "hedged": {},
+        "gave_up": false,
+        "restarting": false
+      },
+      "count_after": {
+        "served_by": "YOLOX-Tiny (UGen300, Hailo-10H, child process)",
+        "s": 0.08
+      },
+      "camera_back_on_chip": true,
+      "device": {
+        "status": "OK",
+        "name": "UGen300 USB AI Accelerator (Hailo-10H)",
+        "id": "USB\\VID_0B05&PID_1D6F\\HRT-USB-001"
+      }
+    },
+    {
+      "run": 3,
+      "time": "22:04:07",
+      "waited_for_chip_s": 0.0,
+      "call_running_when_killed": true,
+      "killed_pid": 7696,
+      "kill_at_s": 1.2,
+      "turn": {
+        "answered_by": "cpu",
+        "stt_engine": null,
+        "text": null,
+        "intent": "COMPLY",
+        "turn_s": 1.76
+      },
+      "count_while_down": {
+        "served_by": "YOLOX-Tiny (CPU, onnxruntime) (UGen300 busy)",
+        "s": 0.1
+      },
+      "back_on_chip_after_kill_s": 71.7,
+      "fallback": {
+        "primary_failed": false,
+        "recoveries": 3,
+        "last_recovery_s": 71.5,
+        "last_failure": [
+          "22:04:08",
+          "ChipGone('UGen300 process ended (EOFError()); released')"
+        ],
+        "hedged": {},
+        "gave_up": false,
+        "restarting": false
+      },
+      "count_after": {
+        "served_by": "YOLOX-Tiny (UGen300, Hailo-10H, child process)",
+        "s": 0.08
+      },
+      "camera_back_on_chip": true,
+      "device": {
+        "status": "OK",
+        "name": "UGen300 USB AI Accelerator (Hailo-10H)",
+        "id": "USB\\VID_0B05&PID_1D6F\\HRT-USB-001"
+      }
+    },
+    {
+      "run": 4,
+      "time": "22:05:22",
+      "waited_for_chip_s": 0.0,
+      "call_running_when_killed": true,
+      "killed_pid": 4636,
+      "kill_at_s": 1.21,
+      "turn": {
+        "answered_by": "cpu",
+        "stt_engine": null,
+        "text": null,
+        "intent": "COMPLY",
+        "turn_s": 1.84
+      },
+      "count_while_down": {
+        "served_by": "YOLOX-Tiny (CPU, onnxruntime) (UGen300 busy)",
+        "s": 0.13
+      },
+      "back_on_chip_after_kill_s": 71.6,
+      "fallback": {
+        "primary_failed": false,
+        "recoveries": 4,
+        "last_recovery_s": 71.5,
+        "last_failure": [
+          "22:05:23",
+          "ChipGone('UGen300 process ended (EOFError()); released')"
+        ],
+        "hedged": {},
+        "gave_up": false,
+        "restarting": false
+      },
+      "count_after": {
+        "served_by": "YOLOX-Tiny (UGen300, Hailo-10H, child process)",
+        "s": 0.08
+      },
+      "camera_back_on_chip": true,
+      "device": {
+        "status": "OK",
+        "name": "UGen300 USB AI Accelerator (Hailo-10H)",
+        "id": "USB\\VID_0B05&PID_1D6F\\HRT-USB-001"
+      }
+    },
+    {
+      "run": 5,
+      "time": "22:06:37",
+      "waited_for_chip_s": 0.0,
+      "call_running_when_killed": true,
+      "killed_pid": 13928,
+      "kill_at_s": 1.21,
+      "turn": {
+        "answered_by": "cpu",
+        "stt_engine": null,
+        "text": null,
+        "intent": "COMPLY",
+        "turn_s": 1.67
+      },
+      "count_while_down": {
+        "served_by": "YOLOX-Tiny (CPU, onnxruntime) (UGen300 busy)",
+        "s": 0.1
+      },
+      "back_on_chip_after_kill_s": 72.0,
+      "fallback": {
+        "primary_failed": false,
+        "recoveries": 5,
+        "last_recovery_s": 71.9,
+        "last_failure": [
+          "22:06:38",
+          "ChipGone('UGen300 process ended (EOFError()); released')"
+        ],
+        "hedged": {},
+        "gave_up": false,
+        "restarting": false
+      },
+      "count_after": {
+        "served_by": "YOLOX-Tiny (UGen300, Hailo-10H, child process)",
+        "s": 0.08
+      },
+      "camera_back_on_chip": true,
+      "device": {
+        "status": "OK",
+        "name": "UGen300 USB AI Accelerator (Hailo-10H)",
+        "id": "USB\\VID_0B05&PID_1D6F\\HRT-USB-001"
+      }
+    }
+  ],
+  "unplug": [
+    {
+      "run": 1,
+      "time": "22:07:52",
+      "clip": "H001",
+      "reference": "我才不要匯錢給你",
+      "waited_for_chip_s": 0.0,
+      "disable": {
+        "result": "disable exit=3010 id=USB\\VID_0B05&PID_1D6F\\HRT-USB-001 :: Microsoft PnP Utility Disabling device: USB\\VID_0B05&PID_1D6F\\HRT-USB-001 System reboot is needed to complete configuration operations! ",
+        "s": 7.3,
+        "ok": false
+      },
+      "disable_at_s": 7.81,
+      "turn": {
+        "answered_by": "hailo",
+        "stt_engine": "hailo",
+        "text": "我才不要花錢給你",
+        "intent": null,
+        "turn_s": 1.31
+      },
+      "station_noticed_after_s": null,
+      "next_turns_while_off": [
+        {
+          "answered_by": "hailo",
+          "stt_engine": "hailo",
+          "text": "我才不要花錢給你",
+          "intent": null,
+          "turn_s": 1.05
+        },
+        {
+          "answered_by": "hailo",
+          "stt_engine": "hailo",
+          "text": "我才不要花錢給你",
+          "intent": null,
+          "turn_s": 1.17
+        },
+        {
+          "answered_by": "hailo",
+          "stt_engine": "hailo",
+          "text": "我才不要花錢給你",
+          "intent": null,
+          "turn_s": 1.04
+        }
+      ],
+      "station_noticed_after_next_turns": false,
+      "count_while_unplugged": {
+        "served_by": "YOLOX-Tiny (UGen300, Hailo-10H, child process)",
+        "s": 0.02
+      },
+      "device_while_off": {
+        "status": "OK",
+        "name": "UGen300 USB AI Accelerator (Hailo-10H)",
+        "id": "USB\\VID_0B05&PID_1D6F\\HRT-USB-001"
+      },
+      "enable": {
+        "result": "enable exit=0 id=USB\\VID_0B05&PID_1D6F\\HRT-USB-001 :: Microsoft PnP Utility Failed to enable device: USB\\VID_0B05&PID_1D6F\\HRT-USB-001 Device is pending system reboot to complete a previous operation. ",
+        "s": 0.4,
+        "ok": true
+      },
+      "back_on_chip_after_enable_s": null,
+      "off_to_back_s": null,
+      "fallback": {
+        "primary_failed": false,
+        "recoveries": 5,
+        "last_recovery_s": 71.9,
+        "last_failure": [
+          "22:06:38",
+          "ChipGone('UGen300 process ended (EOFError()); released')"
+        ],
+        "hedged": {},
+        "gave_up": false,
+        "restarting": false
+      },
+      "count_after": {
+        "served_by": "YOLOX-Tiny (UGen300, Hailo-10H, child process)",
+        "s": 0.02
+      },
+      "camera_back_on_chip": true,
+      "device": {
+        "status": "OK",
+        "name": "UGen300 USB AI Accelerator (Hailo-10H)",
+        "id": "USB\\VID_0B05&PID_1D6F\\HRT-USB-001"
+      }
+    }
+  ],
+  "unplug_stopped": "pnputil could not disable the stick: unplug by hand instead",
+  "watch": {
+    "readings": 40,
+    "now_c": 41.3,
+    "max_c": 42.0,
+    "hot_now": false,
+    "hot_c": 85.0,
+    "throttled_readings": 0,
+    "heartbeat_found_dead": 0,
+    "last_error": null
+  },
+  "watch_log_tail": [
+    {
+      "at": "2026-11-29 22:12:14",
+      "ts0_c": 41.3,
+      "ts1_c": 40.2,
+      "max_c": 41.3,
+      "throttling_error": "not supported by this firmware: HailoRTException('libhailort failed with error: 16 (HAILO_UNSUPPORTED_FW_VERSION)')"
+    },
+    {
+      "at": "2026-11-29 22:12:24",
+      "ts0_c": 41.2,
+      "ts1_c": 40.2,
+      "max_c": 41.2,
+      "throttling_error": "not supported by this firmware: HailoRTException('libhailort failed with error: 16 (HAILO_UNSUPPORTED_FW_VERSION)')"
+    },
+    {
+      "at": "2026-11-29 22:12:34",
+      "ts0_c": 41.2,
+      "ts1_c": 40.2,
+      "max_c": 41.2,
+      "throttling_error": "not supported by this firmware: HailoRTException('libhailort failed with error: 16 (HAILO_UNSUPPORTED_FW_VERSION)')"
+    },
+    {
+      "at": "2026-11-29 22:12:44",
+      "ts0_c": 41.3,
+      "ts1_c": 40.2,
+      "max_c": 41.3,
+      "throttling_error": "not supported by this firmware: HailoRTException('libhailort failed with error: 16 (HAILO_UNSUPPORTED_FW_VERSION)')"
+    },
+    {
+      "at": "2026-11-29 22:12:55",
+      "ts0_c": 41.2,
+      "ts1_c": 40.2,
+      "max_c": 41.2,
+      "throttling_error": "not supported by this firmware: HailoRTException('libhailort failed with error: 16 (HAILO_UNSUPPORTED_FW_VERSION)')"
+    },
+    {
+      "at": "2026-11-29 22:13:05",
+      "ts0_c": 41.2,
+      "ts1_c": 40.2,
+      "max_c": 41.2,
+      "throttling_error": "not supported by this firmware: HailoRTException('libhailort failed with error: 16 (HAILO_UNSUPPORTED_FW_VERSION)')"
+    },
+    {
+      "at": "2026-11-29 22:13:15",
+      "ts0_c": 41.2,
+      "ts1_c": 40.1,
+      "max_c": 41.2,
+      "throttling_error": "not supported by this firmware: HailoRTException('libhailort failed with error: 16 (HAILO_UNSUPPORTED_FW_VERSION)')"
+    },
+    {
+      "at": "2026-11-29 22:13:25",
+      "ts0_c": 41.3,
+      "ts1_c": 40.2,
+      "max_c": 41.3,
+      "throttling_error": "not supported by this firmware: HailoRTException('libhailort failed with error: 16 (HAILO_UNSUPPORTED_FW_VERSION)')"
+    },
+    {
+      "at": "2026-11-29 22:13:35",
+      "ts0_c": 41.3,
+      "ts1_c": 40.2,
+      "max_c": 41.3,
+      "throttling_error": "not supported by this firmware: HailoRTException('libhailort failed with error: 16 (HAILO_UNSUPPORTED_FW_VERSION)')"
+    },
+    {
+      "at": "2026-11-29 22:13:45",
+      "ts0_c": 41.3,
+      "ts1_c": 40.2,
+      "max_c": 41.3,
+      "throttling_error": "not supported by this firmware: HailoRTException('libhailort failed with error: 16 (HAILO_UNSUPPORTED_FW_VERSION)')"
+    }
+  ],
+  "fallback_end": {
+    "primary_failed": false,
+    "recoveries": 5,
+    "last_recovery_s": 71.9,
+    "last_failure": [
+      "22:06:38",
+      "ChipGone('UGen300 process ended (EOFError()); released')"
+    ],
+    "hedged": {},
+    "gave_up": false,
+    "restarting": false
+  },
+  "release_s": 4.2,
+  "device_end": {
+    "status": "OK",
+    "name": "UGen300 USB AI Accelerator (Hailo-10H)",
+    "id": "USB\\VID_0B05&PID_1D6F\\HRT-USB-001"
+  },
+  "kernel_pnp_1010": [],
+  "kernel_pnp_all_for_stick": [
+    {
+      "time": "2026-11-29T22:08:00",
+      "id": 225,
+      "log": "System",
+      "message": "The application \\Device\\HarddiskVolume3\\Users\\<user>\\AppData\\Local\\Programs\\Python\\Python310\\python.exe with process id 6616 stopped the removal or ejection for the device USB\\VID_0B05&PID_1D6F\\HRT-USB-001."
+    }
+  ],
+  "pnputil_outcome": {
+    "what_happened": "pnputil /disable-device on USB\\VID_0B05&PID_1D6F\\HRT-USB-001 while the station ran: exit 3010, \"System reboot is needed to complete configuration operations\". Windows could not stop the stick (hailo_usb_service and the chip child hold it), so the disable was queued for the next start; the stick kept working (the turn in unplug run 1 was answered by the chip, 1.31 s).",
+    "unplug_run_1_is_not_an_unplug": "the stick was never off, so unplug run 1 measures nothing about an unplug",
+    "left_behind": "ConfigFlags=1 (disabled at next start) and DevNodeStatus 0x0180610A (needs restart) on HRT-USB-001",
+    "tried_to_undo": "as admin, with hailo_usb_service stopped: pnputil /restart-device and /enable-device both refused \"Device is pending system reboot to complete a previous operation\"",
+    "helper_bug": "the elevated helper could not delete its command file and re-ran its last command about 15,000 times (every run refused by Windows, no further change); stopped by writing quit into the file",
+    "to_clear": "a physical unplug and replug (then enable it if it comes back disabled) or a reboot",
+    "lesson": "pnputil /disable-device is not a soft unplug for the UGen300 while HailoRT holds it: use a real unplug"
+  }
+}

@@ -1,0 +1,38 @@
+{
+ "openvino_devices": {
+  "CPU": "Intel(R) Core(TM) i7-7500U CPU @ 2.70GHz",
+  "GPU.0": "Intel(R) HD Graphics 620 (iGPU)",
+  "GPU.1": "NVIDIA GeForce 940MX (dGPU)"
+ },
+ "image": "group_tv_room_count.jpg",
+ "n": 100,
+ "note": "same ONNX weights on CPU/iGPU (float); the HEF is the zoo int8 build",
+ "engines": {
+  "OpenVINO GPU (HD 620)": {
+   "error": "RuntimeError(\"Exception from src\\\\inference\\\\src\\\\cpp\\\\core.cpp:135:\\nException from src\\\\inference\\\\src\\\\dev\\\\plugin.cpp:59:\\nCheck 'false' failed at src\\\\plugins\\\\intel_gpu\\\\src\\\\plugin\\\\program_builder.cpp:168:\\n[GPU] ProgramBuilder build failed!\\nException from src\\\\plugins\\\\intel_gpu\\\\src\\\\runt"
+  },
+  "OpenVINO GPU.1 (second GPU, e.g. GeForce 940MX)": {
+   "error": "RuntimeError(\"Exception from src\\\\inference\\\\src\\\\cpp\\\\core.cpp:135:\\nException from src\\\\inference\\\\src\\\\dev\\\\plugin.cpp:59:\\nCheck 'false' failed at src\\\\plugins\\\\intel_gpu\\\\src\\\\plugin\\\\program_builder.cpp:168:\\n[GPU] ProgramBuilder build failed!\\nException from src\\\\plugins\\\\intel_gpu\\\\src\\\\runt"
+  },
+  "onnxruntime DirectML GPU 0": {
+   "detect_ms_median": 37.5,
+   "detect_ms_p95": 37.8,
+   "detect_fps": 26.62,
+   "machine_cpu_pct_back_to_back": 25.8,
+   "full_count_ms_median": 138,
+   "machine_cpu_pct_at_page_pace": 6.0,
+   "people_found": 0,
+   "engine": "YOLOX-Tiny (GPU 0, onnxruntime DirectML)"
+  },
+  "onnxruntime DirectML GPU 1": {
+   "detect_ms_median": 54.8,
+   "detect_ms_p95": 55.3,
+   "detect_fps": 18.78,
+   "machine_cpu_pct_back_to_back": 26.1,
+   "full_count_ms_median": 190,
+   "machine_cpu_pct_at_page_pace": 5.7,
+   "people_found": 0,
+   "engine": "YOLOX-Tiny (GPU 1, onnxruntime DirectML)"
+  }
+ }
+}

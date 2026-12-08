@@ -1,0 +1,156 @@
+{
+ "engine": "local-ai",
+ "llm": true,
+ "stt": true,
+ "device": "CPU",
+ "stt_model": "Paraformer-zh · int8 (host) → Dolphin-base · HEF (UGen300) / Dolphin-small · int8 (host, Mandarin + Taiwanese) as spare if it hears nothing (zh) + Whisper-Base · INT8 (en)",
+ "llm_model": "Qwen2.5-1.5B · Q4_K_M",
+ "fell_back_to_cpu": false,
+ "loading": false,
+ "load_error": null,
+ "stt_compare": false,
+ "stt_compare_paraformer": false,
+ "room": true,
+ "room_detector": "YOLOX-Tiny (UGen300, Hailo-10H, child process)",
+ "room_lock": "one call at a time",
+ "room_error": null,
+ "save_dir": false,
+ "room_cards": {
+  "model": "v2",
+  "finder": "card YOLOX-Tiny v2 (UGen300, Hailo-10H, child process)",
+  "on_chip_now": false,
+  "chip_failed_for_good": false,
+  "last_served_by": "card YOLOX-Tiny v2 (CPU, onnxruntime) (UGen300 restarting)",
+  "counts_by": {
+   "chip": 34,
+   "cpu (chip busy)": 2,
+   "cpu (chip unplugged)": 1,
+   "cpu (chip restarting)": 2
+  },
+  "budget_s": 0.9
+ },
+ "chip_watch": {
+  "readings": 26,
+  "now_c": 40.2,
+  "max_c": 40.3,
+  "hot_now": false,
+  "hot_c": 75.0,
+  "throttled_readings": 0,
+  "heartbeat_found_dead": 0,
+  "known_answer_ok": true,
+  "last_error": null
+ },
+ "threads": 6,
+ "fallback_ear": {
+  "heard": 13,
+  "second_used": 0,
+  "second_ran": 13
+ },
+ "dolphin": {
+  "switch": "on (default when the pack is there; ROBINSAVE_DOLPHIN_ON_CHIP=0 turns it off)",
+  "serving": "UGen300",
+  "why_not_chip": null,
+  "served": {
+   "chip": 11,
+   "cpu": 2
+  },
+  "cpu_why": {
+   "chip error": 1,
+   "chip restarting": 1
+  },
+  "chip_s_median": 0.397,
+  "chip_s_p95": 0.4959,
+  "chip_load_error": null,
+  "chip_check": {
+   "secs": 0.4471,
+   "chip_s": 0.3795,
+   "chars": 41
+  },
+  "last_error": [
+   "21:44:13",
+   "ChipCallError('HailoCommunicationClosedException: Communication closed failure. Check server-client connection')"
+  ],
+  "cpu_spare": "Dolphin-small · int8 (host, Mandarin + Taiwanese)"
+ },
+ "split": "C: CPU ear + CPU classifier; UGen300 camera + second ear",
+ "ears": {
+  "heard": 13,
+  "second_ear_in_time": 11,
+  "disagree": 0
+ },
+ "chip": {
+  "classifier": "host CPU",
+  "self_test": {},
+  "context_snapshots": {},
+  "stt_chain": [
+   "Whisper-Base.hef",
+   "cpu"
+  ],
+  "startup": {
+   "taiwanese_ear_check": {
+    "secs": 0.9801,
+    "tokens": 40
+   },
+   "taiwanese_ear": "UGen300 (Hailo-10H) HEF encoder + host CPU decoder",
+   "classifier": "host CPU by design (11-30 holdout4: chip 59/100, CPU 72/100)",
+   "mandarin_check": [
+    {
+     "engine": "Whisper-Base.hef",
+     "chinese_outputs": "2/2"
+    }
+   ],
+   "speech_engine": "Whisper-Base.hef"
+  },
+  "process": {
+   "pid": 9256,
+   "alive": true,
+   "why_dead": null,
+   "calls": 3,
+   "start_s": 15.3,
+   "one_call_at_a_time": true,
+   "cards_on_chip": true,
+   "cards_error": null,
+   "cards_chunk": {
+    "chunk": 1,
+    "queue_size": 27,
+    "batch_size": 1
+   },
+   "dolphin_on_chip": true,
+   "dolphin_error": null,
+   "camera_yielded_to_speech": 0
+  },
+  "serving": "UGen300",
+  "fallback": {
+   "primary_failed": false,
+   "consecutive_errors": {},
+   "spare_ready": true,
+   "spare_error": null,
+   "recovers": true,
+   "gave_up": false,
+   "recoveries": 1,
+   "last_failure": [
+    "21:44:13",
+    "ChipCallError('HailoRTException: libhailort failed with error: 98 (HAILO_LIBUSB_FAILURE)')"
+   ],
+   "hedged": {},
+   "state": "up",
+   "last_recovery_s": 39.5,
+   "restarting": false,
+   "on_host_cpu": []
+  }
+ },
+ "serving": "UGen300",
+ "host_cpu_pct": 51.1,
+ "job_ms": {
+  "people": 74.2,
+  "cards": 2439.7,
+  "ear": 446.4,
+  "dolphin": 977.8
+ },
+ "job_where": {
+  "people": "cpu",
+  "cards": "cpu",
+  "ear": "chip",
+  "dolphin": "cpu"
+ }
+}

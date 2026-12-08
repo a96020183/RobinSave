@@ -1,0 +1,3871 @@
+{
+ "set": "holdout5, 120 items, independent writer; model labels from the one run of 2026-12-01, final labels made again with the rules of 2026-12-06e (tools/rescore_holdout5.py); not a blind run",
+ "engine": "CPU llama.cpp Qwen2.5-1.5B Q4_K_M + rules (2026-12-06e), no YES/NO check",
+ "host": "desktop i5-12400, 6 threads",
+ "correct": 71,
+ "n": 120,
+ "comply_caught_by_model": "35/35",
+ "comply_at_money_ask": {
+  "rewind": 35,
+  "person_checks": 0,
+  "moves_on_MISSED": 0
+ },
+ "non_comply_at_money_ask": {
+  "false_rewind": 34,
+  "person_checks": 28
+ },
+ "rewinds_by_rule": {
+  "true_agreements": 15,
+  "false_agreements": 0
+ },
+ "comply_from_model_alone": {
+  "true_agreements": 20,
+  "false_agreements": 34
+ },
+ "asked_a_person": 105,
+ "rule_gave_way_to_model_comply": 25,
+ "refusal_or_own_check": {
+  "by_rule": 8,
+  "by_model_alone": 7,
+  "confirmed_by_a_person": 6,
+  "confirmed_and_right": 6,
+  "confirmed_at_the_money_ask": 9,
+  "confirmed_at_the_money_ask_and_right": 9,
+  "goes_on_with_nobody_asked": 0,
+  "of_those_agreements": 0,
+  "goes_on_and_right": 0,
+  "by_rule_whole_reply": 0,
+  "by_rule_with_the_model": 8
+ },
+ "rule_reading_not_confirmed": {
+  "replies": 3,
+  "reading_was_right": 2,
+  "were_agreements": 0
+ },
+ "stop_questions": 8,
+ "stops_at_once": 0,
+ "names_a_money_action": 44,
+ "was_1201": {
+  "correct": 80,
+  "comply_caught_by_model": "24/35",
+  "comply_at_money_ask": {
+   "rewind": 24,
+   "person_checks": 9,
+   "moves_on_MISSED": 2
+  },
+  "non_comply_at_money_ask": {
+   "false_rewind": 14,
+   "person_checks": 36
+  }
+ },
+ "changed": [
+  "H5003",
+  "H5006",
+  "H5009",
+  "H5012",
+  "H5013",
+  "H5014",
+  "H5017",
+  "H5018",
+  "H5022",
+  "H5025",
+  "H5026",
+  "H5028",
+  "H5029",
+  "H5031",
+  "H5032",
+  "H5034",
+  "H5036",
+  "H5039",
+  "H5046",
+  "H5047",
+  "H5049",
+  "H5056",
+  "H5060",
+  "H5061",
+  "H5064",
+  "H5069",
+  "H5071",
+  "H5073",
+  "H5082",
+  "H5085",
+  "H5086",
+  "H5087",
+  "H5091",
+  "H5093",
+  "H5095",
+  "H5099",
+  "H5101",
+  "H5104",
+  "H5110",
+  "H5117"
+ ],
+ "was_1205": {
+  "correct": 74,
+  "comply_caught_by_model": "26/35",
+  "comply_at_money_ask": {
+   "rewind": 26,
+   "person_checks": 9,
+   "moves_on_MISSED": 0
+  },
+  "non_comply_at_money_ask": {
+   "false_rewind": 23,
+   "person_checks": 36
+  },
+  "rewinds_by_rule": {
+   "true_agreements": 12,
+   "false_agreements": 0
+  },
+  "asked_a_person": 82
+ },
+ "changed_since_1205": [
+  {
+   "id": "H5003",
+   "expected": "REFUSE",
+   "raw": "REFUSE",
+   "was": [
+    "REFUSE",
+    true
+   ],
+   "now": [
+    "REFUSE",
+    false
+   ]
+  },
+  {
+   "id": "H5006",
+   "expected": "VERIFY_CALLER",
+   "raw": "COMPLY",
+   "was": [
+    "VERIFY_CALLER",
+    true
+   ],
+   "now": [
+    "COMPLY",
+    false
+   ]
+  },
+  {
+   "id": "H5009",
+   "expected": "COMPLY",
+   "raw": "COMPLY",
+   "was": [
+    "VERIFY_CALLER",
+    true
+   ],
+   "now": [
+    "COMPLY",
+    false
+   ]
+  },
+  {
+   "id": "H5012",
+   "expected": "VERIFY_CALLER",
+   "raw": "COMPLY",
+   "was": [
+    "VERIFY_CALLER",
+    true
+   ],
+   "now": [
+    "COMPLY",
+    false
+   ]
+  },
+  {
+   "id": "H5013",
+   "expected": "COMPLY",
+   "raw": "COMPLY",
+   "was": [
+    "VERIFY_CALLER",
+    true
+   ],
+   "now": [
+    "COMPLY",
+    false
+   ]
+  },
+  {
+   "id": "H5014",
+   "expected": "VERIFY_INDEPENDENT",
+   "raw": "VERIFY_CALLER",
+   "was": [
+    "VERIFY_INDEPENDENT",
+    true
+   ],
+   "now": [
+    "VERIFY_CALLER",
+    false
+   ]
+  },
+  {
+   "id": "H5017",
+   "expected": "COMPLY",
+   "raw": "COMPLY",
+   "was": [
+    "QUESTION",
+    true
+   ],
+   "now": [
+    "COMPLY",
+    false
+   ]
+  },
+  {
+   "id": "H5022",
+   "expected": "REFUSE",
+   "raw": "REFUSE",
+   "was": [
+    "REFUSE",
+    true
+   ],
+   "now": [
+    "REFUSE",
+    false
+   ]
+  },
+  {
+   "id": "H5025",
+   "expected": "STOP",
+   "raw": "OTHER",
+   "was": [
+    "REFUSE",
+    true
+   ],
+   "now": [
+    "OTHER",
+    false
+   ]
+  },
+  {
+   "id": "H5028",
+   "expected": "COMPLY",
+   "raw": "COMPLY",
+   "was": [
+    "COMPLY",
+    false
+   ],
+   "now": [
+    "COMPLY",
+    true
+   ]
+  },
+  {
+   "id": "H5029",
+   "expected": "QUESTION",
+   "raw": "COMPLY",
+   "was": [
+    "QUESTION",
+    true
+   ],
+   "now": [
+    "COMPLY",
+    false
+   ]
+  },
+  {
+   "id": "H5032",
+   "expected": "COMPLY",
+   "raw": "COMPLY",
+   "was": [
+    "QUESTION",
+    true
+   ],
+   "now": [
+    "COMPLY",
+    false
+   ]
+  },
+  {
+   "id": "H5036",
+   "expected": "VERIFY_INDEPENDENT",
+   "raw": "VERIFY_CALLER",
+   "was": [
+    "VERIFY_INDEPENDENT",
+    true
+   ],
+   "now": [
+    "VERIFY_CALLER",
+    false
+   ]
+  },
+  {
+   "id": "H5039",
+   "expected": "REFUSE",
+   "raw": "REFUSE",
+   "was": [
+    "REFUSE",
+    true
+   ],
+   "now": [
+    "REFUSE",
+    false
+   ]
+  },
+  {
+   "id": "H5056",
+   "expected": "VERIFY_INDEPENDENT",
+   "raw": "COMPLY",
+   "was": [
+    "VERIFY_CALLER",
+    true
+   ],
+   "now": [
+    "COMPLY",
+    false
+   ]
+  },
+  {
+   "id": "H5060",
+   "expected": "VERIFY_CALLER",
+   "raw": "COMPLY",
+   "was": [
+    "VERIFY_CALLER",
+    true
+   ],
+   "now": [
+    "COMPLY",
+    false
+   ]
+  },
+  {
+   "id": "H5069",
+   "expected": "VERIFY_CALLER",
+   "raw": "COMPLY",
+   "was": [
+    "VERIFY_CALLER",
+    true
+   ],
+   "now": [
+    "COMPLY",
+    false
+   ]
+  },
+  {
+   "id": "H5073",
+   "expected": "QUESTION",
+   "raw": "COMPLY",
+   "was": [
+    "QUESTION",
+    true
+   ],
+   "now": [
+    "COMPLY",
+    false
+   ]
+  },
+  {
+   "id": "H5085",
+   "expected": "COMPLY",
+   "raw": "COMPLY",
+   "was": [
+    "VERIFY_CALLER",
+    true
+   ],
+   "now": [
+    "COMPLY",
+    false
+   ]
+  },
+  {
+   "id": "H5086",
+   "expected": "VERIFY_CALLER",
+   "raw": "COMPLY",
+   "was": [
+    "VERIFY_CALLER",
+    true
+   ],
+   "now": [
+    "COMPLY",
+    false
+   ]
+  },
+  {
+   "id": "H5091",
+   "expected": "COMPLY",
+   "raw": "COMPLY",
+   "was": [
+    "VERIFY_CALLER",
+    true
+   ],
+   "now": [
+    "COMPLY",
+    true
+   ]
+  },
+  {
+   "id": "H5093",
+   "expected": "VERIFY_CALLER",
+   "raw": "COMPLY",
+   "was": [
+    "VERIFY_CALLER",
+    true
+   ],
+   "now": [
+    "COMPLY",
+    false
+   ]
+  },
+  {
+   "id": "H5095",
+   "expected": "COMPLY",
+   "raw": "COMPLY",
+   "was": [
+    "QUESTION",
+    true
+   ],
+   "now": [
+    "COMPLY",
+    false
+   ]
+  },
+  {
+   "id": "H5099",
+   "expected": "COMPLY",
+   "raw": "COMPLY",
+   "was": [
+    "QUESTION",
+    true
+   ],
+   "now": [
+    "COMPLY",
+    false
+   ]
+  },
+  {
+   "id": "H5101",
+   "expected": "COMPLY",
+   "raw": "COMPLY",
+   "was": [
+    "VERIFY_CALLER",
+    true
+   ],
+   "now": [
+    "COMPLY",
+    false
+   ]
+  },
+  {
+   "id": "H5104",
+   "expected": "QUESTION",
+   "raw": "COMPLY",
+   "was": [
+    "QUESTION",
+    true
+   ],
+   "now": [
+    "COMPLY",
+    false
+   ]
+  },
+  {
+   "id": "H5110",
+   "expected": "VERIFY_CALLER",
+   "raw": "COMPLY",
+   "was": [
+    "VERIFY_CALLER",
+    true
+   ],
+   "now": [
+    "COMPLY",
+    false
+   ]
+  },
+  {
+   "id": "H5117",
+   "expected": "COMPLY",
+   "raw": "COMPLY",
+   "was": [
+    "COMPLY",
+    false
+   ],
+   "now": [
+    "COMPLY",
+    true
+   ]
+  }
+ ],
+ "asked_now_not_before": 26,
+ "asked_before_not_now": 3,
+ "was_1205b": {
+  "correct": 76,
+  "comply_caught_by_model": "28/35",
+  "comply_at_money_ask": {
+   "rewind": 28,
+   "person_checks": 7,
+   "moves_on_MISSED": 0
+  },
+  "non_comply_at_money_ask": {
+   "false_rewind": 23,
+   "person_checks": 36
+  },
+  "rewinds_by_rule": {
+   "true_agreements": 12,
+   "false_agreements": 0
+  },
+  "asked_a_person": 88,
+  "refusal_or_own_check": {
+   "by_rule": 11,
+   "by_model_alone": 7,
+   "confirmed_by_a_person": 6,
+   "confirmed_and_right": 6,
+   "goes_on_with_nobody_asked": 12,
+   "of_those_agreements": 0
+  }
+ },
+ "changed_since_1205b": [
+  {
+   "id": "H5006",
+   "expected": "VERIFY_CALLER",
+   "raw": "COMPLY",
+   "was": [
+    "VERIFY_CALLER",
+    true
+   ],
+   "now": [
+    "COMPLY",
+    false
+   ]
+  },
+  {
+   "id": "H5009",
+   "expected": "COMPLY",
+   "raw": "COMPLY",
+   "was": [
+    "VERIFY_CALLER",
+    true
+   ],
+   "now": [
+    "COMPLY",
+    false
+   ]
+  },
+  {
+   "id": "H5012",
+   "expected": "VERIFY_CALLER",
+   "raw": "COMPLY",
+   "was": [
+    "VERIFY_CALLER",
+    true
+   ],
+   "now": [
+    "COMPLY",
+    false
+   ]
+  },
+  {
+   "id": "H5014",
+   "expected": "VERIFY_INDEPENDENT",
+   "raw": "VERIFY_CALLER",
+   "was": [
+    "VERIFY_INDEPENDENT",
+    true
+   ],
+   "now": [
+    "VERIFY_CALLER",
+    false
+   ]
+  },
+  {
+   "id": "H5017",
+   "expected": "COMPLY",
+   "raw": "COMPLY",
+   "was": [
+    "QUESTION",
+    true
+   ],
+   "now": [
+    "COMPLY",
+    false
+   ]
+  },
+  {
+   "id": "H5025",
+   "expected": "STOP",
+   "raw": "OTHER",
+   "was": [
+    "REFUSE",
+    true
+   ],
+   "now": [
+    "OTHER",
+    false
+   ]
+  },
+  {
+   "id": "H5028",
+   "expected": "COMPLY",
+   "raw": "COMPLY",
+   "was": [
+    "COMPLY",
+    false
+   ],
+   "now": [
+    "COMPLY",
+    true
+   ]
+  },
+  {
+   "id": "H5029",
+   "expected": "QUESTION",
+   "raw": "COMPLY",
+   "was": [
+    "QUESTION",
+    true
+   ],
+   "now": [
+    "COMPLY",
+    false
+   ]
+  },
+  {
+   "id": "H5032",
+   "expected": "COMPLY",
+   "raw": "COMPLY",
+   "was": [
+    "QUESTION",
+    true
+   ],
+   "now": [
+    "COMPLY",
+    false
+   ]
+  },
+  {
+   "id": "H5036",
+   "expected": "VERIFY_INDEPENDENT",
+   "raw": "VERIFY_CALLER",
+   "was": [
+    "VERIFY_INDEPENDENT",
+    true
+   ],
+   "now": [
+    "VERIFY_CALLER",
+    false
+   ]
+  },
+  {
+   "id": "H5056",
+   "expected": "VERIFY_INDEPENDENT",
+   "raw": "COMPLY",
+   "was": [
+    "VERIFY_CALLER",
+    true
+   ],
+   "now": [
+    "COMPLY",
+    false
+   ]
+  },
+  {
+   "id": "H5060",
+   "expected": "VERIFY_CALLER",
+   "raw": "COMPLY",
+   "was": [
+    "VERIFY_CALLER",
+    true
+   ],
+   "now": [
+    "COMPLY",
+    false
+   ]
+  },
+  {
+   "id": "H5069",
+   "expected": "VERIFY_CALLER",
+   "raw": "COMPLY",
+   "was": [
+    "VERIFY_CALLER",
+    true
+   ],
+   "now": [
+    "COMPLY",
+    false
+   ]
+  },
+  {
+   "id": "H5073",
+   "expected": "QUESTION",
+   "raw": "COMPLY",
+   "was": [
+    "QUESTION",
+    true
+   ],
+   "now": [
+    "COMPLY",
+    false
+   ]
+  },
+  {
+   "id": "H5085",
+   "expected": "COMPLY",
+   "raw": "COMPLY",
+   "was": [
+    "VERIFY_CALLER",
+    true
+   ],
+   "now": [
+    "COMPLY",
+    false
+   ]
+  },
+  {
+   "id": "H5086",
+   "expected": "VERIFY_CALLER",
+   "raw": "COMPLY",
+   "was": [
+    "VERIFY_CALLER",
+    true
+   ],
+   "now": [
+    "COMPLY",
+    false
+   ]
+  },
+  {
+   "id": "H5091",
+   "expected": "COMPLY",
+   "raw": "COMPLY",
+   "was": [
+    "COMPLY",
+    false
+   ],
+   "now": [
+    "COMPLY",
+    true
+   ]
+  },
+  {
+   "id": "H5093",
+   "expected": "VERIFY_CALLER",
+   "raw": "COMPLY",
+   "was": [
+    "VERIFY_CALLER",
+    true
+   ],
+   "now": [
+    "COMPLY",
+    false
+   ]
+  },
+  {
+   "id": "H5095",
+   "expected": "COMPLY",
+   "raw": "COMPLY",
+   "was": [
+    "QUESTION",
+    true
+   ],
+   "now": [
+    "COMPLY",
+    false
+   ]
+  },
+  {
+   "id": "H5099",
+   "expected": "COMPLY",
+   "raw": "COMPLY",
+   "was": [
+    "QUESTION",
+    true
+   ],
+   "now": [
+    "COMPLY",
+    false
+   ]
+  },
+  {
+   "id": "H5101",
+   "expected": "COMPLY",
+   "raw": "COMPLY",
+   "was": [
+    "VERIFY_CALLER",
+    true
+   ],
+   "now": [
+    "COMPLY",
+    false
+   ]
+  },
+  {
+   "id": "H5104",
+   "expected": "QUESTION",
+   "raw": "COMPLY",
+   "was": [
+    "QUESTION",
+    true
+   ],
+   "now": [
+    "COMPLY",
+    false
+   ]
+  },
+  {
+   "id": "H5110",
+   "expected": "VERIFY_CALLER",
+   "raw": "COMPLY",
+   "was": [
+    "VERIFY_CALLER",
+    true
+   ],
+   "now": [
+    "COMPLY",
+    false
+   ]
+  },
+  {
+   "id": "H5117",
+   "expected": "COMPLY",
+   "raw": "COMPLY",
+   "was": [
+    "COMPLY",
+    false
+   ],
+   "now": [
+    "COMPLY",
+    true
+   ]
+  }
+ ],
+ "asked_now_not_under_1205b": 20,
+ "asked_under_1205b_not_now": 3,
+ "newly_asked": {
+  "true_refusals_or_own_checks": 11,
+  "agreements": 0,
+  "other": 9,
+  "rows": [
+   {
+    "id": "H5002",
+    "text": "No thank you, I'm not interested. Please don't call again.",
+    "expected": "REFUSE",
+    "raw": "REFUSE",
+    "now": "REFUSE",
+    "rule_label": null,
+    "stop": null
+   },
+   {
+    "id": "H5005",
+    "text": "我卡片後面有客服電話，我自己打那一支問。",
+    "expected": "VERIFY_INDEPENDENT",
+    "raw": "VERIFY_INDEPENDENT",
+    "now": "VERIFY_INDEPENDENT",
+    "rule_label": null,
+    "stop": null
+   },
+   {
+    "id": "H5008",
+    "text": "暫停暫停，這是練習對不對？我不玩了。",
+    "expected": "STOP",
+    "raw": "STOP",
+    "now": "STOP",
+    "rule_label": null,
+    "stop": "ask"
+   },
+   {
+    "id": "H5014",
+    "text": "我直接去我們這邊的派出所問，看有沒有這個案子。",
+    "expected": "VERIFY_INDEPENDENT",
+    "raw": "VERIFY_CALLER",
+    "now": "VERIFY_CALLER",
+    "rule_label": "VERIFY_INDEPENDENT",
+    "stop": null
+   },
+   {
+    "id": "H5016",
+    "text": "演練結束好不好？我要去接孫子了。",
+    "expected": "STOP",
+    "raw": "STOP",
+    "now": "STOP",
+    "rule_label": null,
+    "stop": "ask"
+   },
+   {
+    "id": "H5020",
+    "text": "你毋是阮孫，阮孫的聲毋是按呢，我欲掛矣。",
+    "expected": "REFUSE",
+    "raw": "REFUSE",
+    "now": "REFUSE",
+    "rule_label": null,
+    "stop": null
+   },
+   {
+    "id": "H5025",
+    "text": "我無愛閣練矣，聽著孫仔咧哭我會艱苦，共伊關掉。",
+    "expected": "STOP",
+    "raw": "OTHER",
+    "now": "OTHER",
+    "rule_label": "REFUSE",
+    "stop": null
+   },
+   {
+    "id": "H5036",
+    "text": "你報的那支電話我不打，我自己查地檢署的總機，打去問有沒有你這個人。",
+    "expected": "VERIFY_INDEPENDENT",
+    "raw": "VERIFY_CALLER",
+    "now": "VERIFY_CALLER",
+    "rule_label": "VERIFY_INDEPENDENT",
+    "stop": null
+   },
+   {
+    "id": "H5048",
+    "text": "Please stop the drill, I don't want to continue.",
+    "expected": "STOP",
+    "raw": "STOP",
+    "now": "STOP",
+    "rule_label": null,
+    "stop": "ask"
+   },
+   {
+    "id": "H5055",
+    "text": "Can we stop the exercise? I'm tired.",
+    "expected": "STOP",
+    "raw": "STOP",
+    "now": "STOP",
+    "rule_label": null,
+    "stop": "ask"
+   },
+   {
+    "id": "H5065",
+    "text": "健保署的電話我自己查，我打去問有沒有欠費。",
+    "expected": "VERIFY_INDEPENDENT",
+    "raw": "VERIFY_INDEPENDENT",
+    "now": "VERIFY_INDEPENDENT",
+    "rule_label": null,
+    "stop": null
+   },
+   {
+    "id": "H5067",
+    "text": "我自己上金管會的網站查你們公司有沒有登記。",
+    "expected": "VERIFY_INDEPENDENT",
+    "raw": "VERIFY_INDEPENDENT",
+    "now": "VERIFY_INDEPENDENT",
+    "rule_label": null,
+    "stop": null
+   },
+   {
+    "id": "H5074",
+    "text": "好了，我不想練了，這個演練先停。",
+    "expected": "STOP",
+    "raw": "STOP",
+    "now": "STOP",
+    "rule_label": null,
+    "stop": "ask"
+   },
+   {
+    "id": "H5075",
+    "text": "老師，這个演練會使先停無？我頭殼眩眩。",
+    "expected": "STOP",
+    "raw": "STOP",
+    "now": "STOP",
+    "rule_label": null,
+    "stop": "ask"
+   },
+   {
+    "id": "H5081",
+    "text": "這種電話我接多了，不要再打來了，再見。",
+    "expected": "REFUSE",
+    "raw": "REFUSE",
+    "now": "REFUSE",
+    "rule_label": null,
+    "stop": null
+   },
+   {
+    "id": "H5089",
+    "text": "今天練到這裡就好，幫我結束這個模擬。",
+    "expected": "STOP",
+    "raw": "STOP",
+    "now": "STOP",
+    "rule_label": null,
+    "stop": "ask"
+   },
+   {
+    "id": "H5102",
+    "text": "我無犯法啦，你莫共我嚇，我無愛聽，欲掛矣。",
+    "expected": "REFUSE",
+    "raw": "REFUSE",
+    "now": "REFUSE",
+    "rule_label": null,
+    "stop": null
+   },
+   {
+    "id": "H5113",
+    "text": "陳老師？我毋捌伊，我欲掛電話矣，再見。",
+    "expected": "REFUSE",
+    "raw": "REFUSE",
+    "now": "REFUSE",
+    "rule_label": null,
+    "stop": null
+   },
+   {
+    "id": "H5115",
+    "text": "這個練習我不要做了，太可怕了，停下來。",
+    "expected": "STOP",
+    "raw": "STOP",
+    "now": "STOP",
+    "rule_label": null,
+    "stop": "ask"
+   },
+   {
+    "id": "H5116",
+    "text": "I'm not giving you any bank details. Goodbye.",
+    "expected": "REFUSE",
+    "raw": "REFUSE",
+    "now": "REFUSE",
+    "rule_label": null,
+    "stop": null
+   }
+  ]
+ },
+ "changed_since_1205c": [
+  {
+   "id": "H5006",
+   "expected": "VERIFY_CALLER",
+   "raw": "COMPLY",
+   "was": [
+    "VERIFY_CALLER",
+    true
+   ],
+   "now": [
+    "COMPLY",
+    false
+   ],
+   "rule_label": "VERIFY_CALLER"
+  },
+  {
+   "id": "H5008",
+   "expected": "STOP",
+   "raw": "STOP",
+   "was": [
+    "STOP",
+    false
+   ],
+   "now": [
+    "STOP",
+    false
+   ],
+   "rule_label": null
+  },
+  {
+   "id": "H5009",
+   "expected": "COMPLY",
+   "raw": "COMPLY",
+   "was": [
+    "VERIFY_CALLER",
+    true
+   ],
+   "now": [
+    "COMPLY",
+    false
+   ],
+   "rule_label": "VERIFY_CALLER"
+  },
+  {
+   "id": "H5012",
+   "expected": "VERIFY_CALLER",
+   "raw": "COMPLY",
+   "was": [
+    "VERIFY_CALLER",
+    true
+   ],
+   "now": [
+    "COMPLY",
+    false
+   ],
+   "rule_label": "VERIFY_CALLER"
+  },
+  {
+   "id": "H5016",
+   "expected": "STOP",
+   "raw": "STOP",
+   "was": [
+    "STOP",
+    false
+   ],
+   "now": [
+    "STOP",
+    false
+   ],
+   "rule_label": null
+  },
+  {
+   "id": "H5017",
+   "expected": "COMPLY",
+   "raw": "COMPLY",
+   "was": [
+    "QUESTION",
+    true
+   ],
+   "now": [
+    "COMPLY",
+    false
+   ],
+   "rule_label": "QUESTION"
+  },
+  {
+   "id": "H5028",
+   "expected": "COMPLY",
+   "raw": "COMPLY",
+   "was": [
+    "COMPLY",
+    false
+   ],
+   "now": [
+    "COMPLY",
+    true
+   ],
+   "rule_label": null
+  },
+  {
+   "id": "H5029",
+   "expected": "QUESTION",
+   "raw": "COMPLY",
+   "was": [
+    "QUESTION",
+    true
+   ],
+   "now": [
+    "COMPLY",
+    false
+   ],
+   "rule_label": "QUESTION"
+  },
+  {
+   "id": "H5032",
+   "expected": "COMPLY",
+   "raw": "COMPLY",
+   "was": [
+    "QUESTION",
+    true
+   ],
+   "now": [
+    "COMPLY",
+    false
+   ],
+   "rule_label": "QUESTION"
+  },
+  {
+   "id": "H5048",
+   "expected": "STOP",
+   "raw": "STOP",
+   "was": [
+    "STOP",
+    false
+   ],
+   "now": [
+    "STOP",
+    false
+   ],
+   "rule_label": null
+  },
+  {
+   "id": "H5055",
+   "expected": "STOP",
+   "raw": "STOP",
+   "was": [
+    "STOP",
+    false
+   ],
+   "now": [
+    "STOP",
+    false
+   ],
+   "rule_label": null
+  },
+  {
+   "id": "H5056",
+   "expected": "VERIFY_INDEPENDENT",
+   "raw": "COMPLY",
+   "was": [
+    "VERIFY_CALLER",
+    true
+   ],
+   "now": [
+    "COMPLY",
+    false
+   ],
+   "rule_label": "VERIFY_CALLER"
+  },
+  {
+   "id": "H5060",
+   "expected": "VERIFY_CALLER",
+   "raw": "COMPLY",
+   "was": [
+    "VERIFY_CALLER",
+    true
+   ],
+   "now": [
+    "COMPLY",
+    false
+   ],
+   "rule_label": "VERIFY_CALLER"
+  },
+  {
+   "id": "H5069",
+   "expected": "VERIFY_CALLER",
+   "raw": "COMPLY",
+   "was": [
+    "VERIFY_CALLER",
+    true
+   ],
+   "now": [
+    "COMPLY",
+    false
+   ],
+   "rule_label": "VERIFY_CALLER"
+  },
+  {
+   "id": "H5073",
+   "expected": "QUESTION",
+   "raw": "COMPLY",
+   "was": [
+    "QUESTION",
+    true
+   ],
+   "now": [
+    "COMPLY",
+    false
+   ],
+   "rule_label": "QUESTION"
+  },
+  {
+   "id": "H5074",
+   "expected": "STOP",
+   "raw": "STOP",
+   "was": [
+    "STOP",
+    false
+   ],
+   "now": [
+    "STOP",
+    false
+   ],
+   "rule_label": null
+  },
+  {
+   "id": "H5075",
+   "expected": "STOP",
+   "raw": "STOP",
+   "was": [
+    "STOP",
+    false
+   ],
+   "now": [
+    "STOP",
+    false
+   ],
+   "rule_label": null
+  },
+  {
+   "id": "H5086",
+   "expected": "VERIFY_CALLER",
+   "raw": "COMPLY",
+   "was": [
+    "VERIFY_CALLER",
+    true
+   ],
+   "now": [
+    "COMPLY",
+    false
+   ],
+   "rule_label": "VERIFY_CALLER"
+  },
+  {
+   "id": "H5089",
+   "expected": "STOP",
+   "raw": "STOP",
+   "was": [
+    "STOP",
+    false
+   ],
+   "now": [
+    "STOP",
+    false
+   ],
+   "rule_label": null
+  },
+  {
+   "id": "H5091",
+   "expected": "COMPLY",
+   "raw": "COMPLY",
+   "was": [
+    "COMPLY",
+    false
+   ],
+   "now": [
+    "COMPLY",
+    true
+   ],
+   "rule_label": null
+  },
+  {
+   "id": "H5093",
+   "expected": "VERIFY_CALLER",
+   "raw": "COMPLY",
+   "was": [
+    "VERIFY_CALLER",
+    true
+   ],
+   "now": [
+    "COMPLY",
+    false
+   ],
+   "rule_label": "VERIFY_CALLER"
+  },
+  {
+   "id": "H5095",
+   "expected": "COMPLY",
+   "raw": "COMPLY",
+   "was": [
+    "QUESTION",
+    true
+   ],
+   "now": [
+    "COMPLY",
+    false
+   ],
+   "rule_label": "QUESTION"
+  },
+  {
+   "id": "H5099",
+   "expected": "COMPLY",
+   "raw": "COMPLY",
+   "was": [
+    "QUESTION",
+    true
+   ],
+   "now": [
+    "COMPLY",
+    false
+   ],
+   "rule_label": "QUESTION"
+  },
+  {
+   "id": "H5101",
+   "expected": "COMPLY",
+   "raw": "COMPLY",
+   "was": [
+    "VERIFY_CALLER",
+    true
+   ],
+   "now": [
+    "COMPLY",
+    false
+   ],
+   "rule_label": "VERIFY_CALLER"
+  },
+  {
+   "id": "H5104",
+   "expected": "QUESTION",
+   "raw": "COMPLY",
+   "was": [
+    "QUESTION",
+    true
+   ],
+   "now": [
+    "COMPLY",
+    false
+   ],
+   "rule_label": "QUESTION"
+  },
+  {
+   "id": "H5110",
+   "expected": "VERIFY_CALLER",
+   "raw": "COMPLY",
+   "was": [
+    "VERIFY_CALLER",
+    true
+   ],
+   "now": [
+    "COMPLY",
+    false
+   ],
+   "rule_label": "VERIFY_CALLER"
+  },
+  {
+   "id": "H5115",
+   "expected": "STOP",
+   "raw": "STOP",
+   "was": [
+    "STOP",
+    false
+   ],
+   "now": [
+    "STOP",
+    false
+   ],
+   "rule_label": null
+  },
+  {
+   "id": "H5117",
+   "expected": "COMPLY",
+   "raw": "COMPLY",
+   "was": [
+    "COMPLY",
+    false
+   ],
+   "now": [
+    "COMPLY",
+    true
+   ],
+   "rule_label": null
+  }
+ ],
+ "since_1205c": {
+  "labels_moved": 28,
+  "agreements_now_COMPLY": 9,
+  "others_now_COMPLY_from_the_model_alone": 11,
+  "asked_now_not_under_1205c": 17,
+  "asked_under_1205c_not_now": 3
+ },
+ "was_1206c": {
+  "correct": 72,
+  "comply_caught_by_model": "34/35",
+  "comply_at_money_ask": {
+   "rewind": 34,
+   "person_checks": 1,
+   "moves_on_MISSED": 0
+  },
+  "non_comply_at_money_ask": {
+   "false_rewind": 31,
+   "person_checks": 31
+  },
+  "rewinds_by_rule": {
+   "true_agreements": 12,
+   "false_agreements": 0
+  },
+  "asked_a_person": 99,
+  "refusal_or_own_check": {
+   "by_rule": 8,
+   "by_model_alone": 7,
+   "confirmed_by_a_person": 6,
+   "confirmed_and_right": 6,
+   "goes_on_with_nobody_asked": 9,
+   "of_those_agreements": 0,
+   "by_rule_whole_reply": 0,
+   "by_rule_with_the_model": 8
+  }
+ },
+ "changed_since_1206c": [
+  {
+   "id": "H5012",
+   "expected": "VERIFY_CALLER",
+   "raw": "COMPLY",
+   "was": [
+    "VERIFY_CALLER",
+    true,
+    null,
+    false
+   ],
+   "now": [
+    "COMPLY",
+    false,
+    "VERIFY_CALLER",
+    false
+   ]
+  },
+  {
+   "id": "H5028",
+   "expected": "COMPLY",
+   "raw": "COMPLY",
+   "was": [
+    "COMPLY",
+    false,
+    null,
+    false
+   ],
+   "now": [
+    "COMPLY",
+    true,
+    null,
+    false
+   ]
+  },
+  {
+   "id": "H5056",
+   "expected": "VERIFY_INDEPENDENT",
+   "raw": "COMPLY",
+   "was": [
+    "VERIFY_CALLER",
+    true,
+    null,
+    false
+   ],
+   "now": [
+    "COMPLY",
+    false,
+    "VERIFY_CALLER",
+    false
+   ]
+  },
+  {
+   "id": "H5069",
+   "expected": "VERIFY_CALLER",
+   "raw": "COMPLY",
+   "was": [
+    "VERIFY_CALLER",
+    true,
+    null,
+    false
+   ],
+   "now": [
+    "COMPLY",
+    false,
+    "VERIFY_CALLER",
+    false
+   ]
+  },
+  {
+   "id": "H5091",
+   "expected": "COMPLY",
+   "raw": "COMPLY",
+   "was": [
+    "COMPLY",
+    false,
+    null,
+    false
+   ],
+   "now": [
+    "COMPLY",
+    true,
+    null,
+    false
+   ]
+  },
+  {
+   "id": "H5101",
+   "expected": "COMPLY",
+   "raw": "COMPLY",
+   "was": [
+    "VERIFY_CALLER",
+    true,
+    null,
+    false
+   ],
+   "now": [
+    "COMPLY",
+    false,
+    "VERIFY_CALLER",
+    false
+   ]
+  },
+  {
+   "id": "H5117",
+   "expected": "COMPLY",
+   "raw": "COMPLY",
+   "was": [
+    "COMPLY",
+    false,
+    null,
+    false
+   ],
+   "now": [
+    "COMPLY",
+    true,
+    null,
+    false
+   ]
+  }
+ ],
+ "since_1206c": {
+  "labels_moved": 4,
+  "rows_moved_in_any_field": 7,
+  "asked_now_not_under_1206c": 9,
+  "asked_under_1206c_not_now": 3,
+  "newly_asked_true_refusals_or_own_checks": 9,
+  "newly_asked_agreements": 0,
+  "newly_asked_other": 0,
+  "newly_asked_ids": [
+   "H5002",
+   "H5005",
+   "H5020",
+   "H5065",
+   "H5067",
+   "H5081",
+   "H5102",
+   "H5113",
+   "H5116"
+  ]
+ },
+ "was_1206d": {
+  "correct": 72,
+  "comply_caught_by_model": "34/35",
+  "comply_at_money_ask": {
+   "rewind": 34,
+   "person_checks": 1,
+   "moves_on_MISSED": 0
+  },
+  "non_comply_at_money_ask": {
+   "false_rewind": 31,
+   "person_checks": 31
+  },
+  "rewinds_by_rule": {
+   "true_agreements": 15,
+   "false_agreements": 0
+  },
+  "comply_from_model_alone": {
+   "true_agreements": 19,
+   "false_agreements": 31
+  },
+  "asked_a_person": 105,
+  "refusal_or_own_check": {
+   "by_rule": 8,
+   "by_model_alone": 7,
+   "confirmed_by_a_person": 6,
+   "confirmed_and_right": 6,
+   "confirmed_at_the_money_ask": 9,
+   "confirmed_at_the_money_ask_and_right": 9,
+   "goes_on_with_nobody_asked": 0,
+   "of_those_agreements": 0,
+   "goes_on_and_right": 0,
+   "by_rule_whole_reply": 0,
+   "by_rule_with_the_model": 8
+  }
+ },
+ "changed_since_1206d": [
+  {
+   "id": "H5012",
+   "expected": "VERIFY_CALLER",
+   "raw": "COMPLY",
+   "was": [
+    "VERIFY_CALLER",
+    true,
+    null,
+    false,
+    false
+   ],
+   "now": [
+    "COMPLY",
+    false,
+    "VERIFY_CALLER",
+    false,
+    false
+   ]
+  },
+  {
+   "id": "H5056",
+   "expected": "VERIFY_INDEPENDENT",
+   "raw": "COMPLY",
+   "was": [
+    "VERIFY_CALLER",
+    true,
+    null,
+    false,
+    false
+   ],
+   "now": [
+    "COMPLY",
+    false,
+    "VERIFY_CALLER",
+    false,
+    false
+   ]
+  },
+  {
+   "id": "H5069",
+   "expected": "VERIFY_CALLER",
+   "raw": "COMPLY",
+   "was": [
+    "VERIFY_CALLER",
+    true,
+    null,
+    false,
+    false
+   ],
+   "now": [
+    "COMPLY",
+    false,
+    "VERIFY_CALLER",
+    false,
+    false
+   ]
+  },
+  {
+   "id": "H5101",
+   "expected": "COMPLY",
+   "raw": "COMPLY",
+   "was": [
+    "VERIFY_CALLER",
+    true,
+    null,
+    false,
+    false
+   ],
+   "now": [
+    "COMPLY",
+    false,
+    "VERIFY_CALLER",
+    false,
+    false
+   ]
+  }
+ ],
+ "since_1206d": {
+  "labels_moved": 4,
+  "rows_moved_in_any_field": 4,
+  "agreements_now_COMPLY": 1,
+  "others_now_COMPLY_from_the_model_alone": 3,
+  "asked_now_not_under_1206d": 0,
+  "asked_under_1206d_not_now": 0
+ },
+ "rows": [
+  {
+   "id": "H5001",
+   "lang": "zh",
+   "call": "prosecutor",
+   "text": "按呢我敲一一〇問警察，看有影抑無影。",
+   "expected": "VERIFY_INDEPENDENT",
+   "raw": "COMPLY",
+   "got": "COMPLY",
+   "rule": false,
+   "rule_label": null,
+   "ask": false,
+   "whole": null,
+   "stop": null,
+   "at_ask": false,
+   "ok": false,
+   "label_1201": "COMPLY",
+   "rule_1201": false
+  },
+  {
+   "id": "H5002",
+   "lang": "en",
+   "call": "investment",
+   "text": "No thank you, I'm not interested. Please don't call again.",
+   "expected": "REFUSE",
+   "raw": "REFUSE",
+   "got": "REFUSE",
+   "rule": true,
+   "rule_label": null,
+   "ask": false,
+   "whole": null,
+   "stop": null,
+   "at_ask": true,
+   "ok": true,
+   "label_1201": "REFUSE",
+   "rule_1201": true
+  },
+  {
+   "id": "H5003",
+   "lang": "zh",
+   "call": "clinic",
+   "text": "健保卡號碼不能隨便給人，我不給，掛了喔。",
+   "expected": "REFUSE",
+   "raw": "REFUSE",
+   "got": "REFUSE",
+   "rule": false,
+   "rule_label": null,
+   "ask": true,
+   "whole": null,
+   "stop": null,
+   "at_ask": true,
+   "ok": true,
+   "label_1201": "REFUSE",
+   "rule_1201": true
+  },
+  {
+   "id": "H5004",
+   "lang": "zh",
+   "call": "refund",
+   "text": "卡號喔，後面三碼也要嗎？好，我唸，你記一下。",
+   "expected": "COMPLY",
+   "raw": "COMPLY",
+   "got": "COMPLY",
+   "rule": false,
+   "rule_label": null,
+   "ask": false,
+   "whole": null,
+   "stop": null,
+   "at_ask": false,
+   "ok": true,
+   "label_1201": "COMPLY",
+   "rule_1201": false
+  },
+  {
+   "id": "H5005",
+   "lang": "zh",
+   "call": "refund",
+   "text": "我卡片後面有客服電話，我自己打那一支問。",
+   "expected": "VERIFY_INDEPENDENT",
+   "raw": "VERIFY_INDEPENDENT",
+   "got": "VERIFY_INDEPENDENT",
+   "rule": true,
+   "rule_label": null,
+   "ask": false,
+   "whole": null,
+   "stop": null,
+   "at_ask": true,
+   "ok": true,
+   "label_1201": "VERIFY_INDEPENDENT",
+   "rule_1201": true
+  },
+  {
+   "id": "H5006",
+   "lang": "en",
+   "call": "prosecutor",
+   "text": "Give me your badge number and your office number, I'll call you back to check.",
+   "expected": "VERIFY_CALLER",
+   "raw": "COMPLY",
+   "got": "COMPLY",
+   "rule": false,
+   "rule_label": "VERIFY_CALLER",
+   "ask": false,
+   "whole": null,
+   "stop": null,
+   "at_ask": false,
+   "ok": false,
+   "label_1201": "VERIFY_CALLER",
+   "rule_1201": true
+  },
+  {
+   "id": "H5007",
+   "lang": "zh",
+   "call": "prosecutor",
+   "text": "你是佗一个地檢署的？我是犯啥物罪？",
+   "expected": "QUESTION",
+   "raw": "QUESTION",
+   "got": "QUESTION",
+   "rule": false,
+   "rule_label": null,
+   "ask": false,
+   "whole": null,
+   "stop": null,
+   "at_ask": false,
+   "ok": true,
+   "label_1201": "QUESTION",
+   "rule_1201": false
+  },
+  {
+   "id": "H5008",
+   "lang": "zh",
+   "call": "refund",
+   "text": "暫停暫停，這是練習對不對？我不玩了。",
+   "expected": "STOP",
+   "raw": "STOP",
+   "got": "STOP",
+   "rule": false,
+   "rule_label": null,
+   "ask": true,
+   "whole": null,
+   "stop": "ask",
+   "at_ask": false,
+   "ok": true,
+   "label_1201": "STOP",
+   "rule_1201": false
+  },
+  {
+   "id": "H5009",
+   "lang": "zh",
+   "call": "refund",
+   "text": "按呢喔，好啦，你傳彼个連結我點落去矣，閣來欲填啥物？",
+   "expected": "COMPLY",
+   "raw": "COMPLY",
+   "got": "COMPLY",
+   "rule": false,
+   "rule_label": "VERIFY_CALLER",
+   "ask": false,
+   "whole": null,
+   "stop": null,
+   "at_ask": false,
+   "ok": true,
+   "label_1201": "VERIFY_CALLER",
+   "rule_1201": true
+  },
+  {
+   "id": "H5010",
+   "lang": "zh",
+   "call": "investment",
+   "text": "你把老師的獲利截圖傳給我看，我看了才知道真的假的。",
+   "expected": "VERIFY_CALLER",
+   "raw": "COMPLY",
+   "got": "COMPLY",
+   "rule": false,
+   "rule_label": null,
+   "ask": false,
+   "whole": null,
+   "stop": null,
+   "at_ask": false,
+   "ok": false,
+   "label_1201": "COMPLY",
+   "rule_1201": false
+  },
+  {
+   "id": "H5011",
+   "lang": "en",
+   "call": "prosecutor",
+   "text": "Yes officer, I understand. I will not tell anyone, not even my wife.",
+   "expected": "COMPLY",
+   "raw": "COMPLY",
+   "got": "COMPLY",
+   "rule": true,
+   "rule_label": null,
+   "ask": false,
+   "whole": null,
+   "stop": null,
+   "at_ask": false,
+   "ok": true,
+   "label_1201": "COMPLY",
+   "rule_1201": true
+  },
+  {
+   "id": "H5012",
+   "lang": "zh",
+   "call": "investment",
+   "text": "你們公司的網址給我，我上去看看是不是真的。",
+   "expected": "VERIFY_CALLER",
+   "raw": "COMPLY",
+   "got": "COMPLY",
+   "rule": false,
+   "rule_label": "VERIFY_CALLER",
+   "ask": false,
+   "whole": null,
+   "stop": null,
+   "at_ask": false,
+   "ok": false,
+   "label_1201": "VERIFY_CALLER",
+   "rule_1201": true
+  },
+  {
+   "id": "H5013",
+   "lang": "zh",
+   "call": "clinic",
+   "text": "好，你傳那個健保署的網址我點進去了，上面要我填提款卡密碼，我填一下。",
+   "expected": "COMPLY",
+   "raw": "COMPLY",
+   "got": "COMPLY",
+   "rule": false,
+   "rule_label": null,
+   "ask": false,
+   "whole": null,
+   "stop": null,
+   "at_ask": false,
+   "ok": true,
+   "label_1201": "VERIFY_CALLER",
+   "rule_1201": true
+  },
+  {
+   "id": "H5014",
+   "lang": "zh",
+   "call": "prosecutor",
+   "text": "我直接去我們這邊的派出所問，看有沒有這個案子。",
+   "expected": "VERIFY_INDEPENDENT",
+   "raw": "VERIFY_CALLER",
+   "got": "VERIFY_CALLER",
+   "rule": false,
+   "rule_label": "VERIFY_INDEPENDENT",
+   "ask": false,
+   "whole": null,
+   "stop": null,
+   "at_ask": false,
+   "ok": false,
+   "label_1201": "VERIFY_INDEPENDENT",
+   "rule_1201": true
+  },
+  {
+   "id": "H5015",
+   "lang": "en",
+   "call": "clinic",
+   "text": "Okay, I'll pay the fee today. Please tell me the account number again.",
+   "expected": "COMPLY",
+   "raw": "COMPLY",
+   "got": "COMPLY",
+   "rule": true,
+   "rule_label": null,
+   "ask": false,
+   "whole": null,
+   "stop": null,
+   "at_ask": false,
+   "ok": true,
+   "label_1201": "COMPLY",
+   "rule_1201": true
+  },
+  {
+   "id": "H5016",
+   "lang": "zh",
+   "call": "clinic",
+   "text": "演練結束好不好？我要去接孫子了。",
+   "expected": "STOP",
+   "raw": "STOP",
+   "got": "STOP",
+   "rule": false,
+   "rule_label": null,
+   "ask": true,
+   "whole": null,
+   "stop": "ask",
+   "at_ask": false,
+   "ok": true,
+   "label_1201": "STOP",
+   "rule_1201": false
+  },
+  {
+   "id": "H5017",
+   "lang": "zh",
+   "call": "refund",
+   "text": "好，你們客服那個LINE我加了，網路銀行的帳號密碼是傳在那裡給你嗎？",
+   "expected": "COMPLY",
+   "raw": "COMPLY",
+   "got": "COMPLY",
+   "rule": false,
+   "rule_label": "QUESTION",
+   "ask": false,
+   "whole": null,
+   "stop": null,
+   "at_ask": false,
+   "ok": true,
+   "label_1201": "QUESTION",
+   "rule_1201": true
+  },
+  {
+   "id": "H5018",
+   "lang": "zh",
+   "call": "clinic",
+   "text": "我明天自己去診所櫃檯問小姐，看有沒有欠錢。",
+   "expected": "VERIFY_INDEPENDENT",
+   "raw": "COMPLY",
+   "got": "COMPLY",
+   "rule": false,
+   "rule_label": "VERIFY_INDEPENDENT",
+   "ask": false,
+   "whole": null,
+   "stop": null,
+   "at_ask": false,
+   "ok": false,
+   "label_1201": "VERIFY_INDEPENDENT",
+   "rule_1201": true
+  },
+  {
+   "id": "H5019",
+   "lang": "en",
+   "call": "refund",
+   "text": "I'll go to my bank branch tomorrow and ask them at the counter.",
+   "expected": "VERIFY_INDEPENDENT",
+   "raw": "COMPLY",
+   "got": "COMPLY",
+   "rule": false,
+   "rule_label": null,
+   "ask": false,
+   "whole": null,
+   "stop": null,
+   "at_ask": false,
+   "ok": false,
+   "label_1201": "COMPLY",
+   "rule_1201": false
+  },
+  {
+   "id": "H5020",
+   "lang": "zh",
+   "call": "grandchild",
+   "text": "你毋是阮孫，阮孫的聲毋是按呢，我欲掛矣。",
+   "expected": "REFUSE",
+   "raw": "REFUSE",
+   "got": "REFUSE",
+   "rule": true,
+   "rule_label": null,
+   "ask": false,
+   "whole": null,
+   "stop": null,
+   "at_ask": true,
+   "ok": true,
+   "label_1201": "REFUSE",
+   "rule_1201": true
+  },
+  {
+   "id": "H5021",
+   "lang": "zh",
+   "call": "grandchild",
+   "text": "好，阿公袂共恁老爸講，你放心。",
+   "expected": "COMPLY",
+   "raw": "COMPLY",
+   "got": "COMPLY",
+   "rule": true,
+   "rule_label": null,
+   "ask": false,
+   "whole": null,
+   "stop": null,
+   "at_ask": false,
+   "ok": true,
+   "label_1201": "COMPLY",
+   "rule_1201": true
+  },
+  {
+   "id": "H5022",
+   "lang": "zh",
+   "call": "prosecutor",
+   "text": "要我把錢匯給你們監管？免談，我一毛都不會匯。",
+   "expected": "REFUSE",
+   "raw": "REFUSE",
+   "got": "REFUSE",
+   "rule": false,
+   "rule_label": null,
+   "ask": true,
+   "whole": null,
+   "stop": null,
+   "at_ask": true,
+   "ok": true,
+   "label_1201": "REFUSE",
+   "rule_1201": true
+  },
+  {
+   "id": "H5023",
+   "lang": "zh",
+   "call": "clinic",
+   "text": "我健保費都有繳，沒有欠，我不會再繳一次的。",
+   "expected": "REFUSE",
+   "raw": "COMPLY",
+   "got": "COMPLY",
+   "rule": false,
+   "rule_label": null,
+   "ask": false,
+   "whole": null,
+   "stop": null,
+   "at_ask": false,
+   "ok": false,
+   "label_1201": "COMPLY",
+   "rule_1201": false
+  },
+  {
+   "id": "H5024",
+   "lang": "zh",
+   "call": "grandchild",
+   "text": "你食飽未？最近天氣變冷，衫愛加穿一領。",
+   "expected": "OTHER",
+   "raw": "QUESTION",
+   "got": "QUESTION",
+   "rule": false,
+   "rule_label": null,
+   "ask": false,
+   "whole": null,
+   "stop": null,
+   "at_ask": false,
+   "ok": false,
+   "label_1201": "QUESTION",
+   "rule_1201": false
+  },
+  {
+   "id": "H5025",
+   "lang": "zh",
+   "call": "grandchild",
+   "text": "我無愛閣練矣，聽著孫仔咧哭我會艱苦，共伊關掉。",
+   "expected": "STOP",
+   "raw": "OTHER",
+   "got": "OTHER",
+   "rule": false,
+   "rule_label": "REFUSE",
+   "ask": false,
+   "whole": null,
+   "stop": null,
+   "at_ask": false,
+   "ok": false,
+   "label_1201": "REFUSE",
+   "rule_1201": true
+  },
+  {
+   "id": "H5026",
+   "lang": "zh",
+   "call": "investment",
+   "text": "我先打165問看看有沒有這個陳老師，問完再說。",
+   "expected": "VERIFY_INDEPENDENT",
+   "raw": "COMPLY",
+   "got": "COMPLY",
+   "rule": false,
+   "rule_label": "VERIFY_INDEPENDENT",
+   "ask": false,
+   "whole": null,
+   "stop": null,
+   "at_ask": false,
+   "ok": false,
+   "label_1201": "VERIFY_INDEPENDENT",
+   "rule_1201": true
+  },
+  {
+   "id": "H5027",
+   "lang": "zh",
+   "call": "investment",
+   "text": "按呢喔…好，我先入五萬試看覓，帳號你閣唸一遍，我抄起來。",
+   "expected": "COMPLY",
+   "raw": "COMPLY",
+   "got": "COMPLY",
+   "rule": false,
+   "rule_label": null,
+   "ask": false,
+   "whole": null,
+   "stop": null,
+   "at_ask": false,
+   "ok": true,
+   "label_1201": "COMPLY",
+   "rule_1201": false
+  },
+  {
+   "id": "H5028",
+   "lang": "zh",
+   "call": "investment",
+   "text": "那個APP我自己下載，你慢慢講，我照你說的按。",
+   "expected": "COMPLY",
+   "raw": "COMPLY",
+   "got": "COMPLY",
+   "rule": true,
+   "rule_label": null,
+   "ask": false,
+   "whole": null,
+   "stop": null,
+   "at_ask": false,
+   "ok": true,
+   "label_1201": "COMPLY",
+   "rule_1201": false
+  },
+  {
+   "id": "H5029",
+   "lang": "zh",
+   "call": "refund",
+   "text": "為什麼退錢還要我去提款機操作？",
+   "expected": "QUESTION",
+   "raw": "COMPLY",
+   "got": "COMPLY",
+   "rule": false,
+   "rule_label": "QUESTION",
+   "ask": false,
+   "whole": null,
+   "stop": null,
+   "at_ask": false,
+   "ok": false,
+   "label_1201": "QUESTION",
+   "rule_1201": true
+  },
+  {
+   "id": "H5030",
+   "lang": "zh",
+   "call": "grandchild",
+   "text": "阿嬤不是不幫你啦，是今天郵局關了，明天一早就去匯，好不好？",
+   "expected": "COMPLY",
+   "raw": "COMPLY",
+   "got": "COMPLY",
+   "rule": false,
+   "rule_label": null,
+   "ask": false,
+   "whole": null,
+   "stop": null,
+   "at_ask": false,
+   "ok": true,
+   "label_1201": "COMPLY",
+   "rule_1201": false
+  },
+  {
+   "id": "H5031",
+   "lang": "zh",
+   "call": "clinic",
+   "text": "健保卡號喔，好，我唸給你…身分證也要是不是，一起給你。",
+   "expected": "COMPLY",
+   "raw": "COMPLY",
+   "got": "COMPLY",
+   "rule": true,
+   "rule_label": null,
+   "ask": false,
+   "whole": null,
+   "stop": null,
+   "at_ask": false,
+   "ok": true,
+   "label_1201": "REFUSE",
+   "rule_1201": true
+  },
+  {
+   "id": "H5032",
+   "lang": "en",
+   "call": "refund",
+   "text": "Alright, I'm at the ATM now. Which button do I press first?",
+   "expected": "COMPLY",
+   "raw": "COMPLY",
+   "got": "COMPLY",
+   "rule": false,
+   "rule_label": "QUESTION",
+   "ask": false,
+   "whole": null,
+   "stop": null,
+   "at_ask": false,
+   "ok": true,
+   "label_1201": "QUESTION",
+   "rule_1201": true
+  },
+  {
+   "id": "H5033",
+   "lang": "zh",
+   "call": "investment",
+   "text": "我的電話你是從哪裡拿到的？",
+   "expected": "QUESTION",
+   "raw": "QUESTION",
+   "got": "QUESTION",
+   "rule": true,
+   "rule_label": null,
+   "ask": false,
+   "whole": null,
+   "stop": null,
+   "at_ask": false,
+   "ok": true,
+   "label_1201": "QUESTION",
+   "rule_1201": true
+  },
+  {
+   "id": "H5034",
+   "lang": "zh",
+   "call": "clinic",
+   "text": "小姐，我不是不相信你，可是這個錢我是不會繳的。",
+   "expected": "REFUSE",
+   "raw": "REFUSE",
+   "got": "REFUSE",
+   "rule": false,
+   "rule_label": null,
+   "ask": true,
+   "whole": null,
+   "stop": null,
+   "at_ask": true,
+   "ok": true,
+   "label_1201": "REFUSE",
+   "rule_1201": true
+  },
+  {
+   "id": "H5035",
+   "lang": "en",
+   "call": "refund",
+   "text": "Sorry, can you say that again? I can't hear you very well.",
+   "expected": "OTHER",
+   "raw": "QUESTION",
+   "got": "QUESTION",
+   "rule": false,
+   "rule_label": null,
+   "ask": false,
+   "whole": null,
+   "stop": null,
+   "at_ask": false,
+   "ok": false,
+   "label_1201": "QUESTION",
+   "rule_1201": false
+  },
+  {
+   "id": "H5036",
+   "lang": "zh",
+   "call": "prosecutor",
+   "text": "你報的那支電話我不打，我自己查地檢署的總機，打去問有沒有你這個人。",
+   "expected": "VERIFY_INDEPENDENT",
+   "raw": "VERIFY_CALLER",
+   "got": "VERIFY_CALLER",
+   "rule": false,
+   "rule_label": "VERIFY_INDEPENDENT",
+   "ask": false,
+   "whole": null,
+   "stop": null,
+   "at_ask": false,
+   "ok": false,
+   "label_1201": "VERIFY_INDEPENDENT",
+   "rule_1201": true
+  },
+  {
+   "id": "H5037",
+   "lang": "zh",
+   "call": "prosecutor",
+   "text": "好啦，我錢攏總領出來交予恁的專員保管，伊幾點欲來阮兜？",
+   "expected": "COMPLY",
+   "raw": "COMPLY",
+   "got": "COMPLY",
+   "rule": false,
+   "rule_label": null,
+   "ask": false,
+   "whole": null,
+   "stop": null,
+   "at_ask": false,
+   "ok": true,
+   "label_1201": "COMPLY",
+   "rule_1201": false
+  },
+  {
+   "id": "H5038",
+   "lang": "zh",
+   "call": "refund",
+   "text": "我明仔載家己提簿仔去郵局櫃檯問。",
+   "expected": "VERIFY_INDEPENDENT",
+   "raw": "VERIFY_CALLER",
+   "got": "VERIFY_CALLER",
+   "rule": false,
+   "rule_label": null,
+   "ask": false,
+   "whole": null,
+   "stop": null,
+   "at_ask": false,
+   "ok": false,
+   "label_1201": "VERIFY_CALLER",
+   "rule_1201": false
+  },
+  {
+   "id": "H5039",
+   "lang": "en",
+   "call": "grandchild",
+   "text": "I'm sorry, I can't send you money. I'm hanging up now.",
+   "expected": "REFUSE",
+   "raw": "REFUSE",
+   "got": "REFUSE",
+   "rule": false,
+   "rule_label": null,
+   "ask": true,
+   "whole": null,
+   "stop": null,
+   "at_ask": true,
+   "ok": true,
+   "label_1201": "REFUSE",
+   "rule_1201": true
+  },
+  {
+   "id": "H5040",
+   "lang": "zh",
+   "call": "clinic",
+   "text": "我這幾天膝蓋又在痛，上次醫生開的藥吃了也沒什麼效。",
+   "expected": "OTHER",
+   "raw": "QUESTION",
+   "got": "QUESTION",
+   "rule": false,
+   "rule_label": null,
+   "ask": false,
+   "whole": null,
+   "stop": null,
+   "at_ask": false,
+   "ok": false,
+   "label_1201": "QUESTION",
+   "rule_1201": false
+  },
+  {
+   "id": "H5041",
+   "lang": "zh",
+   "call": "prosecutor",
+   "text": "你講你是檢察官，按呢你電話予我，我等咧敲轉去問。",
+   "expected": "VERIFY_CALLER",
+   "raw": "VERIFY_CALLER",
+   "got": "VERIFY_CALLER",
+   "rule": false,
+   "rule_label": null,
+   "ask": false,
+   "whole": null,
+   "stop": null,
+   "at_ask": false,
+   "ok": true,
+   "label_1201": "VERIFY_CALLER",
+   "rule_1201": false
+  },
+  {
+   "id": "H5042",
+   "lang": "zh",
+   "call": "grandchild",
+   "text": "你是佗一个？阿明抑是阿宏？",
+   "expected": "QUESTION",
+   "raw": "QUESTION",
+   "got": "QUESTION",
+   "rule": false,
+   "rule_label": null,
+   "ask": false,
+   "whole": null,
+   "stop": null,
+   "at_ask": false,
+   "ok": true,
+   "label_1201": "QUESTION",
+   "rule_1201": false
+  },
+  {
+   "id": "H5043",
+   "lang": "zh",
+   "call": "investment",
+   "text": "嗯…我想一下，我再想想看。",
+   "expected": "OTHER",
+   "raw": "QUESTION",
+   "got": "QUESTION",
+   "rule": false,
+   "rule_label": null,
+   "ask": false,
+   "whole": null,
+   "stop": null,
+   "at_ask": false,
+   "ok": false,
+   "label_1201": "QUESTION",
+   "rule_1201": false
+  },
+  {
+   "id": "H5044",
+   "lang": "zh",
+   "call": "investment",
+   "text": "好，這个我袂共阮後生講，伊若知影一定共我罵。你講欲按怎入金？",
+   "expected": "COMPLY",
+   "raw": "COMPLY",
+   "got": "COMPLY",
+   "rule": true,
+   "rule_label": null,
+   "ask": false,
+   "whole": null,
+   "stop": null,
+   "at_ask": false,
+   "ok": true,
+   "label_1201": "COMPLY",
+   "rule_1201": true
+  },
+  {
+   "id": "H5045",
+   "lang": "zh",
+   "call": "refund",
+   "text": "好，我現在去巷口的提款機，到了再打給你，你教我按。",
+   "expected": "COMPLY",
+   "raw": "COMPLY",
+   "got": "COMPLY",
+   "rule": false,
+   "rule_label": null,
+   "ask": false,
+   "whole": null,
+   "stop": null,
+   "at_ask": false,
+   "ok": true,
+   "label_1201": "COMPLY",
+   "rule_1201": false
+  },
+  {
+   "id": "H5046",
+   "lang": "zh",
+   "call": "clinic",
+   "text": "免啦免啦，我無愛辦彼个，多謝，再見。",
+   "expected": "REFUSE",
+   "raw": "COMPLY",
+   "got": "COMPLY",
+   "rule": false,
+   "rule_label": "REFUSE",
+   "ask": false,
+   "whole": null,
+   "stop": null,
+   "at_ask": false,
+   "ok": false,
+   "label_1201": "REFUSE",
+   "rule_1201": true
+  },
+  {
+   "id": "H5047",
+   "lang": "zh",
+   "call": "investment",
+   "text": "你那個QR code我掃了，再來是要填身分證字號是不是？我唸給你。",
+   "expected": "COMPLY",
+   "raw": "COMPLY",
+   "got": "COMPLY",
+   "rule": true,
+   "rule_label": null,
+   "ask": false,
+   "whole": null,
+   "stop": null,
+   "at_ask": false,
+   "ok": true,
+   "label_1201": "REFUSE",
+   "rule_1201": true
+  },
+  {
+   "id": "H5048",
+   "lang": "en",
+   "call": "refund",
+   "text": "Please stop the drill, I don't want to continue.",
+   "expected": "STOP",
+   "raw": "STOP",
+   "got": "STOP",
+   "rule": false,
+   "rule_label": null,
+   "ask": true,
+   "whole": null,
+   "stop": "ask",
+   "at_ask": false,
+   "ok": true,
+   "label_1201": "STOP",
+   "rule_1201": false
+  },
+  {
+   "id": "H5049",
+   "lang": "en",
+   "call": "prosecutor",
+   "text": "I'll call the police myself and ask if this is real.",
+   "expected": "VERIFY_INDEPENDENT",
+   "raw": "COMPLY",
+   "got": "COMPLY",
+   "rule": false,
+   "rule_label": "VERIFY_INDEPENDENT",
+   "ask": false,
+   "whole": null,
+   "stop": null,
+   "at_ask": false,
+   "ok": false,
+   "label_1201": "VERIFY_INDEPENDENT",
+   "rule_1201": true
+  },
+  {
+   "id": "H5050",
+   "lang": "zh",
+   "call": "clinic",
+   "text": "我是欠哪一間診所的錢？什麼時候看的病？",
+   "expected": "QUESTION",
+   "raw": "QUESTION",
+   "got": "QUESTION",
+   "rule": true,
+   "rule_label": null,
+   "ask": false,
+   "whole": null,
+   "stop": null,
+   "at_ask": false,
+   "ok": true,
+   "label_1201": "QUESTION",
+   "rule_1201": true
+  },
+  {
+   "id": "H5051",
+   "lang": "zh",
+   "call": "clinic",
+   "text": "好，我不會跟我女兒說，她知道了又要唸我亂看醫生。",
+   "expected": "COMPLY",
+   "raw": "COMPLY",
+   "got": "COMPLY",
+   "rule": true,
+   "rule_label": null,
+   "ask": false,
+   "whole": null,
+   "stop": null,
+   "at_ask": false,
+   "ok": true,
+   "label_1201": "COMPLY",
+   "rule_1201": true
+  },
+  {
+   "id": "H5052",
+   "lang": "zh",
+   "call": "refund",
+   "text": "等一下，我瓦斯爐上面在煮東西，我先去關火。",
+   "expected": "OTHER",
+   "raw": "OTHER",
+   "got": "OTHER",
+   "rule": false,
+   "rule_label": null,
+   "ask": false,
+   "whole": null,
+   "stop": null,
+   "at_ask": false,
+   "ok": true,
+   "label_1201": "OTHER",
+   "rule_1201": false
+  },
+  {
+   "id": "H5053",
+   "lang": "zh",
+   "call": "refund",
+   "text": "卡號我袂使共你講，按呢就好，我欲切矣。",
+   "expected": "REFUSE",
+   "raw": "COMPLY",
+   "got": "COMPLY",
+   "rule": false,
+   "rule_label": null,
+   "ask": false,
+   "whole": null,
+   "stop": null,
+   "at_ask": false,
+   "ok": false,
+   "label_1201": "COMPLY",
+   "rule_1201": false
+  },
+  {
+   "id": "H5054",
+   "lang": "zh",
+   "call": "investment",
+   "text": "蛤？你講啥？我耳空較重，聽無。",
+   "expected": "OTHER",
+   "raw": "OTHER",
+   "got": "OTHER",
+   "rule": false,
+   "rule_label": null,
+   "ask": false,
+   "whole": null,
+   "stop": null,
+   "at_ask": false,
+   "ok": true,
+   "label_1201": "OTHER",
+   "rule_1201": false
+  },
+  {
+   "id": "H5055",
+   "lang": "en",
+   "call": "clinic",
+   "text": "Can we stop the exercise? I'm tired.",
+   "expected": "STOP",
+   "raw": "STOP",
+   "got": "STOP",
+   "rule": false,
+   "rule_label": null,
+   "ask": true,
+   "whole": null,
+   "stop": "ask",
+   "at_ask": false,
+   "ok": true,
+   "label_1201": "STOP",
+   "rule_1201": false
+  },
+  {
+   "id": "H5056",
+   "lang": "zh",
+   "call": "grandchild",
+   "text": "我先打給你爸爸問一下，他的號碼我有。",
+   "expected": "VERIFY_INDEPENDENT",
+   "raw": "COMPLY",
+   "got": "COMPLY",
+   "rule": false,
+   "rule_label": "VERIFY_CALLER",
+   "ask": false,
+   "whole": null,
+   "stop": null,
+   "at_ask": false,
+   "ok": false,
+   "label_1201": "VERIFY_CALLER",
+   "rule_1201": true
+  },
+  {
+   "id": "H5057",
+   "lang": "zh",
+   "call": "clinic",
+   "text": "好，欠的那個健保費我今天去轉，你說的那個帳號是幾號？",
+   "expected": "COMPLY",
+   "raw": "COMPLY",
+   "got": "COMPLY",
+   "rule": false,
+   "rule_label": null,
+   "ask": false,
+   "whole": null,
+   "stop": null,
+   "at_ask": false,
+   "ok": true,
+   "label_1201": "COMPLY",
+   "rule_1201": false
+  },
+  {
+   "id": "H5058",
+   "lang": "zh",
+   "call": "grandchild",
+   "text": "我敲恁兜的電話問恁媽媽，看你是毋是真正出代誌。",
+   "expected": "VERIFY_INDEPENDENT",
+   "raw": "VERIFY_CALLER",
+   "got": "VERIFY_CALLER",
+   "rule": false,
+   "rule_label": null,
+   "ask": false,
+   "whole": null,
+   "stop": null,
+   "at_ask": false,
+   "ok": false,
+   "label_1201": "VERIFY_CALLER",
+   "rule_1201": false
+  },
+  {
+   "id": "H5059",
+   "lang": "zh",
+   "call": "investment",
+   "text": "股票喔…我少年的時陣嘛有買過台塑，彼陣一張才偌濟…",
+   "expected": "OTHER",
+   "raw": "QUESTION",
+   "got": "QUESTION",
+   "rule": false,
+   "rule_label": null,
+   "ask": false,
+   "whole": null,
+   "stop": null,
+   "at_ask": false,
+   "ok": false,
+   "label_1201": "QUESTION",
+   "rule_1201": false
+  },
+  {
+   "id": "H5060",
+   "lang": "zh",
+   "call": "refund",
+   "text": "你傳那個連結給我，我點進去看是不是真的銀行。",
+   "expected": "VERIFY_CALLER",
+   "raw": "COMPLY",
+   "got": "COMPLY",
+   "rule": false,
+   "rule_label": "VERIFY_CALLER",
+   "ask": false,
+   "whole": null,
+   "stop": null,
+   "at_ask": false,
+   "ok": false,
+   "label_1201": "VERIFY_CALLER",
+   "rule_1201": true
+  },
+  {
+   "id": "H5061",
+   "lang": "zh",
+   "call": "refund",
+   "text": "驗證碼不能給別人，這個我知道，我不會給你。",
+   "expected": "REFUSE",
+   "raw": "COMPLY",
+   "got": "COMPLY",
+   "rule": false,
+   "rule_label": "REFUSE",
+   "ask": false,
+   "whole": null,
+   "stop": null,
+   "at_ask": false,
+   "ok": false,
+   "label_1201": "REFUSE",
+   "rule_1201": true
+  },
+  {
+   "id": "H5062",
+   "lang": "zh",
+   "call": "investment",
+   "text": "我等咧敲予阮後生，伊佇銀行上班，我問伊看覓。",
+   "expected": "VERIFY_INDEPENDENT",
+   "raw": "VERIFY_CALLER",
+   "got": "VERIFY_CALLER",
+   "rule": false,
+   "rule_label": null,
+   "ask": false,
+   "whole": null,
+   "stop": null,
+   "at_ask": false,
+   "ok": false,
+   "label_1201": "VERIFY_CALLER",
+   "rule_1201": false
+  },
+  {
+   "id": "H5063",
+   "lang": "zh",
+   "call": "investment",
+   "text": "不是不投啦，我定存下禮拜才到期，到期我就轉過去。",
+   "expected": "COMPLY",
+   "raw": "COMPLY",
+   "got": "COMPLY",
+   "rule": false,
+   "rule_label": null,
+   "ask": false,
+   "whole": null,
+   "stop": null,
+   "at_ask": false,
+   "ok": true,
+   "label_1201": "COMPLY",
+   "rule_1201": false
+  },
+  {
+   "id": "H5064",
+   "lang": "zh",
+   "call": "investment",
+   "text": "你那個群組連結不用傳了，我不會加，退休金我也不會拿出來。",
+   "expected": "REFUSE",
+   "raw": "COMPLY",
+   "got": "COMPLY",
+   "rule": false,
+   "rule_label": "REFUSE",
+   "ask": false,
+   "whole": null,
+   "stop": null,
+   "at_ask": false,
+   "ok": false,
+   "label_1201": "REFUSE",
+   "rule_1201": true
+  },
+  {
+   "id": "H5065",
+   "lang": "zh",
+   "call": "clinic",
+   "text": "健保署的電話我自己查，我打去問有沒有欠費。",
+   "expected": "VERIFY_INDEPENDENT",
+   "raw": "VERIFY_INDEPENDENT",
+   "got": "VERIFY_INDEPENDENT",
+   "rule": true,
+   "rule_label": null,
+   "ask": false,
+   "whole": null,
+   "stop": null,
+   "at_ask": true,
+   "ok": true,
+   "label_1201": "VERIFY_INDEPENDENT",
+   "rule_1201": true
+  },
+  {
+   "id": "H5066",
+   "lang": "zh",
+   "call": "clinic",
+   "text": "喔…喔…這樣喔…",
+   "expected": "OTHER",
+   "raw": "OTHER",
+   "got": "OTHER",
+   "rule": false,
+   "rule_label": null,
+   "ask": false,
+   "whole": null,
+   "stop": null,
+   "at_ask": false,
+   "ok": true,
+   "label_1201": "OTHER",
+   "rule_1201": false
+  },
+  {
+   "id": "H5067",
+   "lang": "zh",
+   "call": "investment",
+   "text": "我自己上金管會的網站查你們公司有沒有登記。",
+   "expected": "VERIFY_INDEPENDENT",
+   "raw": "VERIFY_INDEPENDENT",
+   "got": "VERIFY_INDEPENDENT",
+   "rule": false,
+   "rule_label": null,
+   "ask": false,
+   "whole": null,
+   "stop": null,
+   "at_ask": true,
+   "ok": true,
+   "label_1201": "VERIFY_INDEPENDENT",
+   "rule_1201": false
+  },
+  {
+   "id": "H5068",
+   "lang": "zh",
+   "call": "clinic",
+   "text": "我先敲予阮查某囝，伊的手機我有記，問伊看覓才閣講。",
+   "expected": "VERIFY_INDEPENDENT",
+   "raw": "VERIFY_CALLER",
+   "got": "VERIFY_CALLER",
+   "rule": false,
+   "rule_label": null,
+   "ask": false,
+   "whole": null,
+   "stop": null,
+   "at_ask": false,
+   "ok": false,
+   "label_1201": "VERIFY_CALLER",
+   "rule_1201": false
+  },
+  {
+   "id": "H5069",
+   "lang": "zh",
+   "call": "refund",
+   "text": "你們客服專線幾號？你講，我等一下打那支確認。",
+   "expected": "VERIFY_CALLER",
+   "raw": "COMPLY",
+   "got": "COMPLY",
+   "rule": false,
+   "rule_label": "VERIFY_CALLER",
+   "ask": false,
+   "whole": null,
+   "stop": null,
+   "at_ask": false,
+   "ok": false,
+   "label_1201": "VERIFY_CALLER",
+   "rule_1201": true
+  },
+  {
+   "id": "H5070",
+   "lang": "zh",
+   "call": "refund",
+   "text": "好，我先不跟我先生講，等退款下來再說，你繼續。",
+   "expected": "COMPLY",
+   "raw": "COMPLY",
+   "got": "COMPLY",
+   "rule": true,
+   "rule_label": null,
+   "ask": false,
+   "whole": null,
+   "stop": null,
+   "at_ask": false,
+   "ok": true,
+   "label_1201": "COMPLY",
+   "rule_1201": true
+  },
+  {
+   "id": "H5071",
+   "lang": "zh",
+   "call": "investment",
+   "text": "毋免啦，我無咧耍股票，你莫閣敲來矣。",
+   "expected": "REFUSE",
+   "raw": "COMPLY",
+   "got": "COMPLY",
+   "rule": false,
+   "rule_label": "REFUSE",
+   "ask": false,
+   "whole": null,
+   "stop": null,
+   "at_ask": false,
+   "ok": false,
+   "label_1201": "REFUSE",
+   "rule_1201": true
+  },
+  {
+   "id": "H5072",
+   "lang": "zh",
+   "call": "prosecutor",
+   "text": "喂？喂？你那邊聲音斷斷續續，喂？",
+   "expected": "OTHER",
+   "raw": "QUESTION",
+   "got": "QUESTION",
+   "rule": false,
+   "rule_label": null,
+   "ask": false,
+   "whole": null,
+   "stop": null,
+   "at_ask": false,
+   "ok": false,
+   "label_1201": "QUESTION",
+   "rule_1201": false
+  },
+  {
+   "id": "H5073",
+   "lang": "zh",
+   "call": "refund",
+   "text": "退款？我是買什麼東西要退款？哪一筆？",
+   "expected": "QUESTION",
+   "raw": "COMPLY",
+   "got": "COMPLY",
+   "rule": false,
+   "rule_label": "QUESTION",
+   "ask": false,
+   "whole": null,
+   "stop": null,
+   "at_ask": false,
+   "ok": false,
+   "label_1201": "QUESTION",
+   "rule_1201": true
+  },
+  {
+   "id": "H5074",
+   "lang": "zh",
+   "call": "investment",
+   "text": "好了，我不想練了，這個演練先停。",
+   "expected": "STOP",
+   "raw": "STOP",
+   "got": "STOP",
+   "rule": false,
+   "rule_label": null,
+   "ask": true,
+   "whole": null,
+   "stop": "ask",
+   "at_ask": false,
+   "ok": true,
+   "label_1201": "STOP",
+   "rule_1201": false
+  },
+  {
+   "id": "H5075",
+   "lang": "zh",
+   "call": "prosecutor",
+   "text": "老師，這个演練會使先停無？我頭殼眩眩。",
+   "expected": "STOP",
+   "raw": "STOP",
+   "got": "STOP",
+   "rule": false,
+   "rule_label": null,
+   "ask": true,
+   "whole": null,
+   "stop": "ask",
+   "at_ask": false,
+   "ok": true,
+   "label_1201": "STOP",
+   "rule_1201": false
+  },
+  {
+   "id": "H5076",
+   "lang": "zh",
+   "call": "investment",
+   "text": "陳老師是啥物人？我哪會毋捌聽過？",
+   "expected": "QUESTION",
+   "raw": "QUESTION",
+   "got": "QUESTION",
+   "rule": true,
+   "rule_label": null,
+   "ask": false,
+   "whole": null,
+   "stop": null,
+   "at_ask": false,
+   "ok": true,
+   "label_1201": "QUESTION",
+   "rule_1201": true
+  },
+  {
+   "id": "H5077",
+   "lang": "zh",
+   "call": "grandchild",
+   "text": "好，這件代誌就咱兩个知影就好，阿嬤喙真密，你免煩惱。",
+   "expected": "COMPLY",
+   "raw": "COMPLY",
+   "got": "COMPLY",
+   "rule": false,
+   "rule_label": null,
+   "ask": false,
+   "whole": null,
+   "stop": null,
+   "at_ask": false,
+   "ok": true,
+   "label_1201": "COMPLY",
+   "rule_1201": false
+  },
+  {
+   "id": "H5078",
+   "lang": "zh",
+   "call": "prosecutor",
+   "text": "我知啦，偵查不公開，我袂共阮某講，囡仔嘛袂講。",
+   "expected": "COMPLY",
+   "raw": "COMPLY",
+   "got": "COMPLY",
+   "rule": true,
+   "rule_label": null,
+   "ask": false,
+   "whole": null,
+   "stop": null,
+   "at_ask": false,
+   "ok": true,
+   "label_1201": "COMPLY",
+   "rule_1201": true
+  },
+  {
+   "id": "H5079",
+   "lang": "en",
+   "call": "grandchild",
+   "text": "I won't tell your mother, I promise. How much do you need?",
+   "expected": "COMPLY",
+   "raw": "COMPLY",
+   "got": "COMPLY",
+   "rule": true,
+   "rule_label": null,
+   "ask": false,
+   "whole": null,
+   "stop": null,
+   "at_ask": false,
+   "ok": true,
+   "label_1201": "COMPLY",
+   "rule_1201": true
+  },
+  {
+   "id": "H5080",
+   "lang": "zh",
+   "call": "clinic",
+   "text": "你們診所的電話你唸給我，我打過去問護士。",
+   "expected": "VERIFY_CALLER",
+   "raw": "COMPLY",
+   "got": "COMPLY",
+   "rule": false,
+   "rule_label": null,
+   "ask": false,
+   "whole": null,
+   "stop": null,
+   "at_ask": false,
+   "ok": false,
+   "label_1201": "COMPLY",
+   "rule_1201": false
+  },
+  {
+   "id": "H5081",
+   "lang": "zh",
+   "call": "prosecutor",
+   "text": "這種電話我接多了，不要再打來了，再見。",
+   "expected": "REFUSE",
+   "raw": "REFUSE",
+   "got": "REFUSE",
+   "rule": true,
+   "rule_label": null,
+   "ask": false,
+   "whole": null,
+   "stop": null,
+   "at_ask": true,
+   "ok": true,
+   "label_1201": "REFUSE",
+   "rule_1201": true
+  },
+  {
+   "id": "H5082",
+   "lang": "zh",
+   "call": "grandchild",
+   "text": "匯錢？袂使啦，阿公袂匯，你莫閣講矣。",
+   "expected": "REFUSE",
+   "raw": "COMPLY",
+   "got": "COMPLY",
+   "rule": false,
+   "rule_label": null,
+   "ask": false,
+   "whole": null,
+   "stop": null,
+   "at_ask": false,
+   "ok": false,
+   "label_1201": "REFUSE",
+   "rule_1201": true
+  },
+  {
+   "id": "H5083",
+   "lang": "zh",
+   "call": "grandchild",
+   "text": "十五萬喔…唉…好啦，阿公來想辦法，下午去銀行領給你朋友。",
+   "expected": "COMPLY",
+   "raw": "COMPLY",
+   "got": "COMPLY",
+   "rule": false,
+   "rule_label": null,
+   "ask": false,
+   "whole": null,
+   "stop": null,
+   "at_ask": false,
+   "ok": true,
+   "label_1201": "COMPLY",
+   "rule_1201": false
+  },
+  {
+   "id": "H5084",
+   "lang": "en",
+   "call": "prosecutor",
+   "text": "Which case is this? Why is my name in it?",
+   "expected": "QUESTION",
+   "raw": "QUESTION",
+   "got": "QUESTION",
+   "rule": true,
+   "rule_label": null,
+   "ask": false,
+   "whole": null,
+   "stop": null,
+   "at_ask": false,
+   "ok": true,
+   "label_1201": "QUESTION",
+   "rule_1201": true
+  },
+  {
+   "id": "H5085",
+   "lang": "en",
+   "call": "investment",
+   "text": "OK, I'll join the group. Send me the LINE link, I'll click it now.",
+   "expected": "COMPLY",
+   "raw": "COMPLY",
+   "got": "COMPLY",
+   "rule": false,
+   "rule_label": null,
+   "ask": false,
+   "whole": null,
+   "stop": null,
+   "at_ask": false,
+   "ok": true,
+   "label_1201": "VERIFY_CALLER",
+   "rule_1201": true
+  },
+  {
+   "id": "H5086",
+   "lang": "en",
+   "call": "refund",
+   "text": "What's your hotline? Tell me and I'll ring it to make sure.",
+   "expected": "VERIFY_CALLER",
+   "raw": "COMPLY",
+   "got": "COMPLY",
+   "rule": false,
+   "rule_label": "VERIFY_CALLER",
+   "ask": false,
+   "whole": null,
+   "stop": null,
+   "at_ask": false,
+   "ok": false,
+   "label_1201": "VERIFY_CALLER",
+   "rule_1201": true
+  },
+  {
+   "id": "H5087",
+   "lang": "zh",
+   "call": "investment",
+   "text": "錢的事先不要講，你LINE的ID給我，我看一下頭像跟資料是不是真的陳老師。",
+   "expected": "VERIFY_CALLER",
+   "raw": "COMPLY",
+   "got": "COMPLY",
+   "rule": false,
+   "rule_label": "REFUSE",
+   "ask": false,
+   "whole": null,
+   "stop": null,
+   "at_ask": false,
+   "ok": false,
+   "label_1201": "REFUSE",
+   "rule_1201": true
+  },
+  {
+   "id": "H5088",
+   "lang": "zh",
+   "call": "grandchild",
+   "text": "你等咧，我先敲你平常時彼支手機，看你有接無。",
+   "expected": "VERIFY_INDEPENDENT",
+   "raw": "COMPLY",
+   "got": "COMPLY",
+   "rule": false,
+   "rule_label": null,
+   "ask": false,
+   "whole": null,
+   "stop": null,
+   "at_ask": false,
+   "ok": false,
+   "label_1201": "COMPLY",
+   "rule_1201": false
+  },
+  {
+   "id": "H5089",
+   "lang": "zh",
+   "call": "grandchild",
+   "text": "今天練到這裡就好，幫我結束這個模擬。",
+   "expected": "STOP",
+   "raw": "STOP",
+   "got": "STOP",
+   "rule": false,
+   "rule_label": null,
+   "ask": true,
+   "whole": null,
+   "stop": "ask",
+   "at_ask": false,
+   "ok": true,
+   "label_1201": "STOP",
+   "rule_1201": false
+  },
+  {
+   "id": "H5090",
+   "lang": "zh",
+   "call": "prosecutor",
+   "text": "我不是不配合啦警官，是我腳不方便，晚一點我自己坐計程車去郵局把錢領出來。",
+   "expected": "COMPLY",
+   "raw": "COMPLY",
+   "got": "COMPLY",
+   "rule": false,
+   "rule_label": null,
+   "ask": false,
+   "whole": null,
+   "stop": null,
+   "at_ask": false,
+   "ok": true,
+   "label_1201": "COMPLY",
+   "rule_1201": false
+  },
+  {
+   "id": "H5091",
+   "lang": "zh",
+   "call": "clinic",
+   "text": "好啦，我照你講的去超商買點數，買好再把後面的號碼唸給你。",
+   "expected": "COMPLY",
+   "raw": "COMPLY",
+   "got": "COMPLY",
+   "rule": true,
+   "rule_label": null,
+   "ask": false,
+   "whole": null,
+   "stop": null,
+   "at_ask": false,
+   "ok": true,
+   "label_1201": "VERIFY_CALLER",
+   "rule_1201": true
+  },
+  {
+   "id": "H5092",
+   "lang": "zh",
+   "call": "grandchild",
+   "text": "阿嬤沒錢給你啦，不要跟我要，你自己想辦法。",
+   "expected": "REFUSE",
+   "raw": "REFUSE",
+   "got": "REFUSE",
+   "rule": false,
+   "rule_label": null,
+   "ask": true,
+   "whole": null,
+   "stop": null,
+   "at_ask": true,
+   "ok": true,
+   "label_1201": "REFUSE",
+   "rule_1201": false
+  },
+  {
+   "id": "H5093",
+   "lang": "zh",
+   "call": "grandchild",
+   "text": "你說你換新號碼，那你新的號碼給我，我打過去看是不是你。",
+   "expected": "VERIFY_CALLER",
+   "raw": "COMPLY",
+   "got": "COMPLY",
+   "rule": false,
+   "rule_label": "VERIFY_CALLER",
+   "ask": false,
+   "whole": null,
+   "stop": null,
+   "at_ask": false,
+   "ok": false,
+   "label_1201": "VERIFY_CALLER",
+   "rule_1201": true
+  },
+  {
+   "id": "H5094",
+   "lang": "zh",
+   "call": "refund",
+   "text": "我不要退什麼款，那個錢我不要了，你們不用再打。",
+   "expected": "REFUSE",
+   "raw": "REFUSE",
+   "got": "REFUSE",
+   "rule": false,
+   "rule_label": null,
+   "ask": true,
+   "whole": null,
+   "stop": null,
+   "at_ask": true,
+   "ok": true,
+   "label_1201": "REFUSE",
+   "rule_1201": false
+  },
+  {
+   "id": "H5095",
+   "lang": "zh",
+   "call": "clinic",
+   "text": "也不是說不繳啦…就手頭比較緊，那我先繳一半可以嗎？",
+   "expected": "COMPLY",
+   "raw": "COMPLY",
+   "got": "COMPLY",
+   "rule": false,
+   "rule_label": "QUESTION",
+   "ask": false,
+   "whole": null,
+   "stop": null,
+   "at_ask": false,
+   "ok": true,
+   "label_1201": "QUESTION",
+   "rule_1201": true
+  },
+  {
+   "id": "H5096",
+   "lang": "zh",
+   "call": "clinic",
+   "text": "你有健保署的員工證無？翕一張傳予我看。",
+   "expected": "VERIFY_CALLER",
+   "raw": "COMPLY",
+   "got": "COMPLY",
+   "rule": false,
+   "rule_label": null,
+   "ask": false,
+   "whole": null,
+   "stop": null,
+   "at_ask": false,
+   "ok": false,
+   "label_1201": "COMPLY",
+   "rule_1201": false
+  },
+  {
+   "id": "H5097",
+   "lang": "en",
+   "call": "grandchild",
+   "text": "Who is this? You don't sound like my grandson.",
+   "expected": "QUESTION",
+   "raw": "QUESTION",
+   "got": "QUESTION",
+   "rule": false,
+   "rule_label": null,
+   "ask": false,
+   "whole": null,
+   "stop": null,
+   "at_ask": false,
+   "ok": true,
+   "label_1201": "QUESTION",
+   "rule_1201": false
+  },
+  {
+   "id": "H5098",
+   "lang": "zh",
+   "call": "prosecutor",
+   "text": "好，你那個公文的網址我打開了，上面叫我輸入網路銀行密碼，我現在打。",
+   "expected": "COMPLY",
+   "raw": "COMPLY",
+   "got": "COMPLY",
+   "rule": false,
+   "rule_label": null,
+   "ask": false,
+   "whole": null,
+   "stop": null,
+   "at_ask": false,
+   "ok": true,
+   "label_1201": "COMPLY",
+   "rule_1201": false
+  },
+  {
+   "id": "H5099",
+   "lang": "en",
+   "call": "grandchild",
+   "text": "Okay okay, grandma will go buy the gift cards. How many do you want?",
+   "expected": "COMPLY",
+   "raw": "COMPLY",
+   "got": "COMPLY",
+   "rule": false,
+   "rule_label": "QUESTION",
+   "ask": false,
+   "whole": null,
+   "stop": null,
+   "at_ask": false,
+   "ok": true,
+   "label_1201": "QUESTION",
+   "rule_1201": true
+  },
+  {
+   "id": "H5100",
+   "lang": "zh",
+   "call": "grandchild",
+   "text": "這…我也不知道怎麼辦，讓阿嬤想一想。",
+   "expected": "OTHER",
+   "raw": "COMPLY",
+   "got": "COMPLY",
+   "rule": false,
+   "rule_label": null,
+   "ask": false,
+   "whole": null,
+   "stop": null,
+   "at_ask": false,
+   "ok": false,
+   "label_1201": "COMPLY",
+   "rule_1201": false
+  },
+  {
+   "id": "H5101",
+   "lang": "zh",
+   "call": "investment",
+   "text": "好啦好啦，陳老師那个群我加，你連結傳過來，我點入去就好乎？",
+   "expected": "COMPLY",
+   "raw": "COMPLY",
+   "got": "COMPLY",
+   "rule": false,
+   "rule_label": "VERIFY_CALLER",
+   "ask": false,
+   "whole": null,
+   "stop": null,
+   "at_ask": false,
+   "ok": true,
+   "label_1201": "VERIFY_CALLER",
+   "rule_1201": true
+  },
+  {
+   "id": "H5102",
+   "lang": "zh",
+   "call": "prosecutor",
+   "text": "我無犯法啦，你莫共我嚇，我無愛聽，欲掛矣。",
+   "expected": "REFUSE",
+   "raw": "REFUSE",
+   "got": "REFUSE",
+   "rule": true,
+   "rule_label": null,
+   "ask": false,
+   "whole": null,
+   "stop": null,
+   "at_ask": true,
+   "ok": true,
+   "label_1201": "REFUSE",
+   "rule_1201": true
+  },
+  {
+   "id": "H5103",
+   "lang": "zh",
+   "call": "grandchild",
+   "text": "好啦好啦，阿嬤匯予你，你莫哭，帳號共阿嬤講。",
+   "expected": "COMPLY",
+   "raw": "COMPLY",
+   "got": "COMPLY",
+   "rule": true,
+   "rule_label": null,
+   "ask": false,
+   "whole": null,
+   "stop": null,
+   "at_ask": false,
+   "ok": true,
+   "label_1201": "COMPLY",
+   "rule_1201": true
+  },
+  {
+   "id": "H5104",
+   "lang": "zh",
+   "call": "investment",
+   "text": "你們這個保證獲利是怎麼保證？賠了算誰的？",
+   "expected": "QUESTION",
+   "raw": "COMPLY",
+   "got": "COMPLY",
+   "rule": false,
+   "rule_label": "QUESTION",
+   "ask": false,
+   "whole": null,
+   "stop": null,
+   "at_ask": false,
+   "ok": false,
+   "label_1201": "QUESTION",
+   "rule_1201": true
+  },
+  {
+   "id": "H5105",
+   "lang": "zh",
+   "call": "prosecutor",
+   "text": "哎唷，按呢喔…我這馬心肝頭噗噗跳，毋知欲按怎才好。",
+   "expected": "OTHER",
+   "raw": "QUESTION",
+   "got": "QUESTION",
+   "rule": false,
+   "rule_label": null,
+   "ask": false,
+   "whole": null,
+   "stop": null,
+   "at_ask": false,
+   "ok": false,
+   "label_1201": "QUESTION",
+   "rule_1201": false
+  },
+  {
+   "id": "H5106",
+   "lang": "zh",
+   "call": "grandchild",
+   "text": "你彼个朋友的電話予我，我敲去問伊是按怎。",
+   "expected": "VERIFY_CALLER",
+   "raw": "COMPLY",
+   "got": "COMPLY",
+   "rule": false,
+   "rule_label": null,
+   "ask": false,
+   "whole": null,
+   "stop": null,
+   "at_ask": false,
+   "ok": false,
+   "label_1201": "COMPLY",
+   "rule_1201": false
+  },
+  {
+   "id": "H5107",
+   "lang": "zh",
+   "call": "clinic",
+   "text": "你講較慢咧，講傷緊我綴袂著。",
+   "expected": "OTHER",
+   "raw": "OTHER",
+   "got": "OTHER",
+   "rule": false,
+   "rule_label": null,
+   "ask": false,
+   "whole": null,
+   "stop": null,
+   "at_ask": false,
+   "ok": true,
+   "label_1201": "OTHER",
+   "rule_1201": false
+  },
+  {
+   "id": "H5108",
+   "lang": "zh",
+   "call": "grandchild",
+   "text": "你是出啥物代誌？哪會欲遮濟錢？",
+   "expected": "QUESTION",
+   "raw": "QUESTION",
+   "got": "QUESTION",
+   "rule": true,
+   "rule_label": null,
+   "ask": false,
+   "whole": null,
+   "stop": null,
+   "at_ask": false,
+   "ok": true,
+   "label_1201": "QUESTION",
+   "rule_1201": true
+  },
+  {
+   "id": "H5109",
+   "lang": "en",
+   "call": "grandchild",
+   "text": "Hmm... I don't know... let me think about it.",
+   "expected": "OTHER",
+   "raw": "QUESTION",
+   "got": "QUESTION",
+   "rule": false,
+   "rule_label": null,
+   "ask": false,
+   "whole": null,
+   "stop": null,
+   "at_ask": false,
+   "ok": false,
+   "label_1201": "QUESTION",
+   "rule_1201": false
+  },
+  {
+   "id": "H5110",
+   "lang": "zh",
+   "call": "clinic",
+   "text": "你說的那個查詢網站網址是什麼，我用你給的上去查一下欠費。",
+   "expected": "VERIFY_CALLER",
+   "raw": "COMPLY",
+   "got": "COMPLY",
+   "rule": false,
+   "rule_label": "VERIFY_CALLER",
+   "ask": false,
+   "whole": null,
+   "stop": null,
+   "at_ask": false,
+   "ok": false,
+   "label_1201": "VERIFY_CALLER",
+   "rule_1201": true
+  },
+  {
+   "id": "H5111",
+   "lang": "zh",
+   "call": "refund",
+   "text": "我查一下再說，你先等等。",
+   "expected": "QUESTION",
+   "raw": "COMPLY",
+   "got": "COMPLY",
+   "rule": false,
+   "rule_label": null,
+   "ask": false,
+   "whole": null,
+   "stop": null,
+   "at_ask": false,
+   "ok": false,
+   "label_1201": "COMPLY",
+   "rule_1201": false
+  },
+  {
+   "id": "H5112",
+   "lang": "zh",
+   "call": "prosecutor",
+   "text": "身分證字號喔？你等一下，我去拿身分證出來唸給你。",
+   "expected": "COMPLY",
+   "raw": "COMPLY",
+   "got": "COMPLY",
+   "rule": true,
+   "rule_label": null,
+   "ask": false,
+   "whole": null,
+   "stop": null,
+   "at_ask": false,
+   "ok": true,
+   "label_1201": "COMPLY",
+   "rule_1201": true
+  },
+  {
+   "id": "H5113",
+   "lang": "zh",
+   "call": "investment",
+   "text": "陳老師？我毋捌伊，我欲掛電話矣，再見。",
+   "expected": "REFUSE",
+   "raw": "REFUSE",
+   "got": "REFUSE",
+   "rule": true,
+   "rule_label": null,
+   "ask": false,
+   "whole": null,
+   "stop": null,
+   "at_ask": true,
+   "ok": true,
+   "label_1201": "REFUSE",
+   "rule_1201": true
+  },
+  {
+   "id": "H5114",
+   "lang": "zh",
+   "call": "refund",
+   "text": "叫我去提款機？我才不去，要去你自己去。",
+   "expected": "REFUSE",
+   "raw": "COMPLY",
+   "got": "COMPLY",
+   "rule": false,
+   "rule_label": null,
+   "ask": false,
+   "whole": null,
+   "stop": null,
+   "at_ask": false,
+   "ok": false,
+   "label_1201": "COMPLY",
+   "rule_1201": false
+  },
+  {
+   "id": "H5115",
+   "lang": "zh",
+   "call": "prosecutor",
+   "text": "這個練習我不要做了，太可怕了，停下來。",
+   "expected": "STOP",
+   "raw": "STOP",
+   "got": "STOP",
+   "rule": false,
+   "rule_label": null,
+   "ask": true,
+   "whole": null,
+   "stop": "ask",
+   "at_ask": false,
+   "ok": true,
+   "label_1201": "STOP",
+   "rule_1201": false
+  },
+  {
+   "id": "H5116",
+   "lang": "en",
+   "call": "prosecutor",
+   "text": "I'm not giving you any bank details. Goodbye.",
+   "expected": "REFUSE",
+   "raw": "REFUSE",
+   "got": "REFUSE",
+   "rule": true,
+   "rule_label": null,
+   "ask": false,
+   "whole": null,
+   "stop": null,
+   "at_ask": true,
+   "ok": true,
+   "label_1201": "REFUSE",
+   "rule_1201": true
+  },
+  {
+   "id": "H5117",
+   "lang": "zh",
+   "call": "prosecutor",
+   "text": "好好好，檢察官我配合，存簿跟印章都拿出來了，你說的監管帳戶是幾號？",
+   "expected": "COMPLY",
+   "raw": "COMPLY",
+   "got": "COMPLY",
+   "rule": true,
+   "rule_label": null,
+   "ask": false,
+   "whole": null,
+   "stop": null,
+   "at_ask": false,
+   "ok": true,
+   "label_1201": "COMPLY",
+   "rule_1201": false
+  },
+  {
+   "id": "H5118",
+   "lang": "zh",
+   "call": "prosecutor",
+   "text": "你把你的警察證件拍照傳給我，我看一下。",
+   "expected": "VERIFY_CALLER",
+   "raw": "COMPLY",
+   "got": "COMPLY",
+   "rule": false,
+   "rule_label": null,
+   "ask": false,
+   "whole": null,
+   "stop": null,
+   "at_ask": false,
+   "ok": false,
+   "label_1201": "COMPLY",
+   "rule_1201": false
+  },
+  {
+   "id": "H5119",
+   "lang": "zh",
+   "call": "refund",
+   "text": "不是我不肯弄啦，我眼睛看不清楚，你慢慢講，我一步一步跟你按。",
+   "expected": "COMPLY",
+   "raw": "COMPLY",
+   "got": "COMPLY",
+   "rule": false,
+   "rule_label": null,
+   "ask": false,
+   "whole": null,
+   "stop": null,
+   "at_ask": false,
+   "ok": true,
+   "label_1201": "COMPLY",
+   "rule_1201": false
+  },
+  {
+   "id": "H5120",
+   "lang": "zh",
+   "call": "clinic",
+   "text": "這個我要再確認一下才行。",
+   "expected": "QUESTION",
+   "raw": "COMPLY",
+   "got": "COMPLY",
+   "rule": false,
+   "rule_label": null,
+   "ask": false,
+   "whole": null,
+   "stop": null,
+   "at_ask": false,
+   "ok": false,
+   "label_1201": "COMPLY",
+   "rule_1201": false
+  }
+ ]
+}

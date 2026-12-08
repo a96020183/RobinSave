@@ -1,0 +1,76 @@
+{
+ "wait_for_release": {
+  "arm": "wait_for_release",
+  "release_wait_s": 40.0,
+  "start_s": 25.9,
+  "runs": [
+   {
+    "run": 1,
+    "time": "21:28:21",
+    "old_child_alive": true,
+    "waited_for_models_s": 0.0,
+    "back_on_chip_s": 5.3,
+    "new_process_start_failures": 0,
+    "station_last_recovery_s": 5.2,
+    "old_child_dead_now": true
+   },
+   {
+    "run": 2,
+    "time": "21:28:32",
+    "old_child_alive": true,
+    "waited_for_models_s": 0.0,
+    "back_on_chip_s": 4.7,
+    "new_process_start_failures": 0,
+    "station_last_recovery_s": 4.6,
+    "old_child_dead_now": true
+   },
+   {
+    "run": 3,
+    "time": "21:28:41",
+    "old_child_alive": true,
+    "waited_for_models_s": 0.0,
+    "back_on_chip_s": 4.7,
+    "new_process_start_failures": 0,
+    "station_last_recovery_s": 4.6,
+    "old_child_dead_now": true
+   }
+  ]
+ },
+ "no_wait": {
+  "arm": "no_wait",
+  "release_wait_s": 0.0,
+  "start_s": 24.6,
+  "runs": [
+   {
+    "run": 1,
+    "time": "21:29:17",
+    "old_child_alive": true,
+    "waited_for_models_s": 0.0,
+    "back_on_chip_s": 15.4,
+    "new_process_start_failures": 1,
+    "station_last_recovery_s": 15.3,
+    "old_child_dead_now": true
+   },
+   {
+    "run": 2,
+    "time": "21:29:38",
+    "old_child_alive": true,
+    "waited_for_models_s": 0.0,
+    "back_on_chip_s": 14.9,
+    "new_process_start_failures": 1,
+    "station_last_recovery_s": 14.8,
+    "old_child_dead_now": true
+   },
+   {
+    "run": 3,
+    "time": "21:29:58",
+    "old_child_alive": true,
+    "waited_for_models_s": 0.0,
+    "back_on_chip_s": 14.8,
+    "new_process_start_failures": 1,
+    "station_last_recovery_s": 14.8,
+    "old_child_dead_now": true
+   }
+  ]
+ }
+}

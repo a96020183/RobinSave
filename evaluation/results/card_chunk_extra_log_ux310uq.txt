@@ -1,0 +1,18 @@
+12-04 04:13:45 start extra arms, commit ab71ced; hailortcli scan: Hailo Devices:
+[-] Device: usb/001:003
+12-04 04:13:45 arm chip-tw, cards v2, chunk 9, batch 3 (10 min)
+12-04 04:24:20   [HailoRT] [error] Operation 64 is not allowed when FW version in not supported. Host supported FW version is 5.3.2
+12-04 04:24:20   [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_UNSUPPORTED_FW_VERSION(16) - 
+12-04 04:24:20   chip-tw label {'n': 30, 'median': 1.399, 'p95': 2.482, 'max': 3.332} cpu {'mean_pct': 19.8, 'peak_pct': 100.0, 'speaking_mean_pct': 12.1, 'working_mean_pct': 83.9, 'idle_mean_pct': 16.0} cam 0.622 second in time 30/30
+12-04 04:24:20   Wrote <repo>\evaluation\results\tw_second_ear_arms_card_chunk9_10min_ux310uq.json chip-tw
+12-04 04:24:40 arm chip-tw, cards v2, chunk 3, batch 1 (10 min)
+12-04 04:35:12   [HailoRT] [error] Operation 64 is not allowed when FW version in not supported. Host supported FW version is 5.3.2
+12-04 04:35:12   [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_UNSUPPORTED_FW_VERSION(16) - 
+12-04 04:35:12   chip-tw label {'n': 30, 'median': 1.512, 'p95': 2.205, 'max': 3.542} cpu {'mean_pct': 18.4, 'peak_pct': 100.0, 'speaking_mean_pct': 9.4, 'working_mean_pct': 84.3, 'idle_mean_pct': 14.4} cam 0.626 second in time 30/30
+12-04 04:35:12   Wrote <repo>\evaluation\results\tw_second_ear_arms_card_chunk3_10min_ux310uq.json chip-tw
+12-04 04:35:32 arm chip-tw, cards v2, chunk 1, batch 1 (10 min)
+12-04 04:46:04   [HailoRT] [error] Operation 64 is not allowed when FW version in not supported. Host supported FW version is 5.3.2
+12-04 04:46:04   [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_UNSUPPORTED_FW_VERSION(16) - 
+12-04 04:46:04   chip-tw label {'n': 30, 'median': 1.539, 'p95': 2.348, 'max': 3.063} cpu {'mean_pct': 18.8, 'peak_pct': 100.0, 'speaking_mean_pct': 10.7, 'working_mean_pct': 86.7, 'idle_mean_pct': 14.4} cam 0.62 second in time 30/30
+12-04 04:46:04   Wrote <repo>\evaluation\results\tw_second_ear_arms_card_chunk1_10min_ux310uq.json chip-tw
+12-04 04:46:24 done

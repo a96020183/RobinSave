@@ -61,6 +61,27 @@
       "station_action_acceptable": 28,
       "false_money_moments": 0,
       "missed_money_moments": 2
+    },
+    {
+      "condition": "room_mic",
+      "model": "paraformer",
+      "setting": "kit_ear",
+      "clips": 36,
+      "cer": 0.6333,
+      "station_action_acceptable": 19,
+      "false_money_moments": 0,
+      "missed_money_moments": 4
+    },
+    {
+      "condition": "handset",
+      "model": "paraformer",
+      "setting": "kit_ear",
+      "clips": 36,
+      "cer": 0.34,
+      "station_action_acceptable": 27,
+      "false_money_moments": 0,
+      "missed_money_moments": 3
     }
-  ]
+  ],
+  "paraformer_date": "2026-10-22 06:36"
 }

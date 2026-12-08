@@ -1,10 +1,10 @@
 {
-  "kind": "Synthetic speech generated on this PC; fictional authored scripts",
-  "zh_voices": "Microsoft Hanhan / Yating / Zhiwei (Windows OneCore)",
-  "en_voices": "Piper neural TTS voices trained on public-domain LibriVox data (norman, john, bryce, cori); Microsoft Zira (SAPI) for two roles",
-  "post_processing": "telephone-band EQ, compression, loudness normalisation",
-  "participant_audio": false,
-  "voice_cloning": false,
-  "cloud_tts": false,
-  "clips": 152
+ "kind": "Synthetic speech; fictional authored scripts",
+ "zh_voices": "ElevenLabs Taiwan-Mandarin voices, generated once before shipping. Most lines: eleven_v4, split into sentences with natural pauses. The investment opening, its interrupt replies and the 165 reply: eleven_v3, one whole line per request. Played from local files; nothing is sent at run time. 11-29: in the investment opening and its hook, 「飆股群」 became 「股票群」 by splicing 「股票」 from the same caller's own line (investment_r2_REFUSE_a); no new audio was generated.",
+ "en_voices": "Piper neural TTS voices trained on public-domain LibriVox data (norman, john, bryce, cori); Microsoft Zira (SAPI) for two roles",
+ "post_processing": "sentence pauses, faint line hiss, LINE-call EQ (110 Hz to 7 kHz), light compression, loudness normalisation, 24 kHz mono",
+ "participant_audio": false,
+ "voice_cloning": "165 hotline lines only: the consented clone of a teammate (the demo-video narrator); all other roles are stock voices",
+ "cloud_tts": "zh clips generated once with ElevenLabs (team paid plan); en clips generated locally; no cloud calls at run time",
+ "clips": 568
 }

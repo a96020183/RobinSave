@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<title>RobinSave vote cards (A5, double-sided)</title>
+<style>
+/* Print: A5 portrait, double-sided, flip on the long edge, 200 g/m2 card or thicker, matte.
+   Fronts face the room and the kit's camera: one saturated colour, a white symbol, a white margin.
+   The camera reads colour + a solid rectangle, so keep text off the front. Backs face the holder. */
+@page{size:A5 portrait;margin:0}
+:root{--red:#E0242F;--yellow:#FFC400;--green:#11A04A;--ink:#14302a}
+*{box-sizing:border-box}
+html,body{margin:0;background:#e9e6dc;font-family:'Microsoft JhengHei','PingFang TC','Noto Sans TC',sans-serif;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.sheet{width:148mm;height:210mm;background:#fff;position:relative;overflow:hidden;margin:10mm auto;page-break-after:always;break-after:page}
+@media print{html,body{background:#fff}.sheet{margin:0}.guide{display:none}}
+.front{padding:7mm}
+.front .fill{width:100%;height:100%;border-radius:5mm;display:grid;place-items:center}
+.front svg{width:46mm;height:46mm}
+.front .corner{position:absolute;right:11mm;bottom:9mm;font-size:8pt;color:#fff;opacity:.75;letter-spacing:.5pt}
+.red .fill{background:var(--red)}.yellow .fill{background:var(--yellow)}.green .fill{background:var(--green)}
+.back{display:flex;flex-direction:column;padding:16mm 14mm 12mm;color:var(--ink)}
+.back .band{height:14mm;border-radius:4mm;margin-bottom:14mm}
+.back.red .band{background:var(--red)}.back.yellow .band{background:var(--yellow)}.back.green .band{background:var(--green)}
+.back .name{font-size:30pt;font-weight:800;letter-spacing:4pt}
+.back .act{font-size:58pt;font-weight:900;line-height:1.1;margin-top:4mm}
+.back .when{font-size:17pt;line-height:1.5;margin-top:10mm;color:#33493f}
+.back .tip{margin-top:auto;border-top:1.2pt solid #d8ddd2;padding-top:5mm;font-size:12pt;line-height:1.5;color:#5d6f67}
+.back .tip b{color:var(--ink)}
+.guide{max-width:148mm;margin:10mm auto 0;font-size:11pt;line-height:1.6;color:#33493f}
+</style>
+</head>
+<body>
+<div class="guide"><b>列印說明</b>：A5、雙面列印（長邊翻頁）、200 g/m² 以上霧面卡紙；每位長輩一組三張。正面朝全場與鏡頭，背面朝拿牌的人。鏡頭需要整面的顏色，正面請不要加字或貼紙。</div>
+
+<!-- red -->
+<section class="sheet front red"><div class="fill"><svg viewBox="0 0 100 100" aria-label="紅牌：掛斷"><path d="M24 24 76 76M76 24 24 76" stroke="#fff" stroke-width="13" stroke-linecap="round"/></svg></div><span class="corner">RobinSave</span></section>
+<section class="sheet back red"><div class="band"></div><div class="name">紅牌</div><div class="act">掛斷</div><div class="when">要錢、要密碼、叫你別告訴家人：<br>先掛斷，再自己打電話查。</div><div class="tip"><b>一聽・二掛・三查證</b>　查證請打 165，或卡片背面的銀行電話。</div></section>
+
+<!-- yellow -->
+<section class="sheet front yellow"><div class="fill"><svg viewBox="0 0 100 100" aria-label="黃牌：先問清楚"><path d="M35 34c0-9 7-15 15-15s15 6 15 14c0 12-15 12-15 24" fill="none" stroke="#fff" stroke-width="12" stroke-linecap="round"/><circle cx="50" cy="80" r="7" fill="#fff"/></svg></div><span class="corner">RobinSave</span></section>
+<section class="sheet back yellow"><div class="band"></div><div class="name">黃牌</div><div class="act">先問清楚</div><div class="when">「你是誰？哪個單位？」<br>問清楚不用不好意思。</div><div class="tip"><b>一聽・二掛・三查證</b>　對方越急，越要慢下來。</div></section>
+
+<!-- green -->
+<section class="sheet front green"><div class="fill"><svg viewBox="0 0 100 100" aria-label="綠牌：照他說的做"><path d="M22 52 42 72 79 30" fill="none" stroke="#fff" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/></svg></div><span class="corner">RobinSave</span></section>
+<section class="sheet back green"><div class="band"></div><div class="name">綠牌</div><div class="act">照他說的做</div><div class="when">真的電話也要會接：<br>診所提醒、家人來電，可以放心回答。</div><div class="tip"><b>一聽・二掛・三查證</b>　選錯也沒關係：演練會倒帶。</div></section>
+</body>
+</html>

@@ -1,30 +1,116 @@
-RobinSave — third-party components and provenance
+RobinSave - licence, third-party components and provenance
 
-Original code, fictional scripts, interface and diagrams: Team RobinSave, all rights
-reserved; competition terms apply. Development was substantially AI-assisted; see
+Copyright 2026 Team RobinSave.
+The original code, fictional call scripts, interface and diagrams in this repository are
+licensed under the Apache License, Version 2.0 (see LICENSE). Third-party items keep their
+own licences, listed below. Development was substantially AI-assisted; see
 AI_Assistance_Disclosure_EN.txt.
 
-Models (downloaded at setup; not in the source archive)
-  Qwen2.5-1.5B-Instruct GGUF Q4_K_M — Qwen, Apache-2.0
+Not in this repository's files: model weights, compiled HEF files (our three packs are release
+downloads, section 2), any recording we made of a person,
+and the photos used to train or test the card detector. Result files hold ids, labels and
+scores. The only recordings of people here are 60 clips of a public dataset (section 3).
+
+1. Models downloaded at setup (tools/prepare_models.py, tools/prepare_hailo_models.py)
+  Qwen2.5-1.5B-Instruct GGUF Q4_K_M - Alibaba Cloud (Qwen), Apache-2.0
     https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct-GGUF
-  Whisper-Base (CTranslate2 by SYSTRAN) — OpenAI, MIT
+  Whisper-Base, CTranslate2 conversion by SYSTRAN - OpenAI, MIT
     https://huggingface.co/Systran/faster-whisper-base
-  Stage II: Whisper-Base.hef, Qwen2.5-1.5B-Instruct.hef — Hailo model zoo GenAI;
-    check Hailo's licence terms before redistribution.
-    https://github.com/hailo-ai/hailo_model_zoo_genai
-Revisions and file hashes: evaluation/results/model_manifest.json
+  Paraformer-zh - Alibaba DAMO Academy / FunASR, Apache-2.0; int8 ONNX export by
+    sherpa-onnx (k2-fsa), Apache-2.0
+    https://github.com/k2-fsa/sherpa-onnx/releases/tag/asr-models
+  Dolphin-small (CPU fallback ear) - DataoceanAI, Apache-2.0; int8 ONNX export by sherpa-onnx
+    https://github.com/DataoceanAI/Dolphin  (same sherpa-onnx release page)
+  YOLOX-Tiny (people in the room) - Megvii, Apache-2.0; ONNX export from Hailo's model zoo
+    https://github.com/Megvii-BaseDetection/YOLOX  https://github.com/hailo-ai/hailo_model_zoo
+  Hailo-10H HEFs from Hailo, downloaded from Hailo's servers, not redistributed here:
+    yolox_tiny.hef (Hailo model zoo; used by the station), Whisper-Base.hef (GenAI model
+    zoo; the second ear when our Taiwanese pack is missing), Whisper-Small.hef and
+    Qwen2.5-1.5B-Instruct.hef (measured, not used by the station). Hailo's licence terms apply.
+    https://github.com/hailo-ai/hailo_model_zoo  https://github.com/hailo-ai/hailo_model_zoo_genai
+  Evaluation only, not fetched by the two setup scripts: Whisper-Small, CTranslate2
+    conversion by SYSTRAN (OpenAI, MIT; https://huggingface.co/Systran/faster-whisper-small),
+    which tools/hailo_cpu_asr_baseline.py downloads when it runs; OpenVINO/whisper-small-int8-ov,
+    OpenVINO/Qwen2.5-1.5B-Instruct-int4-ov and -int8-ov (Hugging Face, OpenVINO conversions).
+  Revisions and file hashes: evaluation/results/model_manifest.json
 
-Libraries
-  faster-whisper (MIT), CTranslate2 (MIT), llama-cpp-python (MIT), PyAV (BSD-3-Clause;
-  check bundled FFmpeg licences), HailoRT / hailo-apps (Hailo licence, Stage II).
+2. Models we built (not in the repository tree; how they were built is). They are published as
+  downloads of the repository's GitHub release v1.0; docs/RELEASE_ASSETS.md lists each file with
+  its SHA-256 and each pack's licences. Our licences for them: the card detector v2 weights are
+  CC BY-SA 4.0 (21 of its 65 training photos are CC BY-SA); the Taiwanese ear and Dolphin-base
+  packs are Apache-2.0. All three HEFs were compiled with Hailo's Dataflow Compiler, whose
+  licence terms are behind Hailo's developer login and were not reviewed by us; Hailo itself
+  publishes compiled HEFs of its Model Zoo as public downloads (yolox_tiny.hef, section 1).
+  Taiwanese ear (Whisper-Base fine-tune, encoder HEF + CPU decoder): starts from
+    openai/whisper-base (MIT). Trained on TaigiSpeech (train split, CC BY 4.0,
+    https://huggingface.co/datasets/TaigiSpeech/TaigiSpeech, arXiv:2603.21478) and
+    Mozilla Common Voice 15.0 / 27.0 nan-tw and zh-TW (CC0). Training labels were written
+    by Breeze-ASR-26 (Apache-2.0) as a teacher model. Converted with
+    Hailo's hailo-whisper scripts (MIT, two lines patched) and the Hailo Dataflow Compiler
+    5.3.0. Steps and hashes: docs/TW_EAR_BUILD.md, tools/tw_ear_build/. Our licence: Apache-2.0.
+  Dolphin-base for the chip: DataoceanAI Dolphin-base (Apache-2.0), relative-position
+    attention rewritten for the Hailo parser, compiled with the Dataflow Compiler 5.3.0. Calibrated
+    on 256 clips from public speech datasets; which datasets was not recorded. Our licence: Apache-2.0.
+  Card detector v2 (YOLOX-Tiny, three colours): starts from Megvii's COCO weights
+    yolox_tiny.pth (Apache-2.0). Trained on 21 openly licensed photos of people raising
+    cards (CC BY and CC BY-SA) and on synthetic scenes pasted on 44 background photos
+    (public domain, CC BY, CC BY-SA). No photo under an NC or ND licence was used for the
+    model the station runs. Every photo with author, licence and link:
+    evaluation/card_v2_training_sources.csv. Held-out test photos:
+    evaluation/card_v2_heldout_manifest.json. The photos themselves are not redistributed.
+    Our licence for these weights: CC BY-SA 4.0, because 21 of the 65 training photos are
+    CC BY-SA; the attribution list is the CSV above. YOLOX code and base weights: Apache-2.0.
 
-Synthetic voices (generated locally; engines not redistributed)
-  zh-TW caller clips: Microsoft Hanhan, Yating, Zhiwei (Windows OneCore voices).
-  en-US caller clips and video narration: Piper TTS (piper-tts, GPL-3.0 tool, used
-    offline as a separate program) with voices kristin, norman, john, bryce (US) and
-    cori (UK), trained on public-domain LibriVox recordings per their model cards;
-    Microsoft Zira (Windows SAPI) for two roles and the demo participant voice.
-  No voice cloning, no real-person voices, no participant recordings.
+3. Data in this repository
+  planb_hef/taigi_check/*.wav - 60 clips from the TaigiSpeech test split (6 speakers, 10
+    clips each; the dataset is older adults speaking Taiwanese), CC BY 4.0,
+    https://huggingface.co/datasets/TaigiSpeech/TaigiSpeech, arXiv:2603.21478. Resampled to
+    16 kHz mono (a change from the original). They are the dataset's recordings, passed on
+    under its licence; we recorded none of these speakers. refs.json there holds text
+    written by Breeze-ASR-26 and by our model, not human transcripts. See SOURCE.md there.
+  evaluation/clips/*.wav - 110 clips of Windows synthetic voices (Microsoft Hanhan, Yating,
+    Zhiwei, Zira) reading our own test sentences. No person was recorded.
+  evaluation/intent_*.json - replies written by the team with AI assistance (sets dev, 1-3)
+    and, for sets 4 and 5, by a separate AI model instance (Claude) given only the label
+    spec, which never saw the prompts, rules, examples or earlier sets. No person wrote them.
+  The recordings we made of older adults (7 people, 42 clips) are not here and never were.
+    Their result files hold clip ids, labels and scores only.
 
-Statistics, laws, product specifications and research are cited in the deck and in
-submission/sources.json; their findings are not RobinSave results.
+4. Libraries (installed with pip; not redistributed)
+  faster-whisper (MIT), CTranslate2 (MIT), llama-cpp-python and llama.cpp (MIT),
+  sherpa-onnx (Apache-2.0), onnxruntime (MIT), kaldi-native-fbank (Apache-2.0),
+  opencv-python-headless (Apache-2.0), PyAV (BSD-3-Clause; bundles FFmpeg libraries under
+  their own licences), opencc-python-reimplemented (Apache-2.0), numpy (BSD-3-Clause),
+  psutil (BSD-3-Clause), huggingface-hub (Apache-2.0), HailoRT and its Python wheel
+  (Hailo; installed from ASUS's UGen300 download page).
+  Evaluation and tooling only: OpenVINO (Apache-2.0), onnxruntime-directml (MIT),
+  Playwright (Apache-2.0), Pillow (HPND), imageio-ffmpeg (BSD-2-Clause), pywin32 (PSF),
+  piper-tts (GPL-3.0; run as a separate program to render English clips). Our Stage I slide
+  and video scripts, which are not in the public copy of this repository, also used
+  python-pptx (MIT) and PyMuPDF (AGPL-3.0; run as a separate tool to write and check PDFs).
+  The station page uses no third-party JavaScript and bundles no fonts.
+
+5. Synthetic voices
+  The caller clips in prototype/assets/audio are the same set the station plays at the final.
+  audio_manifest.json, next to them, says how the clips were made (cloud or offline text-to-speech);
+  the voices are described here.
+    Mandarin: generated once, before shipping, with ElevenLabs text-to-speech (the team's paid
+      plan) from our own fictional scripts (tools/make_audio_eleven.py). One voice is a team
+      member's consented clone. In the caller clips it is used only for the 165 anti-fraud
+      hotline lines; the Stage I demo video narration also used it. She agreed to
+      its use in the drill and to these clips being published. All scam roles, and every other
+      voice, are ElevenLabs stock voices (per the team's casting; the voice used
+      for each line was not recorded). On 2026-11-24 ElevenLabs sent
+      the account a policy notice about these scam-call scripts; no clip has been generated
+      with ElevenLabs since.
+    English: Piper voices norman, john, bryce (US) and cori (UK), trained on public-domain
+      LibriVox recordings per their model cards, and Microsoft Zira (Windows SAPI) for two
+      roles, rendered on a PC (tools/make_audio.py).
+  For anyone who prefers no cloud-made or cloned audio, tools/make_audio.py renders every line
+  again on a Windows PC, offline: Mandarin with Microsoft Hanhan, Yating and Zhiwei (Windows
+  OneCore voices), English as above. It then writes "cloud_tts": false in audio_manifest.json.
+  The station plays local files, nothing is sent anywhere while it runs, and no participant
+  is recorded.
+
+Statistics, laws, product specifications and research that we quote are other people's
+findings, not RobinSave results.

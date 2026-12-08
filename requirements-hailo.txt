@@ -1,10 +1,25 @@
-# Stage II kit environment (.venv-hailo, Python >= 3.10, Linux x86_64).
-# HailoRT 5.4 and its Python wheel (hailo_platform) come from Hailo's Developer Zone,
-# not PyPI; install them first, then: pip install -r requirements-hailo.txt
-numpy>=1.24,<2.1
+# UGen300 environment (.venv-hailo, Python 3.10). Setup, step by step: docs/SETUP_UGEN300_WINDOWS.md
+# Measured on Windows 10 and Windows 11 with HailoRT 5.3.2 (ASUS's UGen300 download page). Linux: not tested.
+# The HailoRT Python wheel (hailo_platform) is not on PyPI: it comes with the HailoRT installer and must match
+# `hailortcli --version`. Install it first, then:
+#   pip install -r requirements-hailo.txt --extra-index-url https://abetlen.github.io/llama-cpp-python/whl/cpu
+# On Python 3.10 the ranges below gave numpy 1.26.4, onnxruntime 1.23.2, av 17.1.0 and ctranslate2 4.9.1 (read on
+# 2026-12-05 from the development PC's environment of 2026-11-23; the notebook's was built on 2026-11-29 and its
+# package list was not saved). A new environment built after 2026-12-04 gets ctranslate2 4.9.2. The ranges are left as
+# they are so that installing this file again changes nothing on a measured host; requirements-ai.txt pins the four.
+numpy>=1.24,<2  # hailo-apps pins numpy<2
 opencc-python-reimplemented==0.1.7
 av>=12
 # CPU spare for --backend auto (used if the UGen300 is missing or fails twice in a row)
 faster-whisper==1.2.1
 llama-cpp-python==0.3.19
 huggingface-hub>=0.24,<1.0
+# room camera: card colours on the host; onnxruntime runs the CPU spare detector
+opencv-python-headless==4.10.0.84
+onnxruntime>=1.19,<2
+# tools/hailo_day1.py and evaluation/benchmark.py: process CPU time and RAM
+psutil>=5.9
+# host Mandarin ear (Paraformer-zh) next to the UGen300
+sherpa-onnx==1.13.8
+# Dolphin-base on the UGen300: its fbank features on the host (backends/dolphin_hef.py)
+kaldi-native-fbank>=1.19

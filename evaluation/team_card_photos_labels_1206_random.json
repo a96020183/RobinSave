@@ -1,0 +1,248 @@
+{
+ "source": "38 phone photos (2316x3088, front camera, so mirror images) by a teammate on 2026-12-06 evening in one room: one person, white top, in front of a white wall and a grey curtain, hand-held phone at changing distances (far: whole body; near: upper body only). Two card designs: our plain printed cards, and a design with four round marks in the corners. Labels written by the team from the photos. A card counts when the person shows it to the camera at stomach height or higher (the 12-04 answer sheet counted cards held at the chest); \"below_shoulders\" says how many of the counted cards were at the chest or stomach, not at the face or higher. A card in a lap or in a hanging hand does not count (\"not_counted\"). The phone moved between shots, so the one photo with no card (IMG_1321) is scored as a photo, not used as a baseline. Rule from the team lead (2026-12-06), which settled the photos first marked unclear: a card held in the hand with its face toward the camera counts (chest or belly height included); a card on the lap, hanging down, back side to the camera, or on a table does not. (Here: IMG_1317 and IMG_1335.) Photos kept privately by the team, not in this repository.",
+ "photos": {
+  "IMG_1313.JPG": {
+   "red": 1,
+   "test": "plain card, at the chest",
+   "situation": "middle distance, upright at the chest and stomach",
+   "below_shoulders": {
+    "red": 1
+   }
+  },
+  "IMG_1314.JPG": {
+   "red": 1,
+   "test": "plain card, at the chest",
+   "situation": "far, upright at the chest",
+   "below_shoulders": {
+    "red": 1
+   }
+  },
+  "IMG_1315.JPG": {
+   "red": 1,
+   "test": "plain card, over the face",
+   "situation": "far, sideways over the face"
+  },
+  "IMG_1316.JPG": {
+   "red": 1,
+   "test": "plain card, tilted or turned",
+   "situation": "far, tilted over the face"
+  },
+  "IMG_1317.JPG": {
+   "yellow": 1,
+   "test": "held low",
+   "situation": "middle distance, yellow upright at the waist, face to the camera (first marked unclear; the team lead: held facing the camera, it counts)",
+   "below_shoulders": {
+    "yellow": 1
+   }
+  },
+  "IMG_1319.JPG": {
+   "yellow": 1,
+   "test": "plain card, at the chest",
+   "situation": "far, upright just under the chin",
+   "below_shoulders": {
+    "yellow": 1
+   }
+  },
+  "IMG_1320.JPG": {
+   "yellow": 1,
+   "test": "plain card, at the chest",
+   "situation": "very near (upper body only), upright at the chest on open hands",
+   "below_shoulders": {
+    "yellow": 1
+   }
+  },
+  "IMG_1321.JPG": {
+   "test": "no card",
+   "situation": "very near (upper body only), no card, white top"
+  },
+  "IMG_1322.JPG": {
+   "red": 1,
+   "test": "plain card, at the chest",
+   "situation": "near (upper body only), upright at the chest",
+   "below_shoulders": {
+    "red": 1
+   }
+  },
+  "IMG_1323.JPG": {
+   "yellow": 1,
+   "test": "plain card, at the chest",
+   "situation": "near (upper body only), upright at the chest",
+   "below_shoulders": {
+    "yellow": 1
+   }
+  },
+  "IMG_1324.JPG": {
+   "green": 1,
+   "test": "plain card, at the chest",
+   "situation": "near (upper body only), upright at the chest",
+   "below_shoulders": {
+    "green": 1
+   }
+  },
+  "IMG_1325.JPG": {
+   "red": 1,
+   "test": "card with corner marks, at the chest",
+   "situation": "near (upper body only), upright at the chest",
+   "below_shoulders": {
+    "red": 1
+   }
+  },
+  "IMG_1326.JPG": {
+   "yellow": 1,
+   "test": "card with corner marks, at the chest",
+   "situation": "near (upper body only), upright at the chest",
+   "below_shoulders": {
+    "yellow": 1
+   }
+  },
+  "IMG_1328.JPG": {
+   "red": 1,
+   "test": "plain card, beside the shoulder",
+   "situation": "near (upper body only), sideways beside the shoulder"
+  },
+  "IMG_1329.JPG": {
+   "yellow": 1,
+   "test": "plain card, beside the shoulder",
+   "situation": "near (upper body only), sideways beside the shoulder"
+  },
+  "IMG_1330.JPG": {
+   "green": 1,
+   "test": "plain card, beside the shoulder",
+   "situation": "near (upper body only), sideways beside the shoulder"
+  },
+  "IMG_1331.JPG": {
+   "red": 1,
+   "test": "card with corner marks, beside the shoulder",
+   "situation": "near (upper body only), sideways beside the shoulder"
+  },
+  "IMG_1332.JPG": {
+   "yellow": 1,
+   "test": "card with corner marks, beside the shoulder",
+   "situation": "near (upper body only), sideways beside the shoulder"
+  },
+  "IMG_1333.JPG": {
+   "green": 1,
+   "test": "card with corner marks, beside the shoulder",
+   "situation": "near (upper body only), sideways beside the shoulder"
+  },
+  "IMG_1334.JPG": {
+   "red": 1,
+   "test": "plain card, at the chest",
+   "situation": "middle distance, upright at the chest",
+   "below_shoulders": {
+    "red": 1
+   }
+  },
+  "IMG_1335.JPG": {
+   "test": "held low",
+   "situation": "middle distance, yellow (top of a stack) at the stomach, tilted back",
+   "not_counted": "a yellow card at the stomach tilted back so its face points up, not to the camera (first marked unclear; the team lead: not a vote)"
+  },
+  "IMG_1336.JPG": {
+   "green": 1,
+   "test": "plain card, at the chest",
+   "situation": "middle distance, upright at the chest",
+   "below_shoulders": {
+    "green": 1
+   }
+  },
+  "IMG_1337.JPG": {
+   "red": 1,
+   "test": "card with corner marks, at the chest",
+   "situation": "middle distance, upright at the chest",
+   "below_shoulders": {
+    "red": 1
+   }
+  },
+  "IMG_1338.JPG": {
+   "yellow": 1,
+   "test": "card with corner marks, at the chest",
+   "situation": "middle distance, upright at the chest",
+   "below_shoulders": {
+    "yellow": 1
+   }
+  },
+  "IMG_1339.JPG": {
+   "green": 1,
+   "test": "card with corner marks, at the chest",
+   "situation": "middle distance, upright at the chest",
+   "below_shoulders": {
+    "green": 1
+   }
+  },
+  "IMG_1348.JPG": {
+   "red": 1,
+   "test": "plain card, over the face",
+   "situation": "middle distance, sideways over the face"
+  },
+  "IMG_1356.JPG": {
+   "yellow": 1,
+   "test": "plain card, over the face",
+   "situation": "middle distance, sideways over the face"
+  },
+  "IMG_1366.JPG": {
+   "green": 1,
+   "test": "plain card, over the face",
+   "situation": "middle distance, sideways over the face"
+  },
+  "IMG_1374.JPG": {
+   "red": 1,
+   "test": "card with corner marks, over the face",
+   "situation": "middle distance, sideways over the face"
+  },
+  "IMG_1384.JPG": {
+   "yellow": 1,
+   "test": "card with corner marks, over the face",
+   "situation": "middle distance, sideways over the face"
+  },
+  "IMG_1391.JPG": {
+   "green": 1,
+   "test": "card with corner marks, over the face",
+   "situation": "middle distance, sideways over the face"
+  },
+  "IMG_1408.JPG": {
+   "red": 1,
+   "test": "plain card, over the face",
+   "situation": "middle distance, sideways over the face"
+  },
+  "IMG_1412.JPG": {
+   "red": 1,
+   "test": "plain card, tilted or turned",
+   "situation": "middle distance, upright over the face, turned away from the camera"
+  },
+  "IMG_1422.JPG": {
+   "yellow": 1,
+   "test": "plain card, tilted or turned",
+   "situation": "middle distance, over the face, rotated about 40 degrees"
+  },
+  "IMG_1433.JPG": {
+   "green": 1,
+   "test": "plain card, tilted or turned",
+   "situation": "middle distance, above the face, rotated about 40 degrees"
+  },
+  "IMG_1457.JPG": {
+   "yellow": 1,
+   "test": "plain card, at the chest",
+   "situation": "far, upright at the chest",
+   "below_shoulders": {
+    "yellow": 1
+   }
+  },
+  "IMG_1472.JPG": {
+   "red": 1,
+   "test": "card with corner marks, at the chest",
+   "situation": "far, upright at the chest",
+   "below_shoulders": {
+    "red": 1
+   }
+  },
+  "IMG_1484.JPG": {
+   "yellow": 1,
+   "test": "card with corner marks, at the chest",
+   "situation": "far, upright at the chest",
+   "below_shoulders": {
+    "yellow": 1
+   }
+  }
+ }
+}

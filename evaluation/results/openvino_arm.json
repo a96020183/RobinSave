@@ -1,0 +1,184 @@
+{
+  "runs": {
+    "int8-f32": {
+      "what": "OpenVINO GenAI on the same pinned desktop cores: Whisper-Small INT8 + Qwen2.5-1.5B-Instruct per turn",
+      "models": [
+        "whisper-small-int8-ov",
+        "Qwen2.5-1.5B-Instruct-int8-ov"
+      ],
+      "pinned_logical_cpus": [
+        6
+      ],
+      "threads": 1,
+      "background_cpu_percent_before": 5.2,
+      "clips": 110,
+      "turn": {
+        "median_s": 3.53,
+        "p95_s": 4.35,
+        "max_s": 12.71
+      },
+      "turn_mandarin": {
+        "median_s": 3.6,
+        "p95_s": 4.35
+      },
+      "empty_transcripts": 0,
+      "weights": "INT8",
+      "precision": "tuned: f32 inference and KV cache, no dynamic quantization",
+      "speech_median_ms": 2176,
+      "core_seconds_per_turn": 3.53,
+      "zh_cer": 0.0467,
+      "intent_right": "98/110",
+      "typed_intent_right": "99/110",
+      "note": "Tuned: f32 inference and KV cache, no dynamic quantization. Our prompt and parser through the OpenVINO chat template, greedy decoding.",
+      "date": "2026-10-21 08:17",
+      "cpu": "Intel64 Family 6 Model 151 Stepping 2, GenuineIntel"
+    },
+    "int8-default": {
+      "what": "OpenVINO GenAI on the same pinned desktop cores: Whisper-Small INT8 + Qwen2.5-1.5B-Instruct per turn",
+      "models": [
+        "whisper-small-int8-ov",
+        "Qwen2.5-1.5B-Instruct-int8-ov"
+      ],
+      "pinned_logical_cpus": [
+        0,
+        6,
+        8,
+        10
+      ],
+      "threads": 4,
+      "background_cpu_percent_before": 4.4,
+      "clips": 110,
+      "turn": {
+        "median_s": 0.98,
+        "p95_s": 1.15,
+        "max_s": 2.25
+      },
+      "turn_mandarin": {
+        "median_s": 1.0,
+        "p95_s": 1.14
+      },
+      "empty_transcripts": 0,
+      "weights": "INT8",
+      "precision": "OpenVINO CPU defaults",
+      "speech_median_ms": 725,
+      "core_seconds_per_turn": 3.81,
+      "zh_cer": 0.0467,
+      "intent_right": "97/110",
+      "typed_intent_right": "99/110",
+      "note": "Untuned: OpenVINO CPU defaults. Our prompt and parser through the OpenVINO chat template, greedy decoding.",
+      "date": "2026-10-22 00:21",
+      "cpu": "Intel64 Family 6 Model 151 Stepping 2, GenuineIntel"
+    },
+    "int4-default": {
+      "what": "OpenVINO GenAI on the same pinned desktop cores: Whisper-Small INT8 + Qwen2.5-1.5B-Instruct per turn",
+      "models": [
+        "whisper-small-int8-ov",
+        "Qwen2.5-1.5B-Instruct-int4-ov"
+      ],
+      "pinned_logical_cpus": [
+        0,
+        10
+      ],
+      "threads": 2,
+      "background_cpu_percent_before": 14.8,
+      "clips": 110,
+      "turn": {
+        "median_s": 1.51,
+        "p95_s": 1.74,
+        "max_s": 3.68
+      },
+      "turn_mandarin": {
+        "median_s": 1.53,
+        "p95_s": 1.74
+      },
+      "empty_transcripts": 0,
+      "weights": "INT4",
+      "precision": "OpenVINO CPU defaults",
+      "speech_median_ms": 1214,
+      "core_seconds_per_turn": 2.98,
+      "zh_cer": 0.0467,
+      "intent_right": "88/110",
+      "typed_intent_right": "88/110",
+      "note": "Untuned: OpenVINO CPU defaults. Our prompt and parser through the OpenVINO chat template, greedy decoding.",
+      "date": "2026-10-21 07:54",
+      "cpu": "Intel64 Family 6 Model 151 Stepping 2, GenuineIntel"
+    },
+    "int4-f32": {
+      "what": "OpenVINO GenAI on the same pinned desktop cores: Whisper-Small INT8 + Qwen2.5-1.5B-Instruct per turn",
+      "models": [
+        "whisper-small-int8-ov",
+        "Qwen2.5-1.5B-Instruct-int4-ov"
+      ],
+      "pinned_logical_cpus": [
+        6,
+        8
+      ],
+      "threads": 2,
+      "background_cpu_percent_before": 13.9,
+      "clips": 110,
+      "turn": {
+        "median_s": 1.94,
+        "p95_s": 2.41,
+        "max_s": 6.9
+      },
+      "turn_mandarin": {
+        "median_s": 1.93,
+        "p95_s": 2.4
+      },
+      "empty_transcripts": 0,
+      "weights": "INT4",
+      "precision": "tuned: f32 inference and KV cache, no dynamic quantization",
+      "speech_median_ms": 1222,
+      "core_seconds_per_turn": 3.84,
+      "zh_cer": 0.0467,
+      "intent_right": "88/110",
+      "typed_intent_right": "89/110",
+      "note": "Tuned: f32 inference and KV cache, no dynamic quantization. Our prompt and parser through the OpenVINO chat template, greedy decoding.",
+      "date": "2026-10-21 07:59",
+      "cpu": "Intel64 Family 6 Model 151 Stepping 2, GenuineIntel"
+    },
+    "int8-default-liveproc": {
+      "what": "OpenVINO GenAI on the same pinned desktop cores: Whisper-Small INT8 + Qwen2.5-1.5B-Instruct per turn",
+      "models": [
+        "whisper-small-int8-ov",
+        "Qwen2.5-1.5B-Instruct-int8-ov"
+      ],
+      "pinned_logical_cpus": [
+        8,
+        10
+      ],
+      "threads": 2,
+      "background_cpu_percent_before": 5.4,
+      "clips": 110,
+      "turn": {
+        "median_s": 1.59,
+        "p95_s": 1.82,
+        "max_s": 3.62
+      },
+      "turn_mandarin": {
+        "median_s": 1.61,
+        "p95_s": 1.82
+      },
+      "empty_transcripts": 0,
+      "weights": "INT8",
+      "precision": "OpenVINO CPU defaults",
+      "speech_median_ms": 1246,
+      "core_seconds_per_turn": 3.19,
+      "zh_cer": 0.0467,
+      "intent_right": "97/110",
+      "typed_intent_right": "99/110",
+      "note": "Untuned: OpenVINO CPU defaults. Our prompt and parser through the OpenVINO chat template, greedy decoding.",
+      "date": "2026-10-22 06:46",
+      "cpu": "Intel64 Family 6 Model 151 Stepping 2, GenuineIntel",
+      "live_count_process": {
+        "pinned_logical_cpus": [
+          0,
+          4
+        ],
+        "frames": 886,
+        "fps": 4.89,
+        "cores_busy": 1.59
+      }
+    }
+  }
+}

@@ -1,0 +1,372 @@
+{
+  "what": "Public, openly licensed photos of real people holding up real coloured cards in halls and meeting rooms (sources.csv). Truth counted by eye in two blind passes before the counter was run (truth.csv). Still images, no pre-vote baseline. Counter and thresholds unchanged (held-out). Not our cards, not our room, not our camera position.",
+  "condition": "without baseline; headline = w1920 (copy scaled to 1920 px wide when the file is wider; the 31 Flickr photos are 1024 px wide and used as they are)",
+  "main": {
+    "w1920": {
+      "photos": 45,
+      "cards_raised_truth": 573,
+      "cards_reported_by_camera": 139,
+      "cards_counted_right_pct": 9.6,
+      "photos_every_card_right": 1,
+      "photos_every_card_right_pct": 2.2,
+      "majority_right": 30,
+      "photos_with_a_clear_majority": 45,
+      "majority_right_pct": 66.7,
+      "photos_reporting_zero_cards": 7,
+      "cards_missed": 476,
+      "extra_cards": 42,
+      "extra_cards_per_photo": 0.22
+    },
+    "as_downloaded": {
+      "photos": 45,
+      "cards_raised_truth": 573,
+      "cards_reported_by_camera": 142,
+      "cards_counted_right_pct": 10.1,
+      "photos_every_card_right": 1,
+      "photos_every_card_right_pct": 2.2,
+      "majority_right": 29,
+      "photos_with_a_clear_majority": 45,
+      "majority_right_pct": 64.4,
+      "photos_reporting_zero_cards": 8,
+      "cards_missed": 473,
+      "extra_cards": 42,
+      "extra_cards_per_photo": 0.22
+    }
+  },
+  "main_scored_against_one_pass_only_w1920": {
+    "pass_A": {
+      "photos": 45,
+      "cards_raised_truth": 573,
+      "cards_reported_by_camera": 139,
+      "cards_counted_right_pct": 9.9,
+      "photos_every_card_right": 1,
+      "photos_every_card_right_pct": 2.2,
+      "majority_right": 30,
+      "photos_with_a_clear_majority": 45,
+      "majority_right_pct": 66.7,
+      "photos_reporting_zero_cards": 7,
+      "cards_missed": 475,
+      "extra_cards": 41,
+      "extra_cards_per_photo": 0.2
+    },
+    "pass_B": {
+      "photos": 45,
+      "cards_raised_truth": 561,
+      "cards_reported_by_camera": 139,
+      "cards_counted_right_pct": 9.8,
+      "photos_every_card_right": 1,
+      "photos_every_card_right_pct": 2.2,
+      "majority_right": 30,
+      "photos_with_a_clear_majority": 45,
+      "majority_right_pct": 66.7,
+      "photos_reporting_zero_cards": 7,
+      "cards_missed": 464,
+      "extra_cards": 42,
+      "extra_cards_per_photo": 0.22
+    }
+  },
+  "main_subsets_w1920": {
+    "not_hard_passes_agreed": {
+      "photos": 25,
+      "cards_raised_truth": 223,
+      "cards_reported_by_camera": 77,
+      "cards_counted_right_pct": 13.9,
+      "photos_every_card_right": 1,
+      "photos_every_card_right_pct": 4.0,
+      "majority_right": 17,
+      "photos_with_a_clear_majority": 25,
+      "majority_right_pct": 68.0,
+      "photos_reporting_zero_cards": 3,
+      "cards_missed": 169,
+      "extra_cards": 23,
+      "extra_cards_per_photo": 0.24
+    },
+    "hard_passes_differed": {
+      "photos": 20,
+      "cards_raised_truth": 350,
+      "cards_reported_by_camera": 62,
+      "cards_counted_right_pct": 6.9,
+      "photos_every_card_right": 0,
+      "photos_every_card_right_pct": 0.0,
+      "majority_right": 13,
+      "photos_with_a_clear_majority": 20,
+      "majority_right_pct": 65.0,
+      "photos_reporting_zero_cards": 4,
+      "cards_missed": 307,
+      "extra_cards": 19,
+      "extra_cards_per_photo": 0.2
+    },
+    "up_to_10_cards": {
+      "photos": 24,
+      "cards_raised_truth": 124,
+      "cards_reported_by_camera": 59,
+      "cards_counted_right_pct": 20.2,
+      "photos_every_card_right": 1,
+      "photos_every_card_right_pct": 4.2,
+      "majority_right": 16,
+      "photos_with_a_clear_majority": 24,
+      "majority_right_pct": 66.7,
+      "photos_reporting_zero_cards": 5,
+      "cards_missed": 82,
+      "extra_cards": 17,
+      "extra_cards_per_photo": 0.42
+    },
+    "more_than_10_cards": {
+      "photos": 21,
+      "cards_raised_truth": 449,
+      "cards_reported_by_camera": 80,
+      "cards_counted_right_pct": 6.7,
+      "photos_every_card_right": 0,
+      "photos_every_card_right_pct": 0.0,
+      "majority_right": 14,
+      "photos_with_a_clear_majority": 21,
+      "majority_right_pct": 66.7,
+      "photos_reporting_zero_cards": 2,
+      "cards_missed": 394,
+      "extra_cards": 25,
+      "extra_cards_per_photo": 0.0
+    },
+    "up_to_25_people_visible": {
+      "photos": 15,
+      "cards_raised_truth": 81,
+      "cards_reported_by_camera": 22,
+      "cards_counted_right_pct": 14.8,
+      "photos_every_card_right": 1,
+      "photos_every_card_right_pct": 6.7,
+      "majority_right": 9,
+      "photos_with_a_clear_majority": 15,
+      "majority_right_pct": 60.0,
+      "photos_reporting_zero_cards": 5,
+      "cards_missed": 64,
+      "extra_cards": 5,
+      "extra_cards_per_photo": 0.27
+    },
+    "more_than_25_people_visible": {
+      "photos": 30,
+      "cards_raised_truth": 492,
+      "cards_reported_by_camera": 117,
+      "cards_counted_right_pct": 8.7,
+      "photos_every_card_right": 0,
+      "photos_every_card_right_pct": 0.0,
+      "majority_right": 21,
+      "photos_with_a_clear_majority": 30,
+      "majority_right_pct": 70.0,
+      "photos_reporting_zero_cards": 2,
+      "cards_missed": 412,
+      "extra_cards": 37,
+      "extra_cards_per_photo": 0.2
+    },
+    "truth_confidence_sure_or_off_by_1_or_2": {
+      "photos": 21,
+      "cards_raised_truth": 130,
+      "cards_reported_by_camera": 63,
+      "cards_counted_right_pct": 20.8,
+      "photos_every_card_right": 1,
+      "photos_every_card_right_pct": 4.8,
+      "majority_right": 14,
+      "photos_with_a_clear_majority": 21,
+      "majority_right_pct": 66.7,
+      "photos_reporting_zero_cards": 4,
+      "cards_missed": 85,
+      "extra_cards": 18,
+      "extra_cards_per_photo": 0.29
+    },
+    "red_only_photos": {
+      "photos": 25,
+      "cards_raised_truth": 272,
+      "cards_reported_by_camera": 83,
+      "cards_counted_right_pct": 17.3,
+      "photos_every_card_right": 1,
+      "photos_every_card_right_pct": 4.0,
+      "majority_right": 21,
+      "photos_with_a_clear_majority": 25,
+      "majority_right_pct": 84.0,
+      "photos_reporting_zero_cards": 3,
+      "cards_missed": 207,
+      "extra_cards": 18,
+      "extra_cards_per_photo": 0.4
+    },
+    "yellow_only_photos": {
+      "photos": 9,
+      "cards_raised_truth": 100,
+      "cards_reported_by_camera": 27,
+      "cards_counted_right_pct": 3.0,
+      "photos_every_card_right": 0,
+      "photos_every_card_right_pct": 0.0,
+      "majority_right": 4,
+      "photos_with_a_clear_majority": 9,
+      "majority_right_pct": 44.4,
+      "photos_reporting_zero_cards": 1,
+      "cards_missed": 85,
+      "extra_cards": 12,
+      "extra_cards_per_photo": 0.0
+    },
+    "green_only_photos": {
+      "photos": 8,
+      "cards_raised_truth": 141,
+      "cards_reported_by_camera": 22,
+      "cards_counted_right_pct": 4.3,
+      "photos_every_card_right": 0,
+      "photos_every_card_right_pct": 0.0,
+      "majority_right": 4,
+      "photos_with_a_clear_majority": 8,
+      "majority_right_pct": 50.0,
+      "photos_reporting_zero_cards": 2,
+      "cards_missed": 127,
+      "extra_cards": 8,
+      "extra_cards_per_photo": 0.0
+    }
+  },
+  "main_per_colour_w1920": {
+    "red": {
+      "truth": 274,
+      "camera": 95,
+      "missed": 209,
+      "extra": 30
+    },
+    "yellow": {
+      "truth": 117,
+      "camera": 23,
+      "missed": 102,
+      "extra": 8
+    },
+    "green": {
+      "truth": 182,
+      "camera": 21,
+      "missed": 165,
+      "extra": 4
+    }
+  },
+  "zero_set_should_count_0": {
+    "photos": 13,
+    "what": "white, blue or orange cards, or bare hands: no red / yellow / green card raised",
+    "cards_reported_w1920": 11,
+    "photos_with_any_card_reported_w1920": 5,
+    "cards_reported_as_downloaded": 11,
+    "photos_with_any_card_reported_as_downloaded": 6
+  },
+  "colour_ambiguous_set_orange_cards": {
+    "photos": 5,
+    "cards_if_read_as_counted_by_eye": 15,
+    "cards_reported_w1920": 10,
+    "cards_reported_as_downloaded": 9
+  },
+  "people_w1920_main": {
+    "found_by_detector": 494,
+    "visible_by_eye_approx_capped_100_per_photo": 1967
+  },
+  "card_like_patches_before_the_held_up_rule_w1920_main": {
+    "red": 284,
+    "yellow": 64,
+    "green": 42
+  },
+  "timing_ms_w1920": {
+    "people_median": 119,
+    "cards_median": 22,
+    "people_plus_cards_max": 180
+  },
+  "timing_ms_as_downloaded": {
+    "people_median": 119,
+    "cards_median": 26,
+    "people_plus_cards_max": 661
+  },
+  "cpu_seconds_per_count_1080p_5_frames": 0.23,
+  "photos_dropped_before_counting_too_dense_to_count_by_eye": 7,
+  "composite_benchmark_for_comparison": {
+    "what": "Our vote cards pasted near people the detector finds in real crowd photos (local only); half the scenes add same-colour clothing patches that must be ignored. Measures card reading, not people finding, real hands, printing or room light.",
+    "photos": 13,
+    "scenes": 130,
+    "cards_raised": 504,
+    "without_baseline": {
+      "cards_counted_right_pct": 65.7,
+      "scenes_exact_pct": 27.7,
+      "majority_right_pct": 73.3,
+      "scenes_with_a_majority": 86,
+      "extra_counts_in_clothes_scenes": 0.89
+    },
+    "with_baseline": {
+      "cards_counted_right_pct": 80.0,
+      "scenes_exact_pct": 46.9,
+      "majority_right_pct": 83.7,
+      "scenes_with_a_majority": 86,
+      "extra_counts_in_clothes_scenes": 0.31
+    },
+    "median_ms_per_frame_cpu": 130,
+    "cpu_seconds_per_count_1080p_5_frames": 0.24,
+    "cpu": "desktop i5-12400, 2 onnxruntime threads",
+    "background_cpu_percent_before": 13.2,
+    "min_card_px": 30,
+    "frame_width_px": 1280,
+    "detector": "YOLOX-Tiny (CPU, onnxruntime), Hailo model-zoo weights (yolox_tiny 2023-05-31)",
+    "date": "2026-10-21"
+  },
+  "detector": "YOLOX-Tiny (CPU, onnxruntime)",
+  "date": "2026-12-02",
+  "main_notes": {
+    "single_colour_photos": 42,
+    "photos": 45,
+    "note": "almost every photo is a one-colour vote, so majority right is a much weaker test here than in the composite benchmark (three colours mixed)",
+    "false_positive_cards_per_photo_w1920": 0.93,
+    "commons_1920px": {
+      "photos": 23,
+      "cards": 316,
+      "cards_counted_right_pct": 7.9,
+      "majority_right": 15
+    },
+    "flickr_1024px": {
+      "photos": 22,
+      "cards": 257,
+      "cards_counted_right_pct": 11.7,
+      "majority_right": 15
+    }
+  },
+  "diagnostics": {
+    "what": "Diagnostics after the held-out scores were written. Variants are not tuned and not applied.",
+    "photos": 45,
+    "totals": {
+      "people_visible_approx": 1967,
+      "people_found": 494,
+      "red_truth": 274,
+      "red_mask_patches": 2222,
+      "red_size_ok": 842,
+      "red_rectangle_ok": 284,
+      "red_counted": 95,
+      "red_rectangle_ok_if_smaller_min": 707,
+      "red_rectangle_ok_if_wider_colour": 389,
+      "red_rectangle_ok_if_both": 1044,
+      "red_counted_if_smaller_min": 105,
+      "red_counted_if_wider_colour": 136,
+      "red_counted_if_both": 150,
+      "yellow_truth": 117,
+      "yellow_mask_patches": 455,
+      "yellow_size_ok": 176,
+      "yellow_rectangle_ok": 64,
+      "yellow_counted": 23,
+      "yellow_rectangle_ok_if_smaller_min": 162,
+      "yellow_rectangle_ok_if_wider_colour": 238,
+      "yellow_rectangle_ok_if_both": 747,
+      "yellow_counted_if_smaller_min": 24,
+      "yellow_counted_if_wider_colour": 55,
+      "yellow_counted_if_both": 68,
+      "green_truth": 182,
+      "green_mask_patches": 303,
+      "green_size_ok": 102,
+      "green_rectangle_ok": 42,
+      "green_counted": 21,
+      "green_rectangle_ok_if_smaller_min": 108,
+      "green_rectangle_ok_if_wider_colour": 127,
+      "green_rectangle_ok_if_both": 295,
+      "green_counted_if_smaller_min": 25,
+      "green_counted_if_wider_colour": 44,
+      "green_counted_if_both": 49
+    },
+    "cards_counted_right_pct": {
+      "counter_as_is": 9.6,
+      "if_smaller_min_size": 11.9,
+      "if_wider_colour": 6.8,
+      "if_both": 5.4,
+      "if_every_rectangle_counts_no_person_rule": 5.2,
+      "if_both_and_no_person_rule": -194.8
+    }
+  }
+}

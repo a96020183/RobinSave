@@ -1,0 +1,40 @@
+{
+ "source": "7 phone photos (4284x5712 after EXIF turn) taken by the team on 2026-12-05 and handed in on 12-06: the room and cards of the 12-04 set, one person at 4 m, card over the face, the phone fixed. Answers by the team (their answer sheet, rows 2661-2667). No photo without a card was taken from this phone position, so there is no baseline. Photos: kept privately by the team, not in this repository.",
+ "photos": {
+  "IMG_2661.JPG": {
+   "yellow": 1,
+   "test": "4 m, hand and angle",
+   "situation": "4 m, upright over the face, facing the camera, nothing on the card"
+  },
+  "IMG_2662.JPG": {
+   "yellow": 1,
+   "test": "4 m, hand and angle",
+   "situation": "4 m, card sideways (landscape), nothing on it"
+  },
+  "IMG_2663.JPG": {
+   "yellow": 1,
+   "test": "4 m, hand and angle",
+   "situation": "4 m, upright, a finger on a corner"
+  },
+  "IMG_2664.JPG": {
+   "yellow": 1,
+   "test": "4 m, hand and angle",
+   "situation": "4 m, card tilted, nothing on it"
+  },
+  "IMG_2665.JPG": {
+   "yellow": 1,
+   "test": "4 m, hand and angle",
+   "situation": "4 m, not facing the camera, nothing on it"
+  },
+  "IMG_2666.JPG": {
+   "green": 1,
+   "test": "4 m, upside down",
+   "situation": "4 m, held upside down, nothing on it"
+  },
+  "IMG_2667.JPG": {
+   "green": 1,
+   "test": "4 m, upside down",
+   "situation": "4 m, held upside down, not facing the camera, nothing on it"
+  }
+ }
+}

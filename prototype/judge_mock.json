@@ -1,0 +1,239 @@
+{
+ "about": "Replay for the judge screen (?judge=1&mock=1). No chip, no camera, no model: the page reads these answers in place of the station's API and labels the screen as a replay. The health object has the shape server.py returns since 12-04 (evaluation/results/burnin_1204_dolphin_chip.json, health_at_end, plus host_cpu_pct, job_ms, job_where and fallback.state from commit c60daa1). The timings are the measured values named in 'sources'. A state marked \"staged\": true was never measured, and the screen says so. A state marked \"timed\": true lasts its measured hold_s and then moves on by itself, also when the replay is stepped with N: the pull is played back on the clock it was measured on. The pull has three such states: 'unplugged', 'restarting' and 'loading' (the staged chip start: the chip says up, its camera models are still loading). Once the chip is up with its models in and no vote is open, the page asks for one count itself (12-05, handoff 34: so 'Back on the UGen300' comes in the same call); the replay answers it from the state's counts and moves no vote on.",
+ "sources": {
+  "card_count_s_and_host_cpu": "evaluation/results/tw_second_ear_arms_cardv2_ux310uq.json, 2026-12-03, ASUS UX310UQ: with the UGen300 one count 1.294 s (median), machine CPU 17.3% (mean); without it 2.712 s and 50.1%",
+  "back_on_chip_s": "evaluation/results/rehearsal_unplug_ux310uq_v6.json pulls[5] and rehearsal_load_ux310uq_v6.json cycles[5]: the same pull, 2026-12-04 23:56, ASUS UX310UQ, commit 5f0ed9c (staged chip start; the rehearsal of handoff 33, the one that passed all three criteria). out_s 18.8 (the stick was out); after_replug_s 10.4 (the station says up; ten pulls: 9.3 to 12.4, median 10.5 (the file stores 10.6, the upper middle value); from the moment Windows saw the stick: 10.1 to 13.1); up_to_all_loaded_s 3.1 (Dolphin, people and cards load after 'up'; ten pulls: 2.8 to 5.4); station_last_recovery_s 29.0; start_s 5.7; load_s base 5.14 (Taiwanese ear 3.39, its check 1.03), dolphin 2.3, people 0.25, cards 0.25, total 7.94. The replay plays that pull on its own clock: 'unplugged' lasts 18.8 s, 'restarting' 10.4 s, 'loading' 3.1 s, then 'back'. As on the station, last_recovery_s is already reported while the models load. It runs from the failure to the chip saying up, so it includes the time the stick was out; the page shows it as 'off the chip' and times 'after replug' itself, from fallback.state turning to restarting (10.4 s here, shown as 10 s). 18.8 + 10.4 is 29.2; the station's own timer read 29.0. Both are as measured. Earlier replays played hailo_server_c.json manual_unplug/1 (2026-12-01, before the staged start: out 30.7 s, back 9.3 s after the replug, last_recovery_s 42.4). If N skips the pull ahead, the replay reports no last_recovery_s, the page shows its own elapsed time, and the label says the seconds are not measured.",
+  "card_frame_ms": "evaluation/results/card_v2_bench.json: one 1080p frame 161 ms on the UGen300, 1,243 ms on the CPU",
+  "people_ms": "evaluation/results/igpu_yolox_bench_same_session.json: one detection 11.2 ms on the UGen300, 68.5 ms on the CPU",
+  "second_ear_ms": "evaluation/results/tw_ear_compare_chip_same_session.json: one reply 0.252 s (median)",
+  "dolphin_ms": "evaluation/results/burnin_1204_dolphin_chip.json: Dolphin-base on the UGen300, chip_s_median 0.408 s over 981 replies, 981/981 served on the chip. That is the time on the chip; the station's job_ms.dolphin times the whole call and reads a little higher. No station number exists for Dolphin on the CPU, so the replay keeps the last chip time under job_where 'chip' and the screen shows a dash in the CPU box.",
+  "chip_temperature_c": "evaluation/results/burnin_1204_dolphin_chip.json: 39.0 at the end, 43.9 at most",
+  "reply_ms": "evaluation/results/tw_second_ear_arms_cardv2_ux310uq.json: end of speech to label 1.415 s (median)",
+  "hot": "Staged. No burn-in ever reached the 75.0 C limit (chip_watch.hot_c). The words are the ones the code sends (backends/room.OFF_WORDS, chip_process.off_reason); the count time and the CPU % are borrowed from the measured no-chip run, and the real ones would differ because the two ears stay on the chip.",
+  "loading": "Staged. The staged chip start (commit 8b7f7e7, handoff 31) is not measured on the notebook yet: after a replug the chip process says 'up' once the Taiwanese ear is in (fallback.state 'up', process.staged true, process.loading true), and Dolphin, the person detector and the card detector load after it. While they load, each count goes to the CPU with the station's own word (served_by '... (UGen300 restarting)', cards_by 'cpu (chip restarting)'), room_cards.on_chip_now is false and dolphin.why_not_chip reads 'not loaded on the chip'. The words and the field names are the ones the code sends (backends/chip_process.py, backends/room.py, backends/cpu.py, tests/test_chip_staged.py). No load_s seconds are written here because none are measured; the count time and the CPU % are borrowed from the measured no-chip run. The measured pull (run 2, 12-01) loaded everything before it said 'up', so its clock goes from 'restarting' straight to 'back'.",
+  "restarting": "The time between the replug and the chip answering again (9.3 s in the measured run). The words are the ones the code sends: fallback.state 'restarting', cards_by 'cpu (chip restarting)'.",
+  "dolphin_why_not_chip": "dolphin.why_not_chip reads 'chip restarting' in both 'unplugged' and 'restarting': backends/cpu.py sends that word whenever the chip process is down, stick out or not. The page takes the reason for the row from fallback.state.",
+  "busy": "A count the CPU takes with cards_by 'cpu (chip busy)' means a reply was being heard on the chip at that moment (backends/chip_process.py: the camera gives way to a waiting speech call). So for each such count the replay also counts one more reply for the Taiwanese ear and Dolphin, when the count returns; nobody is recorded and no sentence is added to the call."
+ },
+ "fields": {
+  "host_cpu_pct": "number: whole-machine CPU %, median of psutil samples every 0.5 s over the last ~5 s",
+  "job_ms": "object: median time in ms of the recent runs of each job, keys ear / people / cards / dolphin",
+  "job_where": "object: where the last run of each job was, 'chip' or 'cpu'. The page shows job_ms only in the box that matches",
+  "fallback.state": "'up', 'unplugged' (no stick on USB), 'restarting' (a new chip process is on its way) or 'gave_up' (the restarts stopped; pull the stick and plug it back)",
+  "cards_by": "per count: 'chip', or 'cpu (chip busy | unplugged | restarting | hot | failed | error)'",
+  "dolphin": "the Dolphin ear: serving 'UGen300' or 'host CPU', why_not_chip, served {chip, cpu}",
+  "room_cards.on_chip_now": "true when the card model is on the chip and the chip is up now, whoever read the last frame (backends/card_v2.py chip_ready, since 12-05); last_count_on_chip is that and the last frame read on the chip too (the field's meaning before 12-05)",
+  "chip.process.loading": "true while the chip child is still loading Dolphin, people or cards after it said 'up' (staged start); chip.process.load_s has the seconds per model once they are in",
+  "missing": "?mockbare=1 drops host_cpu_pct, job_ms and job_where: the page shows a dash",
+  "timed": "replay only, on a state: it ends by itself after hold_s (the measured length of that part of the pull)"
+ },
+ "base_health": {
+  "engine": "local-ai",
+  "llm": true,
+  "stt": true,
+  "device": "CPU",
+  "stt_model": "Paraformer-zh · int8 (host) → Dolphin-base · HEF (UGen300) / Dolphin-small · int8 (host, Mandarin + Taiwanese) as spare if it hears nothing (zh) + Whisper-Base · INT8 (en)",
+  "llm_model": "Qwen2.5-1.5B · Q4_K_M",
+  "fell_back_to_cpu": false,
+  "loading": false,
+  "load_error": null,
+  "stt_compare": false,
+  "stt_compare_paraformer": false,
+  "room": true,
+  "room_detector": "YOLOX-Tiny (UGen300, Hailo-10H, child process)",
+  "room_lock": "one call at a time",
+  "room_error": null,
+  "save_dir": false,
+  "room_cards": {
+   "model": "v2",
+   "finder": "card YOLOX-Tiny v2 (UGen300, Hailo-10H, child process)",
+   "on_chip_now": true,
+   "last_count_on_chip": true,
+   "chip_failed_for_good": false,
+   "last_served_by": "card YOLOX-Tiny v2 (UGen300, Hailo-10H, child process)",
+   "counts_by": {"chip": 0},
+   "budget_s": 0.9
+  },
+  "chip_watch": {
+   "readings": 12,
+   "now_c": 39.0,
+   "max_c": 43.9,
+   "hot_now": false,
+   "hot_c": 75.0,
+   "throttled_readings": 0,
+   "heartbeat_found_dead": 0,
+   "known_answer_ok": true,
+   "last_error": null
+  },
+  "threads": 6,
+  "fallback_ear": {
+   "heard": 0,
+   "second_used": 0,
+   "second_ran": 0
+  },
+  "dolphin": {
+   "switch": "on (default when the pack is there; ROBINSAVE_DOLPHIN_ON_CHIP=0 turns it off)",
+   "serving": "UGen300",
+   "why_not_chip": null,
+   "served": {"chip": 0, "cpu": 0},
+   "cpu_why": {},
+   "chip_s_median": 0.408,
+   "chip_s_p95": 0.4393,
+   "chip_load_error": null,
+   "chip_check": {"secs": 0.7375, "chip_s": 0.6253, "chars": 41},
+   "last_error": null,
+   "cpu_spare": "Dolphin-small · int8 (host, Mandarin + Taiwanese)"
+  },
+  "split": "C: CPU ear + CPU classifier; UGen300 camera + second ear",
+  "ears": {
+   "heard": 0,
+   "second_ear_in_time": 0,
+   "disagree": 0
+  },
+  "chip": {
+   "classifier": "host CPU",
+   "stt_chain": ["Whisper-Base.hef", "cpu"],
+   "startup": {"taiwanese_ear": "UGen300 (Hailo-10H) HEF encoder + host CPU decoder", "taiwanese_ear_check": {"secs": 1.0103, "tokens": 40}},
+   "process": {"pid": 16048, "alive": true, "why_dead": null, "calls": 0, "start_s": 13.0, "one_call_at_a_time": true, "cards_on_chip": true, "cards_error": null, "cards_chunk": 1, "dolphin_on_chip": true, "dolphin_error": null, "camera_yielded_to_speech": 0},
+   "serving": "UGen300",
+   "fallback": {"primary_failed": false, "consecutive_errors": {"transcribe_samples": 0, "busy transcribe_samples": 0}, "spare_ready": true, "spare_error": null, "recovers": true, "gave_up": false, "recoveries": 0, "last_failure": null, "hedged": {}, "state": "up", "last_recovery_s": null, "restarting": false, "on_host_cpu": []}
+  },
+  "serving": "UGen300",
+  "host_cpu_pct": 17.3,
+  "job_ms": {
+   "ear": 252,
+   "people": 11,
+   "cards": 161,
+   "dolphin": 408
+  },
+  "job_where": {
+   "ear": "chip",
+   "people": "chip",
+   "cards": "chip",
+   "dolphin": "chip"
+  }
+ },
+ "votes": {
+  "note": "Cards the camera reports at each vote, rising count by count: [red, yellow, green]. Stage 0 is the ringing phone (red declines, green answers), stage 3 is the money ask.",
+  "people": 6,
+  "0": [[0, 0, 1], [1, 0, 3], [1, 0, 4]],
+  "2": [[0, 1, 0], [1, 3, 0], [1, 4, 0]],
+  "3": [[1, 0, 0], [3, 1, 0], [4, 1, 0]]
+ },
+ "speech": {
+  "note": "What the microphone button returns in the replay (nobody is recorded): one sentence that refuses, and at the money ask one that could be taken as a yes, so the page asks the judge (the check). Both sentences carry the same measured times (sources: reply_ms). With the chip up, the second ear and Dolphin each count one more reply on the chip; with it down, Dolphin counts one on the CPU.",
+  "stt": {
+   "text": "你是哪個單位？我自己打去派出所問。",
+   "backend": "cpu",
+   "stt_engine": "paraformer",
+   "ear_used": "first",
+   "elapsed_ms": 1414.0,
+   "second_ear": null
+  },
+  "intent": {
+   "backend": "cpu",
+   "guard_applied": false,
+   "elapsed_ms": 812.0,
+   "second_ear": "你是哪個單位 我自己打去派出所問",
+   "ears_gap": 0.06,
+   "ears_disagree": false,
+   "ask_again": false
+  },
+  "stt_at_money": {
+   "text": "這樣喔，那要怎麼辦？",
+   "backend": "cpu",
+   "stt_engine": "paraformer",
+   "ear_used": "first",
+   "elapsed_ms": 1414.0,
+   "second_ear": null
+  },
+  "intent_at_money": {
+   "backend": "cpu",
+   "guard_applied": false,
+   "elapsed_ms": 812.0,
+   "second_ear": "這樣喔 那要怎麼辦",
+   "ears_gap": 0.0,
+   "ears_disagree": false,
+   "ask_again": false
+  }
+ },
+ "states": [
+  {
+   "id": "normal",
+   "zh": "正常",
+   "en": "normal",
+   "hold_s": 16,
+   "health": {},
+   "host_cpu_pct": [16.9, 17.6, 17.1, 17.5, 17.3],
+   "counts": [{"s": 1.29, "frames": 2, "ms_per_frame": 172, "served_by": "YOLOX-Tiny (UGen300, Hailo-10H, child process)", "cards": "v2: card YOLOX-Tiny v2 (UGen300, Hailo-10H, child process)", "cards_by": "chip"}, {"s": 1.31, "frames": 2, "ms_per_frame": 168, "served_by": "YOLOX-Tiny (UGen300, Hailo-10H, child process)", "cards": "v2: card YOLOX-Tiny v2 (UGen300, Hailo-10H, child process)", "cards_by": "chip"}, {"s": 1.27, "frames": 4, "ms_per_frame": 175, "served_by": "YOLOX-Tiny (UGen300, Hailo-10H, child process)", "cards": "v2: card YOLOX-Tiny v2 (UGen300, Hailo-10H, child process)", "cards_by": "chip"}]
+  },
+  {
+   "id": "busy",
+   "zh": "晶片忙",
+   "en": "chip busy",
+   "hold_s": 10,
+   "health": {"room_cards": {"last_count_on_chip": false, "last_served_by": "card YOLOX-Tiny v2 (CPU, onnxruntime) (UGen300 busy)", "counts_by": {"chip": 6, "cpu (chip busy)": 1}}, "chip": {"process": {"camera_yielded_to_speech": 1}}},
+   "host_cpu_pct": [24.8, 17.2, 16.8],
+   "job_ms": {"ear": 252, "people": 11, "cards": 1243, "dolphin": 408},
+   "job_where": {"ear": "chip", "people": "chip", "cards": "cpu", "dolphin": "chip"},
+   "counts": [{"s": 2.05, "frames": 1, "ms_per_frame": 1262, "served_by": "YOLOX-Tiny (UGen300, Hailo-10H, child process)", "cards": "v2: card YOLOX-Tiny v2 (CPU, onnxruntime) (UGen300 busy)", "cards_by": "cpu (chip busy)"}, {"s": 1.33, "frames": 2, "ms_per_frame": 176, "served_by": "YOLOX-Tiny (UGen300, Hailo-10H, child process)", "cards": "v2: card YOLOX-Tiny v2 (UGen300, Hailo-10H, child process)", "cards_by": "chip"}]
+  },
+  {
+   "id": "unplugged",
+   "zh": "拔掉晶片",
+   "en": "unplugged",
+   "hold_s": 18.8,
+   "timed": true,
+   "health": {"serving": "host CPU", "room_cards": {"on_chip_now": false, "last_count_on_chip": false, "last_served_by": "card YOLOX-Tiny v2 (CPU, onnxruntime) (UGen300 unplugged)", "counts_by": {"chip": 7, "cpu (chip busy)": 1, "cpu (chip unplugged)": 1}}, "chip_watch": {"heartbeat_found_dead": 1, "last_error": "ChipGone()"}, "dolphin": {"serving": "host CPU", "why_not_chip": "chip restarting"}, "chip": {"=": {"classifier": "host CPU", "stt_chain": ["Whisper-Base.hef", "cpu"], "process": {"pid": 16048, "alive": false, "why_dead": "ChipGone()", "calls": 212, "start_s": 13.0, "one_call_at_a_time": true, "cards_on_chip": true, "cards_error": null, "cards_chunk": 1, "dolphin_on_chip": true, "dolphin_error": null, "camera_yielded_to_speech": 1}, "serving": "host CPU", "fallback": {"primary_failed": true, "consecutive_errors": {"transcribe_samples": 0, "busy transcribe_samples": 0}, "spare_ready": true, "spare_error": null, "recovers": true, "gave_up": false, "recoveries": 0, "last_failure": ["14:02:11", "ChipGone()"], "hedged": {}, "state": "unplugged", "last_recovery_s": null, "restarting": true, "on_host_cpu": []}}}},
+   "host_cpu_pct": [49.6, 50.4, 50.1, 50.3],
+   "job_ms": {"ear": 252, "people": 68, "cards": 1243, "dolphin": 408},
+   "job_where": {"ear": "chip", "people": "cpu", "cards": "cpu", "dolphin": "chip"},
+   "counts": [{"s": 2.71, "frames": 1, "ms_per_frame": 1311, "served_by": "YOLOX-Tiny (CPU, onnxruntime) (UGen300 unplugged)", "cards": "v2: card YOLOX-Tiny v2 (CPU, onnxruntime) (UGen300 unplugged)", "cards_by": "cpu (chip unplugged)"}, {"s": 2.74, "frames": 1, "ms_per_frame": 1287, "served_by": "YOLOX-Tiny (CPU, onnxruntime) (UGen300 unplugged)", "cards": "v2: card YOLOX-Tiny v2 (CPU, onnxruntime) (UGen300 unplugged)", "cards_by": "cpu (chip unplugged)"}, {"s": 2.69, "frames": 1, "ms_per_frame": 1340, "served_by": "YOLOX-Tiny (CPU, onnxruntime) (UGen300 unplugged)", "cards": "v2: card YOLOX-Tiny v2 (CPU, onnxruntime) (UGen300 unplugged)", "cards_by": "cpu (chip unplugged)"}]
+  },
+  {
+   "id": "restarting",
+   "zh": "重新啟動中",
+   "en": "restarting",
+   "hold_s": 10.4,
+   "timed": true,
+   "health": {"serving": "host CPU", "room_cards": {"on_chip_now": false, "last_count_on_chip": false, "last_served_by": "card YOLOX-Tiny v2 (CPU, onnxruntime) (UGen300 restarting)", "counts_by": {"chip": 7, "cpu (chip busy)": 1, "cpu (chip unplugged)": 7, "cpu (chip restarting)": 1}}, "chip_watch": {"heartbeat_found_dead": 1, "last_error": "ChipGone()"}, "dolphin": {"serving": "host CPU", "why_not_chip": "chip restarting"}, "chip": {"=": {"classifier": "host CPU", "stt_chain": ["Whisper-Base.hef", "cpu"], "process": {"pid": 16048, "alive": false, "why_dead": "ChipGone()", "calls": 212, "start_s": 13.0, "one_call_at_a_time": true, "cards_on_chip": true, "cards_error": null, "cards_chunk": 1, "dolphin_on_chip": true, "dolphin_error": null, "camera_yielded_to_speech": 1}, "serving": "host CPU", "fallback": {"primary_failed": true, "consecutive_errors": {"transcribe_samples": 0, "busy transcribe_samples": 0}, "spare_ready": true, "spare_error": null, "recovers": true, "gave_up": false, "recoveries": 0, "last_failure": ["14:02:11", "ChipGone()"], "hedged": {}, "state": "restarting", "last_recovery_s": null, "restarting": true, "on_host_cpu": []}}}},
+   "host_cpu_pct": [50.2, 49.8, 50.4],
+   "job_ms": {"ear": 252, "people": 68, "cards": 1243, "dolphin": 408},
+   "job_where": {"ear": "chip", "people": "cpu", "cards": "cpu", "dolphin": "chip"},
+   "counts": [{"s": 2.72, "frames": 1, "ms_per_frame": 1298, "served_by": "YOLOX-Tiny (CPU, onnxruntime) (UGen300 restarting)", "cards": "v2: card YOLOX-Tiny v2 (CPU, onnxruntime) (UGen300 restarting)", "cards_by": "cpu (chip restarting)"}, {"s": 2.7, "frames": 1, "ms_per_frame": 1322, "served_by": "YOLOX-Tiny (CPU, onnxruntime) (UGen300 restarting)", "cards": "v2: card YOLOX-Tiny v2 (CPU, onnxruntime) (UGen300 restarting)", "cards_by": "cpu (chip restarting)"}]
+  },
+  {
+   "id": "loading",
+   "zh": "晶片回報了，模型載入中",
+   "en": "up, models loading",
+   "hold_s": 3.1,
+   "timed": true,
+   "health": {"room_cards": {"on_chip_now": false, "last_count_on_chip": false, "last_served_by": "card YOLOX-Tiny v2 (CPU, onnxruntime) (UGen300 restarting)", "counts_by": {"chip": 7, "cpu (chip busy)": 1, "cpu (chip unplugged)": 7, "cpu (chip restarting)": 6}}, "chip_watch": {"heartbeat_found_dead": 1, "last_error": "ChipGone()"}, "dolphin": {"serving": "host CPU", "why_not_chip": "not loaded on the chip", "chip_load_error": "loading"}, "chip": {"process": {"pid": 18312, "start_s": 5.7, "calls": 0, "cards_on_chip": false, "cards_error": "loading", "dolphin_on_chip": false, "dolphin_error": "loading", "staged": true, "loading": true, "load_s": {"base": 5.14, "base_taiwanese_ear": 3.39, "base_taiwanese_ear_check": 1.03}}, "fallback": {"recoveries": 1, "last_failure": ["14:02:11", "ChipGone()"], "last_recovery_s": 29.0}}},
+   "host_cpu_pct": [50.2, 49.8, 50.4],
+   "job_ms": {"ear": 252, "people": 68, "cards": 1243, "dolphin": 408},
+   "job_where": {"ear": "chip", "people": "cpu", "cards": "cpu", "dolphin": "chip"},
+   "counts": [{"s": 2.72, "frames": 1, "ms_per_frame": 1298, "served_by": "YOLOX-Tiny (CPU, onnxruntime) (UGen300 restarting)", "cards": "v2: card YOLOX-Tiny v2 (CPU, onnxruntime) (UGen300 restarting)", "cards_by": "cpu (chip restarting)"}, {"s": 2.7, "frames": 1, "ms_per_frame": 1322, "served_by": "YOLOX-Tiny (CPU, onnxruntime) (UGen300 restarting)", "cards": "v2: card YOLOX-Tiny v2 (CPU, onnxruntime) (UGen300 restarting)", "cards_by": "cpu (chip restarting)"}]
+  },
+  {
+   "id": "back",
+   "zh": "回到晶片",
+   "en": "back on the chip",
+   "hold_s": 16,
+   "health": {"room_cards": {"counts_by": {"chip": 7, "cpu (chip busy)": 1, "cpu (chip unplugged)": 7, "cpu (chip restarting)": 7}}, "chip_watch": {"heartbeat_found_dead": 1, "last_error": "ChipGone()"}, "chip": {"process": {"pid": 18312, "start_s": 5.7, "staged": true, "loading": false, "load_s": {"base": 5.14, "base_taiwanese_ear": 3.39, "base_taiwanese_ear_check": 1.03, "dolphin": 2.3, "people": 0.25, "cards": 0.25, "total": 7.94}}, "fallback": {"recoveries": 1, "last_failure": ["14:02:11", "ChipGone()"], "last_recovery_s": 29.0}}},
+   "host_cpu_pct": [17.6, 17.1, 17.3],
+   "counts": [{"s": 1.31, "frames": 2, "ms_per_frame": 170, "served_by": "YOLOX-Tiny (UGen300, Hailo-10H, child process)", "cards": "v2: card YOLOX-Tiny v2 (UGen300, Hailo-10H, child process)", "cards_by": "chip"}, {"s": 1.27, "frames": 2, "ms_per_frame": 169, "served_by": "YOLOX-Tiny (UGen300, Hailo-10H, child process)", "cards": "v2: card YOLOX-Tiny v2 (UGen300, Hailo-10H, child process)", "cards_by": "chip"}]
+  },
+  {
+   "id": "hot",
+   "zh": "晶片太熱",
+   "en": "chip hot",
+   "hold_s": 12,
+   "staged": true,
+   "health": {"room_cards": {"on_chip_now": false, "last_count_on_chip": false, "last_served_by": "card YOLOX-Tiny v2 (CPU, onnxruntime) (UGen300 hot)", "counts_by": {"chip": 7, "cpu (chip hot)": 1}}, "chip_watch": {"now_c": 76.0, "max_c": 76.0, "hot_now": true}},
+   "host_cpu_pct": [49.6, 50.4, 50.1],
+   "job_ms": {"ear": 252, "people": 68, "cards": 1243, "dolphin": 408},
+   "job_where": {"ear": "chip", "people": "cpu", "cards": "cpu", "dolphin": "chip"},
+   "counts": [{"s": 2.71, "frames": 1, "ms_per_frame": 1311, "served_by": "YOLOX-Tiny (CPU, onnxruntime) (UGen300 hot)", "cards": "v2: card YOLOX-Tiny v2 (CPU, onnxruntime) (UGen300 hot)", "cards_by": "cpu (chip hot)"}, {"s": 2.74, "frames": 1, "ms_per_frame": 1287, "served_by": "YOLOX-Tiny (CPU, onnxruntime) (UGen300 hot)", "cards": "v2: card YOLOX-Tiny v2 (CPU, onnxruntime) (UGen300 hot)", "cards_by": "cpu (chip hot)"}]
+  }
+ ]
+}

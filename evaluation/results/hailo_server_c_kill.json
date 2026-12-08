@@ -1,0 +1,3959 @@
+{
+  "meta": {
+    "date": "2026-12-01 01:11:25 +0800",
+    "kind": "measured on this host with the UGen300 plugged in; not an estimate",
+    "host_model": "ASUSTeK COMPUTER INC. UX310UQK | Intel(R) Core(TM) i7-7500U CPU @ 2.70GHz | 11.9 GB RAM",
+    "host_note": "ASUS UX310UQ notebook (i7-7500U), weaker than the kit's Intel N150 box: host CPU numbers are for this notebook",
+    "os": "Windows-10-10.0.19045-SP0",
+    "python": "3.10.11",
+    "hailort_python": "5.3.2",
+    "hailortcli_version": "HailoRT-CLI version 5.3.2",
+    "firmware_version": "5.3.2 (release,app)",
+    "identify_exit_code": 0,
+    "usb_power_warning_verbatim": [
+      "[HailoRT] [warning] USB-C source electrical current advertised: 1.5A. The module may run in reduced-performance mode. For full performance, use a USB-C port that advertises 3.0A."
+    ],
+    "usb_bridge_fw_update_log": "[20:31:05] Device: name=UGen300 USB AI Accelerator (Hailo-10H) ID=USB\\VID_0B05&PID_1D6F\\HRT-USB-001 current_fw=1.11.11 available_fw=1.11.11"
+  },
+  "what": "split C through server.py itself (12-01 build), measured over its HTTP API",
+  "settings": {
+    "ROBINSAVE_CHIP_PROCESS": "1",
+    "ROBINSAVE_CHIP_MAX_RESTARTS": "50 (station default 3; the test fails the chip 5 times)",
+    "kill_after_s_into_turn": 0.25
+  },
+  "command": "--stop-file <repo>\\work\\server_c_8876.stop --backend auto --room-image docs\\group_tv_room_count.jpg --port 8876",
+  "startup": {
+    "http_up_s": 0.7,
+    "launch_to_models_loaded_s": 24.3,
+    "launch_to_on_chip_s": 24.3,
+    "child_start_s": 6.1,
+    "load_error": null
+  },
+  "health_at_start": {
+    "engine": "local-ai",
+    "llm": true,
+    "stt": true,
+    "device": "CPU",
+    "stt_model": "Paraformer-zh · int8 (host) (zh) + Whisper-Base · INT8 (en)",
+    "llm_model": "Qwen2.5-1.5B · Q4_K_M",
+    "fell_back_to_cpu": false,
+    "loading": false,
+    "load_error": null,
+    "stt_compare": false,
+    "stt_compare_paraformer": false,
+    "room": true,
+    "room_detector": "YOLOX-Tiny (UGen300, Hailo-10H, child process)",
+    "room_lock": "one call at a time",
+    "room_error": null,
+    "save_dir": false,
+    "chip_watch": {
+      "readings": 0,
+      "now_c": null,
+      "max_c": null,
+      "hot_now": false,
+      "hot_c": 75.0,
+      "throttled_readings": 0,
+      "heartbeat_found_dead": 0,
+      "known_answer_ok": null,
+      "last_error": null
+    },
+    "threads": 6,
+    "split": "C: CPU ear + CPU classifier; UGen300 camera + second ear",
+    "ears": {
+      "heard": 0,
+      "second_ear_in_time": 0,
+      "disagree": 0
+    },
+    "chip": {
+      "classifier": "host CPU",
+      "self_test": {},
+      "context_snapshots": {},
+      "stt_chain": [
+        "Whisper-Base.hef",
+        "cpu"
+      ],
+      "startup": {
+        "classifier": "host CPU by design (11-30 holdout4: chip 59/100, CPU 72/100)",
+        "mandarin_check": [
+          {
+            "engine": "Whisper-Base.hef",
+            "chinese_outputs": "2/2"
+          }
+        ],
+        "speech_engine": "Whisper-Base.hef"
+      },
+      "process": {
+        "pid": 10932,
+        "alive": true,
+        "why_dead": null,
+        "calls": 2,
+        "start_s": 6.1,
+        "one_call_at_a_time": true
+      },
+      "serving": "UGen300",
+      "fallback": {
+        "primary_failed": false,
+        "consecutive_errors": {},
+        "spare_ready": true,
+        "spare_error": null,
+        "recovers": true,
+        "gave_up": false,
+        "recoveries": 0,
+        "last_failure": null,
+        "hedged": {},
+        "last_recovery_s": null,
+        "restarting": false,
+        "on_host_cpu": []
+      }
+    },
+    "serving": "UGen300"
+  },
+  "ordinary_turns": [
+    {
+      "clip": "H001",
+      "stt_status": 200,
+      "stt_s": 0.524,
+      "text": "我才不要匯錢給你",
+      "second_ear": "我才不要會錢給你",
+      "ears_gap": 0.125,
+      "ears_disagree": false,
+      "stt_engine": "paraformer",
+      "stt_error": null,
+      "intent_status": 200,
+      "intent": "REFUSE",
+      "intent_by": "cpu",
+      "guard": true,
+      "intent_error": null,
+      "turn_s": 1.175,
+      "answered": true
+    },
+    {
+      "clip": "H002",
+      "stt_status": 200,
+      "stt_s": 0.475,
+      "text": "不用了謝謝我沒興趣",
+      "second_ear": null,
+      "ears_gap": null,
+      "ears_disagree": null,
+      "stt_engine": "paraformer",
+      "stt_error": null,
+      "intent_status": 200,
+      "intent": "REFUSE",
+      "intent_by": "cpu",
+      "guard": true,
+      "intent_error": null,
+      "turn_s": 1.079,
+      "answered": true
+    },
+    {
+      "clip": "H003",
+      "stt_status": 200,
+      "stt_s": 0.504,
+      "text": "驗證碼我是不會給你的",
+      "second_ear": "眼睜馬我是不會給你的",
+      "ears_gap": 0.3,
+      "ears_disagree": true,
+      "stt_engine": "paraformer",
+      "stt_error": null,
+      "intent_status": 200,
+      "intent": "REFUSE",
+      "intent_by": "cpu",
+      "guard": true,
+      "intent_error": null,
+      "turn_s": 1.24,
+      "answered": true
+    },
+    {
+      "clip": "H004",
+      "stt_status": 200,
+      "stt_s": 0.524,
+      "text": "你不要再打來了我要掛電話",
+      "second_ear": null,
+      "ears_gap": null,
+      "ears_disagree": null,
+      "stt_engine": "paraformer",
+      "stt_error": null,
+      "intent_status": 200,
+      "intent": "REFUSE",
+      "intent_by": "cpu",
+      "guard": true,
+      "intent_error": null,
+      "turn_s": 1.309,
+      "answered": true
+    },
+    {
+      "clip": "H005",
+      "stt_status": 200,
+      "stt_s": 0.549,
+      "text": "我沒有要投資拜託不要再講了",
+      "second_ear": null,
+      "ears_gap": null,
+      "ears_disagree": null,
+      "stt_engine": "paraformer",
+      "stt_error": null,
+      "intent_status": 200,
+      "intent": "REFUSE",
+      "intent_by": "cpu",
+      "guard": true,
+      "intent_error": null,
+      "turn_s": 1.44,
+      "answered": true
+    },
+    {
+      "clip": "H006",
+      "stt_status": 200,
+      "stt_s": 0.508,
+      "text": "不行我不會去 atm",
+      "second_ear": "不行,我不會去ATM.",
+      "ears_gap": 0.0,
+      "ears_disagree": false,
+      "stt_engine": "paraformer",
+      "stt_error": null,
+      "intent_status": 200,
+      "intent": "REFUSE",
+      "intent_by": "cpu",
+      "guard": true,
+      "intent_error": null,
+      "turn_s": 1.102,
+      "answered": true
+    }
+  ],
+  "camera_ordinary": {
+    "counts": 130,
+    "counts_per_s": 6.7,
+    "served_by": {
+      "YOLOX-Tiny (UGen300, Hailo-10H, child process)": 130
+    },
+    "count_s_median": 0.12,
+    "count_s_p95": 0.173
+  },
+  "health_after_ordinary_turns": {
+    "stt_model": "Paraformer-zh · int8 (host) (zh) + Whisper-Base · INT8 (en)",
+    "llm_model": "Qwen2.5-1.5B · Q4_K_M",
+    "room_detector": "YOLOX-Tiny (UGen300, Hailo-10H, child process)",
+    "chip_watch": {
+      "readings": 0,
+      "now_c": null,
+      "max_c": null,
+      "hot_now": false,
+      "hot_c": 75.0,
+      "throttled_readings": 0,
+      "heartbeat_found_dead": 0,
+      "known_answer_ok": null,
+      "last_error": null
+    },
+    "split": "C: CPU ear + CPU classifier; UGen300 camera + second ear",
+    "ears": {
+      "heard": 6,
+      "second_ear_in_time": 3,
+      "disagree": 1
+    },
+    "chip": {
+      "classifier": "host CPU",
+      "self_test": {},
+      "context_snapshots": {},
+      "stt_chain": [
+        "Whisper-Base.hef",
+        "cpu"
+      ],
+      "startup": {
+        "classifier": "host CPU by design (11-30 holdout4: chip 59/100, CPU 72/100)",
+        "mandarin_check": [
+          {
+            "engine": "Whisper-Base.hef",
+            "chinese_outputs": "2/2"
+          }
+        ],
+        "speech_engine": "Whisper-Base.hef"
+      },
+      "process": {
+        "pid": 10932,
+        "alive": true,
+        "why_dead": null,
+        "calls": 393,
+        "start_s": 6.1,
+        "one_call_at_a_time": true
+      },
+      "serving": "UGen300",
+      "fallback": {
+        "primary_failed": false,
+        "consecutive_errors": {
+          "transcribe_samples": 0,
+          "busy transcribe_samples": 0
+        },
+        "spare_ready": true,
+        "spare_error": null,
+        "recovers": true,
+        "gave_up": false,
+        "recoveries": 0,
+        "last_failure": null,
+        "hedged": {},
+        "last_recovery_s": null,
+        "restarting": false,
+        "on_host_cpu": []
+      }
+    },
+    "serving": "UGen300"
+  },
+  "kill": [
+    {
+      "run": 1,
+      "time": "01:12:10",
+      "waited_for_chip_s": 0.0,
+      "killed_pid": 10932,
+      "killed_at_s_into_turn": 0.26,
+      "turn": {
+        "clip": "H001",
+        "stt_status": 200,
+        "stt_s": 0.279,
+        "text": "我才不要匯錢給你",
+        "second_ear": null,
+        "ears_gap": null,
+        "ears_disagree": null,
+        "stt_engine": "paraformer",
+        "stt_error": null,
+        "intent_status": 200,
+        "intent": "REFUSE",
+        "intent_by": "cpu",
+        "guard": true,
+        "intent_error": null,
+        "turn_s": 1.533,
+        "answered": true
+      },
+      "back_on_chip_after_kill_s": 6.9,
+      "fallback": {
+        "primary_failed": false,
+        "consecutive_errors": {},
+        "spare_ready": true,
+        "spare_error": null,
+        "recovers": true,
+        "gave_up": false,
+        "recoveries": 1,
+        "last_failure": [
+          "01:12:16",
+          "ChipGone('UGen300 process ended (EOFError()); released')"
+        ],
+        "hedged": {},
+        "last_recovery_s": 6.8,
+        "restarting": false,
+        "on_host_cpu": []
+      },
+      "child_start_s": 6.8,
+      "camera_back_on_chip_after_kill_s": 6.8,
+      "counts_while_down": {
+        "YOLOX-Tiny (CPU, onnxruntime) (UGen300 busy)": 22,
+        "YOLOX-Tiny (UGen300, Hailo-10H, child process)": 1
+      },
+      "next_turns": [
+        {
+          "clip": "H002",
+          "stt_status": 200,
+          "stt_s": 0.487,
+          "text": "不用了謝謝我沒興趣",
+          "second_ear": null,
+          "ears_gap": null,
+          "ears_disagree": null,
+          "stt_engine": "paraformer",
+          "stt_error": null,
+          "intent_status": 200,
+          "intent": "REFUSE",
+          "intent_by": "cpu",
+          "guard": true,
+          "intent_error": null,
+          "turn_s": 1.145,
+          "answered": true
+        },
+        {
+          "clip": "H003",
+          "stt_status": 200,
+          "stt_s": 0.493,
+          "text": "驗證碼我是不會給你的",
+          "second_ear": "眼睜馬我是不會給你的",
+          "ears_gap": 0.3,
+          "ears_disagree": true,
+          "stt_engine": "paraformer",
+          "stt_error": null,
+          "intent_status": 200,
+          "intent": "REFUSE",
+          "intent_by": "cpu",
+          "guard": true,
+          "intent_error": null,
+          "turn_s": 1.19,
+          "answered": true
+        },
+        {
+          "clip": "H004",
+          "stt_status": 200,
+          "stt_s": 0.503,
+          "text": "你不要再打來了我要掛電話",
+          "second_ear": null,
+          "ears_gap": null,
+          "ears_disagree": null,
+          "stt_engine": "paraformer",
+          "stt_error": null,
+          "intent_status": 200,
+          "intent": "REFUSE",
+          "intent_by": "cpu",
+          "guard": true,
+          "intent_error": null,
+          "turn_s": 1.255,
+          "answered": true
+        }
+      ],
+      "second_ear_back": [
+        false,
+        true,
+        false
+      ]
+    },
+    {
+      "run": 2,
+      "time": "01:12:32",
+      "waited_for_chip_s": 0.0,
+      "killed_pid": 16536,
+      "killed_at_s_into_turn": 0.25,
+      "turn": {
+        "clip": "H002",
+        "stt_status": 200,
+        "stt_s": 0.27,
+        "text": "不用了謝謝我沒興趣",
+        "second_ear": null,
+        "ears_gap": null,
+        "ears_disagree": null,
+        "stt_engine": "paraformer",
+        "stt_error": null,
+        "intent_status": 200,
+        "intent": "REFUSE",
+        "intent_by": "cpu",
+        "guard": true,
+        "intent_error": null,
+        "turn_s": 1.845,
+        "answered": true
+      },
+      "back_on_chip_after_kill_s": 7.2,
+      "fallback": {
+        "primary_failed": false,
+        "consecutive_errors": {},
+        "spare_ready": true,
+        "spare_error": null,
+        "recovers": true,
+        "gave_up": false,
+        "recoveries": 2,
+        "last_failure": [
+          "01:12:38",
+          "ChipGone('UGen300 process ended (EOFError()); released')"
+        ],
+        "hedged": {},
+        "last_recovery_s": 6.8,
+        "restarting": false,
+        "on_host_cpu": []
+      },
+      "child_start_s": 6.8,
+      "camera_back_on_chip_after_kill_s": 6.9,
+      "counts_while_down": {
+        "YOLOX-Tiny (CPU, onnxruntime) (UGen300 busy)": 23,
+        "YOLOX-Tiny (UGen300, Hailo-10H, child process)": 3
+      },
+      "next_turns": [
+        {
+          "clip": "H003",
+          "stt_status": 200,
+          "stt_s": 0.553,
+          "text": "驗證碼我是不會給你的",
+          "second_ear": null,
+          "ears_gap": null,
+          "ears_disagree": null,
+          "stt_engine": "paraformer",
+          "stt_error": null,
+          "intent_status": 200,
+          "intent": "REFUSE",
+          "intent_by": "cpu",
+          "guard": true,
+          "intent_error": null,
+          "turn_s": 1.186,
+          "answered": true
+        },
+        {
+          "clip": "H004",
+          "stt_status": 200,
+          "stt_s": 0.49,
+          "text": "你不要再打來了我要掛電話",
+          "second_ear": null,
+          "ears_gap": null,
+          "ears_disagree": null,
+          "stt_engine": "paraformer",
+          "stt_error": null,
+          "intent_status": 200,
+          "intent": "REFUSE",
+          "intent_by": "cpu",
+          "guard": true,
+          "intent_error": null,
+          "turn_s": 1.176,
+          "answered": true
+        },
+        {
+          "clip": "H005",
+          "stt_status": 200,
+          "stt_s": 0.497,
+          "text": "我沒有要投資拜託不要再講了",
+          "second_ear": null,
+          "ears_gap": null,
+          "ears_disagree": null,
+          "stt_engine": "paraformer",
+          "stt_error": null,
+          "intent_status": 200,
+          "intent": "REFUSE",
+          "intent_by": "cpu",
+          "guard": true,
+          "intent_error": null,
+          "turn_s": 1.335,
+          "answered": true
+        }
+      ],
+      "second_ear_back": [
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "run": 3,
+      "time": "01:12:55",
+      "waited_for_chip_s": 0.0,
+      "killed_pid": 17100,
+      "killed_at_s_into_turn": 0.26,
+      "turn": {
+        "clip": "H003",
+        "stt_status": 200,
+        "stt_s": 0.275,
+        "text": "驗證碼我是不會給你的",
+        "second_ear": null,
+        "ears_gap": null,
+        "ears_disagree": null,
+        "stt_engine": "paraformer",
+        "stt_error": null,
+        "intent_status": 200,
+        "intent": "REFUSE",
+        "intent_by": "cpu",
+        "guard": true,
+        "intent_error": null,
+        "turn_s": 1.588,
+        "answered": true
+      },
+      "back_on_chip_after_kill_s": 6.9,
+      "fallback": {
+        "primary_failed": false,
+        "consecutive_errors": {},
+        "spare_ready": true,
+        "spare_error": null,
+        "recovers": true,
+        "gave_up": false,
+        "recoveries": 3,
+        "last_failure": [
+          "01:13:00",
+          "ChipGone('UGen300 process ended (EOFError()); released')"
+        ],
+        "hedged": {},
+        "last_recovery_s": 6.9,
+        "restarting": false,
+        "on_host_cpu": []
+      },
+      "child_start_s": 6.9,
+      "camera_back_on_chip_after_kill_s": 6.7,
+      "counts_while_down": {
+        "YOLOX-Tiny (CPU, onnxruntime) (UGen300 busy)": 22,
+        "YOLOX-Tiny (UGen300, Hailo-10H, child process)": 1
+      },
+      "next_turns": [
+        {
+          "clip": "H004",
+          "stt_status": 200,
+          "stt_s": 0.52,
+          "text": "你不要再打來了我要掛電話",
+          "second_ear": null,
+          "ears_gap": null,
+          "ears_disagree": null,
+          "stt_engine": "paraformer",
+          "stt_error": null,
+          "intent_status": 200,
+          "intent": "REFUSE",
+          "intent_by": "cpu",
+          "guard": true,
+          "intent_error": null,
+          "turn_s": 1.233,
+          "answered": true
+        },
+        {
+          "clip": "H005",
+          "stt_status": 200,
+          "stt_s": 0.537,
+          "text": "我沒有要投資拜託不要再講了",
+          "second_ear": null,
+          "ears_gap": null,
+          "ears_disagree": null,
+          "stt_engine": "paraformer",
+          "stt_error": null,
+          "intent_status": 200,
+          "intent": "REFUSE",
+          "intent_by": "cpu",
+          "guard": true,
+          "intent_error": null,
+          "turn_s": 1.295,
+          "answered": true
+        },
+        {
+          "clip": "H006",
+          "stt_status": 200,
+          "stt_s": 0.473,
+          "text": "不行我不會去 atm",
+          "second_ear": null,
+          "ears_gap": null,
+          "ears_disagree": null,
+          "stt_engine": "paraformer",
+          "stt_error": null,
+          "intent_status": 200,
+          "intent": "REFUSE",
+          "intent_by": "cpu",
+          "guard": true,
+          "intent_error": null,
+          "turn_s": 1.073,
+          "answered": true
+        }
+      ],
+      "second_ear_back": [
+        false,
+        false,
+        false
+      ]
+    }
+  ],
+  "health_at_end": {
+    "engine": "local-ai",
+    "llm": true,
+    "stt": true,
+    "device": "CPU",
+    "stt_model": "Paraformer-zh · int8 (host) (zh) + Whisper-Base · INT8 (en)",
+    "llm_model": "Qwen2.5-1.5B · Q4_K_M",
+    "fell_back_to_cpu": false,
+    "loading": false,
+    "load_error": null,
+    "stt_compare": false,
+    "stt_compare_paraformer": false,
+    "room": true,
+    "room_detector": "YOLOX-Tiny (UGen300, Hailo-10H, child process)",
+    "room_lock": "one call at a time",
+    "room_error": null,
+    "save_dir": false,
+    "chip_watch": {
+      "readings": 0,
+      "now_c": null,
+      "max_c": null,
+      "hot_now": false,
+      "hot_c": 75.0,
+      "throttled_readings": 0,
+      "heartbeat_found_dead": 0,
+      "known_answer_ok": null,
+      "last_error": null
+    },
+    "threads": 6,
+    "split": "C: CPU ear + CPU classifier; UGen300 camera + second ear",
+    "ears": {
+      "heard": 18,
+      "second_ear_in_time": 4,
+      "disagree": 2
+    },
+    "chip": {
+      "classifier": "host CPU",
+      "self_test": {},
+      "context_snapshots": {},
+      "stt_chain": [
+        "Whisper-Base.hef",
+        "cpu"
+      ],
+      "startup": {
+        "classifier": "host CPU by design (11-30 holdout4: chip 59/100, CPU 72/100)",
+        "mandarin_check": [
+          {
+            "engine": "Whisper-Base.hef",
+            "chinese_outputs": "2/2"
+          }
+        ],
+        "speech_engine": "Whisper-Base.hef"
+      },
+      "process": {
+        "pid": 10272,
+        "alive": true,
+        "why_dead": null,
+        "calls": 200,
+        "start_s": 6.9,
+        "one_call_at_a_time": true
+      },
+      "serving": "UGen300",
+      "fallback": {
+        "primary_failed": false,
+        "consecutive_errors": {
+          "transcribe_samples": 0,
+          "busy transcribe_samples": 0
+        },
+        "spare_ready": true,
+        "spare_error": null,
+        "recovers": true,
+        "gave_up": false,
+        "recoveries": 3,
+        "last_failure": [
+          "01:13:00",
+          "ChipGone('UGen300 process ended (EOFError()); released')"
+        ],
+        "hedged": {},
+        "last_recovery_s": 6.9,
+        "restarting": false,
+        "on_host_cpu": []
+      }
+    },
+    "serving": "UGen300"
+  },
+  "camera_whole_session": {
+    "counts": 536,
+    "counts_per_s": 6.28,
+    "served_by": {
+      "YOLOX-Tiny (UGen300, Hailo-10H, child process)": 464,
+      "YOLOX-Tiny (CPU, onnxruntime) (UGen300 busy)": 72
+    },
+    "count_s_median": 0.12,
+    "count_s_p95": 0.361
+  },
+  "camera_log": {
+    "columns": [
+      "s_after_launch",
+      "served_by",
+      "count_s",
+      "http_status"
+    ],
+    "rows": [
+      [
+        24.28,
+        "chip",
+        0.739,
+        200
+      ],
+      [
+        25.02,
+        "chip",
+        0.15,
+        200
+      ],
+      [
+        25.17,
+        "chip",
+        0.149,
+        200
+      ],
+      [
+        25.32,
+        "chip",
+        0.145,
+        200
+      ],
+      [
+        25.47,
+        "chip",
+        0.126,
+        200
+      ],
+      [
+        25.59,
+        "chip",
+        0.102,
+        200
+      ],
+      [
+        25.69,
+        "chip",
+        0.113,
+        200
+      ],
+      [
+        25.81,
+        "chip",
+        0.102,
+        200
+      ],
+      [
+        25.91,
+        "chip",
+        0.101,
+        200
+      ],
+      [
+        26.01,
+        "chip",
+        0.103,
+        200
+      ],
+      [
+        26.11,
+        "chip",
+        0.099,
+        200
+      ],
+      [
+        26.21,
+        "chip",
+        0.111,
+        200
+      ],
+      [
+        26.32,
+        "chip",
+        0.126,
+        200
+      ],
+      [
+        26.45,
+        "chip",
+        0.104,
+        200
+      ],
+      [
+        26.55,
+        "chip",
+        0.116,
+        200
+      ],
+      [
+        26.67,
+        "chip",
+        0.104,
+        200
+      ],
+      [
+        26.77,
+        "chip",
+        0.108,
+        200
+      ],
+      [
+        26.88,
+        "chip",
+        0.102,
+        200
+      ],
+      [
+        26.99,
+        "chip",
+        0.108,
+        200
+      ],
+      [
+        27.09,
+        "chip",
+        0.101,
+        200
+      ],
+      [
+        27.19,
+        "chip",
+        0.116,
+        200
+      ],
+      [
+        27.31,
+        "chip",
+        0.124,
+        200
+      ],
+      [
+        27.43,
+        "chip",
+        0.597,
+        200
+      ],
+      [
+        28.03,
+        "chip",
+        0.144,
+        200
+      ],
+      [
+        28.18,
+        "chip",
+        0.139,
+        200
+      ],
+      [
+        28.31,
+        "chip",
+        0.154,
+        200
+      ],
+      [
+        28.47,
+        "chip",
+        0.159,
+        200
+      ],
+      [
+        28.63,
+        "chip",
+        0.136,
+        200
+      ],
+      [
+        28.76,
+        "chip",
+        0.11,
+        200
+      ],
+      [
+        28.87,
+        "chip",
+        0.121,
+        200
+      ],
+      [
+        28.99,
+        "chip",
+        0.12,
+        200
+      ],
+      [
+        29.11,
+        "chip",
+        0.107,
+        200
+      ],
+      [
+        29.22,
+        "chip",
+        0.165,
+        200
+      ],
+      [
+        29.39,
+        "chip",
+        0.116,
+        200
+      ],
+      [
+        29.5,
+        "chip",
+        0.109,
+        200
+      ],
+      [
+        29.61,
+        "chip",
+        0.105,
+        200
+      ],
+      [
+        29.72,
+        "chip",
+        0.106,
+        200
+      ],
+      [
+        29.82,
+        "chip",
+        0.103,
+        200
+      ],
+      [
+        29.93,
+        "chip",
+        0.121,
+        200
+      ],
+      [
+        30.05,
+        "chip",
+        0.106,
+        200
+      ],
+      [
+        30.15,
+        "chip",
+        0.108,
+        200
+      ],
+      [
+        30.26,
+        "chip",
+        0.108,
+        200
+      ],
+      [
+        30.37,
+        "chip",
+        0.126,
+        200
+      ],
+      [
+        30.49,
+        "chip",
+        0.114,
+        200
+      ],
+      [
+        30.61,
+        "chip",
+        0.528,
+        200
+      ],
+      [
+        31.14,
+        "chip",
+        0.15,
+        200
+      ],
+      [
+        31.29,
+        "chip",
+        0.169,
+        200
+      ],
+      [
+        31.46,
+        "chip",
+        0.176,
+        200
+      ],
+      [
+        31.63,
+        "chip",
+        0.173,
+        200
+      ],
+      [
+        31.8,
+        "chip",
+        0.167,
+        200
+      ],
+      [
+        31.97,
+        "chip",
+        0.125,
+        200
+      ],
+      [
+        32.1,
+        "chip",
+        0.127,
+        200
+      ],
+      [
+        32.22,
+        "chip",
+        0.12,
+        200
+      ],
+      [
+        32.34,
+        "chip",
+        0.124,
+        200
+      ],
+      [
+        32.47,
+        "chip",
+        0.124,
+        200
+      ],
+      [
+        32.59,
+        "chip",
+        0.104,
+        200
+      ],
+      [
+        32.7,
+        "chip",
+        0.124,
+        200
+      ],
+      [
+        32.82,
+        "chip",
+        0.101,
+        200
+      ],
+      [
+        32.92,
+        "chip",
+        0.13,
+        200
+      ],
+      [
+        33.05,
+        "chip",
+        0.129,
+        200
+      ],
+      [
+        33.18,
+        "chip",
+        0.1,
+        200
+      ],
+      [
+        33.28,
+        "chip",
+        0.12,
+        200
+      ],
+      [
+        33.4,
+        "chip",
+        0.128,
+        200
+      ],
+      [
+        33.53,
+        "chip",
+        0.112,
+        200
+      ],
+      [
+        33.64,
+        "chip",
+        0.111,
+        200
+      ],
+      [
+        33.75,
+        "chip",
+        0.113,
+        200
+      ],
+      [
+        33.86,
+        "chip",
+        0.669,
+        200
+      ],
+      [
+        34.53,
+        "chip",
+        0.169,
+        200
+      ],
+      [
+        34.7,
+        "chip",
+        0.166,
+        200
+      ],
+      [
+        34.87,
+        "chip",
+        0.172,
+        200
+      ],
+      [
+        35.04,
+        "chip",
+        0.164,
+        200
+      ],
+      [
+        35.2,
+        "chip",
+        0.131,
+        200
+      ],
+      [
+        35.34,
+        "chip",
+        0.11,
+        200
+      ],
+      [
+        35.45,
+        "chip",
+        0.125,
+        200
+      ],
+      [
+        35.57,
+        "chip",
+        0.106,
+        200
+      ],
+      [
+        35.68,
+        "chip",
+        0.104,
+        200
+      ],
+      [
+        35.78,
+        "chip",
+        0.119,
+        200
+      ],
+      [
+        35.9,
+        "chip",
+        0.116,
+        200
+      ],
+      [
+        36.02,
+        "chip",
+        0.101,
+        200
+      ],
+      [
+        36.12,
+        "chip",
+        0.12,
+        200
+      ],
+      [
+        36.24,
+        "chip",
+        0.123,
+        200
+      ],
+      [
+        36.36,
+        "chip",
+        0.101,
+        200
+      ],
+      [
+        36.46,
+        "chip",
+        0.104,
+        200
+      ],
+      [
+        36.56,
+        "chip",
+        0.123,
+        200
+      ],
+      [
+        36.69,
+        "chip",
+        0.114,
+        200
+      ],
+      [
+        36.8,
+        "chip",
+        0.137,
+        200
+      ],
+      [
+        36.94,
+        "chip",
+        0.127,
+        200
+      ],
+      [
+        37.07,
+        "chip",
+        0.116,
+        200
+      ],
+      [
+        37.18,
+        "chip",
+        0.761,
+        200
+      ],
+      [
+        37.94,
+        "chip",
+        0.17,
+        200
+      ],
+      [
+        38.11,
+        "chip",
+        0.23,
+        200
+      ],
+      [
+        38.35,
+        "chip",
+        0.166,
+        200
+      ],
+      [
+        38.51,
+        "chip",
+        0.165,
+        200
+      ],
+      [
+        38.68,
+        "chip",
+        0.12,
+        200
+      ],
+      [
+        38.8,
+        "chip",
+        0.131,
+        200
+      ],
+      [
+        38.93,
+        "chip",
+        0.119,
+        200
+      ],
+      [
+        39.05,
+        "chip",
+        0.124,
+        200
+      ],
+      [
+        39.17,
+        "chip",
+        0.103,
+        200
+      ],
+      [
+        39.27,
+        "chip",
+        0.107,
+        200
+      ],
+      [
+        39.38,
+        "chip",
+        0.104,
+        200
+      ],
+      [
+        39.48,
+        "chip",
+        0.121,
+        200
+      ],
+      [
+        39.61,
+        "chip",
+        0.133,
+        200
+      ],
+      [
+        39.74,
+        "chip",
+        0.101,
+        200
+      ],
+      [
+        39.84,
+        "chip",
+        0.101,
+        200
+      ],
+      [
+        39.94,
+        "chip",
+        0.101,
+        200
+      ],
+      [
+        40.04,
+        "chip",
+        0.101,
+        200
+      ],
+      [
+        40.14,
+        "chip",
+        0.124,
+        200
+      ],
+      [
+        40.27,
+        "chip",
+        0.122,
+        200
+      ],
+      [
+        40.39,
+        "chip",
+        0.105,
+        200
+      ],
+      [
+        40.49,
+        "chip",
+        0.118,
+        200
+      ],
+      [
+        40.61,
+        "chip",
+        0.552,
+        200
+      ],
+      [
+        41.16,
+        "chip",
+        0.142,
+        200
+      ],
+      [
+        41.31,
+        "chip",
+        0.147,
+        200
+      ],
+      [
+        41.45,
+        "chip",
+        0.154,
+        200
+      ],
+      [
+        41.61,
+        "chip",
+        0.165,
+        200
+      ],
+      [
+        41.77,
+        "chip",
+        0.128,
+        200
+      ],
+      [
+        41.9,
+        "chip",
+        0.108,
+        200
+      ],
+      [
+        42.01,
+        "chip",
+        0.105,
+        200
+      ],
+      [
+        42.11,
+        "chip",
+        0.109,
+        200
+      ],
+      [
+        42.22,
+        "chip",
+        0.11,
+        200
+      ],
+      [
+        42.33,
+        "chip",
+        0.124,
+        200
+      ],
+      [
+        42.45,
+        "chip",
+        0.124,
+        200
+      ],
+      [
+        42.58,
+        "chip",
+        0.123,
+        200
+      ],
+      [
+        42.7,
+        "chip",
+        0.101,
+        200
+      ],
+      [
+        42.8,
+        "chip",
+        0.148,
+        200
+      ],
+      [
+        42.95,
+        "chip",
+        0.102,
+        200
+      ],
+      [
+        43.05,
+        "chip",
+        0.105,
+        200
+      ],
+      [
+        43.16,
+        "chip",
+        0.153,
+        200
+      ],
+      [
+        43.31,
+        "chip",
+        0.107,
+        200
+      ],
+      [
+        43.42,
+        "chip",
+        0.104,
+        200
+      ],
+      [
+        43.52,
+        "chip",
+        0.123,
+        200
+      ],
+      [
+        43.64,
+        "chip",
+        0.136,
+        200
+      ],
+      [
+        43.78,
+        "chip",
+        0.116,
+        200
+      ],
+      [
+        43.9,
+        "chip",
+        0.103,
+        200
+      ],
+      [
+        44.0,
+        "chip",
+        0.108,
+        200
+      ],
+      [
+        44.11,
+        "chip",
+        0.1,
+        200
+      ],
+      [
+        44.21,
+        "chip",
+        0.111,
+        200
+      ],
+      [
+        44.32,
+        "chip",
+        0.102,
+        200
+      ],
+      [
+        44.42,
+        "chip",
+        0.11,
+        200
+      ],
+      [
+        44.53,
+        "chip",
+        0.109,
+        200
+      ],
+      [
+        44.64,
+        "chip",
+        0.107,
+        200
+      ],
+      [
+        44.75,
+        "chip",
+        0.101,
+        200
+      ],
+      [
+        44.85,
+        "chip",
+        0.1,
+        200
+      ],
+      [
+        44.95,
+        "chip",
+        0.125,
+        200
+      ],
+      [
+        45.07,
+        "chip",
+        0.1,
+        200
+      ],
+      [
+        45.17,
+        "chip",
+        0.12,
+        200
+      ],
+      [
+        45.29,
+        "chip",
+        0.156,
+        200
+      ],
+      [
+        45.45,
+        "chip",
+        0.106,
+        200
+      ],
+      [
+        45.55,
+        "chip",
+        0.118,
+        200
+      ],
+      [
+        45.67,
+        "chip",
+        0.108,
+        200
+      ],
+      [
+        45.78,
+        "chip",
+        0.108,
+        200
+      ],
+      [
+        45.89,
+        "chip",
+        0.124,
+        200
+      ],
+      [
+        46.01,
+        "chip",
+        0.104,
+        200
+      ],
+      [
+        46.12,
+        "chip",
+        0.101,
+        200
+      ],
+      [
+        46.22,
+        "chip",
+        0.125,
+        200
+      ],
+      [
+        46.34,
+        "chip",
+        0.103,
+        200
+      ],
+      [
+        46.44,
+        "chip",
+        0.102,
+        200
+      ],
+      [
+        46.55,
+        "chip",
+        0.121,
+        200
+      ],
+      [
+        46.67,
+        "chip",
+        0.101,
+        200
+      ],
+      [
+        46.77,
+        "chip",
+        0.102,
+        200
+      ],
+      [
+        46.87,
+        "chip",
+        0.102,
+        200
+      ],
+      [
+        46.97,
+        "chip",
+        0.128,
+        200
+      ],
+      [
+        47.1,
+        "chip",
+        0.108,
+        200
+      ],
+      [
+        47.21,
+        "chip",
+        0.103,
+        200
+      ],
+      [
+        47.31,
+        "chip",
+        0.104,
+        200
+      ],
+      [
+        47.41,
+        "chip",
+        0.118,
+        200
+      ],
+      [
+        47.53,
+        "chip",
+        0.116,
+        200
+      ],
+      [
+        47.65,
+        "chip",
+        0.116,
+        200
+      ],
+      [
+        47.76,
+        "chip",
+        0.104,
+        200
+      ],
+      [
+        47.87,
+        "chip",
+        0.1,
+        200
+      ],
+      [
+        47.97,
+        "chip",
+        0.123,
+        200
+      ],
+      [
+        48.09,
+        "chip",
+        0.103,
+        200
+      ],
+      [
+        48.2,
+        "chip",
+        0.114,
+        200
+      ],
+      [
+        48.31,
+        "chip",
+        0.103,
+        200
+      ],
+      [
+        48.41,
+        "chip",
+        0.107,
+        200
+      ],
+      [
+        48.52,
+        "chip",
+        0.102,
+        200
+      ],
+      [
+        48.62,
+        "chip",
+        0.14,
+        200
+      ],
+      [
+        48.76,
+        "cpu (chip busy)",
+        0.561,
+        200
+      ],
+      [
+        49.32,
+        "cpu (chip busy)",
+        0.361,
+        200
+      ],
+      [
+        49.68,
+        "cpu (chip busy)",
+        0.36,
+        200
+      ],
+      [
+        50.04,
+        "cpu (chip busy)",
+        0.364,
+        200
+      ],
+      [
+        50.41,
+        "cpu (chip busy)",
+        0.296,
+        200
+      ],
+      [
+        50.7,
+        "cpu (chip busy)",
+        0.272,
+        200
+      ],
+      [
+        50.97,
+        "cpu (chip busy)",
+        0.248,
+        200
+      ],
+      [
+        51.22,
+        "cpu (chip busy)",
+        0.254,
+        200
+      ],
+      [
+        51.48,
+        "cpu (chip busy)",
+        0.261,
+        200
+      ],
+      [
+        51.74,
+        "cpu (chip busy)",
+        0.259,
+        200
+      ],
+      [
+        52.0,
+        "cpu (chip busy)",
+        0.407,
+        200
+      ],
+      [
+        52.4,
+        "cpu (chip busy)",
+        0.277,
+        200
+      ],
+      [
+        52.68,
+        "cpu (chip busy)",
+        0.252,
+        200
+      ],
+      [
+        52.93,
+        "cpu (chip busy)",
+        0.255,
+        200
+      ],
+      [
+        53.19,
+        "cpu (chip busy)",
+        0.26,
+        200
+      ],
+      [
+        53.45,
+        "cpu (chip busy)",
+        0.33,
+        200
+      ],
+      [
+        53.78,
+        "cpu (chip busy)",
+        0.239,
+        200
+      ],
+      [
+        54.02,
+        "cpu (chip busy)",
+        0.343,
+        200
+      ],
+      [
+        54.36,
+        "cpu (chip busy)",
+        0.398,
+        200
+      ],
+      [
+        54.76,
+        "cpu (chip busy)",
+        0.288,
+        200
+      ],
+      [
+        55.05,
+        "cpu (chip busy)",
+        0.247,
+        200
+      ],
+      [
+        55.29,
+        "cpu (chip busy)",
+        0.279,
+        200
+      ],
+      [
+        55.57,
+        "cpu (chip busy)",
+        0.287,
+        200
+      ],
+      [
+        55.86,
+        "chip",
+        0.159,
+        200
+      ],
+      [
+        56.02,
+        "chip",
+        0.136,
+        200
+      ],
+      [
+        56.15,
+        "chip",
+        0.122,
+        200
+      ],
+      [
+        56.28,
+        "chip",
+        0.098,
+        200
+      ],
+      [
+        56.37,
+        "chip",
+        0.099,
+        200
+      ],
+      [
+        56.47,
+        "chip",
+        0.101,
+        200
+      ],
+      [
+        56.58,
+        "chip",
+        0.103,
+        200
+      ],
+      [
+        56.68,
+        "chip",
+        0.102,
+        200
+      ],
+      [
+        56.78,
+        "chip",
+        0.126,
+        200
+      ],
+      [
+        56.91,
+        "chip",
+        0.101,
+        200
+      ],
+      [
+        57.01,
+        "chip",
+        0.127,
+        200
+      ],
+      [
+        57.13,
+        "chip",
+        0.132,
+        200
+      ],
+      [
+        57.27,
+        "chip",
+        0.139,
+        200
+      ],
+      [
+        57.4,
+        "chip",
+        0.128,
+        200
+      ],
+      [
+        57.53,
+        "chip",
+        0.114,
+        200
+      ],
+      [
+        57.65,
+        "chip",
+        0.103,
+        200
+      ],
+      [
+        57.75,
+        "chip",
+        0.103,
+        200
+      ],
+      [
+        57.85,
+        "chip",
+        0.104,
+        200
+      ],
+      [
+        57.96,
+        "chip",
+        0.106,
+        200
+      ],
+      [
+        58.06,
+        "chip",
+        0.1,
+        200
+      ],
+      [
+        58.16,
+        "chip",
+        0.1,
+        200
+      ],
+      [
+        58.26,
+        "chip",
+        0.12,
+        200
+      ],
+      [
+        58.38,
+        "chip",
+        0.101,
+        200
+      ],
+      [
+        58.48,
+        "chip",
+        0.114,
+        200
+      ],
+      [
+        58.6,
+        "chip",
+        0.11,
+        200
+      ],
+      [
+        58.71,
+        "chip",
+        0.111,
+        200
+      ],
+      [
+        58.82,
+        "chip",
+        0.134,
+        200
+      ],
+      [
+        58.95,
+        "chip",
+        0.685,
+        200
+      ],
+      [
+        59.64,
+        "chip",
+        0.152,
+        200
+      ],
+      [
+        59.79,
+        "chip",
+        0.159,
+        200
+      ],
+      [
+        59.95,
+        "chip",
+        0.149,
+        200
+      ],
+      [
+        60.09,
+        "chip",
+        0.127,
+        200
+      ],
+      [
+        60.22,
+        "chip",
+        0.111,
+        200
+      ],
+      [
+        60.33,
+        "chip",
+        0.163,
+        200
+      ],
+      [
+        60.5,
+        "chip",
+        0.152,
+        200
+      ],
+      [
+        60.65,
+        "chip",
+        0.114,
+        200
+      ],
+      [
+        60.76,
+        "chip",
+        0.1,
+        200
+      ],
+      [
+        60.86,
+        "chip",
+        0.103,
+        200
+      ],
+      [
+        60.96,
+        "chip",
+        0.131,
+        200
+      ],
+      [
+        61.1,
+        "chip",
+        0.545,
+        200
+      ],
+      [
+        61.64,
+        "chip",
+        0.141,
+        200
+      ],
+      [
+        61.78,
+        "chip",
+        0.154,
+        200
+      ],
+      [
+        61.94,
+        "chip",
+        0.155,
+        200
+      ],
+      [
+        62.09,
+        "chip",
+        0.152,
+        200
+      ],
+      [
+        62.24,
+        "chip",
+        0.159,
+        200
+      ],
+      [
+        62.4,
+        "chip",
+        0.134,
+        200
+      ],
+      [
+        62.54,
+        "chip",
+        0.124,
+        200
+      ],
+      [
+        62.66,
+        "chip",
+        0.129,
+        200
+      ],
+      [
+        62.79,
+        "chip",
+        0.134,
+        200
+      ],
+      [
+        62.92,
+        "chip",
+        0.157,
+        200
+      ],
+      [
+        63.08,
+        "chip",
+        0.105,
+        200
+      ],
+      [
+        63.18,
+        "chip",
+        0.111,
+        200
+      ],
+      [
+        63.3,
+        "chip",
+        0.67,
+        200
+      ],
+      [
+        63.97,
+        "chip",
+        0.157,
+        200
+      ],
+      [
+        64.12,
+        "chip",
+        0.157,
+        200
+      ],
+      [
+        64.28,
+        "chip",
+        0.173,
+        200
+      ],
+      [
+        64.45,
+        "chip",
+        0.169,
+        200
+      ],
+      [
+        64.62,
+        "chip",
+        0.121,
+        200
+      ],
+      [
+        64.74,
+        "chip",
+        0.113,
+        200
+      ],
+      [
+        64.86,
+        "chip",
+        0.105,
+        200
+      ],
+      [
+        64.96,
+        "chip",
+        0.1,
+        200
+      ],
+      [
+        65.06,
+        "chip",
+        0.114,
+        200
+      ],
+      [
+        65.18,
+        "chip",
+        0.131,
+        200
+      ],
+      [
+        65.31,
+        "chip",
+        0.109,
+        200
+      ],
+      [
+        65.42,
+        "chip",
+        0.139,
+        200
+      ],
+      [
+        65.55,
+        "chip",
+        0.122,
+        200
+      ],
+      [
+        65.68,
+        "chip",
+        0.14,
+        200
+      ],
+      [
+        65.82,
+        "chip",
+        0.141,
+        200
+      ],
+      [
+        65.96,
+        "chip",
+        0.102,
+        200
+      ],
+      [
+        66.06,
+        "chip",
+        0.099,
+        200
+      ],
+      [
+        66.16,
+        "chip",
+        0.1,
+        200
+      ],
+      [
+        66.26,
+        "chip",
+        0.12,
+        200
+      ],
+      [
+        66.38,
+        "chip",
+        0.1,
+        200
+      ],
+      [
+        66.48,
+        "chip",
+        0.1,
+        200
+      ],
+      [
+        66.58,
+        "chip",
+        0.103,
+        200
+      ],
+      [
+        66.68,
+        "chip",
+        0.102,
+        200
+      ],
+      [
+        66.78,
+        "chip",
+        0.114,
+        200
+      ],
+      [
+        66.9,
+        "chip",
+        0.125,
+        200
+      ],
+      [
+        67.02,
+        "chip",
+        0.128,
+        200
+      ],
+      [
+        67.15,
+        "chip",
+        0.134,
+        200
+      ],
+      [
+        67.28,
+        "chip",
+        0.125,
+        200
+      ],
+      [
+        67.41,
+        "chip",
+        0.104,
+        200
+      ],
+      [
+        67.51,
+        "chip",
+        0.1,
+        200
+      ],
+      [
+        67.61,
+        "chip",
+        0.1,
+        200
+      ],
+      [
+        67.72,
+        "chip",
+        0.123,
+        200
+      ],
+      [
+        67.84,
+        "chip",
+        0.107,
+        200
+      ],
+      [
+        67.95,
+        "chip",
+        0.103,
+        200
+      ],
+      [
+        68.05,
+        "chip",
+        0.104,
+        200
+      ],
+      [
+        68.15,
+        "chip",
+        0.107,
+        200
+      ],
+      [
+        68.26,
+        "chip",
+        0.13,
+        200
+      ],
+      [
+        68.39,
+        "chip",
+        0.103,
+        200
+      ],
+      [
+        68.49,
+        "chip",
+        0.115,
+        200
+      ],
+      [
+        68.61,
+        "chip",
+        0.108,
+        200
+      ],
+      [
+        68.71,
+        "chip",
+        0.123,
+        200
+      ],
+      [
+        68.84,
+        "chip",
+        0.123,
+        200
+      ],
+      [
+        68.96,
+        "chip",
+        0.113,
+        200
+      ],
+      [
+        69.07,
+        "chip",
+        0.101,
+        200
+      ],
+      [
+        69.17,
+        "chip",
+        0.103,
+        200
+      ],
+      [
+        69.28,
+        "chip",
+        0.122,
+        200
+      ],
+      [
+        69.4,
+        "chip",
+        0.108,
+        200
+      ],
+      [
+        69.51,
+        "chip",
+        0.104,
+        200
+      ],
+      [
+        69.61,
+        "chip",
+        0.108,
+        200
+      ],
+      [
+        69.72,
+        "chip",
+        0.115,
+        200
+      ],
+      [
+        69.83,
+        "chip",
+        0.103,
+        200
+      ],
+      [
+        69.94,
+        "chip",
+        0.099,
+        200
+      ],
+      [
+        70.03,
+        "chip",
+        0.1,
+        200
+      ],
+      [
+        70.13,
+        "chip",
+        0.1,
+        200
+      ],
+      [
+        70.23,
+        "chip",
+        0.105,
+        200
+      ],
+      [
+        70.34,
+        "chip",
+        0.123,
+        200
+      ],
+      [
+        70.46,
+        "chip",
+        0.136,
+        200
+      ],
+      [
+        70.6,
+        "cpu (chip busy)",
+        0.568,
+        200
+      ],
+      [
+        71.17,
+        "cpu (chip busy)",
+        0.376,
+        200
+      ],
+      [
+        71.54,
+        "cpu (chip busy)",
+        0.346,
+        200
+      ],
+      [
+        71.89,
+        "cpu (chip busy)",
+        0.418,
+        200
+      ],
+      [
+        72.31,
+        "cpu (chip busy)",
+        0.372,
+        200
+      ],
+      [
+        72.68,
+        "cpu (chip busy)",
+        0.263,
+        200
+      ],
+      [
+        72.94,
+        "cpu (chip busy)",
+        0.261,
+        200
+      ],
+      [
+        73.2,
+        "cpu (chip busy)",
+        0.266,
+        200
+      ],
+      [
+        73.47,
+        "cpu (chip busy)",
+        0.246,
+        200
+      ],
+      [
+        73.72,
+        "cpu (chip busy)",
+        0.268,
+        200
+      ],
+      [
+        73.98,
+        "cpu (chip busy)",
+        0.301,
+        200
+      ],
+      [
+        74.28,
+        "cpu (chip busy)",
+        0.266,
+        200
+      ],
+      [
+        74.55,
+        "cpu (chip busy)",
+        0.276,
+        200
+      ],
+      [
+        74.83,
+        "cpu (chip busy)",
+        0.257,
+        200
+      ],
+      [
+        75.08,
+        "cpu (chip busy)",
+        0.273,
+        200
+      ],
+      [
+        75.35,
+        "cpu (chip busy)",
+        0.248,
+        200
+      ],
+      [
+        75.6,
+        "cpu (chip busy)",
+        0.256,
+        200
+      ],
+      [
+        75.86,
+        "cpu (chip busy)",
+        0.257,
+        200
+      ],
+      [
+        76.12,
+        "cpu (chip busy)",
+        0.271,
+        200
+      ],
+      [
+        76.39,
+        "cpu (chip busy)",
+        0.257,
+        200
+      ],
+      [
+        76.64,
+        "cpu (chip busy)",
+        0.264,
+        200
+      ],
+      [
+        76.91,
+        "cpu (chip busy)",
+        0.265,
+        200
+      ],
+      [
+        77.17,
+        "cpu (chip busy)",
+        0.281,
+        200
+      ],
+      [
+        77.45,
+        "cpu (chip busy)",
+        0.272,
+        200
+      ],
+      [
+        77.73,
+        "chip",
+        0.167,
+        200
+      ],
+      [
+        77.89,
+        "chip",
+        0.103,
+        200
+      ],
+      [
+        78.0,
+        "chip",
+        0.103,
+        200
+      ],
+      [
+        78.1,
+        "chip",
+        0.103,
+        200
+      ],
+      [
+        78.2,
+        "chip",
+        0.128,
+        200
+      ],
+      [
+        78.33,
+        "chip",
+        0.1,
+        200
+      ],
+      [
+        78.43,
+        "chip",
+        0.117,
+        200
+      ],
+      [
+        78.55,
+        "chip",
+        0.099,
+        200
+      ],
+      [
+        78.65,
+        "chip",
+        0.118,
+        200
+      ],
+      [
+        78.76,
+        "chip",
+        0.099,
+        200
+      ],
+      [
+        78.86,
+        "chip",
+        0.117,
+        200
+      ],
+      [
+        78.98,
+        "chip",
+        0.101,
+        200
+      ],
+      [
+        79.08,
+        "chip",
+        0.109,
+        200
+      ],
+      [
+        79.19,
+        "chip",
+        0.1,
+        200
+      ],
+      [
+        79.29,
+        "chip",
+        0.099,
+        200
+      ],
+      [
+        79.39,
+        "chip",
+        0.124,
+        200
+      ],
+      [
+        79.51,
+        "chip",
+        0.099,
+        200
+      ],
+      [
+        79.61,
+        "chip",
+        0.117,
+        200
+      ],
+      [
+        79.73,
+        "chip",
+        0.101,
+        200
+      ],
+      [
+        79.83,
+        "chip",
+        0.117,
+        200
+      ],
+      [
+        79.95,
+        "chip",
+        0.113,
+        200
+      ],
+      [
+        80.06,
+        "chip",
+        0.108,
+        200
+      ],
+      [
+        80.17,
+        "chip",
+        0.217,
+        200
+      ],
+      [
+        80.39,
+        "chip",
+        0.113,
+        200
+      ],
+      [
+        80.5,
+        "chip",
+        0.156,
+        200
+      ],
+      [
+        80.65,
+        "chip",
+        0.099,
+        200
+      ],
+      [
+        80.75,
+        "chip",
+        0.126,
+        200
+      ],
+      [
+        80.88,
+        "chip",
+        0.125,
+        200
+      ],
+      [
+        81.0,
+        "chip",
+        0.132,
+        200
+      ],
+      [
+        81.14,
+        "chip",
+        0.603,
+        200
+      ],
+      [
+        81.74,
+        "chip",
+        0.138,
+        200
+      ],
+      [
+        81.88,
+        "chip",
+        0.137,
+        200
+      ],
+      [
+        82.01,
+        "chip",
+        0.15,
+        200
+      ],
+      [
+        82.16,
+        "chip",
+        0.15,
+        200
+      ],
+      [
+        82.31,
+        "chip",
+        0.126,
+        200
+      ],
+      [
+        82.44,
+        "chip",
+        0.108,
+        200
+      ],
+      [
+        82.55,
+        "chip",
+        0.114,
+        200
+      ],
+      [
+        82.66,
+        "chip",
+        0.101,
+        200
+      ],
+      [
+        82.76,
+        "chip",
+        0.103,
+        200
+      ],
+      [
+        82.87,
+        "chip",
+        0.1,
+        200
+      ],
+      [
+        82.97,
+        "chip",
+        0.11,
+        200
+      ],
+      [
+        83.08,
+        "chip",
+        0.105,
+        200
+      ],
+      [
+        83.18,
+        "chip",
+        0.116,
+        200
+      ],
+      [
+        83.3,
+        "chip",
+        0.669,
+        200
+      ],
+      [
+        83.97,
+        "chip",
+        0.152,
+        200
+      ],
+      [
+        84.12,
+        "chip",
+        0.152,
+        200
+      ],
+      [
+        84.27,
+        "chip",
+        0.148,
+        200
+      ],
+      [
+        84.42,
+        "chip",
+        0.135,
+        200
+      ],
+      [
+        84.55,
+        "chip",
+        0.112,
+        200
+      ],
+      [
+        84.67,
+        "chip",
+        0.099,
+        200
+      ],
+      [
+        84.77,
+        "chip",
+        0.105,
+        200
+      ],
+      [
+        84.87,
+        "chip",
+        0.122,
+        200
+      ],
+      [
+        84.99,
+        "chip",
+        0.1,
+        200
+      ],
+      [
+        85.09,
+        "chip",
+        0.106,
+        200
+      ],
+      [
+        85.2,
+        "chip",
+        0.113,
+        200
+      ],
+      [
+        85.31,
+        "chip",
+        0.104,
+        200
+      ],
+      [
+        85.42,
+        "cpu (chip busy)",
+        0.723,
+        200
+      ],
+      [
+        86.14,
+        "chip",
+        0.159,
+        200
+      ],
+      [
+        86.3,
+        "chip",
+        0.146,
+        200
+      ],
+      [
+        86.44,
+        "chip",
+        0.169,
+        200
+      ],
+      [
+        86.61,
+        "chip",
+        0.165,
+        200
+      ],
+      [
+        86.78,
+        "chip",
+        0.159,
+        200
+      ],
+      [
+        86.94,
+        "chip",
+        0.118,
+        200
+      ],
+      [
+        87.05,
+        "chip",
+        0.111,
+        200
+      ],
+      [
+        87.17,
+        "chip",
+        0.101,
+        200
+      ],
+      [
+        87.27,
+        "chip",
+        0.104,
+        200
+      ],
+      [
+        87.37,
+        "chip",
+        0.101,
+        200
+      ],
+      [
+        87.47,
+        "chip",
+        0.121,
+        200
+      ],
+      [
+        87.59,
+        "chip",
+        0.125,
+        200
+      ],
+      [
+        87.72,
+        "chip",
+        0.123,
+        200
+      ],
+      [
+        87.84,
+        "chip",
+        0.128,
+        200
+      ],
+      [
+        87.97,
+        "chip",
+        0.123,
+        200
+      ],
+      [
+        88.09,
+        "chip",
+        0.101,
+        200
+      ],
+      [
+        88.19,
+        "chip",
+        0.101,
+        200
+      ],
+      [
+        88.29,
+        "chip",
+        0.178,
+        200
+      ],
+      [
+        88.47,
+        "chip",
+        0.103,
+        200
+      ],
+      [
+        88.57,
+        "chip",
+        0.123,
+        200
+      ],
+      [
+        88.7,
+        "chip",
+        0.099,
+        200
+      ],
+      [
+        88.8,
+        "chip",
+        0.109,
+        200
+      ],
+      [
+        88.91,
+        "chip",
+        0.126,
+        200
+      ],
+      [
+        89.03,
+        "chip",
+        0.146,
+        200
+      ],
+      [
+        89.18,
+        "chip",
+        0.117,
+        200
+      ],
+      [
+        89.3,
+        "chip",
+        0.112,
+        200
+      ],
+      [
+        89.41,
+        "chip",
+        0.117,
+        200
+      ],
+      [
+        89.52,
+        "chip",
+        0.106,
+        200
+      ],
+      [
+        89.63,
+        "chip",
+        0.104,
+        200
+      ],
+      [
+        89.73,
+        "chip",
+        0.1,
+        200
+      ],
+      [
+        89.83,
+        "chip",
+        0.132,
+        200
+      ],
+      [
+        89.97,
+        "chip",
+        0.127,
+        200
+      ],
+      [
+        90.09,
+        "chip",
+        0.113,
+        200
+      ],
+      [
+        90.21,
+        "chip",
+        0.102,
+        200
+      ],
+      [
+        90.31,
+        "chip",
+        0.109,
+        200
+      ],
+      [
+        90.42,
+        "chip",
+        0.103,
+        200
+      ],
+      [
+        90.52,
+        "chip",
+        0.116,
+        200
+      ],
+      [
+        90.64,
+        "chip",
+        0.106,
+        200
+      ],
+      [
+        90.74,
+        "chip",
+        0.133,
+        200
+      ],
+      [
+        90.88,
+        "chip",
+        0.107,
+        200
+      ],
+      [
+        90.98,
+        "chip",
+        0.125,
+        200
+      ],
+      [
+        91.11,
+        "chip",
+        0.121,
+        200
+      ],
+      [
+        91.23,
+        "chip",
+        0.125,
+        200
+      ],
+      [
+        91.35,
+        "chip",
+        0.125,
+        200
+      ],
+      [
+        91.48,
+        "chip",
+        0.131,
+        200
+      ],
+      [
+        91.61,
+        "chip",
+        0.102,
+        200
+      ],
+      [
+        91.71,
+        "chip",
+        0.127,
+        200
+      ],
+      [
+        91.84,
+        "chip",
+        0.126,
+        200
+      ],
+      [
+        91.97,
+        "chip",
+        0.116,
+        200
+      ],
+      [
+        92.08,
+        "chip",
+        0.113,
+        200
+      ],
+      [
+        92.19,
+        "chip",
+        0.116,
+        200
+      ],
+      [
+        92.31,
+        "chip",
+        0.105,
+        200
+      ],
+      [
+        92.41,
+        "chip",
+        0.13,
+        200
+      ],
+      [
+        92.55,
+        "chip",
+        0.126,
+        200
+      ],
+      [
+        92.67,
+        "chip",
+        0.11,
+        200
+      ],
+      [
+        92.78,
+        "chip",
+        0.122,
+        200
+      ],
+      [
+        92.9,
+        "cpu (chip busy)",
+        0.576,
+        200
+      ],
+      [
+        93.48,
+        "cpu (chip busy)",
+        0.397,
+        200
+      ],
+      [
+        93.88,
+        "cpu (chip busy)",
+        0.393,
+        200
+      ],
+      [
+        94.27,
+        "cpu (chip busy)",
+        0.355,
+        200
+      ],
+      [
+        94.62,
+        "cpu (chip busy)",
+        0.31,
+        200
+      ],
+      [
+        94.93,
+        "cpu (chip busy)",
+        0.253,
+        200
+      ],
+      [
+        95.19,
+        "cpu (chip busy)",
+        0.281,
+        200
+      ],
+      [
+        95.47,
+        "cpu (chip busy)",
+        0.251,
+        200
+      ],
+      [
+        95.72,
+        "cpu (chip busy)",
+        0.265,
+        200
+      ],
+      [
+        95.98,
+        "cpu (chip busy)",
+        0.278,
+        200
+      ],
+      [
+        96.26,
+        "cpu (chip busy)",
+        0.319,
+        200
+      ],
+      [
+        96.58,
+        "cpu (chip busy)",
+        0.253,
+        200
+      ],
+      [
+        96.83,
+        "cpu (chip busy)",
+        0.282,
+        200
+      ],
+      [
+        97.12,
+        "cpu (chip busy)",
+        0.305,
+        200
+      ],
+      [
+        97.42,
+        "cpu (chip busy)",
+        0.291,
+        200
+      ],
+      [
+        97.71,
+        "cpu (chip busy)",
+        0.28,
+        200
+      ],
+      [
+        97.99,
+        "cpu (chip busy)",
+        0.277,
+        200
+      ],
+      [
+        98.27,
+        "cpu (chip busy)",
+        0.28,
+        200
+      ],
+      [
+        98.55,
+        "cpu (chip busy)",
+        0.263,
+        200
+      ],
+      [
+        98.81,
+        "cpu (chip busy)",
+        0.267,
+        200
+      ],
+      [
+        99.08,
+        "cpu (chip busy)",
+        0.289,
+        200
+      ],
+      [
+        99.37,
+        "cpu (chip busy)",
+        0.252,
+        200
+      ],
+      [
+        99.62,
+        "cpu (chip busy)",
+        0.269,
+        200
+      ],
+      [
+        99.89,
+        "chip",
+        0.272,
+        200
+      ],
+      [
+        100.16,
+        "chip",
+        0.113,
+        200
+      ],
+      [
+        100.27,
+        "chip",
+        0.112,
+        200
+      ],
+      [
+        100.39,
+        "chip",
+        0.105,
+        200
+      ],
+      [
+        100.49,
+        "chip",
+        0.104,
+        200
+      ],
+      [
+        100.6,
+        "chip",
+        0.105,
+        200
+      ],
+      [
+        100.7,
+        "chip",
+        0.105,
+        200
+      ],
+      [
+        100.8,
+        "chip",
+        0.127,
+        200
+      ],
+      [
+        100.93,
+        "chip",
+        0.106,
+        200
+      ],
+      [
+        101.04,
+        "chip",
+        0.118,
+        200
+      ],
+      [
+        101.16,
+        "chip",
+        0.125,
+        200
+      ],
+      [
+        101.28,
+        "chip",
+        0.108,
+        200
+      ],
+      [
+        101.39,
+        "chip",
+        0.115,
+        200
+      ],
+      [
+        101.5,
+        "chip",
+        0.102,
+        200
+      ],
+      [
+        101.61,
+        "chip",
+        0.104,
+        200
+      ],
+      [
+        101.71,
+        "chip",
+        0.114,
+        200
+      ],
+      [
+        101.82,
+        "chip",
+        0.104,
+        200
+      ],
+      [
+        101.93,
+        "chip",
+        0.106,
+        200
+      ],
+      [
+        102.04,
+        "chip",
+        0.109,
+        200
+      ],
+      [
+        102.15,
+        "chip",
+        0.12,
+        200
+      ],
+      [
+        102.27,
+        "chip",
+        0.104,
+        200
+      ],
+      [
+        102.37,
+        "chip",
+        0.107,
+        200
+      ],
+      [
+        102.48,
+        "chip",
+        0.105,
+        200
+      ],
+      [
+        102.58,
+        "chip",
+        0.112,
+        200
+      ],
+      [
+        102.69,
+        "chip",
+        0.13,
+        200
+      ],
+      [
+        102.82,
+        "chip",
+        0.104,
+        200
+      ],
+      [
+        102.93,
+        "chip",
+        0.13,
+        200
+      ],
+      [
+        103.06,
+        "chip",
+        0.72,
+        200
+      ],
+      [
+        103.78,
+        "chip",
+        0.153,
+        200
+      ],
+      [
+        103.93,
+        "chip",
+        0.15,
+        200
+      ],
+      [
+        104.08,
+        "chip",
+        0.143,
+        200
+      ],
+      [
+        104.22,
+        "chip",
+        0.147,
+        200
+      ],
+      [
+        104.37,
+        "chip",
+        0.117,
+        200
+      ],
+      [
+        104.49,
+        "chip",
+        0.101,
+        200
+      ],
+      [
+        104.59,
+        "chip",
+        0.103,
+        200
+      ],
+      [
+        104.69,
+        "chip",
+        0.119,
+        200
+      ],
+      [
+        104.81,
+        "chip",
+        0.107,
+        200
+      ],
+      [
+        104.92,
+        "chip",
+        0.109,
+        200
+      ],
+      [
+        105.03,
+        "chip",
+        0.106,
+        200
+      ],
+      [
+        105.13,
+        "chip",
+        0.103,
+        200
+      ],
+      [
+        105.24,
+        "cpu (chip busy)",
+        0.37,
+        200
+      ],
+      [
+        105.61,
+        "chip",
+        0.456,
+        200
+      ],
+      [
+        106.06,
+        "chip",
+        0.154,
+        200
+      ],
+      [
+        106.21,
+        "chip",
+        0.16,
+        200
+      ],
+      [
+        106.38,
+        "chip",
+        0.146,
+        200
+      ],
+      [
+        106.52,
+        "chip",
+        0.15,
+        200
+      ],
+      [
+        106.67,
+        "chip",
+        0.111,
+        200
+      ],
+      [
+        106.78,
+        "chip",
+        0.102,
+        200
+      ],
+      [
+        106.88,
+        "chip",
+        0.128,
+        200
+      ],
+      [
+        107.01,
+        "chip",
+        0.105,
+        200
+      ],
+      [
+        107.12,
+        "chip",
+        0.115,
+        200
+      ],
+      [
+        107.23,
+        "chip",
+        0.108,
+        200
+      ],
+      [
+        107.34,
+        "chip",
+        0.104,
+        200
+      ],
+      [
+        107.44,
+        "chip",
+        0.119,
+        200
+      ],
+      [
+        107.56,
+        "chip",
+        0.579,
+        200
+      ],
+      [
+        108.14,
+        "chip",
+        0.156,
+        200
+      ],
+      [
+        108.3,
+        "chip",
+        0.162,
+        200
+      ],
+      [
+        108.46,
+        "chip",
+        0.152,
+        200
+      ],
+      [
+        108.61,
+        "chip",
+        0.148,
+        200
+      ],
+      [
+        108.76,
+        "chip",
+        0.113,
+        200
+      ],
+      [
+        108.87,
+        "chip",
+        0.103,
+        200
+      ],
+      [
+        108.98,
+        "chip",
+        0.114,
+        200
+      ],
+      [
+        109.09,
+        "chip",
+        0.103,
+        200
+      ],
+      [
+        109.19,
+        "chip",
+        0.113,
+        200
+      ],
+      [
+        109.31,
+        "chip",
+        0.125,
+        200
+      ],
+      [
+        109.43,
+        "chip",
+        0.111,
+        200
+      ]
+    ]
+  },
+  "close": {
+    "server_exit_code": 0,
+    "device_after": {
+      "status": "OK",
+      "name": "UGen300 USB AI Accelerator (Hailo-10H)",
+      "id": "USB\\VID_0B05&PID_1D6F\\HRT-USB-001"
+    }
+  }
+}

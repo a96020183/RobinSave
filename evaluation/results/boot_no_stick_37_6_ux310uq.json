@@ -1,0 +1,42 @@
+{
+ "launch": "23:08:53",
+ "at_40_s": {
+  "after_launch_s": 40.2,
+  "serving": "host CPU",
+  "state": "unplugged",
+  "restarting": true,
+  "gave_up": false,
+  "cards_on_chip_now": false,
+  "split": "C: CPU ear + CPU classifier; UGen300 camera + second ear"
+ },
+ "turn_without_stick": {
+  "stt_status": 200,
+  "stt_s": 0.966,
+  "text": "我才不要匯錢給你",
+  "engine": null,
+  "stt_engine": "paraformer",
+  "served_by": null,
+  "second_ear": null,
+  "second_ear_by": null,
+  "intent_status": 200,
+  "intent_s": 0.002,
+  "intent": "REFUSE",
+  "by": null,
+  "intent_by": null,
+  "guard": null,
+  "answered": true
+ },
+ "plug_tone": "23:09:35.249",
+ "after_plug": {
+  "stick_seen": "23:09:44.128",
+  "seen_after_tone_s": 8.9,
+  "up_after_seen_s": 8.6,
+  "all_loaded_after_seen_s": 11.8,
+  "cards_on_chip_after_seen_s": 11.8,
+  "up_after_tone_s": 17.5,
+  "cards_on_chip_after_tone_s": 20.7,
+  "state": "up",
+  "serving": "UGen300",
+  "cards_on_chip_now": true
+ }
+}

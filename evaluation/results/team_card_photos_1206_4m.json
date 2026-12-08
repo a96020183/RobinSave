@@ -1,0 +1,327 @@
+{
+ "what": "Our own printed cards, photographed by the team: both card finders against the team's answer sheet, inside the",
+ "date": "2026-12-06",
+ "source": "7 phone photos (4284x5712 after EXIF turn) taken by the team on 2026-12-05 and handed in on 12-06: the room and cards of the 12-04 set, one person at 4 m, card over the face, the phone fixed. Answers by the team (their answer sheet, rows 2661-2667). No photo without a card was taken from this phone position, so there is no baseline. Photos: kept privately by the team, not in this repository.",
+ "rules": "room.assign without a pre-vote baseline (still photos)",
+ "person_detector": "YOLOX-Tiny float ONNX (CPU)",
+ "v2_cards": "card_yolox_tiny_640 final_free, float ONNX (CPU), score >= 0.40",
+ "v2_chip_cards": null,
+ "summary": {
+  "v1": {
+   "all": {
+    "photos": 7,
+    "exact": 0,
+    "cards_held": 7,
+    "cards_counted_right": 0,
+    "extra_counted": 0,
+    "photos_with_a_clear_majority": 7,
+    "majority_right": 0
+   },
+   "by_test": {
+    "4 m, hand and angle": {
+     "photos": 5,
+     "exact": 0,
+     "cards_held": 5,
+     "cards_counted_right": 0,
+     "extra_counted": 0,
+     "photos_with_a_clear_majority": 5,
+     "majority_right": 0
+    },
+    "4 m, upside down": {
+     "photos": 2,
+     "exact": 0,
+     "cards_held": 2,
+     "cards_counted_right": 0,
+     "extra_counted": 0,
+     "photos_with_a_clear_majority": 2,
+     "majority_right": 0
+    }
+   }
+  },
+  "v2": {
+   "all": {
+    "photos": 7,
+    "exact": 6,
+    "cards_held": 7,
+    "cards_counted_right": 6,
+    "extra_counted": 0,
+    "photos_with_a_clear_majority": 7,
+    "majority_right": 6
+   },
+   "by_test": {
+    "4 m, hand and angle": {
+     "photos": 5,
+     "exact": 5,
+     "cards_held": 5,
+     "cards_counted_right": 5,
+     "extra_counted": 0,
+     "photos_with_a_clear_majority": 5,
+     "majority_right": 5
+    },
+    "4 m, upside down": {
+     "photos": 2,
+     "exact": 1,
+     "cards_held": 2,
+     "cards_counted_right": 1,
+     "extra_counted": 0,
+     "photos_with_a_clear_majority": 2,
+     "majority_right": 1
+    }
+   }
+  }
+ },
+ "rows": [
+  {
+   "photo": "IMG_2661.JPG",
+   "truth": {
+    "red": 0,
+    "yellow": 1,
+    "green": 0
+   },
+   "situation": "4 m, upright over the face, facing the camera, nothing on the card",
+   "test": "4 m, hand and angle",
+   "people_found": 1,
+   "people_truth": 1,
+   "v1": {
+    "red": 0,
+    "yellow": 0,
+    "green": 0
+   },
+   "v1_ok": false,
+   "v1_seen_anywhere": {
+    "red": 0,
+    "yellow": 0,
+    "green": 0
+   },
+   "v1_ms": 346,
+   "v2": {
+    "red": 0,
+    "yellow": 1,
+    "green": 0
+   },
+   "v2_ok": true,
+   "v2_seen_anywhere": {
+    "red": 0,
+    "yellow": 1,
+    "green": 0
+   },
+   "v2_ms": 1572
+  },
+  {
+   "photo": "IMG_2662.JPG",
+   "truth": {
+    "red": 0,
+    "yellow": 1,
+    "green": 0
+   },
+   "situation": "4 m, card sideways (landscape), nothing on it",
+   "test": "4 m, hand and angle",
+   "people_found": 1,
+   "people_truth": 1,
+   "v1": {
+    "red": 0,
+    "yellow": 0,
+    "green": 0
+   },
+   "v1_ok": false,
+   "v1_seen_anywhere": {
+    "red": 0,
+    "yellow": 0,
+    "green": 0
+   },
+   "v1_ms": 356,
+   "v2": {
+    "red": 0,
+    "yellow": 1,
+    "green": 0
+   },
+   "v2_ok": true,
+   "v2_seen_anywhere": {
+    "red": 0,
+    "yellow": 2,
+    "green": 0
+   },
+   "v2_ms": 1590
+  },
+  {
+   "photo": "IMG_2663.JPG",
+   "truth": {
+    "red": 0,
+    "yellow": 1,
+    "green": 0
+   },
+   "situation": "4 m, upright, a finger on a corner",
+   "test": "4 m, hand and angle",
+   "people_found": 1,
+   "people_truth": 1,
+   "v1": {
+    "red": 0,
+    "yellow": 0,
+    "green": 0
+   },
+   "v1_ok": false,
+   "v1_seen_anywhere": {
+    "red": 0,
+    "yellow": 0,
+    "green": 0
+   },
+   "v1_ms": 394,
+   "v2": {
+    "red": 0,
+    "yellow": 1,
+    "green": 0
+   },
+   "v2_ok": true,
+   "v2_seen_anywhere": {
+    "red": 0,
+    "yellow": 2,
+    "green": 0
+   },
+   "v2_ms": 1626
+  },
+  {
+   "photo": "IMG_2664.JPG",
+   "truth": {
+    "red": 0,
+    "yellow": 1,
+    "green": 0
+   },
+   "situation": "4 m, card tilted, nothing on it",
+   "test": "4 m, hand and angle",
+   "people_found": 1,
+   "people_truth": 1,
+   "v1": {
+    "red": 0,
+    "yellow": 0,
+    "green": 0
+   },
+   "v1_ok": false,
+   "v1_seen_anywhere": {
+    "red": 0,
+    "yellow": 0,
+    "green": 0
+   },
+   "v1_ms": 391,
+   "v2": {
+    "red": 0,
+    "yellow": 1,
+    "green": 0
+   },
+   "v2_ok": true,
+   "v2_seen_anywhere": {
+    "red": 0,
+    "yellow": 2,
+    "green": 0
+   },
+   "v2_ms": 1570
+  },
+  {
+   "photo": "IMG_2665.JPG",
+   "truth": {
+    "red": 0,
+    "yellow": 1,
+    "green": 0
+   },
+   "situation": "4 m, not facing the camera, nothing on it",
+   "test": "4 m, hand and angle",
+   "people_found": 1,
+   "people_truth": 1,
+   "v1": {
+    "red": 0,
+    "yellow": 0,
+    "green": 0
+   },
+   "v1_ok": false,
+   "v1_seen_anywhere": {
+    "red": 0,
+    "yellow": 0,
+    "green": 0
+   },
+   "v1_ms": 360,
+   "v2": {
+    "red": 0,
+    "yellow": 1,
+    "green": 0
+   },
+   "v2_ok": true,
+   "v2_seen_anywhere": {
+    "red": 1,
+    "yellow": 2,
+    "green": 0
+   },
+   "v2_ms": 1603
+  },
+  {
+   "photo": "IMG_2666.JPG",
+   "truth": {
+    "red": 0,
+    "yellow": 0,
+    "green": 1
+   },
+   "situation": "4 m, held upside down, nothing on it",
+   "test": "4 m, upside down",
+   "people_found": 0,
+   "people_truth": 1,
+   "v1": {
+    "red": 0,
+    "yellow": 0,
+    "green": 0
+   },
+   "v1_ok": false,
+   "v1_seen_anywhere": {
+    "red": 0,
+    "yellow": 0,
+    "green": 1
+   },
+   "v1_ms": 352,
+   "v2": {
+    "red": 0,
+    "yellow": 0,
+    "green": 0
+   },
+   "v2_ok": false,
+   "v2_seen_anywhere": {
+    "red": 0,
+    "yellow": 1,
+    "green": 1
+   },
+   "v2_ms": 1632
+  },
+  {
+   "photo": "IMG_2667.JPG",
+   "truth": {
+    "red": 0,
+    "yellow": 0,
+    "green": 1
+   },
+   "situation": "4 m, held upside down, not facing the camera, nothing on it",
+   "test": "4 m, upside down",
+   "people_found": 1,
+   "people_truth": 1,
+   "v1": {
+    "red": 0,
+    "yellow": 0,
+    "green": 0
+   },
+   "v1_ok": false,
+   "v1_seen_anywhere": {
+    "red": 0,
+    "yellow": 0,
+    "green": 0
+   },
+   "v1_ms": 363,
+   "v2": {
+    "red": 0,
+    "yellow": 0,
+    "green": 1
+   },
+   "v2_ok": true,
+   "v2_seen_anywhere": {
+    "red": 0,
+    "yellow": 1,
+    "green": 1
+   },
+   "v2_ms": 1525
+  }
+ ]
+}

@@ -1,0 +1,328 @@
+{
+ "what": "(build 5f0ed9c): no automatic backup Whisper, health/heartbeat skipped while loading, a pull during start-up fails that start. 10 pulls with the judge page auto-driven (replies spoken).",
+ "commit": "5f0ed9c",
+ "times_from": "Windows Win32_DeviceChangeEvent (pull = removal burst, replug = arrival burst); station from /api/health every 0.5 s; screen from the judge page every 250 ms",
+ "pulls": [
+  {
+   "n": 1,
+   "pull": "23:47:27.3",
+   "station_s": 1.85,
+   "screen_s": 2.74,
+   "out_s": 58.6,
+   "replug": "23:48:25.9",
+   "reenum_s": 4.89,
+   "up_s": 11.81,
+   "all_loaded_s": 14.91,
+   "screen_back_s": 11.77,
+   "load_s": {
+    "base": 6.11,
+    "base_taiwanese_ear": 4.39,
+    "base_taiwanese_ear_check": 1.16,
+    "dolphin": 2.38,
+    "people": 0.25,
+    "cards": 0.27,
+    "total": 9.0
+   }
+  },
+  {
+   "n": 2,
+   "pull": "23:49:11.5",
+   "station_s": 1.46,
+   "screen_s": 1.93,
+   "out_s": 30.1,
+   "replug": "23:49:41.6",
+   "reenum_s": 4.44,
+   "up_s": 11.59,
+   "all_loaded_s": 14.36,
+   "screen_back_s": 11.7,
+   "load_s": {
+    "base": 5.55,
+    "base_taiwanese_ear": 4.35,
+    "base_taiwanese_ear_check": 0.77,
+    "dolphin": 2.17,
+    "people": 0.25,
+    "cards": 0.27,
+    "total": 8.23
+   }
+  },
+  {
+   "n": 3,
+   "pull": "23:50:32.3",
+   "station_s": 1.96,
+   "screen_s": 2.27,
+   "out_s": 29.8,
+   "replug": "23:51:02.1",
+   "reenum_s": 5.99,
+   "up_s": 13.05,
+   "all_loaded_s": 16.24,
+   "screen_back_s": 13.64,
+   "load_s": {
+    "base": 4.88,
+    "base_taiwanese_ear": 3.84,
+    "base_taiwanese_ear_check": 0.72,
+    "dolphin": 2.22,
+    "people": 0.23,
+    "cards": 0.27,
+    "total": 7.59
+   }
+  },
+  {
+   "n": 4,
+   "pull": "23:51:43.4",
+   "station_s": 1.89,
+   "screen_s": 3.56,
+   "out_s": 36.4,
+   "replug": "23:52:19.8",
+   "reenum_s": 4.4,
+   "up_s": 10.09,
+   "all_loaded_s": 13.22,
+   "screen_back_s": 10.84,
+   "load_s": {
+    "base": 4.72,
+    "base_taiwanese_ear": 3.41,
+    "base_taiwanese_ear_check": 0.77,
+    "dolphin": 2.22,
+    "people": 0.25,
+    "cards": 0.27,
+    "total": 7.45
+   }
+  },
+  {
+   "n": 5,
+   "pull": "23:53:45.5",
+   "station_s": 2.25,
+   "screen_s": 2.77,
+   "out_s": 25.5,
+   "replug": "23:54:11.0",
+   "reenum_s": 4.95,
+   "up_s": 11.12,
+   "all_loaded_s": 15.75,
+   "screen_back_s": 11.92,
+   "load_s": {
+    "base": 5.72,
+    "base_taiwanese_ear": 3.81,
+    "base_taiwanese_ear_check": 1.2,
+    "dolphin": 3.11,
+    "people": 0.27,
+    "cards": 0.27,
+    "total": 9.45
+   }
+  },
+  {
+   "n": 6,
+   "pull": "23:56:24.8",
+   "station_s": 1.27,
+   "screen_s": 2.26,
+   "out_s": 19.5,
+   "replug": "23:56:44.3",
+   "reenum_s": 4.9,
+   "up_s": 11.07,
+   "all_loaded_s": 14.14,
+   "screen_back_s": 11.32,
+   "load_s": {
+    "base": 5.14,
+    "base_taiwanese_ear": 3.39,
+    "base_taiwanese_ear_check": 1.03,
+    "dolphin": 2.3,
+    "people": 0.25,
+    "cards": 0.25,
+    "total": 7.94
+   }
+  },
+  {
+   "n": 7,
+   "pull": "23:57:24.7",
+   "station_s": 1.08,
+   "screen_s": 2.22,
+   "out_s": 22.0,
+   "replug": "23:57:46.6",
+   "reenum_s": 4.4,
+   "up_s": 10.73,
+   "all_loaded_s": 16.14,
+   "screen_back_s": 11.01,
+   "load_s": {
+    "base": 5.19,
+    "base_taiwanese_ear": 3.57,
+    "base_taiwanese_ear_check": 1.14,
+    "dolphin": 2.95,
+    "people": 0.42,
+    "cards": 0.27,
+    "total": 8.83
+   }
+  },
+  {
+   "n": 8,
+   "pull": "23:58:50.4",
+   "station_s": 1.6,
+   "screen_s": 3.18,
+   "out_s": 25.0,
+   "replug": "23:59:15.3",
+   "reenum_s": 4.45,
+   "up_s": 10.66,
+   "all_loaded_s": 13.77,
+   "screen_back_s": 10.76,
+   "load_s": {
+    "base": 4.81,
+    "base_taiwanese_ear": 3.72,
+    "base_taiwanese_ear_check": 0.77,
+    "dolphin": 2.2,
+    "people": 0.25,
+    "cards": 0.27,
+    "total": 7.53
+   }
+  },
+  {
+   "n": 9,
+   "pull": "00:00:17.4",
+   "station_s": 1.93,
+   "screen_s": 2.23,
+   "out_s": 20.5,
+   "replug": "00:00:37.9",
+   "reenum_s": 4.97,
+   "up_s": 10.58,
+   "all_loaded_s": 14.46,
+   "screen_back_s": 11.8,
+   "load_s": {
+    "base": 5.98,
+    "base_taiwanese_ear": 3.89,
+    "base_taiwanese_ear_check": 1.51,
+    "dolphin": 2.77,
+    "people": 0.25,
+    "cards": 0.27,
+    "total": 9.34
+   }
+  },
+  {
+   "n": 10,
+   "pull": "00:01:23.2",
+   "station_s": 1.88,
+   "screen_s": 2.38,
+   "out_s": 16.7,
+   "replug": "00:01:39.8",
+   "reenum_s": 6.4,
+   "up_s": 12.96,
+   "all_loaded_s": 16.4,
+   "screen_back_s": 13.27,
+   "load_s": {
+    "base": 4.88,
+    "base_taiwanese_ear": 3.55,
+    "base_taiwanese_ear_check": 0.9,
+    "dolphin": 2.39,
+    "people": 0.25,
+    "cards": 0.27,
+    "total": 7.8
+   }
+  }
+ ],
+ "summary": {
+  "station_s": {
+   "min": 1.08,
+   "median": 1.86,
+   "max": 2.25,
+   "n": 10
+  },
+  "screen_s": {
+   "min": 1.93,
+   "median": 2.33,
+   "max": 3.56,
+   "n": 10
+  },
+  "reenum_s": {
+   "min": 4.4,
+   "median": 4.89,
+   "max": 6.4,
+   "n": 10
+  },
+  "up_s": {
+   "min": 10.09,
+   "median": 11.09,
+   "max": 13.05,
+   "n": 10
+  },
+  "all_loaded_s": {
+   "min": 13.22,
+   "median": 14.69,
+   "max": 16.4,
+   "n": 10
+  },
+  "screen_back_s": {
+   "min": 10.76,
+   "median": 11.73,
+   "max": 13.64,
+   "n": 10
+  }
+ },
+ "load_s_summary": {
+  "base": {
+   "min": 4.72,
+   "median": 5.17,
+   "max": 6.11
+  },
+  "base_taiwanese_ear": {
+   "min": 3.39,
+   "median": 3.77,
+   "max": 4.39
+  },
+  "base_taiwanese_ear_check": {
+   "min": 0.72,
+   "median": 0.97,
+   "max": 1.51
+  },
+  "dolphin": {
+   "min": 2.17,
+   "median": 2.34,
+   "max": 3.11
+  },
+  "people": {
+   "min": 0.23,
+   "median": 0.25,
+   "max": 0.42
+  },
+  "cards": {
+   "min": 0.25,
+   "median": 0.27,
+   "max": 0.27
+  },
+  "total": {
+   "min": 7.45,
+   "median": 8.09,
+   "max": 9.45
+  }
+ },
+ "first_start_load_s": {
+  "base": 6.25,
+  "base_taiwanese_ear": 4.2,
+  "base_taiwanese_ear_check": 1.5,
+  "dolphin": 3.34,
+  "people": 0.28,
+  "cards": 0.23,
+  "total": 10.16,
+  "start_s": 6.6
+ },
+ "up_within_15_s_from_windows_replug": "10 of 10",
+ "rehearsal_log_after_replug_s": [
+  10.6,
+  11.1,
+  12.4,
+  9.3,
+  10.0,
+  10.4,
+  9.4,
+  9.3,
+  10.9,
+  11.4
+ ],
+ "gave_up": false,
+ "heartbeat_found_dead": 0,
+ "usb_scan_found_pulled": 9,
+ "usb_scan_note": "pull 7 (23:57:24.7) was found 1.08 s after the pull by a failed chip call before two missing scans, so the scan counter did not move: 9 by scan + 1 by a call = 10 pulls; no state went unplugged without a pull",
+ "screen_unplugged_transitions": 10,
+ "screen_said_unplugged_while_plugged": 0,
+ "replies": {
+  "turns": 39,
+  "failed": 0,
+  "over_4_s": 0,
+  "max_s": 2.359,
+  "turns_not_up": 21
+ }
+}

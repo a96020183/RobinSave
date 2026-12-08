@@ -1,0 +1,508 @@
+{
+ "source": "55 phone photos (RAW, converted to 2316x3088 JPG the same way as the 12-05 set) by a teammate on 2026-12-06, late afternoon, outdoors: three people side by side against trees and a bright sky, so the people and cards are dark in the frame. Phone on a stand: IMG_7449-7473 from one position (7449 sitting with no card, 7450 standing with no card = the baseline, 7451-7473 standing votes), 7474-7480 standing after the phone moved by about 3% of the frame width (no baseline), 7481-7503 sitting, phone further back, no photo without cards from there (no baseline). Each person has one colour (red, yellow, green) and shows it or not. Labels written by the team from the photos. A card counts when the person shows it to the camera at stomach height or higher (the 12-04 answer sheet counted cards held at the chest); \"below_shoulders\" says how many of the counted cards were at the chest or stomach, not at the face or higher. A card in a lap or in a hanging hand does not count (\"not_counted\"). Rule from the team lead (2026-12-06), which settled the photos first marked unclear: a card held in the hand with its face toward the camera counts (chest or belly height included); a card on the lap, hanging down, back side to the camera, or on a table does not. (Here: IMG_7496.) Photos kept privately by the team, not in this repository.",
+ "photos": {
+  "IMG_7449.jpg": {
+   "people": 3,
+   "test": "no card",
+   "situation": "three people sitting, no card (the phone where it was for the standing photos)"
+  },
+  "IMG_7450.jpg": {
+   "people": 3,
+   "baseline": true,
+   "test": "baseline",
+   "situation": "three people standing in place, no card: the baseline of IMG_7451-7473"
+  },
+  "IMG_7451.jpg": {
+   "red": 1,
+   "yellow": 1,
+   "green": 1,
+   "people": 3,
+   "test": "3 standing, cards over the face or higher",
+   "situation": "red, yellow, green: all upright over the face",
+   "baseline_of": "IMG_7450.jpg"
+  },
+  "IMG_7452.jpg": {
+   "red": 1,
+   "yellow": 1,
+   "green": 1,
+   "people": 3,
+   "test": "3 standing, cards over the face or higher",
+   "situation": "red, yellow, green: all sideways (landscape) over the face",
+   "baseline_of": "IMG_7450.jpg"
+  },
+  "IMG_7453.jpg": {
+   "red": 1,
+   "yellow": 1,
+   "green": 1,
+   "people": 3,
+   "test": "3 standing, a card turned away",
+   "situation": "red, yellow, green: all turned away from the camera, at the face",
+   "baseline_of": "IMG_7450.jpg"
+  },
+  "IMG_7454.jpg": {
+   "green": 1,
+   "people": 3,
+   "test": "3 standing, cards over the face or higher",
+   "situation": "green over the face; two people show no card",
+   "baseline_of": "IMG_7450.jpg"
+  },
+  "IMG_7455.jpg": {
+   "yellow": 1,
+   "people": 3,
+   "test": "3 standing, cards over the face or higher",
+   "situation": "yellow over the face; two people show no card",
+   "baseline_of": "IMG_7450.jpg",
+   "not_counted": "the right person holds a card in a hanging hand by the thigh, white back to the camera"
+  },
+  "IMG_7456.jpg": {
+   "red": 1,
+   "people": 3,
+   "test": "3 standing, cards over the face or higher",
+   "situation": "red over the face; two people show no card",
+   "baseline_of": "IMG_7450.jpg"
+  },
+  "IMG_7457.jpg": {
+   "red": 1,
+   "green": 1,
+   "people": 3,
+   "test": "3 standing, cards over the face or higher",
+   "situation": "red and green over the face; the middle person shows no card",
+   "baseline_of": "IMG_7450.jpg"
+  },
+  "IMG_7458.jpg": {
+   "yellow": 1,
+   "green": 1,
+   "people": 3,
+   "test": "3 standing, cards over the face or higher",
+   "situation": "yellow and green over the face",
+   "baseline_of": "IMG_7450.jpg"
+  },
+  "IMG_7459.jpg": {
+   "red": 1,
+   "yellow": 1,
+   "people": 3,
+   "test": "3 standing, cards over the face or higher",
+   "situation": "red and yellow over the face",
+   "baseline_of": "IMG_7450.jpg"
+  },
+  "IMG_7460.jpg": {
+   "red": 1,
+   "yellow": 1,
+   "people": 3,
+   "test": "3 standing, a card at the chest or stomach",
+   "situation": "red sideways at the chest, yellow sideways at the stomach",
+   "below_shoulders": {
+    "red": 1,
+    "yellow": 1
+   },
+   "baseline_of": "IMG_7450.jpg"
+  },
+  "IMG_7461.jpg": {
+   "red": 1,
+   "green": 1,
+   "people": 3,
+   "test": "3 standing, a card at the chest or stomach",
+   "situation": "red sideways above the head, green upright at the chest",
+   "below_shoulders": {
+    "green": 1
+   },
+   "baseline_of": "IMG_7450.jpg"
+  },
+  "IMG_7462.jpg": {
+   "red": 1,
+   "yellow": 1,
+   "people": 3,
+   "test": "3 standing, a card turned away",
+   "situation": "red sideways over the face, yellow turned away over the face",
+   "baseline_of": "IMG_7450.jpg"
+  },
+  "IMG_7463.jpg": {
+   "red": 1,
+   "green": 1,
+   "people": 3,
+   "test": "3 standing, a card turned away",
+   "situation": "red turned away at the face, green upright over the face",
+   "baseline_of": "IMG_7450.jpg"
+  },
+  "IMG_7464.jpg": {
+   "red": 1,
+   "yellow": 1,
+   "green": 1,
+   "people": 3,
+   "test": "3 standing, a card at the chest or stomach",
+   "situation": "red sideways at the chest, yellow and green upright over the face",
+   "below_shoulders": {
+    "red": 1
+   },
+   "baseline_of": "IMG_7450.jpg"
+  },
+  "IMG_7465.jpg": {
+   "red": 1,
+   "yellow": 1,
+   "green": 1,
+   "people": 3,
+   "test": "3 standing, a card turned away",
+   "situation": "red turned away at the face, yellow above the head, green turned away beside the face",
+   "baseline_of": "IMG_7450.jpg"
+  },
+  "IMG_7466.jpg": {
+   "red": 1,
+   "yellow": 1,
+   "green": 1,
+   "people": 3,
+   "test": "3 standing, a card at the chest or stomach",
+   "situation": "red over the face, yellow sideways at the stomach, green turned away at shoulder height",
+   "below_shoulders": {
+    "yellow": 1
+   },
+   "baseline_of": "IMG_7450.jpg"
+  },
+  "IMG_7467.jpg": {
+   "red": 1,
+   "yellow": 1,
+   "people": 3,
+   "test": "3 standing, a card at the chest or stomach",
+   "situation": "red sideways at the chest, yellow turned far away over the face",
+   "below_shoulders": {
+    "red": 1
+   },
+   "baseline_of": "IMG_7450.jpg"
+  },
+  "IMG_7468.jpg": {
+   "red": 1,
+   "yellow": 1,
+   "people": 3,
+   "test": "3 standing, cards over the face or higher",
+   "situation": "red and yellow sideways over the face",
+   "baseline_of": "IMG_7450.jpg"
+  },
+  "IMG_7469.jpg": {
+   "red": 1,
+   "yellow": 1,
+   "green": 1,
+   "people": 3,
+   "test": "3 standing, a card at the chest or stomach",
+   "situation": "red upright at the chest, yellow above the head, green sideways over the face",
+   "below_shoulders": {
+    "red": 1
+   },
+   "baseline_of": "IMG_7450.jpg"
+  },
+  "IMG_7470.jpg": {
+   "red": 1,
+   "green": 1,
+   "people": 3,
+   "test": "3 standing, a card at the chest or stomach",
+   "situation": "red over the face, green sideways at the chest",
+   "below_shoulders": {
+    "green": 1
+   },
+   "baseline_of": "IMG_7450.jpg"
+  },
+  "IMG_7471.jpg": {
+   "red": 1,
+   "yellow": 1,
+   "people": 3,
+   "test": "3 standing, a card at the chest or stomach",
+   "situation": "red turned away over the face, yellow sideways at the stomach",
+   "below_shoulders": {
+    "yellow": 1
+   },
+   "baseline_of": "IMG_7450.jpg"
+  },
+  "IMG_7472.jpg": {
+   "yellow": 1,
+   "green": 1,
+   "people": 3,
+   "test": "3 standing, a card turned away",
+   "situation": "yellow sideways above the head, green turned almost edge-on beside the face",
+   "baseline_of": "IMG_7450.jpg"
+  },
+  "IMG_7473.jpg": {
+   "green": 1,
+   "people": 3,
+   "test": "3 standing, a card at the chest or stomach",
+   "situation": "green sideways at the chest; two people show no card",
+   "below_shoulders": {
+    "green": 1
+   },
+   "baseline_of": "IMG_7450.jpg"
+  },
+  "IMG_7474.jpg": {
+   "yellow": 1,
+   "green": 1,
+   "people": 3,
+   "test": "3 standing, a card at the chest or stomach",
+   "situation": "yellow turned away over the face, green sideways at the chest; the phone had moved by about 3% of the frame width since the baseline photo, so no baseline",
+   "below_shoulders": {
+    "green": 1
+   }
+  },
+  "IMG_7475.jpg": {
+   "red": 1,
+   "yellow": 1,
+   "green": 1,
+   "people": 3,
+   "test": "3 standing, a card at the chest or stomach",
+   "situation": "red sideways at the chest, yellow sideways above the head, green sideways over the face; the phone had moved by about 3% of the frame width since the baseline photo, so no baseline",
+   "below_shoulders": {
+    "red": 1
+   }
+  },
+  "IMG_7476.jpg": {
+   "red": 1,
+   "yellow": 1,
+   "green": 1,
+   "people": 3,
+   "test": "3 standing, a card turned away",
+   "situation": "red turned away over the face, yellow and green sideways over the face; the phone had moved by about 3% of the frame width since the baseline photo, so no baseline"
+  },
+  "IMG_7477.jpg": {
+   "yellow": 1,
+   "people": 3,
+   "test": "3 standing, a card at the chest or stomach",
+   "situation": "yellow upright at the stomach; two people show no card; the phone had moved by about 3% of the frame width since the baseline photo, so no baseline",
+   "below_shoulders": {
+    "yellow": 1
+   }
+  },
+  "IMG_7478.jpg": {
+   "yellow": 1,
+   "green": 1,
+   "people": 3,
+   "test": "3 standing, a card at the chest or stomach",
+   "situation": "yellow upright at the stomach, green turned almost edge-on beside the face; the phone had moved by about 3% of the frame width since the baseline photo, so no baseline",
+   "below_shoulders": {
+    "yellow": 1
+   }
+  },
+  "IMG_7479.jpg": {
+   "red": 1,
+   "yellow": 1,
+   "green": 1,
+   "people": 3,
+   "test": "3 standing, a card at the chest or stomach",
+   "situation": "red turned away over the face, yellow turned far away at the stomach, green sideways at the chest; the phone had moved by about 3% of the frame width since the baseline photo, so no baseline",
+   "below_shoulders": {
+    "yellow": 1,
+    "green": 1
+   }
+  },
+  "IMG_7480.jpg": {
+   "yellow": 1,
+   "people": 3,
+   "test": "3 standing, a card turned away",
+   "situation": "yellow turned away over the face; two people show no card; the phone had moved by about 3% of the frame width since the baseline photo, so no baseline"
+  },
+  "IMG_7481.jpg": {
+   "red": 1,
+   "green": 1,
+   "people": 3,
+   "test": "3 sitting, a card at the chest or stomach",
+   "situation": "green sideways at the chest, red upright at the chest",
+   "below_shoulders": {
+    "green": 1,
+    "red": 1
+   },
+   "not_counted": "the left person has a card lying in the lap, white back up"
+  },
+  "IMG_7482.jpg": {
+   "red": 1,
+   "yellow": 1,
+   "green": 1,
+   "people": 3,
+   "test": "3 sitting, cards over the face or higher",
+   "situation": "yellow, green, red: all upright over the face"
+  },
+  "IMG_7483.jpg": {
+   "red": 1,
+   "yellow": 1,
+   "green": 1,
+   "people": 3,
+   "test": "3 sitting, a card at the chest or stomach",
+   "situation": "yellow turned away over the face, green turned away beside the face, red sideways at the chest",
+   "below_shoulders": {
+    "red": 1
+   }
+  },
+  "IMG_7484.jpg": {
+   "red": 1,
+   "yellow": 1,
+   "green": 1,
+   "people": 3,
+   "test": "3 sitting, a card at the chest or stomach",
+   "situation": "yellow sideways above the head, green upright at the chest, red sideways at the chest",
+   "below_shoulders": {
+    "green": 1,
+    "red": 1
+   }
+  },
+  "IMG_7485.jpg": {
+   "red": 1,
+   "yellow": 1,
+   "green": 1,
+   "people": 3,
+   "test": "3 sitting, a card at the chest or stomach",
+   "situation": "yellow sideways above the head, green sideways at the stomach, red turned away beside the face",
+   "below_shoulders": {
+    "green": 1
+   }
+  },
+  "IMG_7486.jpg": {
+   "red": 1,
+   "yellow": 1,
+   "people": 3,
+   "test": "3 sitting, cards over the face or higher",
+   "situation": "yellow sideways over the face, red upright over the face; the middle person shows no card"
+  },
+  "IMG_7487.jpg": {
+   "yellow": 1,
+   "green": 1,
+   "people": 3,
+   "test": "3 sitting, a card turned away",
+   "situation": "yellow sideways over the face, green turned away over the face"
+  },
+  "IMG_7488.jpg": {
+   "red": 1,
+   "yellow": 1,
+   "green": 1,
+   "people": 3,
+   "test": "3 sitting, a card turned away",
+   "situation": "yellow sideways over the face, green upright over the face, red turned away beside the face"
+  },
+  "IMG_7489.jpg": {
+   "red": 1,
+   "yellow": 1,
+   "green": 1,
+   "people": 3,
+   "test": "3 sitting, a card at the chest or stomach",
+   "situation": "yellow sideways at the stomach just above the lap, green and red sideways over the face",
+   "below_shoulders": {
+    "yellow": 1
+   }
+  },
+  "IMG_7490.jpg": {
+   "yellow": 1,
+   "green": 1,
+   "people": 3,
+   "test": "3 sitting, a card at the chest or stomach",
+   "situation": "yellow sideways at the stomach, green sideways at the chest",
+   "below_shoulders": {
+    "yellow": 1,
+    "green": 1
+   },
+   "not_counted": "the right person holds a card down at the knee, white back to the camera"
+  },
+  "IMG_7491.jpg": {
+   "yellow": 1,
+   "people": 3,
+   "test": "3 sitting, a card turned away",
+   "situation": "yellow turned away above the head; two people show no card",
+   "not_counted": "the right person holds a card down at the knee, white back to the camera"
+  },
+  "IMG_7492.jpg": {
+   "yellow": 1,
+   "green": 1,
+   "people": 3,
+   "test": "3 sitting, a card at the chest or stomach",
+   "situation": "yellow sideways at the stomach, green sideways at the chest",
+   "below_shoulders": {
+    "yellow": 1,
+    "green": 1
+   }
+  },
+  "IMG_7493.jpg": {
+   "yellow": 1,
+   "green": 1,
+   "people": 3,
+   "test": "3 sitting, a card at the chest or stomach",
+   "situation": "yellow upright above the head, green upright at the chest",
+   "below_shoulders": {
+    "green": 1
+   }
+  },
+  "IMG_7494.jpg": {
+   "green": 1,
+   "people": 3,
+   "test": "3 sitting, a card turned away",
+   "situation": "green turned away beside the face; two people show no card"
+  },
+  "IMG_7495.jpg": {
+   "yellow": 1,
+   "green": 1,
+   "people": 3,
+   "test": "3 sitting, a card at the chest or stomach",
+   "situation": "yellow upright at the stomach, green sideways over the face",
+   "below_shoulders": {
+    "yellow": 1
+   }
+  },
+  "IMG_7496.jpg": {
+   "yellow": 1,
+   "people": 3,
+   "test": "3 sitting, cards over the face or higher",
+   "situation": "yellow sideways above the head; a green card moving low over the lap",
+   "not_counted": "the middle person has a green card low over the lap, tilted and blurred (first marked unclear; the team lead: a card on the lap is not raised, it does not count)"
+  },
+  "IMG_7497.jpg": {
+   "yellow": 1,
+   "people": 3,
+   "test": "3 sitting, cards over the face or higher",
+   "situation": "yellow upright over the face; two people show no card"
+  },
+  "IMG_7498.jpg": {
+   "red": 1,
+   "yellow": 1,
+   "people": 3,
+   "test": "3 sitting, a card at the chest or stomach",
+   "situation": "yellow sideways at the stomach, red upright at the chin",
+   "below_shoulders": {
+    "yellow": 1
+   }
+  },
+  "IMG_7499.jpg": {
+   "red": 1,
+   "yellow": 1,
+   "people": 3,
+   "test": "3 sitting, a card at the chest or stomach",
+   "situation": "yellow upright at the chest, red sideways over the face",
+   "below_shoulders": {
+    "yellow": 1
+   }
+  },
+  "IMG_7500.jpg": {
+   "red": 1,
+   "people": 3,
+   "test": "3 sitting, a card turned away",
+   "situation": "red turned away beside the face; two people show no card"
+  },
+  "IMG_7501.jpg": {
+   "red": 1,
+   "yellow": 1,
+   "people": 3,
+   "test": "3 sitting, cards over the face or higher",
+   "situation": "yellow sideways above the head, red upright over the face (turned a little)"
+  },
+  "IMG_7502.jpg": {
+   "red": 1,
+   "yellow": 1,
+   "people": 3,
+   "test": "3 sitting, a card at the chest or stomach",
+   "situation": "yellow sideways at the stomach, red sideways at the chest",
+   "below_shoulders": {
+    "yellow": 1,
+    "red": 1
+   }
+  },
+  "IMG_7503.jpg": {
+   "red": 1,
+   "yellow": 1,
+   "people": 3,
+   "test": "3 sitting, a card at the chest or stomach",
+   "situation": "yellow upright at the stomach, red upright over the face",
+   "below_shoulders": {
+    "yellow": 1
+   }
+  }
+ }
+}

@@ -1,0 +1,99 @@
+{
+ "what": "after_replug_s of several stored rehearsal files together (tools/rehearsal_log.py --median-of with --out)",
+ "rule": "mean of the two middle values when the number of pulls is even",
+ "measured_from": "rehearsal_log first seeing the station say restarting after a pull (the station saw the stick back on USB)",
+ "files": [
+  {
+   "file": "rehearsal_unplug_ux310uq_v8_idle_pull.json",
+   "note": "step 3: 3 hand pulls while idle (cues: work/pull_coach.py)",
+   "after_replug_s": [
+    13.5,
+    7.1,
+    8.6
+   ],
+   "all_models_after_replug_s": [
+    16.1,
+    10.2,
+    11.8
+   ],
+   "contradictions": 0,
+   "gave_up_seen": false
+  },
+  {
+   "file": "rehearsal_unplug_ux310uq_v8_turns.json",
+   "note": "step 5 (second run; the first had extra pulls from a repeated tone): hand pulls during replies and card counts (hailo_server_c.py); a tone says when to pull and plug",
+   "after_replug_s": [
+    11.5,
+    13.9,
+    15.3
+   ],
+   "all_models_after_replug_s": [
+    16.1,
+    19.2,
+    18.5
+   ],
+   "contradictions": 0,
+   "gave_up_seen": false
+  },
+  {
+   "file": "rehearsal_unplug_ux310uq_v8_stage.json",
+   "note": "step 6: stage screen, one pull during a card count, one during a reply",
+   "after_replug_s": [
+    8.8,
+    10.0,
+    10.1
+   ],
+   "all_models_after_replug_s": [
+    12.2,
+    13.5,
+    13.3
+   ],
+   "contradictions": 0,
+   "gave_up_seen": false
+  },
+  {
+   "file": "rehearsal_unplug_ux310uq_v9_quick_replug.json",
+   "note": "step 9: pull and plug back within 3 s, 5 times",
+   "after_replug_s": [
+    8.8,
+    8.3,
+    8.3,
+    7.7,
+    7.7
+   ],
+   "all_models_after_replug_s": [
+    11.1,
+    11.4,
+    11.5,
+    11.2,
+    11.1
+   ],
+   "contradictions": 0,
+   "gave_up_seen": false
+  },
+  {
+   "file": "rehearsal_unplug_ux310uq_v8_idle_pull_t3.json",
+   "note": "section 41 t3 (filmed, made up after section 39): 3 hand pulls while idle, 20 s out",
+   "after_replug_s": [
+    7.8,
+    7.7,
+    8.4
+   ],
+   "all_models_after_replug_s": [
+    10.9,
+    10.9,
+    11.9
+   ],
+   "contradictions": 0,
+   "gave_up_seen": false
+  }
+ ],
+ "n": 17,
+ "after_replug_s_median": 8.6,
+ "after_replug_s_min": 7.1,
+ "after_replug_s_max": 15.3,
+ "all_models_after_replug_s_median": 11.8,
+ "all_models_after_replug_s_max": 19.2,
+ "contradictions": 0,
+ "gave_up_seen": false
+}

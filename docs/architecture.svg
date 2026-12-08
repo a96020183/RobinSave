@@ -1,48 +1,63 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 560" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 650" font-family="Bahnschrift, Segoe UI, Helvetica, Arial, sans-serif" role="img" aria-label="RobinSave architecture, split C: the host laptop hears the turn with Paraformer and labels it with Qwen2.5 and authored guards; the ASUS UGen300, in a child process, finds people and the raised cards with two YOLOX-Tiny detectors, hears the same audio a second time with our Taiwanese Whisper-Base (encoder HEF on the chip, decoder on the host CPU; its label is shown on the HUD only), and runs Dolphin-base as the fallback ear, whose text reaches the transcript only when Paraformer's is empty or labelled OTHER. Paraformer's text goes to the participant's confirmation and from there to the guards and the classifier">
   <defs>
-    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#E0783F"/></marker>
-    <marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#5D6F67"/></marker>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#D7261E"/></marker>
+    <marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#50555B"/></marker>
   </defs>
-  <rect width="1200" height="560" fill="#F6F4EC"/>
-  <text x="40" y="44" font-size="22" font-weight="700" fill="#14302A">RobinSave architecture · generative understanding, authored speech</text>
-  <rect x="40" y="70" width="700" height="450" rx="18" fill="#FFFFFF" stroke="#D8DDD2"/>
-  <text x="64" y="102" font-size="14" font-weight="700" fill="#1F5A4A" letter-spacing="1">HOST · the venue's existing PC (browser station)</text>
+  <rect width="1200" height="650" fill="#FFFFFF"/>
+  <text x="40" y="44" font-size="22" font-weight="700" fill="#16181B">RobinSave · the host hears and labels; the UGen300 watches the room and listens a second time</text>
+
+  <rect x="40" y="70" width="700" height="550" rx="18" fill="#FFFFFF" stroke="#D9DCE0"/>
+  <text x="64" y="102" font-size="14" font-weight="700" fill="#16181B" letter-spacing="1">HOST · ASUS UX310UQ laptop (Intel i7-7500U) · station on the venue TV</text>
   <g font-size="15">
-    <rect x="64" y="124" width="300" height="70" rx="12" fill="#F6F4EC" stroke="#D8DDD2"/>
-    <text x="82" y="154" font-weight="700" fill="#14302A">Consent · Stop / clear · Tally</text><text x="82" y="178" fill="#5D6F67" font-size="13">host-only controls; anonymous counts</text>
-    <rect x="64" y="224" width="300" height="70" rx="12" fill="#F6F4EC" stroke="#D8DDD2"/>
-    <text x="82" y="254" font-weight="700" fill="#14302A">7 Voice playback · debrief</text><text x="82" y="278" fill="#5D6F67" font-size="13">X-ray, rewind, call-back, 3 moves</text>
-    <rect x="64" y="324" width="300" height="70" rx="12" fill="#E3EEE6" stroke="#C9DCCD"/>
-    <text x="82" y="354" font-weight="700" fill="#14302A">6 Scenario graph</text><text x="82" y="378" fill="#5D6F67" font-size="13">54 reviewed lines · 5 calls · 3 levels</text>
-    <rect x="400" y="124" width="316" height="70" rx="12" fill="#F6F4EC" stroke="#D8DDD2"/>
-    <text x="418" y="154" font-weight="700" fill="#14302A">1 Microphone</text><text x="418" y="178" fill="#5D6F67" font-size="13">push-to-talk, max 15 s, in memory</text>
-    <rect x="400" y="224" width="316" height="70" rx="12" fill="#F6F4EC" stroke="#D8DDD2"/>
-    <text x="418" y="254" font-weight="700" fill="#14302A">3 Participant confirms text</text><text x="418" y="278" fill="#5D6F67" font-size="13">editable transcript, identifiers blocked</text>
-    <rect x="400" y="324" width="316" height="70" rx="12" fill="#E3EEE6" stroke="#C9DCCD"/>
-    <text x="418" y="354" font-weight="700" fill="#14302A">5 Guards + self-check</text><text x="418" y="378" fill="#5D6F67" font-size="13">authored rules; a YES is needed to rewind</text>
+    <rect x="64" y="124" width="300" height="70" rx="12" fill="#FFFFFF" stroke="#D9DCE0"/>
+    <text x="82" y="154" font-weight="700" fill="#16181B">Consent · Stop / clear · Tally</text><text x="82" y="178" fill="#50555B" font-size="13">counts only: no text, audio or images</text>
+    <rect x="64" y="224" width="300" height="70" rx="12" fill="#FFFFFF" stroke="#D9DCE0"/>
+    <text x="82" y="254" font-weight="700" fill="#16181B">7 Voice playback · debrief</text><text x="82" y="278" fill="#50555B" font-size="13">X-ray, rewind, call-back, 3 moves</text>
+    <rect x="64" y="324" width="300" height="70" rx="12" fill="#F2F3F5" stroke="#D9DCE0"/>
+    <text x="82" y="354" font-weight="700" fill="#16181B">6 Scenario graph</text><text x="82" y="378" fill="#50555B" font-size="13">284 authored lines · 7 calls · 3 levels</text>
+    <rect x="64" y="424" width="300" height="70" rx="12" fill="#F2F3F5" stroke="#D9DCE0"/>
+    <text x="82" y="454" font-weight="700" fill="#16181B">10 Card counter → room vote</text><text x="82" y="478" fill="#50555B" font-size="13">cards held up, above mid-body; a person confirms</text>
+    <rect x="400" y="124" width="316" height="70" rx="12" fill="#FFFFFF" stroke="#D9DCE0"/>
+    <text x="418" y="154" font-weight="700" fill="#16181B">1 Handset microphone</text><text x="418" y="178" fill="#50555B" font-size="13">push-to-talk · Paraformer-zh hears the turn</text>
+    <rect x="400" y="224" width="316" height="70" rx="12" fill="#FFFFFF" stroke="#D9DCE0"/>
+    <text x="418" y="254" font-weight="700" fill="#16181B">3 Participant confirms text</text><text x="418" y="278" fill="#50555B" font-size="13">editable transcript, identifiers blocked</text>
+    <rect x="400" y="324" width="316" height="70" rx="12" fill="#F2F3F5" stroke="#D9DCE0"/>
+    <text x="418" y="354" font-weight="700" fill="#16181B">5 Guards + Qwen2.5-1.5B (llama.cpp)</text><text x="418" y="378" fill="#50555B" font-size="13">money moment: a rule, a card or a person decides</text>
+    <rect x="400" y="424" width="316" height="70" rx="12" fill="#FFFFFF" stroke="#D9DCE0"/>
+    <text x="418" y="454" font-weight="700" fill="#16181B">8 Webcam on the TV</text><text x="418" y="478" fill="#50555B" font-size="13">open during a vote; frames stay in memory</text>
   </g>
-  <text x="64" y="440" font-size="14" fill="#1F5A4A" font-weight="700">The model never writes a word the caller says.</text>
-  <text x="64" y="464" font-size="13" fill="#5D6F67">It returns 1 of 7 intent labels; guards and the reviewed graph decide the next line.</text>
-  <text x="64" y="488" font-size="13" fill="#5D6F67">Stage I runs the same pipeline on CPU (faster-whisper INT8 + llama.cpp Q4_K_M).</text>
-  <rect x="780" y="70" width="380" height="450" rx="18" fill="#10211D"/>
-  <text x="804" y="102" font-size="14" font-weight="700" fill="#F6C39D" letter-spacing="1">ASUS UGen300 · Hailo-10H · USB-C</text>
-  <text x="804" y="126" font-size="13" fill="#9FB8AE">one shared VDevice · 8 GB on-device memory</text>
-  <rect x="804" y="150" width="332" height="96" rx="14" fill="#24463E" stroke="#3A6B5E"/>
-  <text x="826" y="186" font-size="19" font-weight="700" fill="#FFFFFF">2 Whisper-Base</text>
-  <text x="826" y="214" font-size="13" fill="#C9DCD3">genai.Speech2Text · zh / en · 10 s windows</text>
-  <rect x="804" y="290" width="332" height="96" rx="14" fill="#24463E" stroke="#3A6B5E"/>
-  <text x="826" y="326" font-size="19" font-weight="700" fill="#FFFFFF">4 Qwen2.5-1.5B-Instruct</text>
-  <text x="826" y="354" font-size="13" fill="#C9DCD3">genai.LLM · few-shot labeller + YES/NO check</text>
-  <text x="804" y="430" font-size="13" fill="#9FB8AE">Stage II target. Adapter: backends/hailo.py</text>
-  <text x="804" y="452" font-size="13" fill="#9FB8AE">(contract-tested; not yet run on hardware)</text>
-  <g stroke="#E0783F" stroke-width="2.5" fill="none">
-    <path d="M716 159 C 760 159, 760 190, 804 190" marker-end="url(#arr)"/>
-    <path d="M804 215 C 760 215, 760 259, 716 259" marker-end="url(#arr)"/>
-    <path d="M716 270 C 760 270, 760 330, 804 330" marker-end="url(#arr)"/>
-    <path d="M804 360 C 770 360, 750 359, 716 359" marker-end="url(#arr)"/>
-  </g>
-  <g stroke="#5D6F67" stroke-width="2" fill="none">
-    <path d="M400 359 L 364 359" marker-end="url(#arrg)"/>
-    <path d="M214 324 L 214 296" marker-end="url(#arrg)"/>
-  </g>
+  <path d="M558 194V216" stroke="#50555B" stroke-width="2" fill="none" marker-end="url(#arrg)"/>
+  <path d="M558 294V316" stroke="#50555B" stroke-width="2" fill="none" marker-end="url(#arrg)"/>
+  <path d="M400 359H372" stroke="#50555B" stroke-width="2" fill="none" marker-end="url(#arrg)"/>
+  <path d="M214 324V302" stroke="#50555B" stroke-width="2" fill="none" marker-end="url(#arrg)"/>
+  <path d="M214 424V402" stroke="#50555B" stroke-width="2" fill="none" marker-end="url(#arrg)"/>
+  <text x="64" y="556" font-size="14" fill="#16181B" font-weight="700">The model never writes a word the caller says.</text>
+  <text x="64" y="580" font-size="13" fill="#50555B">It returns 1 of 7 intent labels; guards and the reviewed graph decide the next line.</text>
+  <text x="64" y="602" font-size="13" fill="#50555B">No stick: the CPU runs it all. 17 pulls by hand (12-06): back on the chip a median 8.6 s after the laptop saw the stick.</text>
+
+  <rect x="780" y="70" width="380" height="550" rx="18" fill="#16181B"/>
+  <text x="804" y="102" font-size="14" font-weight="700" fill="#F5B700" letter-spacing="1">ASUS UGen300 · Hailo-10H · USB-C</text>
+  <text x="804" y="126" font-size="13" fill="#A3A8AF">child process · watchdog · the CPU spare takes any turn</text>
+  <rect x="804" y="142" width="332" height="132" rx="14" fill="#2B2F35" stroke="#3A3F45"/>
+  <text x="824" y="174" font-size="18" font-weight="700" fill="#FFFFFF">2 Second ear · fallback ear</text>
+  <text x="824" y="198" font-size="13" fill="#C6CACF">Second ear: our Taiwanese Whisper encoder;</text>
+  <text x="824" y="216" font-size="13" fill="#C6CACF">its decoder runs on the host CPU; HUD only</text>
+  <text x="824" y="240" font-size="13" fill="#C6CACF">Fallback ear: Dolphin-base; its text goes to 3</text>
+  <text x="824" y="258" font-size="13" fill="#C6CACF">when Paraformer's is empty or labelled OTHER</text>
+  <rect x="804" y="290" width="332" height="84" rx="14" fill="#2B2F35" stroke="#3A3F45"/>
+  <text x="824" y="322" font-size="18" font-weight="700" fill="#FFFFFF">4 Health checks</text>
+  <text x="824" y="350" font-size="13" fill="#C6CACF">temperature every 10 s · known-answer test · 75 °C</text>
+  <rect x="804" y="390" width="332" height="84" rx="14" fill="#2B2F35" stroke="#3A3F45"/>
+  <text x="824" y="422" font-size="18" font-weight="700" fill="#FFFFFF">9 YOLOX-Tiny · people + cards</text>
+  <text x="824" y="450" font-size="13" fill="#C6CACF">people; our card detector (default) · every 1.5 s</text>
+  <text x="804" y="512" font-size="13" fill="#A3A8AF">Measured on this notebook at 1.5 A:</text>
+  <text x="804" y="533" font-size="13" fill="#A3A8AF">3 h (12-04, synthetic replies): 981 turns, 0 over 4 s</text>
+  <text x="804" y="553" font-size="13" fill="#A3A8AF">8 h (12-03): 1,687 turns, 0 over 4 s</text>
+  <text x="804" y="574" font-size="13" fill="#F5B700">The classifier stays on the CPU: 72/100 there,</text>
+  <text x="804" y="595" font-size="13" fill="#F5B700">59/100 as a HEF on an unseen test set.</text>
+
+  <path d="M716 159C760 159 760 170 800 170" stroke="#D7261E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+  <path d="M804 236C764 236 764 259 720 259" stroke="#D7261E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+  <path d="M716 459C760 459 760 418 800 418" stroke="#D7261E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+  <path d="M804 446C770 446 770 516 720 516H214V500" stroke="#D7261E" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
 </svg>

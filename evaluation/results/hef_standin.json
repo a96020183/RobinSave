@@ -1,0 +1,40 @@
+{
+  "what": "Hailo compiles Qwen2.5-1.5B-Instruct to A8W4 (4-bit weights). llama.cpp's Q4_0 GGUF (4-bit) is the closest CPU stand-in. Paired run on all held-out replies with the Hailo-path decoding settings.",
+  "replies": 248,
+  "settings": "free decoding + strict parser, temperature 0.1, seed 17, max 6 tokens (+ YES/NO max 3), authored guards",
+  "models": {
+    "Q4_K_M (Stage I)": {
+      "correct": 225,
+      "accuracy": 0.9073,
+      "money_moments": "34/39",
+      "false_rewinds": 1
+    },
+    "Q4_0 (A8W4 stand-in)": {
+      "correct": 217,
+      "accuracy": 0.875,
+      "money_moments": "36/39",
+      "false_rewinds": 4
+    }
+  },
+  "discordant": {
+    "only_q4_k_m_right": 14,
+    "only_q4_0_right": 6
+  },
+  "mcnemar_exact_p": 0.1153,
+  "per_set": {
+    "holdout1": {
+      "Q4_K_M (Stage I)": "103/110",
+      "Q4_0 (A8W4 stand-in)": "99/110"
+    },
+    "holdout2": {
+      "Q4_K_M (Stage I)": "72/78",
+      "Q4_0 (A8W4 stand-in)": "73/78"
+    },
+    "holdout3": {
+      "Q4_K_M (Stage I)": "50/60",
+      "Q4_0 (A8W4 stand-in)": "45/60"
+    }
+  },
+  "date": "2026-10-21",
+  "note": "Q4_0 approximates, but is not, Hailo's A8W4 group-wise HEF: llama.cpp quantises activations to 8 bits on the fly per block, while the HEF's 8-bit activations are calibrated statically, which may cost more. Stage II repeats this on the UGen300."
+}

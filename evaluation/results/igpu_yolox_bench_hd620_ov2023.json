@@ -1,0 +1,29 @@
+{
+ "image": "group_tv_room_count.jpg",
+ "n": 100,
+ "openvino": "2023.3.0-13775-ceeafaf64f3-releases/2023/3",
+ "intel_gpu_driver": "27.20.100.8682",
+ "note": "OpenVINO 2023.3 in a separate venv (work/venv-ov-old); same ONNX, same bench() as igpu_yolox_bench.py. OpenVINO 2026.4 fails on this driver (see igpu_yolox_bench.json).",
+ "engines": {
+  "OpenVINO 2023.3 CPU": {
+   "detect_ms_median": 59.2,
+   "detect_ms_p95": 64.3,
+   "detect_fps": 16.55,
+   "machine_cpu_pct_back_to_back": 51.2,
+   "full_count_ms_median": 207,
+   "machine_cpu_pct_at_page_pace": 15.0,
+   "people_found": 0,
+   "engine": "YOLOX-Tiny (OpenVINO CPU: Intel(R) Core(TM) i7-7500U CPU @ 2.70GHz)"
+  },
+  "OpenVINO 2023.3 GPU (HD 620)": {
+   "detect_ms_median": 27.3,
+   "detect_ms_p95": 28.9,
+   "detect_fps": 36.57,
+   "machine_cpu_pct_back_to_back": 35.5,
+   "full_count_ms_median": 108,
+   "machine_cpu_pct_at_page_pace": 9.3,
+   "people_found": 0,
+   "engine": "YOLOX-Tiny (OpenVINO GPU: Intel(R) HD Graphics 620 (iGPU))"
+  }
+ }
+}

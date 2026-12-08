@@ -117,6 +117,14 @@
       "passed": true
     },
     {
+      "name": "Room camera counts live while a vote is open; the volunteer still presses the majority card",
+      "passed": true
+    },
+    {
+      "name": "Camera count: numbers sit on the cards, the majority is ringed, the host presses it; money-moment votes reach the sponsor report; the console records camera vs real counts",
+      "passed": true
+    },
+    {
       "name": "Seven calls; the code-request call runs end to end: refuse, hang up, call the card number",
       "passed": true
     },
@@ -142,8 +150,13 @@
     "loading": false,
     "load_error": null,
     "stt_compare": false,
-    "threads": 4
+    "stt_compare_paraformer": false,
+    "room": true,
+    "room_detector": "YOLOX-Tiny (CPU, onnxruntime)",
+    "room_lock": null,
+    "room_error": null,
+    "threads": 6
   },
-  "date": "2026-10-09",
+  "date": "2026-10-23",
   "kind": "automated functional acceptance (Playwright); not a participant study"
 }

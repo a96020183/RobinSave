@@ -1,0 +1,1562 @@
+﻿{
+    "what":  "whole notebook power from the Windows battery discharge rate (mW), every 5 s during each station arm, charger unplugged",
+    "screen":  "as it was",
+    "arms":  {
+                 "chip-tw":  {
+                                 "n":  130,
+                                 "median_w":  6.82,
+                                 "mean_w":  8.76,
+                                 "max_w":  26.3
+                             },
+                 "cpu-tw":  {
+                                "n":  127,
+                                "median_w":  19.6,
+                                "mean_w":  16.98,
+                                "max_w":  23.89
+                            }
+             },
+    "raw":  [
+                {
+                    "value":  "chip-tw,1796416755,9108,50524,95,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "f8e22878-f241-4161-a816-32884372c3b8",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "chip-tw,1796416760,9108,50524,95,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "f8e22878-f241-4161-a816-32884372c3b8",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "chip-tw,1796416765,16940,50502,95,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "f8e22878-f241-4161-a816-32884372c3b8",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "chip-tw,1796416770,14865,50479,95,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "f8e22878-f241-4161-a816-32884372c3b8",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "chip-tw,1796416775,6988,50456,95,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "f8e22878-f241-4161-a816-32884372c3b8",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "chip-tw,1796416780,18376,50433,95,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "f8e22878-f241-4161-a816-32884372c3b8",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "chip-tw,1796416785,26299,50410,95,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "f8e22878-f241-4161-a816-32884372c3b8",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "chip-tw,1796416791,22777,50376,95,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "f8e22878-f241-4161-a816-32884372c3b8",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "chip-tw,1796416796,18490,50342,95,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "f8e22878-f241-4161-a816-32884372c3b8",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "chip-tw,1796416801,24578,50308,95,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "f8e22878-f241-4161-a816-32884372c3b8",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "chip-tw,1796416806,22093,50262,95,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "f8e22878-f241-4161-a816-32884372c3b8",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "chip-tw,1796416811,22093,50262,95,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "f8e22878-f241-4161-a816-32884372c3b8",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "chip-tw,1796416816,10647,50239,95,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "f8e22878-f241-4161-a816-32884372c3b8",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "chip-tw,1796416821,7968,50228,95,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "f8e22878-f241-4161-a816-32884372c3b8",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "chip-tw,1796416826,6954,50217,95,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "f8e22878-f241-4161-a816-32884372c3b8",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "chip-tw,1796416831,6577,50205,95,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "f8e22878-f241-4161-a816-32884372c3b8",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "chip-tw,1796416836,8196,50194,95,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "f8e22878-f241-4161-a816-32884372c3b8",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "chip-tw,1796416841,8880,50182,95,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "f8e22878-f241-4161-a816-32884372c3b8",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "chip-tw,1796416846,6623,50171,95,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "f8e22878-f241-4161-a816-32884372c3b8",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "chip-tw,1796416851,6999,50160,95,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "f8e22878-f241-4161-a816-32884372c3b8",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "chip-tw,1796416856,7740,50148,95,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "f8e22878-f241-4161-a816-32884372c3b8",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "chip-tw,1796416861,7911,50137,95,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "f8e22878-f241-4161-a816-32884372c3b8",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "chip-tw,1796416866,7786,50125,95,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "f8e22878-f241-4161-a816-32884372c3b8",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "chip-tw,1796416871,7581,50114,95,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "f8e22878-f241-4161-a816-32884372c3b8",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "chip-tw,1796416876,21637,50103,95,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "f8e22878-f241-4161-a816-32884372c3b8",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "chip-tw,1796416881,6634,50080,95,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "f8e22878-f241-4161-a816-32884372c3b8",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "chip-tw,1796416886,7125,50080,95,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "f8e22878-f241-4161-a816-32884372c3b8",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "chip-tw,1796416891,7421,50068,95,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "f8e22878-f241-4161-a816-32884372c3b8",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "chip-tw,1796416896,21990,50046,95,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "f8e22878-f241-4161-a816-32884372c3b8",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "chip-tw,1796416901,6669,50034,95,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "f8e22878-f241-4161-a816-32884372c3b8",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "chip-tw,1796416906,7364,50023,95,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "f8e22878-f241-4161-a816-32884372c3b8",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "chip-tw,1796416911,7558,50011,94,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "f8e22878-f241-4161-a816-32884372c3b8",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "chip-tw,1796416916,7581,50000,94,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "f8e22878-f241-4161-a816-32884372c3b8",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "chip-tw,1796416921,7250,49989,94,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "f8e22878-f241-4161-a816-32884372c3b8",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "chip-tw,1796416927,7113,49977,94,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "f8e22878-f241-4161-a816-32884372c3b8",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "chip-tw,1796416932,7318,49966,94,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "f8e22878-f241-4161-a816-32884372c3b8",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "chip-tw,1796416937,21420,49954,94,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "f8e22878-f241-4161-a816-32884372c3b8",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "chip-tw,1796416942,7410,49932,94,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "f8e22878-f241-4161-a816-32884372c3b8",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "chip-tw,1796416947,7033,49920,94,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "f8e22878-f241-4161-a816-32884372c3b8",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "chip-tw,1796416952,8481,49909,94,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "f8e22878-f241-4161-a816-32884372c3b8",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "chip-tw,1796416957,7512,49897,94,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "f8e22878-f241-4161-a816-32884372c3b8",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "chip-tw,1796416962,6213,49886,94,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "f8e22878-f241-4161-a816-32884372c3b8",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "chip-tw,1796416967,7204,49875,94,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "f8e22878-f241-4161-a816-32884372c3b8",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "chip-tw,1796416972,6999,49863,94,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "f8e22878-f241-4161-a816-32884372c3b8",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "chip-tw,1796416977,7330,49852,94,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "f8e22878-f241-4161-a816-32884372c3b8",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "chip-tw,1796416982,6566,49840,94,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "f8e22878-f241-4161-a816-32884372c3b8",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "chip-tw,1796416987,7444,49829,94,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "f8e22878-f241-4161-a816-32884372c3b8",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "chip-tw,1796416992,5802,49829,94,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "f8e22878-f241-4161-a816-32884372c3b8",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "chip-tw,1796416997,5700,49806,94,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "f8e22878-f241-4161-a816-32884372c3b8",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "chip-tw,1796417002,5836,49795,94,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "f8e22878-f241-4161-a816-32884372c3b8",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "chip-tw,1796417007,5597,49783,94,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "f8e22878-f241-4161-a816-32884372c3b8",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "chip-tw,1796417012,6475,49783,94,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "f8e22878-f241-4161-a816-32884372c3b8",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "chip-tw,1796417017,8709,49761,94,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "f8e22878-f241-4161-a816-32884372c3b8",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "chip-tw,1796417022,8880,49749,94,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "f8e22878-f241-4161-a816-32884372c3b8",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "chip-tw,1796417027,7182,49726,94,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "f8e22878-f241-4161-a816-32884372c3b8",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "chip-tw,1796417032,6224,49726,94,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "f8e22878-f241-4161-a816-32884372c3b8",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "chip-tw,1796417037,6349,49715,94,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "f8e22878-f241-4161-a816-32884372c3b8",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "chip-tw,1796417042,5506,49704,94,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "f8e22878-f241-4161-a816-32884372c3b8",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "chip-tw,1796417047,7957,49692,94,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "f8e22878-f241-4161-a816-32884372c3b8",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "chip-tw,1796417052,6520,49681,94,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "f8e22878-f241-4161-a816-32884372c3b8",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "chip-tw,1796417057,7786,49669,94,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "f8e22878-f241-4161-a816-32884372c3b8",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "chip-tw,1796417062,10681,49658,94,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "f8e22878-f241-4161-a816-32884372c3b8",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "chip-tw,1796417067,6771,49647,94,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "f8e22878-f241-4161-a816-32884372c3b8",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "chip-tw,1796417072,5700,49635,94,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "f8e22878-f241-4161-a816-32884372c3b8",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "chip-tw,1796417077,6304,49612,94,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "f8e22878-f241-4161-a816-32884372c3b8",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "chip-tw,1796417083,6520,49612,94,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "f8e22878-f241-4161-a816-32884372c3b8",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "chip-tw,1796417088,7250,49601,94,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "f8e22878-f241-4161-a816-32884372c3b8",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "chip-tw,1796417093,5688,49590,94,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "f8e22878-f241-4161-a816-32884372c3b8",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "chip-tw,1796417098,7147,49578,94,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "f8e22878-f241-4161-a816-32884372c3b8",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "chip-tw,1796417103,7410,49567,94,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "f8e22878-f241-4161-a816-32884372c3b8",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "chip-tw,1796417108,6532,49555,94,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "f8e22878-f241-4161-a816-32884372c3b8",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "chip-tw,1796417113,16929,49544,94,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "f8e22878-f241-4161-a816-32884372c3b8",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "chip-tw,1796417118,21717,49510,94,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "f8e22878-f241-4161-a816-32884372c3b8",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "chip-tw,1796417123,22480,49487,93,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "f8e22878-f241-4161-a816-32884372c3b8",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "chip-tw,1796417128,9986,49464,93,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "f8e22878-f241-4161-a816-32884372c3b8",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "chip-tw,1796417133,6817,49453,93,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "f8e22878-f241-4161-a816-32884372c3b8",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "chip-tw,1796417138,6395,49441,93,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "f8e22878-f241-4161-a816-32884372c3b8",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "chip-tw,1796417143,6566,49430,93,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "f8e22878-f241-4161-a816-32884372c3b8",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "chip-tw,1796417148,5255,49419,93,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "f8e22878-f241-4161-a816-32884372c3b8",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "chip-tw,1796417153,6760,49407,93,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "f8e22878-f241-4161-a816-32884372c3b8",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "chip-tw,1796417158,5711,49396,93,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "f8e22878-f241-4161-a816-32884372c3b8",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "chip-tw,1796417163,6669,49384,93,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "f8e22878-f241-4161-a816-32884372c3b8",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "chip-tw,1796417168,5586,49373,93,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "f8e22878-f241-4161-a816-32884372c3b8",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "chip-tw,1796417173,6053,49373,93,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "f8e22878-f241-4161-a816-32884372c3b8",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "chip-tw,1796417178,7364,49350,93,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "f8e22878-f241-4161-a816-32884372c3b8",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "chip-tw,1796417183,6532,49339,93,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "f8e22878-f241-4161-a816-32884372c3b8",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "chip-tw,1796417188,5882,49327,93,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "f8e22878-f241-4161-a816-32884372c3b8",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "chip-tw,1796417193,5985,49327,93,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "f8e22878-f241-4161-a816-32884372c3b8",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "chip-tw,1796417198,6646,49305,93,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "f8e22878-f241-4161-a816-32884372c3b8",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "chip-tw,1796417203,6019,49305,93,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "f8e22878-f241-4161-a816-32884372c3b8",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "chip-tw,1796417209,5859,49293,93,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "f8e22878-f241-4161-a816-32884372c3b8",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "chip-tw,1796417214,6600,49282,93,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "f8e22878-f241-4161-a816-32884372c3b8",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "chip-tw,1796417219,6327,49270,93,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "f8e22878-f241-4161-a816-32884372c3b8",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "chip-tw,1796417224,5517,49259,93,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "f8e22878-f241-4161-a816-32884372c3b8",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "chip-tw,1796417229,6691,49259,93,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "f8e22878-f241-4161-a816-32884372c3b8",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "chip-tw,1796417234,6691,49248,93,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "f8e22878-f241-4161-a816-32884372c3b8",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "chip-tw,1796417239,5722,49236,93,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "f8e22878-f241-4161-a816-32884372c3b8",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "chip-tw,1796417244,5677,49225,93,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "f8e22878-f241-4161-a816-32884372c3b8",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "chip-tw,1796417249,5757,49202,93,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "f8e22878-f241-4161-a816-32884372c3b8",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "chip-tw,1796417254,5757,49202,93,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "f8e22878-f241-4161-a816-32884372c3b8",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "chip-tw,1796417259,4913,49191,93,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "f8e22878-f241-4161-a816-32884372c3b8",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "chip-tw,1796417264,6908,49179,93,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "f8e22878-f241-4161-a816-32884372c3b8",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "chip-tw,1796417269,6384,49179,93,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "f8e22878-f241-4161-a816-32884372c3b8",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "chip-tw,1796417274,5437,49168,93,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "f8e22878-f241-4161-a816-32884372c3b8",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "chip-tw,1796417279,20520,49145,93,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "f8e22878-f241-4161-a816-32884372c3b8",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "chip-tw,1796417284,6007,49134,93,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "f8e22878-f241-4161-a816-32884372c3b8",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "chip-tw,1796417289,6555,49122,93,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "f8e22878-f241-4161-a816-32884372c3b8",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "chip-tw,1796417294,5358,49122,93,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "f8e22878-f241-4161-a816-32884372c3b8",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "chip-tw,1796417299,5198,49099,93,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "f8e22878-f241-4161-a816-32884372c3b8",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "chip-tw,1796417304,5551,49088,93,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "f8e22878-f241-4161-a816-32884372c3b8",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "chip-tw,1796417310,6235,49077,93,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "f8e22878-f241-4161-a816-32884372c3b8",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "chip-tw,1796417315,11628,49065,93,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "f8e22878-f241-4161-a816-32884372c3b8",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "chip-tw,1796417320,7911,49042,93,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "f8e22878-f241-4161-a816-32884372c3b8",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "chip-tw,1796417325,6429,49031,93,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "f8e22878-f241-4161-a816-32884372c3b8",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "chip-tw,1796417330,7740,49020,93,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "f8e22878-f241-4161-a816-32884372c3b8",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "chip-tw,1796417335,15777,49008,93,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "f8e22878-f241-4161-a816-32884372c3b8",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "chip-tw,1796417340,6520,48985,93,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "f8e22878-f241-4161-a816-32884372c3b8",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "chip-tw,1796417345,6418,48985,93,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "f8e22878-f241-4161-a816-32884372c3b8",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "chip-tw,1796417350,7387,48974,93,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "f8e22878-f241-4161-a816-32884372c3b8",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "chip-tw,1796417355,6509,48963,92,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "f8e22878-f241-4161-a816-32884372c3b8",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "chip-tw,1796417360,5665,48940,92,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "f8e22878-f241-4161-a816-32884372c3b8",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "chip-tw,1796417365,6042,48940,92,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "f8e22878-f241-4161-a816-32884372c3b8",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "chip-tw,1796417370,5973,48928,92,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "f8e22878-f241-4161-a816-32884372c3b8",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "chip-tw,1796417375,21101,48917,92,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "f8e22878-f241-4161-a816-32884372c3b8",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "chip-tw,1796417380,7558,48894,92,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "f8e22878-f241-4161-a816-32884372c3b8",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "chip-tw,1796417386,6520,48894,92,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "f8e22878-f241-4161-a816-32884372c3b8",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "chip-tw,1796417391,6429,48883,92,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "f8e22878-f241-4161-a816-32884372c3b8",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "chip-tw,1796417396,6760,48871,92,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "f8e22878-f241-4161-a816-32884372c3b8",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "chip-tw,1796417401,6862,48860,92,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "f8e22878-f241-4161-a816-32884372c3b8",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "chip-tw,1796417406,5358,48849,92,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "f8e22878-f241-4161-a816-32884372c3b8",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "cpu-tw,1796417412,4879,48826,92,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "b2cd0884-b9f9-4144-bbfa-f358ba59cbfb",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "cpu-tw,1796417417,4879,48826,92,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "b2cd0884-b9f9-4144-bbfa-f358ba59cbfb",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "cpu-tw,1796417422,13885,48814,92,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "b2cd0884-b9f9-4144-bbfa-f358ba59cbfb",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "cpu-tw,1796417427,19471,48792,92,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "b2cd0884-b9f9-4144-bbfa-f358ba59cbfb",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "cpu-tw,1796417432,19653,48757,92,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "b2cd0884-b9f9-4144-bbfa-f358ba59cbfb",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "cpu-tw,1796417437,19619,48735,92,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "b2cd0884-b9f9-4144-bbfa-f358ba59cbfb",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "cpu-tw,1796417442,17316,48700,92,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "b2cd0884-b9f9-4144-bbfa-f358ba59cbfb",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "cpu-tw,1796417447,17989,48678,92,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "b2cd0884-b9f9-4144-bbfa-f358ba59cbfb",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "cpu-tw,1796417452,8607,48655,92,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "b2cd0884-b9f9-4144-bbfa-f358ba59cbfb",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "cpu-tw,1796417457,20314,48632,92,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "b2cd0884-b9f9-4144-bbfa-f358ba59cbfb",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "cpu-tw,1796417463,14500,48609,92,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "b2cd0884-b9f9-4144-bbfa-f358ba59cbfb",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "cpu-tw,1796417468,12072,48586,92,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "b2cd0884-b9f9-4144-bbfa-f358ba59cbfb",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "cpu-tw,1796417473,20337,48564,92,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "b2cd0884-b9f9-4144-bbfa-f358ba59cbfb",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "cpu-tw,1796417478,15333,48541,92,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "b2cd0884-b9f9-4144-bbfa-f358ba59cbfb",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "cpu-tw,1796417483,20314,48518,92,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "b2cd0884-b9f9-4144-bbfa-f358ba59cbfb",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "cpu-tw,1796417488,20178,48495,92,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "b2cd0884-b9f9-4144-bbfa-f358ba59cbfb",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "cpu-tw,1796417493,18912,48472,92,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "b2cd0884-b9f9-4144-bbfa-f358ba59cbfb",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "cpu-tw,1796417498,23871,48450,92,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "b2cd0884-b9f9-4144-bbfa-f358ba59cbfb",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "cpu-tw,1796417503,12825,48427,91,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "b2cd0884-b9f9-4144-bbfa-f358ba59cbfb",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "cpu-tw,1796417508,15127,48393,91,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "b2cd0884-b9f9-4144-bbfa-f358ba59cbfb",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "cpu-tw,1796417513,20314,48370,91,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "b2cd0884-b9f9-4144-bbfa-f358ba59cbfb",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "cpu-tw,1796417518,20725,48347,91,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "b2cd0884-b9f9-4144-bbfa-f358ba59cbfb",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "cpu-tw,1796417523,18639,48324,91,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "b2cd0884-b9f9-4144-bbfa-f358ba59cbfb",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "cpu-tw,1796417528,20280,48301,91,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "b2cd0884-b9f9-4144-bbfa-f358ba59cbfb",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "cpu-tw,1796417533,16324,48279,91,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "b2cd0884-b9f9-4144-bbfa-f358ba59cbfb",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "cpu-tw,1796417538,20656,48256,91,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "b2cd0884-b9f9-4144-bbfa-f358ba59cbfb",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "cpu-tw,1796417543,20520,48233,91,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "b2cd0884-b9f9-4144-bbfa-f358ba59cbfb",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "cpu-tw,1796417548,13873,48210,91,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "b2cd0884-b9f9-4144-bbfa-f358ba59cbfb",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "cpu-tw,1796417553,20406,48176,91,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "b2cd0884-b9f9-4144-bbfa-f358ba59cbfb",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "cpu-tw,1796417558,12996,48153,91,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "b2cd0884-b9f9-4144-bbfa-f358ba59cbfb",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "cpu-tw,1796417563,17590,48130,91,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "b2cd0884-b9f9-4144-bbfa-f358ba59cbfb",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "cpu-tw,1796417568,20919,48108,91,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "b2cd0884-b9f9-4144-bbfa-f358ba59cbfb",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "cpu-tw,1796417573,12688,48085,91,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "b2cd0884-b9f9-4144-bbfa-f358ba59cbfb",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "cpu-tw,1796417578,20998,48062,91,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "b2cd0884-b9f9-4144-bbfa-f358ba59cbfb",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "cpu-tw,1796417583,16199,48039,91,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "b2cd0884-b9f9-4144-bbfa-f358ba59cbfb",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "cpu-tw,1796417588,9906,48016,91,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "b2cd0884-b9f9-4144-bbfa-f358ba59cbfb",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "cpu-tw,1796417593,20406,47994,91,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "b2cd0884-b9f9-4144-bbfa-f358ba59cbfb",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "cpu-tw,1796417598,20896,47971,91,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "b2cd0884-b9f9-4144-bbfa-f358ba59cbfb",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "cpu-tw,1796417604,20371,47948,91,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "b2cd0884-b9f9-4144-bbfa-f358ba59cbfb",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "cpu-tw,1796417609,17704,47925,91,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "b2cd0884-b9f9-4144-bbfa-f358ba59cbfb",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "cpu-tw,1796417614,8789,47902,90,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "b2cd0884-b9f9-4144-bbfa-f358ba59cbfb",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "cpu-tw,1796417619,20417,47868,90,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "b2cd0884-b9f9-4144-bbfa-f358ba59cbfb",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "cpu-tw,1796417624,13839,47845,90,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "b2cd0884-b9f9-4144-bbfa-f358ba59cbfb",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "cpu-tw,1796417629,9382,47834,90,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "b2cd0884-b9f9-4144-bbfa-f358ba59cbfb",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "cpu-tw,1796417634,19095,47800,90,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "b2cd0884-b9f9-4144-bbfa-f358ba59cbfb",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "cpu-tw,1796417639,11092,47777,90,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "b2cd0884-b9f9-4144-bbfa-f358ba59cbfb",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "cpu-tw,1796417644,20451,47754,90,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "b2cd0884-b9f9-4144-bbfa-f358ba59cbfb",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "cpu-tw,1796417649,20269,47731,90,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "b2cd0884-b9f9-4144-bbfa-f358ba59cbfb",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "cpu-tw,1796417654,11833,47709,90,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "b2cd0884-b9f9-4144-bbfa-f358ba59cbfb",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "cpu-tw,1796417659,20691,47686,90,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "b2cd0884-b9f9-4144-bbfa-f358ba59cbfb",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "cpu-tw,1796417664,20656,47663,90,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "b2cd0884-b9f9-4144-bbfa-f358ba59cbfb",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "cpu-tw,1796417669,20953,47629,90,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "b2cd0884-b9f9-4144-bbfa-f358ba59cbfb",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "cpu-tw,1796417674,20064,47617,90,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "b2cd0884-b9f9-4144-bbfa-f358ba59cbfb",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "cpu-tw,1796417679,20634,47595,90,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "b2cd0884-b9f9-4144-bbfa-f358ba59cbfb",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "cpu-tw,1796417684,20611,47572,90,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "b2cd0884-b9f9-4144-bbfa-f358ba59cbfb",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "cpu-tw,1796417689,15481,47549,90,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "b2cd0884-b9f9-4144-bbfa-f358ba59cbfb",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "cpu-tw,1796417694,16951,47526,90,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "b2cd0884-b9f9-4144-bbfa-f358ba59cbfb",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "cpu-tw,1796417699,20827,47503,90,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "b2cd0884-b9f9-4144-bbfa-f358ba59cbfb",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "cpu-tw,1796417704,10898,47469,90,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "b2cd0884-b9f9-4144-bbfa-f358ba59cbfb",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "cpu-tw,1796417709,20588,47446,90,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "b2cd0884-b9f9-4144-bbfa-f358ba59cbfb",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "cpu-tw,1796417714,20485,47424,90,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "b2cd0884-b9f9-4144-bbfa-f358ba59cbfb",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "cpu-tw,1796417719,21318,47401,89,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "b2cd0884-b9f9-4144-bbfa-f358ba59cbfb",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "cpu-tw,1796417724,18217,47367,89,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "b2cd0884-b9f9-4144-bbfa-f358ba59cbfb",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "cpu-tw,1796417729,23894,47344,89,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "b2cd0884-b9f9-4144-bbfa-f358ba59cbfb",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "cpu-tw,1796417734,20588,47310,89,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "b2cd0884-b9f9-4144-bbfa-f358ba59cbfb",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "cpu-tw,1796417739,21010,47287,89,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "b2cd0884-b9f9-4144-bbfa-f358ba59cbfb",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "cpu-tw,1796417744,20280,47264,89,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "b2cd0884-b9f9-4144-bbfa-f358ba59cbfb",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "cpu-tw,1796417749,12756,47241,89,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "b2cd0884-b9f9-4144-bbfa-f358ba59cbfb",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "cpu-tw,1796417754,10225,47218,89,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "b2cd0884-b9f9-4144-bbfa-f358ba59cbfb",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "cpu-tw,1796417760,21044,47196,89,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "b2cd0884-b9f9-4144-bbfa-f358ba59cbfb",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "cpu-tw,1796417765,9701,47173,89,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "b2cd0884-b9f9-4144-bbfa-f358ba59cbfb",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "cpu-tw,1796417770,20668,47150,89,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "b2cd0884-b9f9-4144-bbfa-f358ba59cbfb",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "cpu-tw,1796417775,20930,47104,89,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "b2cd0884-b9f9-4144-bbfa-f358ba59cbfb",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "cpu-tw,1796417780,20930,47104,89,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "b2cd0884-b9f9-4144-bbfa-f358ba59cbfb",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "cpu-tw,1796417785,20394,47082,89,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "b2cd0884-b9f9-4144-bbfa-f358ba59cbfb",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "cpu-tw,1796417790,9313,47059,89,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "b2cd0884-b9f9-4144-bbfa-f358ba59cbfb",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "cpu-tw,1796417795,20440,47025,89,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "b2cd0884-b9f9-4144-bbfa-f358ba59cbfb",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "cpu-tw,1796417800,20588,47002,89,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "b2cd0884-b9f9-4144-bbfa-f358ba59cbfb",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "cpu-tw,1796417805,20542,46979,89,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "b2cd0884-b9f9-4144-bbfa-f358ba59cbfb",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "cpu-tw,1796417810,20485,46956,89,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "b2cd0884-b9f9-4144-bbfa-f358ba59cbfb",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "cpu-tw,1796417815,18114,46933,89,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "b2cd0884-b9f9-4144-bbfa-f358ba59cbfb",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "cpu-tw,1796417820,21101,46911,89,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "b2cd0884-b9f9-4144-bbfa-f358ba59cbfb",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "cpu-tw,1796417825,10955,46888,89,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "b2cd0884-b9f9-4144-bbfa-f358ba59cbfb",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "cpu-tw,1796417830,13167,46865,88,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "b2cd0884-b9f9-4144-bbfa-f358ba59cbfb",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "cpu-tw,1796417835,20599,46842,88,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "b2cd0884-b9f9-4144-bbfa-f358ba59cbfb",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "cpu-tw,1796417840,12186,46819,88,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "b2cd0884-b9f9-4144-bbfa-f358ba59cbfb",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "cpu-tw,1796417845,20634,46797,88,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "b2cd0884-b9f9-4144-bbfa-f358ba59cbfb",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "cpu-tw,1796417850,16279,46774,88,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "b2cd0884-b9f9-4144-bbfa-f358ba59cbfb",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "cpu-tw,1796417855,9849,46751,88,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "b2cd0884-b9f9-4144-bbfa-f358ba59cbfb",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "cpu-tw,1796417860,20793,46717,88,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "b2cd0884-b9f9-4144-bbfa-f358ba59cbfb",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "cpu-tw,1796417865,9883,46694,88,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "b2cd0884-b9f9-4144-bbfa-f358ba59cbfb",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "cpu-tw,1796417870,20497,46671,88,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "b2cd0884-b9f9-4144-bbfa-f358ba59cbfb",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "cpu-tw,1796417875,20360,46648,88,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "b2cd0884-b9f9-4144-bbfa-f358ba59cbfb",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "cpu-tw,1796417880,18650,46626,88,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "b2cd0884-b9f9-4144-bbfa-f358ba59cbfb",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "cpu-tw,1796417885,20257,46603,88,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "b2cd0884-b9f9-4144-bbfa-f358ba59cbfb",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "cpu-tw,1796417890,11240,46569,88,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "b2cd0884-b9f9-4144-bbfa-f358ba59cbfb",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "cpu-tw,1796417895,9929,46557,88,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "b2cd0884-b9f9-4144-bbfa-f358ba59cbfb",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "cpu-tw,1796417900,18981,46523,88,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "b2cd0884-b9f9-4144-bbfa-f358ba59cbfb",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "cpu-tw,1796417905,9006,46512,88,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "b2cd0884-b9f9-4144-bbfa-f358ba59cbfb",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "cpu-tw,1796417910,18399,46477,88,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "b2cd0884-b9f9-4144-bbfa-f358ba59cbfb",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "cpu-tw,1796417916,19858,46466,88,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "b2cd0884-b9f9-4144-bbfa-f358ba59cbfb",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "cpu-tw,1796417921,20953,46443,88,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "b2cd0884-b9f9-4144-bbfa-f358ba59cbfb",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "cpu-tw,1796417926,19596,46409,88,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "b2cd0884-b9f9-4144-bbfa-f358ba59cbfb",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "cpu-tw,1796417931,10704,46386,88,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "b2cd0884-b9f9-4144-bbfa-f358ba59cbfb",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "cpu-tw,1796417936,15150,46363,88,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "b2cd0884-b9f9-4144-bbfa-f358ba59cbfb",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "cpu-tw,1796417941,19402,46341,87,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "b2cd0884-b9f9-4144-bbfa-f358ba59cbfb",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "cpu-tw,1796417946,9997,46306,87,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "b2cd0884-b9f9-4144-bbfa-f358ba59cbfb",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "cpu-tw,1796417951,20634,46284,87,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "b2cd0884-b9f9-4144-bbfa-f358ba59cbfb",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "cpu-tw,1796417956,20736,46272,87,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "b2cd0884-b9f9-4144-bbfa-f358ba59cbfb",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "cpu-tw,1796417961,11525,46238,87,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "b2cd0884-b9f9-4144-bbfa-f358ba59cbfb",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "cpu-tw,1796417966,20520,46215,87,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "b2cd0884-b9f9-4144-bbfa-f358ba59cbfb",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "cpu-tw,1796417971,15732,46192,87,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "b2cd0884-b9f9-4144-bbfa-f358ba59cbfb",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "cpu-tw,1796417976,9256,46170,87,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "b2cd0884-b9f9-4144-bbfa-f358ba59cbfb",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "cpu-tw,1796417981,16381,46147,87,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "b2cd0884-b9f9-4144-bbfa-f358ba59cbfb",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "cpu-tw,1796417986,9975,46124,87,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "b2cd0884-b9f9-4144-bbfa-f358ba59cbfb",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "cpu-tw,1796417991,7626,46101,87,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "b2cd0884-b9f9-4144-bbfa-f358ba59cbfb",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "cpu-tw,1796417996,20816,46078,87,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "b2cd0884-b9f9-4144-bbfa-f358ba59cbfb",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "cpu-tw,1796418001,20793,46044,87,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "b2cd0884-b9f9-4144-bbfa-f358ba59cbfb",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "cpu-tw,1796418006,20508,46021,87,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "b2cd0884-b9f9-4144-bbfa-f358ba59cbfb",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "cpu-tw,1796418012,14717,45999,87,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "b2cd0884-b9f9-4144-bbfa-f358ba59cbfb",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "cpu-tw,1796418017,9838,45987,87,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "b2cd0884-b9f9-4144-bbfa-f358ba59cbfb",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "cpu-tw,1796418022,9256,45953,87,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "b2cd0884-b9f9-4144-bbfa-f358ba59cbfb",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "cpu-tw,1796418027,20577,45930,87,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "b2cd0884-b9f9-4144-bbfa-f358ba59cbfb",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "cpu-tw,1796418032,20770,45907,87,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "b2cd0884-b9f9-4144-bbfa-f358ba59cbfb",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "cpu-tw,1796418037,20622,45885,87,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "b2cd0884-b9f9-4144-bbfa-f358ba59cbfb",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "cpu-tw,1796418042,21078,45862,87,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "b2cd0884-b9f9-4144-bbfa-f358ba59cbfb",
+                    "PSShowComputerName":  false
+                },
+                {
+                    "value":  "cpu-tw,1796418047,9177,45839,87,False",
+                    "PSComputerName":  "localhost",
+                    "RunspaceId":  "b2cd0884-b9f9-4144-bbfa-f358ba59cbfb",
+                    "PSShowComputerName":  false
+                }
+            ]
+}

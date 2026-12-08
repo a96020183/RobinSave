@@ -1,0 +1,52 @@
+{
+ "openvino_devices": {
+  "CPU": "AMD Ryzen 7 7445HS w/ Radeon 740M Graphics     ",
+  "GPU.0": "NVIDIA GeForce RTX 4050 Laptop GPU (dGPU)",
+  "GPU.1": "gfx1103 (iGPU)"
+ },
+ "image": "group_tv_room_count.jpg",
+ "n": 100,
+ "note": "same ONNX weights on CPU/iGPU (float); the HEF is the zoo int8 build",
+ "engines": {
+  "OpenVINO GPU (HD 620)": {
+   "detect_ms_median": 41.5,
+   "detect_ms_p95": 43.2,
+   "detect_fps": 23.94,
+   "machine_cpu_pct_back_to_back": 13.1,
+   "full_count_ms_median": 150,
+   "machine_cpu_pct_at_page_pace": 6.6,
+   "people_found": 0,
+   "engine": "YOLOX-Tiny (OpenVINO GPU: NVIDIA GeForce RTX 4050 Laptop GPU (dGPU))"
+  },
+  "OpenVINO GPU.1 (second GPU, e.g. GeForce 940MX)": {
+   "detect_ms_median": 36.4,
+   "detect_ms_p95": 41.6,
+   "detect_fps": 26.89,
+   "machine_cpu_pct_back_to_back": 5.9,
+   "full_count_ms_median": 190,
+   "machine_cpu_pct_at_page_pace": 4.6,
+   "people_found": 0,
+   "engine": "YOLOX-Tiny (OpenVINO GPU.1: gfx1103 (iGPU))"
+  },
+  "onnxruntime DirectML GPU 0": {
+   "detect_ms_median": 12.7,
+   "detect_ms_p95": 15.1,
+   "detect_fps": 76.21,
+   "machine_cpu_pct_back_to_back": 13.9,
+   "full_count_ms_median": 65,
+   "machine_cpu_pct_at_page_pace": 5.3,
+   "people_found": 0,
+   "engine": "YOLOX-Tiny (GPU 0, onnxruntime DirectML)"
+  },
+  "onnxruntime DirectML GPU 1": {
+   "detect_ms_median": 27.6,
+   "detect_ms_p95": 30.0,
+   "detect_fps": 35.91,
+   "machine_cpu_pct_back_to_back": 12.6,
+   "full_count_ms_median": 143,
+   "machine_cpu_pct_at_page_pace": 6.7,
+   "people_found": 0,
+   "engine": "YOLOX-Tiny (GPU 1, onnxruntime DirectML)"
+  }
+ }
+}

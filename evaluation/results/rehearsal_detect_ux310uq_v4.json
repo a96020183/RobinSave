@@ -1,0 +1,209 @@
+{
+ "what": "(build 9cd151e, USB scan every 1 s): 10 pulls with nobody speaking (judge page on standby, no card count). How long until the station and the judge screen say unplugged, and the re-plug timed from the moment Windows saw the stick come back.",
+ "commit": "0d9a528 (includes 9cd151e and 309dd5e), judge layout C (default)",
+ "how": {
+  "windows": "Win32_DeviceChangeEvent (an OS event; does not touch the chip): a removal burst = the pull, an arrival burst = the re-plug",
+  "station": "/api/health every 0.5 s: first fallback.state unplugged / restarting / up, process.loading false",
+  "screen": "judge page read every 250 ms through Edge DevTools: chip panel data-why becomes unplugged, then data-state back"
+ },
+ "columns": {
+  "station_s": "pull -> station says unplugged",
+  "screen_s": "pull -> screen shows 拔掉了 Unplugged",
+  "out_s": "stick out of USB",
+  "reenum_s": "re-plug -> the stick drops off USB and comes straight back (Windows removal+arrival in ~0.1 s)",
+  "restarting_s": "re-plug -> station says restarting",
+  "up_s": "re-plug -> station says up (back on the chip)",
+  "all_loaded_s": "re-plug -> process.loading false (all four models on the chip)",
+  "screen_back_s": "re-plug -> screen shows the chip back"
+ },
+ "pulls": [
+  {
+   "n": 1,
+   "pull": "22:55:48.5",
+   "station_s": 1.25,
+   "screen_s": 1.87,
+   "out_s": 22.0,
+   "replug": "22:56:10.5",
+   "reenum_s": 4.38,
+   "restarting_s": 0.11,
+   "up_s": 16.58,
+   "all_loaded_s": 19.17,
+   "screen_back_s": 18.11
+  },
+  {
+   "n": 2,
+   "pull": "22:56:51.1",
+   "station_s": 1.87,
+   "screen_s": 2.88,
+   "out_s": 27.3,
+   "replug": "22:57:18.4",
+   "reenum_s": 4.45,
+   "restarting_s": 1.42,
+   "up_s": 16.39,
+   "all_loaded_s": 18.99,
+   "screen_back_s": 17.04
+  },
+  {
+   "n": 3,
+   "pull": "22:57:45.1",
+   "station_s": 1.21,
+   "screen_s": 1.62,
+   "out_s": 18.5,
+   "replug": "22:58:03.6",
+   "reenum_s": 4.43,
+   "restarting_s": 1.46,
+   "up_s": 16.41,
+   "all_loaded_s": 18.94,
+   "screen_back_s": 16.82
+  },
+  {
+   "n": 4,
+   "pull": "22:58:29.8",
+   "station_s": 2.12,
+   "screen_s": 2.68,
+   "out_s": 20.0,
+   "replug": "22:58:49.8",
+   "reenum_s": 4.87,
+   "restarting_s": 0.76,
+   "up_s": 17.85,
+   "all_loaded_s": 20.79,
+   "screen_back_s": 18.42
+  },
+  {
+   "n": 5,
+   "pull": "22:59:30.0",
+   "station_s": 1.88,
+   "screen_s": 3.74,
+   "out_s": 15.4,
+   "replug": "22:59:45.4",
+   "reenum_s": 4.46,
+   "restarting_s": 1.03,
+   "up_s": 17.09,
+   "all_loaded_s": 19.69,
+   "screen_back_s": 17.77
+  },
+  {
+   "n": 6,
+   "pull": "23:00:13.8",
+   "station_s": 1.72,
+   "screen_s": 2.56,
+   "out_s": 16.7,
+   "replug": "23:00:30.5",
+   "reenum_s": 4.42,
+   "restarting_s": 1.64,
+   "up_s": 16.1,
+   "all_loaded_s": 18.67,
+   "screen_back_s": 16.14
+  },
+  {
+   "n": 7,
+   "pull": "23:01:02.9",
+   "station_s": 1.34,
+   "screen_s": 3.11,
+   "out_s": 17.7,
+   "replug": "23:01:20.6",
+   "reenum_s": 4.41,
+   "restarting_s": 0.24,
+   "up_s": 16.23,
+   "all_loaded_s": 18.68,
+   "screen_back_s": 16.77
+  },
+  {
+   "n": 8,
+   "pull": "23:02:06.6",
+   "station_s": 1.66,
+   "screen_s": 2.32,
+   "out_s": 26.7,
+   "replug": "23:02:33.3",
+   "reenum_s": 4.42,
+   "restarting_s": 1.91,
+   "up_s": 15.4,
+   "all_loaded_s": 18.17,
+   "screen_back_s": 16.69
+  },
+  {
+   "n": 9,
+   "pull": "23:03:10.6",
+   "station_s": 1.62,
+   "screen_s": 2.8,
+   "out_s": 14.2,
+   "replug": "23:03:24.8",
+   "reenum_s": 4.9,
+   "restarting_s": 1.88,
+   "up_s": 21.64,
+   "all_loaded_s": 24.28,
+   "screen_back_s": 22.34
+  },
+  {
+   "n": 10,
+   "pull": "23:04:10.3",
+   "station_s": 1.62,
+   "screen_s": 1.96,
+   "out_s": 19.4,
+   "replug": "23:04:29.8",
+   "reenum_s": 4.39,
+   "restarting_s": 0.92,
+   "up_s": 15.42,
+   "all_loaded_s": 18.2,
+   "screen_back_s": 16.32
+  }
+ ],
+ "summary": {
+  "station_s": {
+   "min": 1.21,
+   "median": 1.64,
+   "max": 2.12,
+   "n": 10
+  },
+  "screen_s": {
+   "min": 1.62,
+   "median": 2.62,
+   "max": 3.74,
+   "n": 10
+  },
+  "reenum_s": {
+   "min": 4.38,
+   "median": 4.42,
+   "max": 4.9,
+   "n": 10
+  },
+  "restarting_s": {
+   "min": 0.11,
+   "median": 1.23,
+   "max": 1.91,
+   "n": 10
+  },
+  "up_s": {
+   "min": 15.4,
+   "median": 16.4,
+   "max": 21.64,
+   "n": 10
+  },
+  "all_loaded_s": {
+   "min": 18.17,
+   "median": 18.96,
+   "max": 24.28,
+   "n": 10
+  },
+  "screen_back_s": {
+   "min": 16.14,
+   "median": 16.93,
+   "max": 22.34,
+   "n": 10
+  }
+ },
+ "up_within_15_s_from_windows_replug": 0,
+ "usb_scan_found_pulled_after_10_pulls": 10,
+ "usb_scan_found_pulled_at_the_end": 11,
+ "heartbeat_found_dead": 0,
+ "extra_pull": "an 11th pull at 23:04:54.8 crossed my stop message; the station found it by scan (counter 11) and came back (recovery 11); not in the table",
+ "screen_said_unplugged_while_plugged": [
+  {
+   "clock": "22:58:54.9",
+   "for_s": 2.1,
+   "during": "restart after pull 4: the stick re-enumerated 4.87 s after the re-plug and a scan caught it; usb_scan_found_pulled did not move"
+  }
+ ],
+ "not_the_stick": "22:54:46.5 a Windows removal/arrival 7.5 s apart was the internal 1 TB HDD (System log: disk 157 Disk 0 has been surprise removed); the station did not react, correctly",
+ "base_import_s": 0.28
+}

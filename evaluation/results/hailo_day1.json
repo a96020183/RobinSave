@@ -1,0 +1,148 @@
+{
+  "date": "2026-11-29 18:18",
+  "host": "Windows-10-10.0.19045-SP0",
+  "steps": {
+    "device": {
+      "ok": true,
+      "identify": "Executing on device: usb/001:005\nIdentifying board\nControl Protocol Version: 2\nFirmware Version: 5.3.2 (release,app)\nLogger Version: 0\nDevice Architecture: HAILO10H",
+      "scan": "Hailo Devices:\n[-] Device: usb/001:005",
+      "hailo_platform": "5.3.2",
+      "seconds": 1.0
+    },
+    "bare_models": {
+      "ok": true,
+      "Whisper-Small.hef": {
+        "load_s": 5.1,
+        "first_call_s": 2.8
+      },
+      "Qwen2.5-1.5B-Instruct.hef": {
+        "load_s": 16.1,
+        "first_call_s": 0.99,
+        "context_bytes": 44336912,
+        "save_and_load_s": 2.837
+      },
+      "seconds": 31.7
+    },
+    "load": {
+      "ok": true,
+      "whisper_small_plus_qwen_with_self_test_s": 83.4,
+      "self_test": {},
+      "classifier": "host CPU",
+      "startup": {
+        "classifier": "host CPU: prefill for confirm: expected NO, got 'even\\nYES'",
+        "mandarin_check": [
+          {
+            "engine": "Whisper-Small.hef",
+            "chinese_outputs": "2/2"
+          }
+        ],
+        "speech_engine": "Whisper-Small.hef"
+      },
+      "seconds": 83.4
+    },
+    "context": {
+      "ok": true,
+      "skipped": "classifier runs on the host CPU after its self-test",
+      "seconds": 0.0
+    },
+    "prompt_format": {
+      "ok": true,
+      "skipped": "classifier runs on the host CPU after its self-test",
+      "seconds": 0.0
+    },
+    "speech": {
+      "ok": true,
+      "Whisper-Small.hef · 6 s windows": {
+        "clips": 71,
+        "cer": 0.1722,
+        "latin_only_outputs": 0,
+        "median_s": 1.29,
+        "p95_s": 2.174
+      },
+      "Whisper-Base.hef · 6 s windows": {
+        "clips": 71,
+        "cer": 0.1402,
+        "latin_only_outputs": 0,
+        "median_s": 0.531,
+        "p95_s": 0.75
+      },
+      "Whisper-Small.hef · 10 s windows": {
+        "clips": 71,
+        "cer": 0.1722,
+        "latin_only_outputs": 0,
+        "median_s": 1.295,
+        "p95_s": 2.169
+      },
+      "seconds": 251.2
+    },
+    "abort": {
+      "ok": true,
+      "skipped": "classifier runs on the host CPU after its self-test",
+      "seconds": 0.0
+    },
+    "camera": {
+      "ok": true,
+      "yolox_load_s": 0.9,
+      "detector_alone_median_s": 0.011,
+      "detector_after_llm_median_s": 0.012,
+      "detector_after_llm_p95_s": 0.012,
+      "one_count_5_frames_s": 1.79,
+      "overlap": {
+        "scheduler_mode_gate": {
+          "mode": "shared",
+          "skipped": "classifier runs on the host CPU: nothing to overlap with"
+        },
+        "scheduler_mode_during_speech_window": {
+          "call_s": 1.09,
+          "counts": 1,
+          "counts_refused_busy": 0,
+          "count_median_s": 1.094,
+          "count_max_s": 1.094
+        },
+        "shared_lock_during_classifier": {
+          "call_s": 0.25,
+          "counts": 21,
+          "counts_refused_busy": 0,
+          "count_median_s": 0.012,
+          "count_max_s": 0.019
+        },
+        "shared_lock_during_speech_window": {
+          "call_s": 1.06,
+          "counts": 1,
+          "counts_refused_busy": 0,
+          "count_median_s": 1.057,
+          "count_max_s": 1.057
+        }
+      },
+      "go_no_go": "scheduler mode passes when a the work of a whole 5-frame count during a classifier call and a speech window stays within 0.9 s (1.5 s with capture) and the labels are unchanged",
+      "seconds": 9.4
+    },
+    "host": {
+      "ok": true,
+      "rss_mb": 3523,
+      "turns": 40,
+      "idle_cpu_s_per_s": 1.103,
+      "host_cpu_s_per_turn_median": 0.644,
+      "host_cpu_s_per_turn_p95": 2.86,
+      "method": "system-wide busy CPU minus an idle baseline: the same instrument for every arm",
+      "host_cpu_s_per_count": 0.073,
+      "seconds": 119.6
+    }
+  },
+  "meta": {
+    "date": "2026-11-29 18:26:48 +0800",
+    "kind": "measured on this host with the UGen300 plugged in; not an estimate",
+    "host_model": "ASUSTeK COMPUTER INC. UX310UQK | Intel(R) Core(TM) i7-7500U CPU @ 2.70GHz | 11.9 GB RAM",
+    "host_note": "ASUS UX310UQ notebook (i7-7500U), weaker than the kit's Intel N150 box: host CPU numbers are for this notebook",
+    "os": "Windows-10-10.0.19045-SP0",
+    "python": "3.10.11",
+    "hailort_python": "5.3.2",
+    "hailortcli_version": "HailoRT-CLI version 5.3.2",
+    "firmware_version": "5.3.2 (release,app)",
+    "identify_exit_code": 0,
+    "usb_power_warning_verbatim": [
+      "[HailoRT] [warning] USB-C source electrical current advertised: 1.5A. The module may run in reduced-performance mode. For full performance, use a USB-C port that advertises 3.0A."
+    ],
+    "usb_bridge_fw_update_log": "[20:31:05] Device: name=UGen300 USB AI Accelerator (Hailo-10H) ID=USB\\VID_0B05&PID_1D6F\\HRT-USB-001 current_fw=1.11.11 available_fw=1.11.11"
+  }
+}

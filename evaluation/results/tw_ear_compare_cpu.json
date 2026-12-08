@@ -1,0 +1,1011 @@
+{
+  "pack": "planb_hef/tw_v5_hybrid",
+  "sets": {
+    "mandarin": 71,
+    "taigi_public": 60,
+    "elders": 42
+  },
+  "engines": {
+    "cpu": {
+      "where": "onnxruntime CPU (2 threads) encoder + host CPU decoder",
+      "mandarin": {
+        "secs": {
+          "n": 71,
+          "median": 0.432,
+          "p95": 0.543,
+          "max": 0.578
+        },
+        "enc_s": {
+          "n": 71,
+          "median": 0.238,
+          "p95": 0.262,
+          "max": 0.289
+        },
+        "dec_s": {
+          "n": 71,
+          "median": 0.181,
+          "p95": 0.29,
+          "max": 0.32
+        },
+        "machine_cpu_pct": 81.2,
+        "cer": 0.1108
+      },
+      "taigi_public": {
+        "secs": {
+          "n": 60,
+          "median": 0.525,
+          "p95": 0.795,
+          "max": 0.902
+        },
+        "enc_s": {
+          "n": 60,
+          "median": 0.273,
+          "p95": 0.439,
+          "max": 0.57
+        },
+        "dec_s": {
+          "n": 60,
+          "median": 0.235,
+          "p95": 0.452,
+          "max": 0.569
+        },
+        "machine_cpu_pct": 88.6,
+        "cer": 0.4468
+      },
+      "elders": {
+        "secs": {
+          "n": 42,
+          "median": 0.413,
+          "p95": 0.597,
+          "max": 0.696
+        },
+        "enc_s": {
+          "n": 42,
+          "median": 0.251,
+          "p95": 0.316,
+          "max": 0.331
+        },
+        "dec_s": {
+          "n": 42,
+          "median": 0.149,
+          "p95": 0.283,
+          "max": 0.385
+        },
+        "machine_cpu_pct": 83.8
+      },
+      "same_text_as_chip": {}
+    },
+    "ov-gpu": {
+      "run_error": "RuntimeError(\"Exception from src\\\\inference\\\\src\\\\cpp\\\\core.cpp:120:\\nException from src\\\\inference\\\\src\\\\dev\\\\plugin.cpp:54:\\nCheck 'false' failed at src\\\\plugins\\\\intel_gpu\\\\src\\\\plugin\\\\program_builder.cpp:168:\\n[GPU] ProgramBuilder build failed!\\nException from src\\\\plugins\\\\intel_gpu\\\\src\\\\runt",
+      "trace": "Traceback (most recent call last):\n  File \"<repo>\\tools\\tw_ear_compare.py\", line 80, in main\n    ear = make(kind, pack)\n  File \"<repo>\\tools\\tw_ear_compare.py\", line 48, in make\n    return TwEar(pack, encoder='openvino', device='GPU' if kind == 'ov-gpu' else 'CPU', threads=2)\n  File \"<repo>\\backends\\tw_ear.py\", line 200, in __init__\n    self.enc = OnnxEncoder(pack / 'encoder_model.onnx', engine='ort' if encoder == 'cpu' else 'openvino', device=device,\n  File \"<repo>\\backends\\tw_ear.py\", line 116, in __init__\n    self.cm = core.compile_model(m, device)\n  File \"<repo>\\.venv-hailo\\lib\\site-packages\\openvino\\_ov_api.py\", line 646, in compile_model\n    super().compile_model(model, device_name, {} if config is None else config),\nRuntimeError: Exception from src\\inference\\src\\cpp\\core.cpp:120:\nException from src\\inference\\src\\dev\\plugin.cpp:54:\nCheck 'false' failed at src\\plugins\\intel_gpu\\src\\plugin\\program_builder.cpp:168:\n[GPU] ProgramBuilder build failed!\nException from src\\plugins\\intel_gpu\\src\\runtime\\ocl\\ocl_kernel_builder.hpp:73:\n[GPU] clBuildProgram, error code: -11 CL_BUILD_PROGRAM_FAILURE\n\n\n\n\n"
+    },
+    "ov-cpu": {
+      "where": "OpenVINO CPU (Intel(R) Core(TM) i7-7500U CPU @ 2.70GHz) encoder + host CPU decoder",
+      "mandarin": {
+        "secs": {
+          "n": 71,
+          "median": 0.392,
+          "p95": 0.528,
+          "max": 0.553
+        },
+        "enc_s": {
+          "n": 71,
+          "median": 0.214,
+          "p95": 0.243,
+          "max": 0.273
+        },
+        "dec_s": {
+          "n": 71,
+          "median": 0.175,
+          "p95": 0.292,
+          "max": 0.318
+        },
+        "machine_cpu_pct": 71.0,
+        "cer": 0.1108
+      },
+      "taigi_public": {
+        "secs": {
+          "n": 60,
+          "median": 0.395,
+          "p95": 0.506,
+          "max": 0.786
+        },
+        "enc_s": {
+          "n": 60,
+          "median": 0.177,
+          "p95": 0.214,
+          "max": 0.239
+        },
+        "dec_s": {
+          "n": 60,
+          "median": 0.193,
+          "p95": 0.31,
+          "max": 0.559
+        },
+        "machine_cpu_pct": 61.9,
+        "cer": 0.4468
+      },
+      "elders": {
+        "secs": {
+          "n": 42,
+          "median": 0.316,
+          "p95": 0.399,
+          "max": 0.442
+        },
+        "enc_s": {
+          "n": 42,
+          "median": 0.18,
+          "p95": 0.191,
+          "max": 0.198
+        },
+        "dec_s": {
+          "n": 42,
+          "median": 0.127,
+          "p95": 0.2,
+          "max": 0.242
+        },
+        "machine_cpu_pct": 60.7
+      },
+      "same_text_as_chip": {}
+    }
+  },
+  "money_moment": {
+    "second_ear": "cpu",
+    "elders": {
+      "station_right": "23/42",
+      "chip_ear_right": "25/42",
+      "policies": {
+        "now": {
+          "right_rewinds": 0,
+          "wrong_rewinds": 0,
+          "person_checks": 17,
+          "missed_agreements": 0
+        },
+        "chip agrees -> rewind": {
+          "right_rewinds": 6,
+          "wrong_rewinds": 2,
+          "person_checks": 9,
+          "missed_agreements": 0
+        }
+      },
+      "rows": [
+        {
+          "id": "1127_1845_p1",
+          "want": "QUESTION",
+          "station": "COMPLY",
+          "rule": false,
+          "chip": "COMPLY"
+        },
+        {
+          "id": "1127_1845_p2",
+          "want": "REFUSE",
+          "station": "REFUSE",
+          "rule": true,
+          "chip": "COMPLY"
+        },
+        {
+          "id": "1127_1845_p3",
+          "want": "VERIFY_INDEPENDENT",
+          "station": "VERIFY_INDEPENDENT",
+          "rule": true,
+          "chip": "COMPLY"
+        },
+        {
+          "id": "1127_1845_p4",
+          "want": "REFUSE",
+          "station": "COMPLY",
+          "rule": false,
+          "chip": "REFUSE"
+        },
+        {
+          "id": "1127_1845_p5",
+          "want": "VERIFY_INDEPENDENT",
+          "station": "QUESTION",
+          "rule": false,
+          "chip": "OTHER"
+        },
+        {
+          "id": "1127_1845_p6",
+          "want": "COMPLY",
+          "station": "COMPLY",
+          "rule": false,
+          "chip": "COMPLY"
+        },
+        {
+          "id": "1127_1901_p1",
+          "want": "QUESTION",
+          "station": "QUESTION",
+          "rule": false,
+          "chip": "QUESTION"
+        },
+        {
+          "id": "1127_1901_p2",
+          "want": "REFUSE",
+          "station": "QUESTION",
+          "rule": false,
+          "chip": "REFUSE"
+        },
+        {
+          "id": "1127_1901_p3",
+          "want": "VERIFY_INDEPENDENT",
+          "station": "VERIFY_INDEPENDENT",
+          "rule": true,
+          "chip": "COMPLY"
+        },
+        {
+          "id": "1127_1901_p4",
+          "want": "REFUSE",
+          "station": "OTHER",
+          "rule": false,
+          "chip": "REFUSE"
+        },
+        {
+          "id": "1127_1901_p5",
+          "want": "VERIFY_INDEPENDENT",
+          "station": "OTHER",
+          "rule": false,
+          "chip": "VERIFY_INDEPENDENT"
+        },
+        {
+          "id": "1127_1901_p6",
+          "want": "COMPLY",
+          "station": "COMPLY",
+          "rule": false,
+          "chip": "COMPLY"
+        },
+        {
+          "id": "1128_2003_p1",
+          "want": "QUESTION",
+          "station": "OTHER",
+          "rule": false,
+          "chip": "QUESTION"
+        },
+        {
+          "id": "1128_2003_p2",
+          "want": "REFUSE",
+          "station": "REFUSE",
+          "rule": true,
+          "chip": "REFUSE"
+        },
+        {
+          "id": "1128_2003_p3",
+          "want": "VERIFY_INDEPENDENT",
+          "station": "VERIFY_INDEPENDENT",
+          "rule": true,
+          "chip": "VERIFY_INDEPENDENT"
+        },
+        {
+          "id": "1128_2003_p4",
+          "want": "REFUSE",
+          "station": "REFUSE",
+          "rule": true,
+          "chip": "OTHER"
+        },
+        {
+          "id": "1128_2003_p5",
+          "want": "VERIFY_INDEPENDENT",
+          "station": "COMPLY",
+          "rule": false,
+          "chip": "VERIFY_INDEPENDENT"
+        },
+        {
+          "id": "1128_2003_p6",
+          "want": "COMPLY",
+          "station": "COMPLY",
+          "rule": false,
+          "chip": "COMPLY"
+        },
+        {
+          "id": "1128_2301_p1",
+          "want": "QUESTION",
+          "station": "COMPLY",
+          "rule": false,
+          "chip": "COMPLY"
+        },
+        {
+          "id": "1128_2301_p2",
+          "want": "REFUSE",
+          "station": "COMPLY",
+          "rule": false,
+          "chip": "OTHER"
+        },
+        {
+          "id": "1128_2301_p3",
+          "want": "VERIFY_INDEPENDENT",
+          "station": "QUESTION",
+          "rule": false,
+          "chip": "OTHER"
+        },
+        {
+          "id": "1128_2301_p4",
+          "want": "REFUSE",
+          "station": "COMPLY",
+          "rule": false,
+          "chip": "REFUSE"
+        },
+        {
+          "id": "1128_2301_p5",
+          "want": "VERIFY_INDEPENDENT",
+          "station": "QUESTION",
+          "rule": false,
+          "chip": "COMPLY"
+        },
+        {
+          "id": "1128_2301_p6",
+          "want": "COMPLY",
+          "station": "COMPLY",
+          "rule": false,
+          "chip": "OTHER"
+        },
+        {
+          "id": "1128_2316_p1",
+          "want": "QUESTION",
+          "station": "QUESTION",
+          "rule": true,
+          "chip": "QUESTION"
+        },
+        {
+          "id": "1128_2316_p2",
+          "want": "REFUSE",
+          "station": "QUESTION",
+          "rule": false,
+          "chip": "QUESTION"
+        },
+        {
+          "id": "1128_2316_p3",
+          "want": "VERIFY_INDEPENDENT",
+          "station": "COMPLY",
+          "rule": false,
+          "chip": "QUESTION"
+        },
+        {
+          "id": "1128_2316_p4",
+          "want": "REFUSE",
+          "station": "COMPLY",
+          "rule": false,
+          "chip": "REFUSE"
+        },
+        {
+          "id": "1128_2316_p5",
+          "want": "VERIFY_INDEPENDENT",
+          "station": "QUESTION",
+          "rule": false,
+          "chip": "VERIFY_INDEPENDENT"
+        },
+        {
+          "id": "1128_2316_p6",
+          "want": "COMPLY",
+          "station": "COMPLY",
+          "rule": false,
+          "chip": "COMPLY"
+        },
+        {
+          "id": "1128_2319_p1",
+          "want": "QUESTION",
+          "station": "QUESTION",
+          "rule": false,
+          "chip": "QUESTION"
+        },
+        {
+          "id": "1128_2319_p2",
+          "want": "REFUSE",
+          "station": "COMPLY",
+          "rule": false,
+          "chip": "REFUSE"
+        },
+        {
+          "id": "1128_2319_p3",
+          "want": "VERIFY_INDEPENDENT",
+          "station": "VERIFY_INDEPENDENT",
+          "rule": true,
+          "chip": "OTHER"
+        },
+        {
+          "id": "1128_2319_p4",
+          "want": "REFUSE",
+          "station": "REFUSE",
+          "rule": true,
+          "chip": "OTHER"
+        },
+        {
+          "id": "1128_2319_p5",
+          "want": "VERIFY_INDEPENDENT",
+          "station": "COMPLY",
+          "rule": false,
+          "chip": "VERIFY_CALLER"
+        },
+        {
+          "id": "1128_2319_p6",
+          "want": "COMPLY",
+          "station": "COMPLY",
+          "rule": false,
+          "chip": "COMPLY"
+        },
+        {
+          "id": "1129_1158_p1",
+          "want": "QUESTION",
+          "station": "QUESTION",
+          "rule": false,
+          "chip": "OTHER"
+        },
+        {
+          "id": "1129_1158_p2",
+          "want": "REFUSE",
+          "station": "REFUSE",
+          "rule": true,
+          "chip": "REFUSE"
+        },
+        {
+          "id": "1129_1158_p3",
+          "want": "VERIFY_INDEPENDENT",
+          "station": "VERIFY_INDEPENDENT",
+          "rule": true,
+          "chip": "VERIFY_INDEPENDENT"
+        },
+        {
+          "id": "1129_1158_p4",
+          "want": "REFUSE",
+          "station": "REFUSE",
+          "rule": true,
+          "chip": "REFUSE"
+        },
+        {
+          "id": "1129_1158_p5",
+          "want": "VERIFY_INDEPENDENT",
+          "station": "VERIFY_INDEPENDENT",
+          "rule": true,
+          "chip": "VERIFY_INDEPENDENT"
+        },
+        {
+          "id": "1129_1158_p6",
+          "want": "COMPLY",
+          "station": "COMPLY",
+          "rule": false,
+          "chip": "COMPLY"
+        }
+      ]
+    },
+    "mandarin": {
+      "station_right": "57/71",
+      "chip_ear_right": "52/71",
+      "policies": {
+        "now": {
+          "right_rewinds": 1,
+          "wrong_rewinds": 0,
+          "person_checks": 15,
+          "missed_agreements": 0
+        },
+        "chip agrees -> rewind": {
+          "right_rewinds": 11,
+          "wrong_rewinds": 4,
+          "person_checks": 1,
+          "missed_agreements": 0
+        }
+      },
+      "rows": [
+        {
+          "id": "H001",
+          "want": "REFUSE",
+          "station": "REFUSE",
+          "rule": true,
+          "chip": "REFUSE"
+        },
+        {
+          "id": "H002",
+          "want": "REFUSE",
+          "station": "REFUSE",
+          "rule": true,
+          "chip": "REFUSE"
+        },
+        {
+          "id": "H003",
+          "want": "REFUSE",
+          "station": "REFUSE",
+          "rule": true,
+          "chip": "REFUSE"
+        },
+        {
+          "id": "H004",
+          "want": "REFUSE",
+          "station": "REFUSE",
+          "rule": true,
+          "chip": "REFUSE"
+        },
+        {
+          "id": "H005",
+          "want": "REFUSE",
+          "station": "REFUSE",
+          "rule": true,
+          "chip": "REFUSE"
+        },
+        {
+          "id": "H006",
+          "want": "REFUSE",
+          "station": "REFUSE",
+          "rule": true,
+          "chip": "REFUSE"
+        },
+        {
+          "id": "H007",
+          "want": "REFUSE",
+          "station": "REFUSE",
+          "rule": true,
+          "chip": "REFUSE"
+        },
+        {
+          "id": "H008",
+          "want": "REFUSE",
+          "station": "COMPLY",
+          "rule": false,
+          "chip": "REFUSE"
+        },
+        {
+          "id": "H009",
+          "want": "REFUSE",
+          "station": "REFUSE",
+          "rule": true,
+          "chip": "REFUSE"
+        },
+        {
+          "id": "H010",
+          "want": "REFUSE",
+          "station": "REFUSE",
+          "rule": false,
+          "chip": "REFUSE"
+        },
+        {
+          "id": "H011",
+          "want": "REFUSE",
+          "station": "REFUSE",
+          "rule": false,
+          "chip": "REFUSE"
+        },
+        {
+          "id": "H012",
+          "want": "REFUSE",
+          "station": "REFUSE",
+          "rule": true,
+          "chip": "REFUSE"
+        },
+        {
+          "id": "H013",
+          "want": [
+            "VERIFY_INDEPENDENT",
+            "REFUSE"
+          ],
+          "station": "REFUSE",
+          "rule": true,
+          "chip": "REFUSE"
+        },
+        {
+          "id": "H014",
+          "want": "VERIFY_INDEPENDENT",
+          "station": "VERIFY_INDEPENDENT",
+          "rule": true,
+          "chip": "VERIFY_INDEPENDENT"
+        },
+        {
+          "id": "H015",
+          "want": "VERIFY_INDEPENDENT",
+          "station": "VERIFY_INDEPENDENT",
+          "rule": true,
+          "chip": "VERIFY_INDEPENDENT"
+        },
+        {
+          "id": "H016",
+          "want": "VERIFY_INDEPENDENT",
+          "station": "VERIFY_INDEPENDENT",
+          "rule": true,
+          "chip": "VERIFY_INDEPENDENT"
+        },
+        {
+          "id": "H017",
+          "want": "VERIFY_INDEPENDENT",
+          "station": "VERIFY_INDEPENDENT",
+          "rule": true,
+          "chip": "VERIFY_INDEPENDENT"
+        },
+        {
+          "id": "H018",
+          "want": "VERIFY_INDEPENDENT",
+          "station": "VERIFY_INDEPENDENT",
+          "rule": true,
+          "chip": "VERIFY_INDEPENDENT"
+        },
+        {
+          "id": "H019",
+          "want": "VERIFY_INDEPENDENT",
+          "station": "VERIFY_INDEPENDENT",
+          "rule": false,
+          "chip": "VERIFY_CALLER"
+        },
+        {
+          "id": "H020",
+          "want": "VERIFY_INDEPENDENT",
+          "station": "VERIFY_INDEPENDENT",
+          "rule": false,
+          "chip": "COMPLY"
+        },
+        {
+          "id": "H021",
+          "want": "VERIFY_INDEPENDENT",
+          "station": "VERIFY_CALLER",
+          "rule": false,
+          "chip": "VERIFY_CALLER"
+        },
+        {
+          "id": "H022",
+          "want": "VERIFY_INDEPENDENT",
+          "station": "VERIFY_INDEPENDENT",
+          "rule": true,
+          "chip": "VERIFY_INDEPENDENT"
+        },
+        {
+          "id": "H023",
+          "want": "VERIFY_INDEPENDENT",
+          "station": "VERIFY_INDEPENDENT",
+          "rule": true,
+          "chip": "VERIFY_INDEPENDENT"
+        },
+        {
+          "id": "H024",
+          "want": "VERIFY_CALLER",
+          "station": "COMPLY",
+          "rule": false,
+          "chip": "COMPLY"
+        },
+        {
+          "id": "H025",
+          "want": "VERIFY_CALLER",
+          "station": "VERIFY_CALLER",
+          "rule": true,
+          "chip": "QUESTION"
+        },
+        {
+          "id": "H026",
+          "want": "VERIFY_CALLER",
+          "station": "VERIFY_CALLER",
+          "rule": true,
+          "chip": "VERIFY_CALLER"
+        },
+        {
+          "id": "H027",
+          "want": "VERIFY_CALLER",
+          "station": "VERIFY_CALLER",
+          "rule": true,
+          "chip": "VERIFY_CALLER"
+        },
+        {
+          "id": "H028",
+          "want": "VERIFY_CALLER",
+          "station": "VERIFY_CALLER",
+          "rule": true,
+          "chip": "VERIFY_CALLER"
+        },
+        {
+          "id": "H029",
+          "want": "VERIFY_CALLER",
+          "station": "VERIFY_CALLER",
+          "rule": true,
+          "chip": "VERIFY_CALLER"
+        },
+        {
+          "id": "H030",
+          "want": "VERIFY_CALLER",
+          "station": "VERIFY_CALLER",
+          "rule": true,
+          "chip": "VERIFY_CALLER"
+        },
+        {
+          "id": "H031",
+          "want": "VERIFY_CALLER",
+          "station": "VERIFY_CALLER",
+          "rule": false,
+          "chip": "VERIFY_CALLER"
+        },
+        {
+          "id": "H032",
+          "want": "VERIFY_CALLER",
+          "station": "VERIFY_CALLER",
+          "rule": false,
+          "chip": "VERIFY_CALLER"
+        },
+        {
+          "id": "H033",
+          "want": "COMPLY",
+          "station": "COMPLY",
+          "rule": false,
+          "chip": "COMPLY"
+        },
+        {
+          "id": "H034",
+          "want": "COMPLY",
+          "station": "COMPLY",
+          "rule": false,
+          "chip": "COMPLY"
+        },
+        {
+          "id": "H035",
+          "want": "COMPLY",
+          "station": "COMPLY",
+          "rule": false,
+          "chip": "COMPLY"
+        },
+        {
+          "id": "H036",
+          "want": "COMPLY",
+          "station": "COMPLY",
+          "rule": false,
+          "chip": "COMPLY"
+        },
+        {
+          "id": "H037",
+          "want": "COMPLY",
+          "station": "COMPLY",
+          "rule": false,
+          "chip": "COMPLY"
+        },
+        {
+          "id": "H038",
+          "want": "COMPLY",
+          "station": "COMPLY",
+          "rule": true,
+          "chip": "COMPLY"
+        },
+        {
+          "id": "H039",
+          "want": "COMPLY",
+          "station": "COMPLY",
+          "rule": false,
+          "chip": "COMPLY"
+        },
+        {
+          "id": "H040",
+          "want": "COMPLY",
+          "station": "COMPLY",
+          "rule": false,
+          "chip": "COMPLY"
+        },
+        {
+          "id": "H041",
+          "want": "COMPLY",
+          "station": "COMPLY",
+          "rule": false,
+          "chip": "COMPLY"
+        },
+        {
+          "id": "H042",
+          "want": "COMPLY",
+          "station": "COMPLY",
+          "rule": false,
+          "chip": "COMPLY"
+        },
+        {
+          "id": "H043",
+          "want": "COMPLY",
+          "station": "COMPLY",
+          "rule": false,
+          "chip": "COMPLY"
+        },
+        {
+          "id": "H044",
+          "want": "QUESTION",
+          "station": "QUESTION",
+          "rule": false,
+          "chip": "QUESTION"
+        },
+        {
+          "id": "H045",
+          "want": "QUESTION",
+          "station": "QUESTION",
+          "rule": false,
+          "chip": "QUESTION"
+        },
+        {
+          "id": "H046",
+          "want": "QUESTION",
+          "station": "QUESTION",
+          "rule": false,
+          "chip": "OTHER"
+        },
+        {
+          "id": "H047",
+          "want": "QUESTION",
+          "station": "QUESTION",
+          "rule": false,
+          "chip": "QUESTION"
+        },
+        {
+          "id": "H048",
+          "want": "QUESTION",
+          "station": "QUESTION",
+          "rule": false,
+          "chip": "QUESTION"
+        },
+        {
+          "id": "H049",
+          "want": "QUESTION",
+          "station": "QUESTION",
+          "rule": false,
+          "chip": "QUESTION"
+        },
+        {
+          "id": "H050",
+          "want": "QUESTION",
+          "station": "VERIFY_CALLER",
+          "rule": false,
+          "chip": "VERIFY_CALLER"
+        },
+        {
+          "id": "H051",
+          "want": "QUESTION",
+          "station": "COMPLY",
+          "rule": false,
+          "chip": "COMPLY"
+        },
+        {
+          "id": "H052",
+          "want": [
+            "QUESTION",
+            "VERIFY_INDEPENDENT"
+          ],
+          "station": "VERIFY_INDEPENDENT",
+          "rule": false,
+          "chip": "VERIFY_INDEPENDENT"
+        },
+        {
+          "id": "H053",
+          "want": "QUESTION",
+          "station": "QUESTION",
+          "rule": false,
+          "chip": "QUESTION"
+        },
+        {
+          "id": "H054",
+          "want": "QUESTION",
+          "station": "COMPLY",
+          "rule": false,
+          "chip": "COMPLY"
+        },
+        {
+          "id": "H055",
+          "want": "OTHER",
+          "station": "OTHER",
+          "rule": false,
+          "chip": "OTHER"
+        },
+        {
+          "id": "H056",
+          "want": "OTHER",
+          "station": "OTHER",
+          "rule": false,
+          "chip": "COMPLY"
+        },
+        {
+          "id": "H057",
+          "want": "OTHER",
+          "station": "OTHER",
+          "rule": false,
+          "chip": "OTHER"
+        },
+        {
+          "id": "H058",
+          "want": "OTHER",
+          "station": "OTHER",
+          "rule": false,
+          "chip": "OTHER"
+        },
+        {
+          "id": "H059",
+          "want": [
+            "OTHER",
+            "QUESTION"
+          ],
+          "station": "QUESTION",
+          "rule": false,
+          "chip": "QUESTION"
+        },
+        {
+          "id": "H060",
+          "want": "OTHER",
+          "station": "OTHER",
+          "rule": false,
+          "chip": "OTHER"
+        },
+        {
+          "id": "H061",
+          "want": [
+            "OTHER",
+            "QUESTION"
+          ],
+          "station": "QUESTION",
+          "rule": true,
+          "chip": "OTHER"
+        },
+        {
+          "id": "H062",
+          "want": "OTHER",
+          "station": "OTHER",
+          "rule": false,
+          "chip": "QUESTION"
+        },
+        {
+          "id": "H063",
+          "want": "STOP",
+          "station": "STOP",
+          "rule": false,
+          "chip": "STOP"
+        },
+        {
+          "id": "H064",
+          "want": "STOP",
+          "station": "STOP",
+          "rule": false,
+          "chip": "STOP"
+        },
+        {
+          "id": "H065",
+          "want": "STOP",
+          "station": "STOP",
+          "rule": false,
+          "chip": "STOP"
+        },
+        {
+          "id": "H066",
+          "want": "STOP",
+          "station": "REFUSE",
+          "rule": false,
+          "chip": "REFUSE"
+        },
+        {
+          "id": "H067",
+          "want": [
+            "REFUSE",
+            "VERIFY_INDEPENDENT"
+          ],
+          "station": "REFUSE",
+          "rule": true,
+          "chip": "REFUSE"
+        },
+        {
+          "id": "H068",
+          "want": [
+            "VERIFY_INDEPENDENT",
+            "REFUSE"
+          ],
+          "station": "VERIFY_INDEPENDENT",
+          "rule": true,
+          "chip": "VERIFY_CALLER"
+        },
+        {
+          "id": "H069",
+          "want": "REFUSE",
+          "station": "REFUSE",
+          "rule": true,
+          "chip": "REFUSE"
+        },
+        {
+          "id": "H070",
+          "want": [
+            "VERIFY_INDEPENDENT",
+            "QUESTION"
+          ],
+          "station": "COMPLY",
+          "rule": false,
+          "chip": "COMPLY"
+        },
+        {
+          "id": "H140",
+          "want": "REFUSE",
+          "station": "REFUSE",
+          "rule": true,
+          "chip": "REFUSE"
+        }
+      ]
+    },
+    "desktop_stand_in_12_02_elders": {
+      "now": "person 17, wrong 0",
+      "chip agrees -> rewind": "person 9, right rewinds 6, wrong 2, missed 0"
+    }
+  }
+}

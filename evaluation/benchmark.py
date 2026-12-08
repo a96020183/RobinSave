@@ -21,10 +21,8 @@ import subprocess
 import sys
 import threading
 import time
-import wave
 from pathlib import Path
 
-import numpy as np
 import psutil
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -35,7 +33,7 @@ from backends.cpu import CpuBackend  # noqa: E402
 BACKEND = os.environ.get('ROBINSAVE_BACKEND', 'cpu')  # 'hailo' for the Stage II A/B on the same corpus
 
 RES = ROOT / 'evaluation' / 'results'
-CLIPS = ROOT / 'work' / 'asr_clips'
+CLIPS = ROOT / 'evaluation' / 'clips'  # synthetic Windows-voice clips, shipped so the kit can replay them
 RES.mkdir(parents=True, exist_ok=True)
 CLIPS.mkdir(parents=True, exist_ok=True)
 PROC = psutil.Process()
@@ -299,6 +297,12 @@ def accuracy(summary):
     print('asr', json.dumps(summary['asr'], ensure_ascii=False), flush=True)
     del be
     gc.collect()
+
+
+# This benchmark (11-29) measures the single-process backends: with BACKEND=hailo the speech and classifier HEFs are
+# called in this process. The station's default is the chip child process (split C), where the classifier is on the
+# host CPU, so the older backend is asked for explicitly.
+os.environ.setdefault('ROBINSAVE_CHIP_PROCESS', '0')
 
 
 def intent_section(summary):

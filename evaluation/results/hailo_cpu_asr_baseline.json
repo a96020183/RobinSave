@@ -1,0 +1,55 @@
+{
+  "meta": {
+    "date": "2026-11-29 19:26:00 +0800",
+    "kind": "measured on this host with the UGen300 plugged in; not an estimate",
+    "host_model": "ASUSTeK COMPUTER INC. UX310UQK | Intel(R) Core(TM) i7-7500U CPU @ 2.70GHz | 11.9 GB RAM",
+    "host_note": "ASUS UX310UQ notebook (i7-7500U), weaker than the kit's Intel N150 box: host CPU numbers are for this notebook",
+    "os": "Windows-10-10.0.19045-SP0",
+    "python": "3.10.11",
+    "hailort_python": "5.3.2",
+    "hailortcli_version": "HailoRT-CLI version 5.3.2",
+    "firmware_version": "5.3.2 (release,app)",
+    "identify_exit_code": 0,
+    "usb_power_warning_verbatim": [
+      "[HailoRT] [warning] USB-C source electrical current advertised: 1.5A. The module may run in reduced-performance mode. For full performance, use a USB-C port that advertises 3.0A."
+    ],
+    "usb_bridge_fw_update_log": "[20:31:05] Device: name=UGen300 USB AI Accelerator (Hailo-10H) ID=USB\\VID_0B05&PID_1D6F\\HRT-USB-001 current_fw=1.11.11 available_fw=1.11.11"
+  },
+  "clips": 71,
+  "arms": {
+    "whisper-base cpu · product_path · no prompt · beam 1": {
+      "cer": 0.0935,
+      "median_s": 1.239,
+      "p95_s": 1.744,
+      "host_cpu_s_per_clip_median": 2.177
+    },
+    "whisper-base cpu · chip_windows 6 s · no prompt · beam 1": {
+      "cer": 0.0975,
+      "median_s": 1.325,
+      "p95_s": 1.657,
+      "host_cpu_s_per_clip_median": 2.676
+    },
+    "whisper-small cpu · product_path · no prompt · beam 1": {
+      "cer": 0.0547,
+      "median_s": 3.984,
+      "p95_s": 4.448,
+      "host_cpu_s_per_clip_median": 6.905
+    },
+    "whisper-small cpu · chip_windows 6 s · no prompt · beam 1": {
+      "cer": 0.0441,
+      "median_s": 3.921,
+      "p95_s": 4.391,
+      "host_cpu_s_per_clip_median": 6.609
+    },
+    "paraformer-zh cpu (station host ear)": {
+      "cer": 0.0668,
+      "median_s": 0.171,
+      "p95_s": 0.24,
+      "host_cpu_s_per_clip_median": 0.226
+    }
+  },
+  "errors": [],
+  "chip_reference": "evaluation/results/hailo_day1.json steps.speech (Whisper HEFs, 6 s windows, language zh)",
+  "whisper_small_revision": "536b0662742c02347bc0e980a01041f333bce120",
+  "host_idle_cpu_s_per_s": 0.726
+}

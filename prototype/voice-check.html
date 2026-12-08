@@ -1,59 +1,82 @@
 <!doctype html>
 <html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light">
-<title>知更守護・長輩語音小測驗</title><link rel="stylesheet" href="style.css"><script defer src="voice-check.js"></script>
-<style>
-.vc{max-width:980px;margin:28px auto;padding:0 24px}.vc h1{font-size:34px;margin:0 0 6px}
-.vc .card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:22px 26px;margin:16px 0}
-.vc .phrase{font-size:64px;font-weight:800;color:var(--green);text-align:center;margin:18px 0 8px;line-height:1.25}
-.vc .hint{text-align:center;color:var(--muted);font-size:20px}
-.vc .big{display:block;margin:18px auto 6px;font-size:28px;padding:22px 48px;border-radius:999px}
-.vc .rec{background:var(--accent)}.vc .rec.on{background:var(--red);animation:pulse 1.2s infinite}
-.vc .row{display:flex;flex-wrap:wrap;gap:14px;align-items:center;font-size:19px}
-.vc select{font:inherit;padding:6px 10px;border-radius:8px;border:1px solid var(--line)}
-.vc table{width:100%;border-collapse:collapse;font-size:16px}.vc th,.vc td{border-bottom:1px solid var(--line);padding:6px 8px;text-align:left}
-.vc .progress{font-size:18px;color:var(--muted);text-align:center}
-.vc .ok{color:var(--ok);font-weight:700}.vc .warn{color:var(--warn);font-weight:700}
-</style></head>
+<title>知更守護｜語音小測驗</title><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="voice-check.css"><script defer src="voice-check.js"></script>
+</head>
 <body>
-<header class="topbar"><a class="brand" href="/"><span>RobinSave <small>知更守護・長輩語音小測驗</small></span></a>
- <div class="top-actions"><span class="simulation-badge">不錄音・不存文字・不記名</span></div></header>
+<header class="topbar"><a class="brand" href="/"><span>RobinSave <small>知更守護・語音小測驗</small></span></a>
+ <div class="top-actions"><span class="simulation-badge">不記名・同意才錄音</span></div></header>
 <main class="vc">
- <h1>長輩語音小測驗</h1>
- <p class="quiet">請長輩唸 6 句短句，看本機語音辨識聽不聽得懂。聲音只在這台電腦即時處理，不存檔；畫面上不顯示辨識出的文字；最後只匯出錯字率等數字。</p>
+ <h1>語音小測驗</h1>
+ <p class="lead">請長輩戴耳機麥克風念 6 句。考的是電腦，不是長輩。</p>
+
+ <section id="mic" class="card">
+  <h2>你自己先試一句</h2>
+  <p class="lead">戴上耳機麥克風，按下面的按鈕，念這一句。</p>
+  <p class="phrase small">「今天天氣很好，我們來試試看。」</p>
+  <button id="micBtn" class="primary big rec">先試一句</button>
+  <p id="micResult" class="mic-result"></p>
+  <div id="micTips" class="tips" hidden>
+   <p>1. 耳機有沒有插到底。</p>
+   <p>2. 麥克風是不是在嘴巴前面一個拳頭。</p>
+   <p>3. 電視關了沒，旁邊有沒有人講話。</p>
+  </div>
+ </section>
 
  <section id="consent" class="card">
-  <p><b>開始前請念給長輩聽：</b>「這是防詐騙練習的一部分。我們想知道電腦聽不聽得懂長輩講話。請您照畫面唸 6 句短句，不會錄音、不會記您的名字，隨時可以停。您願意試試看嗎？」</p>
-  <label class="consent-check"><input id="agree" type="checkbox"><span>長輩口頭同意了（不同意就不要測）</span></label>
-  <div class="row" style="margin-top:14px">
-   <span>代號 <b id="code">A</b></span>
-   <label>年齡層 <select id="age"><option>65-74</option><option selected>75-84</option><option>85+</option></select></label>
-   <label>平常講 <select id="lang"><option>國語</option><option>台語</option><option selected>都可</option></select></label>
-   <label>助聽器 <select id="aid"><option selected>沒有</option><option>有</option></select></label>
+  <h2>念給長輩聽 <span class="sub">用平常對家人的說法就好，意思一樣就可以。</span></h2>
+  <div class="say">
+   <p>我們在做一個比賽作品，是讓長輩練習接詐騙電話的。想請您陪我試大概 25 分鐘。</p>
+   <p>先請您照畫面上的字念 6 句話，看電腦聽不聽得懂您講話。再接一通假的詐騙電話。</p>
+   <p>電話是假的，不會扣錢。這是在考電腦，不是在考您。</p>
+   <p>不會寫您的名字，不會拍您的臉。不想做了，隨時可以停。</p>
+   <p>您願意試試看嗎？</p>
   </div>
-  <button id="start" class="primary big" disabled>開始</button>
+  <label class="consent-check"><input id="agree" type="checkbox"><span>長輩同意試玩<span class="sub">沒勾不能開始。</span></span></label>
+  <div id="recConsent" hidden>
+   <div class="say">
+    <p>您念的這 6 句，我們想錄下來，之後換另一台機器再聽一次。</p>
+    <p>只錄這 6 句，等一下接電話不錄。</p>
+    <p>錄音不寫名字，只放在這台電腦和我們隊長那裡，12 月比賽結束就刪掉。</p>
+    <p>可以錄嗎？不想錄也沒關係，照樣可以念。</p>
+   </div>
+   <label class="consent-check"><input id="agreeRec" type="checkbox"><span>長輩也同意把這 6 句錄下來<span class="sub">沒勾照常念，只是不錄。</span></span></label>
+  </div>
+  <div class="row spaced">
+   <span>代號 <b id="code">A</b>（不用改，自動排）</span>
+   <label>年齡層 <select id="age"><option value="" selected>請選</option><option value="self-test">隊友自己試</option><option value="60-64">60–64</option><option value="65-74">65–74</option><option value="75-84">75–84</option><option value="85+">85 以上</option></select></label>
+   <label>平常講 <select id="lang"><option value="國語">國語</option><option value="台語">台語</option><option value="都可" selected>都講</option></select></label>
+   <label>助聽器 <select id="aid"><option value="沒有" selected>沒戴</option><option value="有">有戴</option></select></label>
+  </div>
+  <button id="start" class="primary big" disabled>電腦還在準備</button>
   <p id="engine" class="hint"></p>
  </section>
 
  <section id="test" class="card hidden">
+  <p id="recNote" class="corner"></p>
   <p class="progress" id="progress"></p>
-  <p class="hint">請唸：</p>
+  <p class="hint">請念</p>
   <p class="phrase" id="phrase"></p>
-  <button id="rec" class="primary big rec">按一下，開始講</button>
-  <p class="hint" id="status">講完再按一次（最多 8 秒）</p>
-  <button id="skip" class="text-button" style="display:block;margin:6px auto">這句跳過</button>
+  <button id="rec" class="primary big rec">按一下，開始念</button>
+  <p class="hint" id="status">念完再按一次。最多 8 秒。</p>
+  <button id="skip" class="text-button skip">這句跳過</button>
  </section>
 
  <section id="done" class="card hidden">
-  <p class="phrase" style="font-size:44px">謝謝您！</p>
-  <button id="next" class="primary big">換下一位長輩</button>
+  <p class="phrase thanks">6 句念完了，謝謝您。</p>
+  <div class="btns"><button id="next" class="secondary big">換下一位長輩</button><button id="finish" class="primary big">都念完了，存檔</button></div>
+  <p id="doneSaved" class="done-note"></p>
  </section>
 
  <section class="card">
-  <h2 style="font-size:22px">目前結果（只有數字）</h2>
-  <p id="summary" class="quiet">還沒有資料。</p>
-  <table><thead><tr><th>代號</th><th>年齡層</th><th>平常講</th><th>完成句數</th><th>錯字率 Base</th><th>錯字率 Small</th><th>意圖判讀正確</th></tr></thead><tbody id="rows"></tbody></table>
-  <div class="row" style="margin-top:14px"><button id="export" class="secondary">下載結果 CSV</button><button id="clear" class="text-button">清除全部</button>
-   <span class="quiet">CSV 只有代號、年齡層、語言與數字；請存到 work/senior_trial/ 再執行匯入。</span></div>
+  <h2>存檔</h2>
+  <p id="summary" class="lead">還沒有人念。</p>
+  <div class="row spaced"><button id="export" class="secondary">存檔</button><button id="clear" class="text-button">全部清掉重來</button>
+   <span id="saved" class="quiet">所有長輩都念完，按一次就好。會存進「要傳回」資料夾。</span></div>
+  <details>
+   <summary>給隊長看的數字</summary>
+   <table><thead><tr><th>代號</th><th>年齡層</th><th>平常講</th><th>完成句數</th><th>錯字率 Base</th><th>錯字率 Small</th><th>錯字率 Paraformer</th><th>意圖判讀正確</th></tr></thead><tbody id="rows"></tbody></table>
+   <p id="engineDetail" class="detail"></p>
+  </details>
  </section>
 </main>
 </body></html>

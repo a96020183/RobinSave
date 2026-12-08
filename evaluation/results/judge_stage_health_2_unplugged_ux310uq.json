@@ -1,0 +1,116 @@
+{
+ "engine": "local-ai",
+ "llm": true,
+ "stt": true,
+ "device": "CPU",
+ "stt_model": "Paraformer-zh · int8 (host) → Dolphin-base · HEF (UGen300) / Dolphin-small · int8 (host, Mandarin + Taiwanese) as spare if it hears nothing (zh) + Whisper-Base · INT8 (en)",
+ "llm_model": "Qwen2.5-1.5B · Q4_K_M",
+ "fell_back_to_cpu": false,
+ "loading": false,
+ "load_error": null,
+ "stt_compare": false,
+ "stt_compare_paraformer": false,
+ "room": true,
+ "room_detector": "YOLOX-Tiny (UGen300, Hailo-10H, child process)",
+ "room_lock": "one call at a time",
+ "room_error": null,
+ "save_dir": false,
+ "room_cards": {
+  "model": "v2",
+  "finder": "card YOLOX-Tiny v2 (UGen300, Hailo-10H, child process)",
+  "on_chip_now": false,
+  "chip_failed_for_good": false,
+  "last_served_by": "card YOLOX-Tiny v2 (CPU, onnxruntime) (UGen300 busy)",
+  "counts_by": {
+   "chip": 34,
+   "cpu (chip busy)": 2
+  },
+  "budget_s": 0.9
+ },
+ "chip_watch": {
+  "readings": 26,
+  "now_c": 40.2,
+  "max_c": 40.3,
+  "hot_now": false,
+  "hot_c": 75.0,
+  "throttled_readings": 0,
+  "heartbeat_found_dead": 0,
+  "known_answer_ok": true,
+  "last_error": null
+ },
+ "threads": 6,
+ "fallback_ear": {
+  "heard": 11,
+  "second_used": 0,
+  "second_ran": 11
+ },
+ "dolphin": {
+  "switch": "on (default when the pack is there; ROBINSAVE_DOLPHIN_ON_CHIP=0 turns it off)",
+  "serving": "host CPU",
+  "why_not_chip": "chip restarting",
+  "served": {
+   "chip": 11,
+   "cpu": 1
+  },
+  "cpu_why": {
+   "chip error": 1
+  },
+  "chip_s_median": 0.397,
+  "chip_s_p95": 0.4959,
+  "chip_load_error": null,
+  "chip_check": {
+   "secs": 0.7468,
+   "chip_s": 0.6167,
+   "chars": 41
+  },
+  "last_error": [
+   "21:44:13",
+   "ChipCallError('HailoCommunicationClosedException: Communication closed failure. Check server-client connection')"
+  ],
+  "cpu_spare": "Dolphin-small · int8 (host, Mandarin + Taiwanese)"
+ },
+ "split": "C: CPU ear + CPU classifier; UGen300 camera + second ear",
+ "ears": {
+  "heard": 11,
+  "second_ear_in_time": 11,
+  "disagree": 0
+ },
+ "chip": {
+  "serving": "host CPU",
+  "fallback": {
+   "primary_failed": true,
+   "consecutive_errors": {
+    "transcribe_samples": 0,
+    "busy transcribe_samples": 0
+   },
+   "spare_ready": true,
+   "spare_error": null,
+   "recovers": true,
+   "gave_up": false,
+   "recoveries": 0,
+   "last_failure": [
+    "21:44:13",
+    "ChipCallError('HailoRTException: libhailort failed with error: 98 (HAILO_LIBUSB_FAILURE)')"
+   ],
+   "hedged": {},
+   "state": "unplugged",
+   "last_recovery_s": null,
+   "restarting": true,
+   "on_host_cpu": []
+  }
+ },
+ "serving": "host CPU",
+ "host_cpu_pct": 18.0,
+ "job_ms": {
+  "people": 219.6,
+  "cards": 2934.2,
+  "ear": 446.4,
+  "dolphin": 883.9
+ },
+ "job_where": {
+  "people": "cpu",
+  "cards": "cpu",
+  "ear": "chip",
+  "dolphin": "chip"
+ }
+}

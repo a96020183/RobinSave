@@ -1,0 +1,1234 @@
+{
+ "what": "Our own printed cards, photographed by the team (12-04, 31 phone photos, one room): both card finders against the",
+ "date": "2026-12-05",
+ "source": "31 phone photos (4284x5712 after EXIF turn) by the team on 2026-12-04 in one room, our printed cards; answer sheet by the team. Distance 3 m unless said; cards on the bed in some photos are not held and must not count. Photos stay private.",
+ "rules": "room.assign without a pre-vote baseline (still photos)",
+ "person_detector": "YOLOX-Tiny float ONNX (CPU)",
+ "v2_cards": "card_yolox_tiny_640 final_free, float ONNX (CPU), score >= 0.40",
+ "summary": {
+  "v1": {
+   "all": {
+    "photos": 31,
+    "exact": 14,
+    "cards_held": 32,
+    "cards_counted_right": 15,
+    "extra_counted": 0
+   },
+   "by_test": {
+    "distance": {
+     "photos": 3,
+     "exact": 3,
+     "cards_held": 3,
+     "cards_counted_right": 3,
+     "extra_counted": 0
+    },
+    "finger on a corner": {
+     "photos": 3,
+     "exact": 2,
+     "cards_held": 3,
+     "cards_counted_right": 2,
+     "extra_counted": 0
+    },
+    "hand and angle": {
+     "photos": 10,
+     "exact": 4,
+     "cards_held": 10,
+     "cards_counted_right": 4,
+     "extra_counted": 0
+    },
+    "clothes of a card colour": {
+     "photos": 4,
+     "exact": 4,
+     "cards_held": 0,
+     "cards_counted_right": 0,
+     "extra_counted": 0
+    },
+    "dim, sitting, hand and angle": {
+     "photos": 6,
+     "exact": 1,
+     "cards_held": 6,
+     "cards_counted_right": 1,
+     "extra_counted": 0
+    },
+    "two people, two colours": {
+     "photos": 5,
+     "exact": 0,
+     "cards_held": 10,
+     "cards_counted_right": 5,
+     "extra_counted": 0
+    }
+   }
+  },
+  "v2": {
+   "all": {
+    "photos": 31,
+    "exact": 30,
+    "cards_held": 32,
+    "cards_counted_right": 31,
+    "extra_counted": 0
+   },
+   "by_test": {
+    "distance": {
+     "photos": 3,
+     "exact": 3,
+     "cards_held": 3,
+     "cards_counted_right": 3,
+     "extra_counted": 0
+    },
+    "finger on a corner": {
+     "photos": 3,
+     "exact": 3,
+     "cards_held": 3,
+     "cards_counted_right": 3,
+     "extra_counted": 0
+    },
+    "hand and angle": {
+     "photos": 10,
+     "exact": 9,
+     "cards_held": 10,
+     "cards_counted_right": 9,
+     "extra_counted": 0
+    },
+    "clothes of a card colour": {
+     "photos": 4,
+     "exact": 4,
+     "cards_held": 0,
+     "cards_counted_right": 0,
+     "extra_counted": 0
+    },
+    "dim, sitting, hand and angle": {
+     "photos": 6,
+     "exact": 6,
+     "cards_held": 6,
+     "cards_counted_right": 6,
+     "extra_counted": 0
+    },
+    "two people, two colours": {
+     "photos": 5,
+     "exact": 5,
+     "cards_held": 10,
+     "cards_counted_right": 10,
+     "extra_counted": 0
+    }
+   }
+  }
+ },
+ "rows": [
+  {
+   "photo": "IMG_2627.JPG",
+   "truth": {
+    "red": 0,
+    "yellow": 0,
+    "green": 1
+   },
+   "situation": "2 m, standing, card upright at the chest",
+   "test": "distance",
+   "people_found": 1,
+   "people_truth": 1,
+   "v1": {
+    "red": 0,
+    "yellow": 0,
+    "green": 1
+   },
+   "v1_ok": true,
+   "v1_seen_anywhere": {
+    "red": 2,
+    "yellow": 0,
+    "green": 1
+   },
+   "v1_ms": 370,
+   "v2": {
+    "red": 0,
+    "yellow": 0,
+    "green": 1
+   },
+   "v2_ok": true,
+   "v2_seen_anywhere": {
+    "red": 2,
+    "yellow": 1,
+    "green": 1
+   },
+   "v2_ms": 1752
+  },
+  {
+   "photo": "IMG_2628.JPG",
+   "truth": {
+    "red": 0,
+    "yellow": 0,
+    "green": 1
+   },
+   "situation": "3 m, standing, at the chest",
+   "test": "distance",
+   "people_found": 1,
+   "people_truth": 1,
+   "v1": {
+    "red": 0,
+    "yellow": 0,
+    "green": 1
+   },
+   "v1_ok": true,
+   "v1_seen_anywhere": {
+    "red": 1,
+    "yellow": 0,
+    "green": 1
+   },
+   "v1_ms": 388,
+   "v2": {
+    "red": 0,
+    "yellow": 0,
+    "green": 1
+   },
+   "v2_ok": true,
+   "v2_seen_anywhere": {
+    "red": 2,
+    "yellow": 1,
+    "green": 1
+   },
+   "v2_ms": 1682
+  },
+  {
+   "photo": "IMG_2629.JPG",
+   "truth": {
+    "red": 0,
+    "yellow": 0,
+    "green": 1
+   },
+   "situation": "4 m, standing, at the chest",
+   "test": "distance",
+   "people_found": 1,
+   "people_truth": 1,
+   "v1": {
+    "red": 0,
+    "yellow": 0,
+    "green": 1
+   },
+   "v1_ok": true,
+   "v1_seen_anywhere": {
+    "red": 1,
+    "yellow": 0,
+    "green": 1
+   },
+   "v1_ms": 420,
+   "v2": {
+    "red": 0,
+    "yellow": 0,
+    "green": 1
+   },
+   "v2_ok": true,
+   "v2_seen_anywhere": {
+    "red": 1,
+    "yellow": 1,
+    "green": 1
+   },
+   "v2_ms": 1864
+  },
+  {
+   "photo": "IMG_2630.JPG",
+   "truth": {
+    "red": 0,
+    "yellow": 0,
+    "green": 1
+   },
+   "situation": "finger on a corner",
+   "test": "finger on a corner",
+   "people_found": 1,
+   "people_truth": 1,
+   "v1": {
+    "red": 0,
+    "yellow": 0,
+    "green": 1
+   },
+   "v1_ok": true,
+   "v1_seen_anywhere": {
+    "red": 2,
+    "yellow": 0,
+    "green": 1
+   },
+   "v1_ms": 347,
+   "v2": {
+    "red": 0,
+    "yellow": 0,
+    "green": 1
+   },
+   "v2_ok": true,
+   "v2_seen_anywhere": {
+    "red": 2,
+    "yellow": 0,
+    "green": 1
+   },
+   "v2_ms": 1637
+  },
+  {
+   "photo": "IMG_2631.JPG",
+   "truth": {
+    "red": 1,
+    "yellow": 0,
+    "green": 0
+   },
+   "situation": "finger on a corner",
+   "test": "finger on a corner",
+   "people_found": 1,
+   "people_truth": 1,
+   "v1": {
+    "red": 1,
+    "yellow": 0,
+    "green": 0
+   },
+   "v1_ok": true,
+   "v1_seen_anywhere": {
+    "red": 2,
+    "yellow": 0,
+    "green": 0
+   },
+   "v1_ms": 342,
+   "v2": {
+    "red": 1,
+    "yellow": 0,
+    "green": 0
+   },
+   "v2_ok": true,
+   "v2_seen_anywhere": {
+    "red": 3,
+    "yellow": 1,
+    "green": 0
+   },
+   "v2_ms": 1728
+  },
+  {
+   "photo": "IMG_2632.JPG",
+   "truth": {
+    "red": 0,
+    "yellow": 1,
+    "green": 0
+   },
+   "situation": "finger on a corner",
+   "test": "finger on a corner",
+   "people_found": 1,
+   "people_truth": 1,
+   "v1": {
+    "red": 0,
+    "yellow": 0,
+    "green": 0
+   },
+   "v1_ok": false,
+   "v1_seen_anywhere": {
+    "red": 2,
+    "yellow": 0,
+    "green": 0
+   },
+   "v1_ms": 400,
+   "v2": {
+    "red": 0,
+    "yellow": 1,
+    "green": 0
+   },
+   "v2_ok": true,
+   "v2_seen_anywhere": {
+    "red": 2,
+    "yellow": 1,
+    "green": 0
+   },
+   "v2_ms": 1780
+  },
+  {
+   "photo": "IMG_2633.JPG",
+   "truth": {
+    "red": 0,
+    "yellow": 1,
+    "green": 0
+   },
+   "situation": "whole hand, finger on a corner",
+   "test": "hand and angle",
+   "people_found": 1,
+   "people_truth": 1,
+   "v1": {
+    "red": 0,
+    "yellow": 0,
+    "green": 0
+   },
+   "v1_ok": false,
+   "v1_seen_anywhere": {
+    "red": 1,
+    "yellow": 0,
+    "green": 0
+   },
+   "v1_ms": 350,
+   "v2": {
+    "red": 0,
+    "yellow": 1,
+    "green": 0
+   },
+   "v2_ok": true,
+   "v2_seen_anywhere": {
+    "red": 2,
+    "yellow": 1,
+    "green": 0
+   },
+   "v2_ms": 1669
+  },
+  {
+   "photo": "IMG_2634.JPG",
+   "truth": {
+    "red": 0,
+    "yellow": 1,
+    "green": 0
+   },
+   "situation": "whole hand",
+   "test": "hand and angle",
+   "people_found": 1,
+   "people_truth": 1,
+   "v1": {
+    "red": 0,
+    "yellow": 0,
+    "green": 0
+   },
+   "v1_ok": false,
+   "v1_seen_anywhere": {
+    "red": 1,
+    "yellow": 0,
+    "green": 0
+   },
+   "v1_ms": 358,
+   "v2": {
+    "red": 0,
+    "yellow": 1,
+    "green": 0
+   },
+   "v2_ok": true,
+   "v2_seen_anywhere": {
+    "red": 2,
+    "yellow": 1,
+    "green": 0
+   },
+   "v2_ms": 1752
+  },
+  {
+   "photo": "IMG_2635.JPG",
+   "truth": {
+    "red": 0,
+    "yellow": 1,
+    "green": 0
+   },
+   "situation": "whole hand, card tilted",
+   "test": "hand and angle",
+   "people_found": 1,
+   "people_truth": 1,
+   "v1": {
+    "red": 0,
+    "yellow": 0,
+    "green": 0
+   },
+   "v1_ok": false,
+   "v1_seen_anywhere": {
+    "red": 1,
+    "yellow": 0,
+    "green": 0
+   },
+   "v1_ms": 328,
+   "v2": {
+    "red": 0,
+    "yellow": 1,
+    "green": 0
+   },
+   "v2_ok": true,
+   "v2_seen_anywhere": {
+    "red": 2,
+    "yellow": 1,
+    "green": 0
+   },
+   "v2_ms": 1672
+  },
+  {
+   "photo": "IMG_2636.JPG",
+   "truth": {
+    "red": 0,
+    "yellow": 1,
+    "green": 0
+   },
+   "situation": "whole hand, card tilted a lot",
+   "test": "hand and angle",
+   "people_found": 1,
+   "people_truth": 1,
+   "v1": {
+    "red": 0,
+    "yellow": 0,
+    "green": 0
+   },
+   "v1_ok": false,
+   "v1_seen_anywhere": {
+    "red": 1,
+    "yellow": 0,
+    "green": 0
+   },
+   "v1_ms": 337,
+   "v2": {
+    "red": 0,
+    "yellow": 1,
+    "green": 0
+   },
+   "v2_ok": true,
+   "v2_seen_anywhere": {
+    "red": 2,
+    "yellow": 2,
+    "green": 0
+   },
+   "v2_ms": 1758
+  },
+  {
+   "photo": "IMG_2637.JPG",
+   "truth": {
+    "red": 0,
+    "yellow": 1,
+    "green": 0
+   },
+   "situation": "whole hand",
+   "test": "hand and angle",
+   "people_found": 1,
+   "people_truth": 1,
+   "v1": {
+    "red": 0,
+    "yellow": 1,
+    "green": 0
+   },
+   "v1_ok": true,
+   "v1_seen_anywhere": {
+    "red": 1,
+    "yellow": 1,
+    "green": 0
+   },
+   "v1_ms": 374,
+   "v2": {
+    "red": 0,
+    "yellow": 1,
+    "green": 0
+   },
+   "v2_ok": true,
+   "v2_seen_anywhere": {
+    "red": 2,
+    "yellow": 1,
+    "green": 0
+   },
+   "v2_ms": 1784
+  },
+  {
+   "photo": "IMG_2638.JPG",
+   "truth": {
+    "red": 0,
+    "yellow": 1,
+    "green": 0
+   },
+   "situation": "whole hand, card sideways",
+   "test": "hand and angle",
+   "people_found": 1,
+   "people_truth": 1,
+   "v1": {
+    "red": 0,
+    "yellow": 0,
+    "green": 0
+   },
+   "v1_ok": false,
+   "v1_seen_anywhere": {
+    "red": 1,
+    "yellow": 0,
+    "green": 0
+   },
+   "v1_ms": 382,
+   "v2": {
+    "red": 0,
+    "yellow": 0,
+    "green": 0
+   },
+   "v2_ok": false,
+   "v2_seen_anywhere": {
+    "red": 2,
+    "yellow": 1,
+    "green": 0
+   },
+   "v2_ms": 2265
+  },
+  {
+   "photo": "IMG_2639.JPG",
+   "truth": {
+    "red": 0,
+    "yellow": 1,
+    "green": 0
+   },
+   "situation": "upright, no finger on the face",
+   "test": "hand and angle",
+   "people_found": 1,
+   "people_truth": 1,
+   "v1": {
+    "red": 0,
+    "yellow": 1,
+    "green": 0
+   },
+   "v1_ok": true,
+   "v1_seen_anywhere": {
+    "red": 1,
+    "yellow": 1,
+    "green": 0
+   },
+   "v1_ms": 461,
+   "v2": {
+    "red": 0,
+    "yellow": 1,
+    "green": 0
+   },
+   "v2_ok": true,
+   "v2_seen_anywhere": {
+    "red": 2,
+    "yellow": 2,
+    "green": 0
+   },
+   "v2_ms": 2075
+  },
+  {
+   "photo": "IMG_2640.JPG",
+   "truth": {
+    "red": 0,
+    "yellow": 1,
+    "green": 0
+   },
+   "situation": "held at the edge, sideways",
+   "test": "hand and angle",
+   "people_found": 1,
+   "people_truth": 1,
+   "v1": {
+    "red": 0,
+    "yellow": 1,
+    "green": 0
+   },
+   "v1_ok": true,
+   "v1_seen_anywhere": {
+    "red": 1,
+    "yellow": 1,
+    "green": 0
+   },
+   "v1_ms": 448,
+   "v2": {
+    "red": 0,
+    "yellow": 1,
+    "green": 0
+   },
+   "v2_ok": true,
+   "v2_seen_anywhere": {
+    "red": 2,
+    "yellow": 1,
+    "green": 0
+   },
+   "v2_ms": 2120
+  },
+  {
+   "photo": "IMG_2641.JPG",
+   "truth": {
+    "red": 0,
+    "yellow": 1,
+    "green": 0
+   },
+   "situation": "tilted, not facing the camera",
+   "test": "hand and angle",
+   "people_found": 1,
+   "people_truth": 1,
+   "v1": {
+    "red": 0,
+    "yellow": 1,
+    "green": 0
+   },
+   "v1_ok": true,
+   "v1_seen_anywhere": {
+    "red": 1,
+    "yellow": 1,
+    "green": 0
+   },
+   "v1_ms": 339,
+   "v2": {
+    "red": 0,
+    "yellow": 1,
+    "green": 0
+   },
+   "v2_ok": true,
+   "v2_seen_anywhere": {
+    "red": 2,
+    "yellow": 2,
+    "green": 0
+   },
+   "v2_ms": 1624
+  },
+  {
+   "photo": "IMG_2642.JPG",
+   "truth": {
+    "red": 0,
+    "yellow": 1,
+    "green": 0
+   },
+   "situation": "no finger on the face, not facing the camera",
+   "test": "hand and angle",
+   "people_found": 1,
+   "people_truth": 1,
+   "v1": {
+    "red": 0,
+    "yellow": 0,
+    "green": 0
+   },
+   "v1_ok": false,
+   "v1_seen_anywhere": {
+    "red": 1,
+    "yellow": 0,
+    "green": 0
+   },
+   "v1_ms": 359,
+   "v2": {
+    "red": 0,
+    "yellow": 1,
+    "green": 0
+   },
+   "v2_ok": true,
+   "v2_seen_anywhere": {
+    "red": 2,
+    "yellow": 1,
+    "green": 0
+   },
+   "v2_ms": 1594
+  },
+  {
+   "photo": "IMG_2643.JPG",
+   "truth": {
+    "red": 0,
+    "yellow": 0,
+    "green": 0
+   },
+   "situation": "green top, no card held; cards lying on the bed",
+   "test": "clothes of a card colour",
+   "people_found": 1,
+   "people_truth": 1,
+   "v1": {
+    "red": 0,
+    "yellow": 0,
+    "green": 0
+   },
+   "v1_ok": true,
+   "v1_seen_anywhere": {
+    "red": 1,
+    "yellow": 0,
+    "green": 0
+   },
+   "v1_ms": 335,
+   "v2": {
+    "red": 0,
+    "yellow": 0,
+    "green": 0
+   },
+   "v2_ok": true,
+   "v2_seen_anywhere": {
+    "red": 1,
+    "yellow": 1,
+    "green": 0
+   },
+   "v2_ms": 1635
+  },
+  {
+   "photo": "IMG_2644.JPG",
+   "truth": {
+    "red": 0,
+    "yellow": 0,
+    "green": 0
+   },
+   "situation": "green top, no card held; cards lying on the bed",
+   "test": "clothes of a card colour",
+   "people_found": 1,
+   "people_truth": 1,
+   "v1": {
+    "red": 0,
+    "yellow": 0,
+    "green": 0
+   },
+   "v1_ok": true,
+   "v1_seen_anywhere": {
+    "red": 1,
+    "yellow": 0,
+    "green": 0
+   },
+   "v1_ms": 395,
+   "v2": {
+    "red": 0,
+    "yellow": 0,
+    "green": 0
+   },
+   "v2_ok": true,
+   "v2_seen_anywhere": {
+    "red": 1,
+    "yellow": 0,
+    "green": 0
+   },
+   "v2_ms": 1668
+  },
+  {
+   "photo": "IMG_2645.JPG",
+   "truth": {
+    "red": 0,
+    "yellow": 0,
+    "green": 0
+   },
+   "situation": "red top, no card held; cards lying on the bed",
+   "test": "clothes of a card colour",
+   "people_found": 1,
+   "people_truth": 1,
+   "v1": {
+    "red": 0,
+    "yellow": 0,
+    "green": 0
+   },
+   "v1_ok": true,
+   "v1_seen_anywhere": {
+    "red": 1,
+    "yellow": 0,
+    "green": 0
+   },
+   "v1_ms": 367,
+   "v2": {
+    "red": 0,
+    "yellow": 0,
+    "green": 0
+   },
+   "v2_ok": true,
+   "v2_seen_anywhere": {
+    "red": 1,
+    "yellow": 1,
+    "green": 0
+   },
+   "v2_ms": 1666
+  },
+  {
+   "photo": "IMG_2646.JPG",
+   "truth": {
+    "red": 0,
+    "yellow": 0,
+    "green": 0
+   },
+   "situation": "red top, no card held; cards lying on the bed",
+   "test": "clothes of a card colour",
+   "people_found": 1,
+   "people_truth": 1,
+   "v1": {
+    "red": 0,
+    "yellow": 0,
+    "green": 0
+   },
+   "v1_ok": true,
+   "v1_seen_anywhere": {
+    "red": 2,
+    "yellow": 0,
+    "green": 0
+   },
+   "v1_ms": 335,
+   "v2": {
+    "red": 0,
+    "yellow": 0,
+    "green": 0
+   },
+   "v2_ok": true,
+   "v2_seen_anywhere": {
+    "red": 1,
+    "yellow": 0,
+    "green": 0
+   },
+   "v2_ms": 1736
+  },
+  {
+   "photo": "IMG_2647.JPG",
+   "truth": {
+    "red": 0,
+    "yellow": 1,
+    "green": 0
+   },
+   "situation": "dim light, sitting, nothing on the face",
+   "test": "dim, sitting, hand and angle",
+   "people_found": 1,
+   "people_truth": 1,
+   "v1": {
+    "red": 0,
+    "yellow": 0,
+    "green": 0
+   },
+   "v1_ok": false,
+   "v1_seen_anywhere": {
+    "red": 1,
+    "yellow": 0,
+    "green": 0
+   },
+   "v1_ms": 355,
+   "v2": {
+    "red": 0,
+    "yellow": 1,
+    "green": 0
+   },
+   "v2_ok": true,
+   "v2_seen_anywhere": {
+    "red": 2,
+    "yellow": 1,
+    "green": 0
+   },
+   "v2_ms": 1784
+  },
+  {
+   "photo": "IMG_2648.JPG",
+   "truth": {
+    "red": 0,
+    "yellow": 1,
+    "green": 0
+   },
+   "situation": "not facing the camera",
+   "test": "dim, sitting, hand and angle",
+   "people_found": 1,
+   "people_truth": 1,
+   "v1": {
+    "red": 0,
+    "yellow": 1,
+    "green": 0
+   },
+   "v1_ok": true,
+   "v1_seen_anywhere": {
+    "red": 1,
+    "yellow": 1,
+    "green": 0
+   },
+   "v1_ms": 352,
+   "v2": {
+    "red": 0,
+    "yellow": 1,
+    "green": 0
+   },
+   "v2_ok": true,
+   "v2_seen_anywhere": {
+    "red": 2,
+    "yellow": 1,
+    "green": 0
+   },
+   "v2_ms": 1908
+  },
+  {
+   "photo": "IMG_2649.JPG",
+   "truth": {
+    "red": 0,
+    "yellow": 1,
+    "green": 0
+   },
+   "situation": "finger slightly on a corner",
+   "test": "dim, sitting, hand and angle",
+   "people_found": 1,
+   "people_truth": 1,
+   "v1": {
+    "red": 0,
+    "yellow": 0,
+    "green": 0
+   },
+   "v1_ok": false,
+   "v1_seen_anywhere": {
+    "red": 1,
+    "yellow": 0,
+    "green": 0
+   },
+   "v1_ms": 404,
+   "v2": {
+    "red": 0,
+    "yellow": 1,
+    "green": 0
+   },
+   "v2_ok": true,
+   "v2_seen_anywhere": {
+    "red": 2,
+    "yellow": 1,
+    "green": 0
+   },
+   "v2_ms": 2070
+  },
+  {
+   "photo": "IMG_2650.JPG",
+   "truth": {
+    "red": 0,
+    "yellow": 1,
+    "green": 0
+   },
+   "situation": "sitting, whole hand, not facing the camera",
+   "test": "dim, sitting, hand and angle",
+   "people_found": 1,
+   "people_truth": 1,
+   "v1": {
+    "red": 0,
+    "yellow": 0,
+    "green": 0
+   },
+   "v1_ok": false,
+   "v1_seen_anywhere": {
+    "red": 1,
+    "yellow": 0,
+    "green": 0
+   },
+   "v1_ms": 422,
+   "v2": {
+    "red": 0,
+    "yellow": 1,
+    "green": 0
+   },
+   "v2_ok": true,
+   "v2_seen_anywhere": {
+    "red": 2,
+    "yellow": 1,
+    "green": 0
+   },
+   "v2_ms": 2046
+  },
+  {
+   "photo": "IMG_2651.JPG",
+   "truth": {
+    "red": 0,
+    "yellow": 1,
+    "green": 0
+   },
+   "situation": "whole hand, sideways",
+   "test": "dim, sitting, hand and angle",
+   "people_found": 1,
+   "people_truth": 1,
+   "v1": {
+    "red": 0,
+    "yellow": 0,
+    "green": 0
+   },
+   "v1_ok": false,
+   "v1_seen_anywhere": {
+    "red": 1,
+    "yellow": 0,
+    "green": 0
+   },
+   "v1_ms": 355,
+   "v2": {
+    "red": 0,
+    "yellow": 1,
+    "green": 0
+   },
+   "v2_ok": true,
+   "v2_seen_anywhere": {
+    "red": 2,
+    "yellow": 1,
+    "green": 0
+   },
+   "v2_ms": 1687
+  },
+  {
+   "photo": "IMG_2652.JPG",
+   "truth": {
+    "red": 0,
+    "yellow": 1,
+    "green": 0
+   },
+   "situation": "hand on a corner, not facing the camera",
+   "test": "dim, sitting, hand and angle",
+   "people_found": 1,
+   "people_truth": 1,
+   "v1": {
+    "red": 0,
+    "yellow": 0,
+    "green": 0
+   },
+   "v1_ok": false,
+   "v1_seen_anywhere": {
+    "red": 1,
+    "yellow": 1,
+    "green": 0
+   },
+   "v1_ms": 342,
+   "v2": {
+    "red": 0,
+    "yellow": 1,
+    "green": 0
+   },
+   "v2_ok": true,
+   "v2_seen_anywhere": {
+    "red": 2,
+    "yellow": 1,
+    "green": 0
+   },
+   "v2_ms": 1717
+  },
+  {
+   "photo": "IMG_2653.JPG",
+   "truth": {
+    "red": 0,
+    "yellow": 1,
+    "green": 1
+   },
+   "situation": "two people, nothing covered",
+   "test": "two people, two colours",
+   "people_found": 2,
+   "people_truth": 2,
+   "v1": {
+    "red": 0,
+    "yellow": 0,
+    "green": 1
+   },
+   "v1_ok": false,
+   "v1_seen_anywhere": {
+    "red": 0,
+    "yellow": 0,
+    "green": 1
+   },
+   "v1_ms": 347,
+   "v2": {
+    "red": 0,
+    "yellow": 1,
+    "green": 1
+   },
+   "v2_ok": true,
+   "v2_seen_anywhere": {
+    "red": 2,
+    "yellow": 1,
+    "green": 1
+   },
+   "v2_ms": 1814
+  },
+  {
+   "photo": "IMG_2654.JPG",
+   "truth": {
+    "red": 0,
+    "yellow": 1,
+    "green": 1
+   },
+   "situation": "green at the chest, yellow above the shoulder",
+   "test": "two people, two colours",
+   "people_found": 2,
+   "people_truth": 2,
+   "v1": {
+    "red": 0,
+    "yellow": 0,
+    "green": 1
+   },
+   "v1_ok": false,
+   "v1_seen_anywhere": {
+    "red": 1,
+    "yellow": 0,
+    "green": 1
+   },
+   "v1_ms": 365,
+   "v2": {
+    "red": 0,
+    "yellow": 1,
+    "green": 1
+   },
+   "v2_ok": true,
+   "v2_seen_anywhere": {
+    "red": 2,
+    "yellow": 1,
+    "green": 1
+   },
+   "v2_ms": 1704
+  },
+  {
+   "photo": "IMG_2655.JPG",
+   "truth": {
+    "red": 0,
+    "yellow": 1,
+    "green": 1
+   },
+   "situation": "whole hands; the yellow covers the mark",
+   "test": "two people, two colours",
+   "people_found": 2,
+   "people_truth": 2,
+   "v1": {
+    "red": 0,
+    "yellow": 0,
+    "green": 1
+   },
+   "v1_ok": false,
+   "v1_seen_anywhere": {
+    "red": 0,
+    "yellow": 0,
+    "green": 1
+   },
+   "v1_ms": 366,
+   "v2": {
+    "red": 0,
+    "yellow": 1,
+    "green": 1
+   },
+   "v2_ok": true,
+   "v2_seen_anywhere": {
+    "red": 2,
+    "yellow": 1,
+    "green": 1
+   },
+   "v2_ms": 1698
+  },
+  {
+   "photo": "IMG_2656.JPG",
+   "truth": {
+    "red": 0,
+    "yellow": 1,
+    "green": 1
+   },
+   "situation": "both partly covered and turned",
+   "test": "two people, two colours",
+   "people_found": 2,
+   "people_truth": 2,
+   "v1": {
+    "red": 0,
+    "yellow": 0,
+    "green": 1
+   },
+   "v1_ok": false,
+   "v1_seen_anywhere": {
+    "red": 1,
+    "yellow": 0,
+    "green": 1
+   },
+   "v1_ms": 353,
+   "v2": {
+    "red": 0,
+    "yellow": 1,
+    "green": 1
+   },
+   "v2_ok": true,
+   "v2_seen_anywhere": {
+    "red": 2,
+    "yellow": 1,
+    "green": 1
+   },
+   "v2_ms": 1732
+  },
+  {
+   "photo": "IMG_2657.JPG",
+   "truth": {
+    "red": 0,
+    "yellow": 1,
+    "green": 1
+   },
+   "situation": "nothing covered, yellow turned",
+   "test": "two people, two colours",
+   "people_found": 2,
+   "people_truth": 2,
+   "v1": {
+    "red": 0,
+    "yellow": 0,
+    "green": 1
+   },
+   "v1_ok": false,
+   "v1_seen_anywhere": {
+    "red": 0,
+    "yellow": 0,
+    "green": 1
+   },
+   "v1_ms": 346,
+   "v2": {
+    "red": 0,
+    "yellow": 1,
+    "green": 1
+   },
+   "v2_ok": true,
+   "v2_seen_anywhere": {
+    "red": 2,
+    "yellow": 1,
+    "green": 1
+   },
+   "v2_ms": 1707
+  }
+ ]
+}

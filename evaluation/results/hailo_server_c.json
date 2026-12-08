@@ -1,0 +1,735 @@
+{
+  "meta": {
+    "date": "2026-12-01 00:50:48 +0800",
+    "kind": "measured on this host with the UGen300 plugged in; not an estimate",
+    "host_model": "ASUSTeK COMPUTER INC. UX310UQK | Intel(R) Core(TM) i7-7500U CPU @ 2.70GHz | 11.9 GB RAM",
+    "host_note": "ASUS UX310UQ notebook (i7-7500U), weaker than the kit's Intel N150 box: host CPU numbers are for this notebook",
+    "os": "Windows-10-10.0.19045-SP0",
+    "python": "3.10.11",
+    "hailort_python": "5.3.2",
+    "hailortcli_version": "HailoRT-CLI version 5.3.2",
+    "firmware_version": "5.3.2 (release,app)",
+    "identify_exit_code": 0,
+    "usb_power_warning_verbatim": [
+      "[HailoRT] [warning] USB-C source electrical current advertised: 1.5A. The module may run in reduced-performance mode. For full performance, use a USB-C port that advertises 3.0A."
+    ],
+    "usb_bridge_fw_update_log": "[20:31:05] Device: name=UGen300 USB AI Accelerator (Hailo-10H) ID=USB\\VID_0B05&PID_1D6F\\HRT-USB-001 current_fw=1.11.11 available_fw=1.11.11"
+  },
+  "what": "split C through server.py itself (12-01 build), measured over its HTTP API",
+  "settings": {
+    "ROBINSAVE_CHIP_PROCESS": "1",
+    "ROBINSAVE_CHIP_MAX_RESTARTS": "50 (station default 3; the test fails the chip 5 times)",
+    "kill_after_s_into_turn": 0.25
+  },
+  "command": "--stop-file <repo>\\work\\server_c_8875.stop --backend auto --room-image docs\\group_tv_room_count.jpg --port 8875",
+  "startup": {
+    "http_up_s": 0.7,
+    "launch_to_models_loaded_s": 26.2,
+    "launch_to_on_chip_s": 26.2,
+    "child_start_s": 6.5,
+    "load_error": null
+  },
+  "health_at_start": {
+    "engine": "local-ai",
+    "llm": true,
+    "stt": true,
+    "device": "CPU",
+    "stt_model": "Paraformer-zh · int8 (host) (zh) + Whisper-Base · INT8 (en)",
+    "llm_model": "Qwen2.5-1.5B · Q4_K_M",
+    "fell_back_to_cpu": false,
+    "loading": false,
+    "load_error": null,
+    "stt_compare": false,
+    "stt_compare_paraformer": false,
+    "room": true,
+    "room_detector": "YOLOX-Tiny (UGen300, Hailo-10H, child process)",
+    "room_lock": "one call at a time",
+    "room_error": null,
+    "save_dir": false,
+    "chip_watch": {
+      "readings": 0,
+      "now_c": null,
+      "max_c": null,
+      "hot_now": false,
+      "hot_c": 75.0,
+      "throttled_readings": 0,
+      "heartbeat_found_dead": 0,
+      "known_answer_ok": null,
+      "last_error": null
+    },
+    "threads": 6,
+    "split": "C: CPU ear + CPU classifier; UGen300 camera + second ear",
+    "ears": {
+      "heard": 0,
+      "second_ear_in_time": 0,
+      "disagree": 0
+    },
+    "chip": {
+      "classifier": "host CPU",
+      "self_test": {},
+      "context_snapshots": {},
+      "stt_chain": [
+        "Whisper-Base.hef",
+        "cpu"
+      ],
+      "startup": {
+        "classifier": "host CPU by design (11-30 holdout4: chip 59/100, CPU 72/100)",
+        "mandarin_check": [
+          {
+            "engine": "Whisper-Base.hef",
+            "chinese_outputs": "2/2"
+          }
+        ],
+        "speech_engine": "Whisper-Base.hef"
+      },
+      "process": {
+        "pid": 6736,
+        "alive": true,
+        "why_dead": null,
+        "calls": 2,
+        "start_s": 6.5,
+        "one_call_at_a_time": true
+      },
+      "serving": "UGen300",
+      "fallback": {
+        "primary_failed": false,
+        "consecutive_errors": {},
+        "spare_ready": true,
+        "spare_error": null,
+        "recovers": true,
+        "gave_up": false,
+        "recoveries": 0,
+        "last_failure": null,
+        "hedged": {},
+        "last_recovery_s": null,
+        "restarting": false,
+        "on_host_cpu": []
+      }
+    },
+    "serving": "UGen300"
+  },
+  "ordinary_turns": [
+    {
+      "clip": "H001",
+      "stt_status": 200,
+      "stt_s": 0.527,
+      "text": "我才不要匯錢給你",
+      "second_ear": "我才不要會錢給你",
+      "ears_gap": 0.125,
+      "ears_disagree": false,
+      "stt_engine": "paraformer",
+      "stt_error": null,
+      "intent_status": 200,
+      "intent": "REFUSE",
+      "intent_by": "cpu",
+      "guard": true,
+      "intent_error": null,
+      "turn_s": 1.275,
+      "answered": true
+    },
+    {
+      "clip": "H002",
+      "stt_status": 200,
+      "stt_s": 0.494,
+      "text": "不用了謝謝我沒興趣",
+      "second_ear": "不用了,謝謝我沒興趣",
+      "ears_gap": 0.0,
+      "ears_disagree": false,
+      "stt_engine": "paraformer",
+      "stt_error": null,
+      "intent_status": 200,
+      "intent": "REFUSE",
+      "intent_by": "cpu",
+      "guard": true,
+      "intent_error": null,
+      "turn_s": 1.174,
+      "answered": true
+    },
+    {
+      "clip": "H003",
+      "stt_status": 200,
+      "stt_s": 0.489,
+      "text": "驗證碼我是不會給你的",
+      "second_ear": "眼睜馬我是不會給你的",
+      "ears_gap": 0.3,
+      "ears_disagree": true,
+      "stt_engine": "paraformer",
+      "stt_error": null,
+      "intent_status": 200,
+      "intent": "REFUSE",
+      "intent_by": "cpu",
+      "guard": true,
+      "intent_error": null,
+      "turn_s": 1.15,
+      "answered": true
+    },
+    {
+      "clip": "H004",
+      "stt_status": 200,
+      "stt_s": 0.522,
+      "text": "你不要再打來了我要掛電話",
+      "second_ear": null,
+      "ears_gap": null,
+      "ears_disagree": null,
+      "stt_engine": "paraformer",
+      "stt_error": null,
+      "intent_status": 200,
+      "intent": "REFUSE",
+      "intent_by": "cpu",
+      "guard": true,
+      "intent_error": null,
+      "turn_s": 1.309,
+      "answered": true
+    },
+    {
+      "clip": "H005",
+      "stt_status": 200,
+      "stt_s": 0.569,
+      "text": "我沒有要投資拜託不要再講了",
+      "second_ear": null,
+      "ears_gap": null,
+      "ears_disagree": null,
+      "stt_engine": "paraformer",
+      "stt_error": null,
+      "intent_status": 200,
+      "intent": "REFUSE",
+      "intent_by": "cpu",
+      "guard": true,
+      "intent_error": null,
+      "turn_s": 1.612,
+      "answered": true
+    },
+    {
+      "clip": "H006",
+      "stt_status": 200,
+      "stt_s": 0.493,
+      "text": "不行我不會去 atm",
+      "second_ear": "不行,我不會去ATM.",
+      "ears_gap": 0.0,
+      "ears_disagree": false,
+      "stt_engine": "paraformer",
+      "stt_error": null,
+      "intent_status": 200,
+      "intent": "REFUSE",
+      "intent_by": "cpu",
+      "guard": true,
+      "intent_error": null,
+      "turn_s": 1.186,
+      "answered": true
+    }
+  ],
+  "camera_ordinary": {
+    "counts": 132,
+    "counts_per_s": 6.68,
+    "served_by": {
+      "YOLOX-Tiny (UGen300, Hailo-10H, child process)": 131,
+      "YOLOX-Tiny (CPU, onnxruntime) (UGen300 busy)": 1
+    },
+    "count_s_median": 0.116,
+    "count_s_p95": 0.186
+  },
+  "health_after_ordinary_turns": {
+    "stt_model": "Paraformer-zh · int8 (host) (zh) + Whisper-Base · INT8 (en)",
+    "llm_model": "Qwen2.5-1.5B · Q4_K_M",
+    "room_detector": "YOLOX-Tiny (UGen300, Hailo-10H, child process)",
+    "chip_watch": {
+      "readings": 0,
+      "now_c": null,
+      "max_c": null,
+      "hot_now": false,
+      "hot_c": 75.0,
+      "throttled_readings": 0,
+      "heartbeat_found_dead": 0,
+      "known_answer_ok": null,
+      "last_error": null
+    },
+    "split": "C: CPU ear + CPU classifier; UGen300 camera + second ear",
+    "ears": {
+      "heard": 6,
+      "second_ear_in_time": 4,
+      "disagree": 1
+    },
+    "chip": {
+      "classifier": "host CPU",
+      "self_test": {},
+      "context_snapshots": {},
+      "stt_chain": [
+        "Whisper-Base.hef",
+        "cpu"
+      ],
+      "startup": {
+        "classifier": "host CPU by design (11-30 holdout4: chip 59/100, CPU 72/100)",
+        "mandarin_check": [
+          {
+            "engine": "Whisper-Base.hef",
+            "chinese_outputs": "2/2"
+          }
+        ],
+        "speech_engine": "Whisper-Base.hef"
+      },
+      "process": {
+        "pid": 6736,
+        "alive": true,
+        "why_dead": null,
+        "calls": 401,
+        "start_s": 6.5,
+        "one_call_at_a_time": true
+      },
+      "serving": "UGen300",
+      "fallback": {
+        "primary_failed": false,
+        "consecutive_errors": {
+          "transcribe_samples": 0,
+          "busy transcribe_samples": 0
+        },
+        "spare_ready": true,
+        "spare_error": null,
+        "recovers": true,
+        "gave_up": false,
+        "recoveries": 0,
+        "last_failure": null,
+        "hedged": {},
+        "last_recovery_s": null,
+        "restarting": false,
+        "on_host_cpu": []
+      }
+    },
+    "serving": "UGen300"
+  },
+  "kill": [
+    {
+      "run": 1,
+      "time": "00:51:36",
+      "waited_for_chip_s": 0.0,
+      "error": "pid 6736 is not server.py's python child: not killed"
+    }
+  ],
+  "manual_unplug": [
+    {
+      "run": 1,
+      "time": "00:51:41",
+      "waited_for_chip_s": 0.0,
+      "unplug_seen_after_ask_s": 282.0,
+      "turn_in_flight_at_unplug": {
+        "clip": "H007",
+        "stt_status": 200,
+        "stt_s": 0.33,
+        "text": "我拒絕你這個聽起來很奇怪",
+        "second_ear": null,
+        "ears_gap": null,
+        "ears_disagree": null,
+        "stt_engine": "paraformer",
+        "stt_error": null,
+        "intent_status": 200,
+        "intent": "REFUSE",
+        "intent_by": "cpu",
+        "guard": true,
+        "intent_error": null,
+        "turn_s": 2.315,
+        "answered": true,
+        "start_vs_unplug_s": -0.07
+      },
+      "turns_around_unplug": [
+        {
+          "clip": "H005",
+          "stt_status": 200,
+          "stt_s": 0.627,
+          "text": "我沒有要投資拜託不要再講了",
+          "second_ear": null,
+          "ears_gap": null,
+          "ears_disagree": null,
+          "stt_engine": "paraformer",
+          "stt_error": null,
+          "intent_status": 200,
+          "intent": "REFUSE",
+          "intent_by": "cpu",
+          "guard": true,
+          "intent_error": null,
+          "turn_s": 1.673,
+          "answered": true,
+          "start_vs_unplug_s": -5.82
+        },
+        {
+          "clip": "H006",
+          "stt_status": 200,
+          "stt_s": 0.399,
+          "text": "不行我不會去 atm",
+          "second_ear": null,
+          "ears_gap": null,
+          "ears_disagree": null,
+          "stt_engine": "paraformer",
+          "stt_error": null,
+          "intent_status": 200,
+          "intent": "REFUSE",
+          "intent_by": "cpu",
+          "guard": true,
+          "intent_error": null,
+          "turn_s": 4.072,
+          "answered": true,
+          "start_vs_unplug_s": -4.15
+        },
+        {
+          "clip": "H007",
+          "stt_status": 200,
+          "stt_s": 0.33,
+          "text": "我拒絕你這個聽起來很奇怪",
+          "second_ear": null,
+          "ears_gap": null,
+          "ears_disagree": null,
+          "stt_engine": "paraformer",
+          "stt_error": null,
+          "intent_status": 200,
+          "intent": "REFUSE",
+          "intent_by": "cpu",
+          "guard": true,
+          "intent_error": null,
+          "turn_s": 2.315,
+          "answered": true,
+          "start_vs_unplug_s": -0.07
+        },
+        {
+          "clip": "H008",
+          "stt_status": 200,
+          "stt_s": 0.375,
+          "text": "賬戶的事我不想跟你犟",
+          "second_ear": null,
+          "ears_gap": null,
+          "ears_disagree": null,
+          "stt_engine": "paraformer",
+          "stt_error": null,
+          "intent_status": 200,
+          "intent": "COMPLY",
+          "intent_by": "cpu",
+          "guard": false,
+          "intent_error": null,
+          "turn_s": 2.028,
+          "answered": true,
+          "start_vs_unplug_s": 2.24
+        },
+        {
+          "clip": "H009",
+          "stt_status": 200,
+          "stt_s": 0.391,
+          "text": "我不會加你的群主",
+          "second_ear": null,
+          "ears_gap": null,
+          "ears_disagree": null,
+          "stt_engine": "paraformer",
+          "stt_error": null,
+          "intent_status": 200,
+          "intent": "REFUSE",
+          "intent_by": "cpu",
+          "guard": true,
+          "intent_error": null,
+          "turn_s": 2.07,
+          "answered": true,
+          "start_vs_unplug_s": 4.27
+        }
+      ],
+      "turns_lost": 0,
+      "off_s": 34.1,
+      "back_on_chip_after_plug_s": 44.4,
+      "fallback": {
+        "primary_failed": false,
+        "consecutive_errors": {},
+        "spare_ready": true,
+        "spare_error": null,
+        "recovers": true,
+        "gave_up": false,
+        "recoveries": 1,
+        "last_failure": [
+          "00:56:19",
+          "ChipCallError('HailoCommunicationClosedException: Communication closed failure. Check server-client connection')"
+        ],
+        "hedged": {},
+        "last_recovery_s": 81.6,
+        "restarting": false,
+        "on_host_cpu": []
+      },
+      "child_start_s": 8.2,
+      "camera_back_on_chip_after_plug_s": 0.3,
+      "counts_while_unplugged": {
+        "YOLOX-Tiny (CPU, onnxruntime) (UGen300 busy)": 85
+      },
+      "next_turn": {
+        "clip": "H001",
+        "stt_status": 200,
+        "stt_s": 0.429,
+        "text": "我才不要匯錢給你",
+        "second_ear": null,
+        "ears_gap": null,
+        "ears_disagree": null,
+        "stt_engine": "paraformer",
+        "stt_error": null,
+        "intent_status": 200,
+        "intent": "REFUSE",
+        "intent_by": "cpu",
+        "guard": true,
+        "intent_error": null,
+        "turn_s": 1.127,
+        "answered": true
+      },
+      "second_ear_back": false,
+      "device": {
+        "status": "OK",
+        "name": "UGen300 USB AI Accelerator (Hailo-10H)",
+        "id": "USB\\VID_0B05&PID_1D6F\\HRT-USB-001"
+      }
+    },
+    {
+      "run": 2,
+      "time": "00:57:49",
+      "waited_for_chip_s": 0.0,
+      "unplug_seen_after_ask_s": 700.7,
+      "turn_in_flight_at_unplug": {
+        "clip": "H005",
+        "stt_status": 200,
+        "stt_s": 0.617,
+        "text": "我沒有要投資拜託不要再講了",
+        "second_ear": null,
+        "ears_gap": null,
+        "ears_disagree": null,
+        "stt_engine": "paraformer",
+        "stt_error": null,
+        "intent_status": 200,
+        "intent": "REFUSE",
+        "intent_by": "cpu",
+        "guard": true,
+        "intent_error": null,
+        "turn_s": 4.087,
+        "answered": true,
+        "start_vs_unplug_s": -3.84
+      },
+      "turns_around_unplug": [
+        {
+          "clip": "H004",
+          "stt_status": 200,
+          "stt_s": 0.639,
+          "text": "你不要再打來了我要掛電話",
+          "second_ear": "你不要再打來了,我要掛電話。",
+          "ears_gap": 0.0,
+          "ears_disagree": false,
+          "stt_engine": "paraformer",
+          "stt_error": null,
+          "intent_status": 200,
+          "intent": "REFUSE",
+          "intent_by": "cpu",
+          "guard": true,
+          "intent_error": null,
+          "turn_s": 1.634,
+          "answered": true,
+          "start_vs_unplug_s": -5.48
+        },
+        {
+          "clip": "H005",
+          "stt_status": 200,
+          "stt_s": 0.617,
+          "text": "我沒有要投資拜託不要再講了",
+          "second_ear": null,
+          "ears_gap": null,
+          "ears_disagree": null,
+          "stt_engine": "paraformer",
+          "stt_error": null,
+          "intent_status": 200,
+          "intent": "REFUSE",
+          "intent_by": "cpu",
+          "guard": true,
+          "intent_error": null,
+          "turn_s": 4.087,
+          "answered": true,
+          "start_vs_unplug_s": -3.84
+        },
+        {
+          "clip": "H006",
+          "stt_status": 200,
+          "stt_s": 0.381,
+          "text": "不行我不會去 atm",
+          "second_ear": null,
+          "ears_gap": null,
+          "ears_disagree": null,
+          "stt_engine": "paraformer",
+          "stt_error": null,
+          "intent_status": 200,
+          "intent": "REFUSE",
+          "intent_by": "cpu",
+          "guard": true,
+          "intent_error": null,
+          "turn_s": 1.938,
+          "answered": true,
+          "start_vs_unplug_s": 0.24
+        },
+        {
+          "clip": "H007",
+          "stt_status": 200,
+          "stt_s": 0.519,
+          "text": "我拒絕你這個聽起來很奇怪",
+          "second_ear": null,
+          "ears_gap": null,
+          "ears_disagree": null,
+          "stt_engine": "paraformer",
+          "stt_error": null,
+          "intent_status": 200,
+          "intent": "REFUSE",
+          "intent_by": "cpu",
+          "guard": true,
+          "intent_error": null,
+          "turn_s": 2.404,
+          "answered": true,
+          "start_vs_unplug_s": 2.18
+        }
+      ],
+      "turns_lost": 0,
+      "off_s": 30.7,
+      "back_on_chip_after_plug_s": 9.3,
+      "fallback": {
+        "primary_failed": false,
+        "consecutive_errors": {},
+        "spare_ready": true,
+        "spare_error": null,
+        "recovers": true,
+        "gave_up": false,
+        "recoveries": 2,
+        "last_failure": [
+          "01:09:27",
+          "ChipCallError('HailoCommunicationClosedException: Communication closed failure. Check server-client connection')"
+        ],
+        "hedged": {},
+        "last_recovery_s": 42.4,
+        "restarting": false,
+        "on_host_cpu": []
+      },
+      "child_start_s": 8.6,
+      "camera_back_on_chip_after_plug_s": 0.0,
+      "counts_while_unplugged": {
+        "YOLOX-Tiny (CPU, onnxruntime) (UGen300 busy)": 71
+      },
+      "next_turn": {
+        "clip": "H001",
+        "stt_status": 200,
+        "stt_s": 0.442,
+        "text": "我才不要匯錢給你",
+        "second_ear": null,
+        "ears_gap": null,
+        "ears_disagree": null,
+        "stt_engine": "paraformer",
+        "stt_error": null,
+        "intent_status": 200,
+        "intent": "REFUSE",
+        "intent_by": "cpu",
+        "guard": true,
+        "intent_error": null,
+        "turn_s": 1.073,
+        "answered": true
+      },
+      "second_ear_back": false,
+      "device": {
+        "status": "OK",
+        "name": "UGen300 USB AI Accelerator (Hailo-10H)",
+        "id": "USB\\VID_0B05&PID_1D6F\\HRT-USB-001"
+      }
+    }
+  ],
+  "health_at_end": {
+    "engine": "local-ai",
+    "llm": true,
+    "stt": true,
+    "device": "CPU",
+    "stt_model": "Paraformer-zh · int8 (host) (zh) + Whisper-Base · INT8 (en)",
+    "llm_model": "Qwen2.5-1.5B · Q4_K_M",
+    "fell_back_to_cpu": false,
+    "loading": false,
+    "load_error": null,
+    "stt_compare": false,
+    "stt_compare_paraformer": false,
+    "room": true,
+    "room_detector": "YOLOX-Tiny (UGen300, Hailo-10H, child process)",
+    "room_lock": "one call at a time",
+    "room_error": null,
+    "save_dir": false,
+    "chip_watch": {
+      "readings": 0,
+      "now_c": null,
+      "max_c": null,
+      "hot_now": false,
+      "hot_c": 75.0,
+      "throttled_readings": 0,
+      "heartbeat_found_dead": 0,
+      "known_answer_ok": null,
+      "last_error": null
+    },
+    "threads": 6,
+    "split": "C: CPU ear + CPU classifier; UGen300 camera + second ear",
+    "ears": {
+      "heard": 644,
+      "second_ear_in_time": 499,
+      "disagree": 65
+    },
+    "chip": {
+      "classifier": "host CPU",
+      "self_test": {},
+      "context_snapshots": {},
+      "stt_chain": [
+        "Whisper-Base.hef",
+        "cpu"
+      ],
+      "startup": {
+        "classifier": "host CPU by design (11-30 holdout4: chip 59/100, CPU 72/100)",
+        "mandarin_check": [
+          {
+            "engine": "Whisper-Base.hef",
+            "chinese_outputs": "2/2"
+          }
+        ],
+        "speech_engine": "Whisper-Base.hef"
+      },
+      "process": {
+        "pid": 11348,
+        "alive": true,
+        "why_dead": null,
+        "calls": 182,
+        "start_s": 8.6,
+        "one_call_at_a_time": true
+      },
+      "serving": "UGen300",
+      "fallback": {
+        "primary_failed": false,
+        "consecutive_errors": {
+          "transcribe_samples": 0,
+          "busy transcribe_samples": 0
+        },
+        "spare_ready": true,
+        "spare_error": null,
+        "recovers": true,
+        "gave_up": false,
+        "recoveries": 2,
+        "last_failure": [
+          "01:09:27",
+          "ChipCallError('HailoCommunicationClosedException: Communication closed failure. Check server-client connection')"
+        ],
+        "hedged": {},
+        "last_recovery_s": 42.4,
+        "restarting": false,
+        "on_host_cpu": []
+      }
+    },
+    "serving": "UGen300"
+  },
+  "camera_whole_session": {
+    "counts": 4795,
+    "counts_per_s": 4.2,
+    "served_by": {
+      "YOLOX-Tiny (UGen300, Hailo-10H, child process)": 4358,
+      "YOLOX-Tiny (CPU, onnxruntime) (UGen300 busy)": 437
+    },
+    "count_s_median": 0.168,
+    "count_s_p95": 0.594
+  },
+  "close": {
+    "server_exit_code": 0,
+    "device_after": {
+      "status": "OK",
+      "name": "UGen300 USB AI Accelerator (Hailo-10H)",
+      "id": "USB\\VID_0B05&PID_1D6F\\HRT-USB-001"
+    }
+  }
+}

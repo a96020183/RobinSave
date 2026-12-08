@@ -1,0 +1,82 @@
+{
+ "window_s": 5,
+ "decoder_seq": 24,
+ "prefix": [
+  50258,
+  50260,
+  50359,
+  50363
+ ],
+ "prefix_note": "SOT <|zh|> <|transcribe|> <|notimestamps|>",
+ "note": "openai/whisper-base unchanged; hailo-whisper export 5 s / 24 tokens; DFC 5.3.0 hailo10h; 12-01 desktop",
+ "decoder_outputs": [
+  {
+   "name": "base-whisper-decoder-5s-seq-24/output_layer1",
+   "original_names": [
+    "out"
+   ],
+   "input": [
+    "base-whisper-decoder-5s-seq-24/conv49"
+   ],
+   "shape": [
+    [
+     -1,
+     1,
+     24,
+     12966
+    ]
+   ]
+  },
+  {
+   "name": "base-whisper-decoder-5s-seq-24/output_layer2",
+   "original_names": [
+    "out"
+   ],
+   "input": [
+    "base-whisper-decoder-5s-seq-24/conv50"
+   ],
+   "shape": [
+    [
+     -1,
+     1,
+     24,
+     12966
+    ]
+   ]
+  },
+  {
+   "name": "base-whisper-decoder-5s-seq-24/output_layer3",
+   "original_names": [
+    "out"
+   ],
+   "input": [
+    "base-whisper-decoder-5s-seq-24/conv51"
+   ],
+   "shape": [
+    [
+     -1,
+     1,
+     24,
+     12966
+    ]
+   ]
+  },
+  {
+   "name": "base-whisper-decoder-5s-seq-24/output_layer4",
+   "original_names": [
+    "out"
+   ],
+   "input": [
+    "base-whisper-decoder-5s-seq-24/conv52"
+   ],
+   "shape": [
+    [
+     -1,
+     1,
+     24,
+     12967
+    ]
+   ]
+  }
+ ]
+}

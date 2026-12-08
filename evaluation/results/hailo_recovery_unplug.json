@@ -1,0 +1,462 @@
+{
+  "meta": {
+    "date": "2026-11-29 22:34:33 +0800",
+    "kind": "measured on this host with the UGen300 plugged in; not an estimate",
+    "host_model": "ASUSTeK COMPUTER INC. UX310UQK | Intel(R) Core(TM) i7-7500U CPU @ 2.70GHz | 11.9 GB RAM",
+    "host_note": "ASUS UX310UQ notebook (i7-7500U), weaker than the kit's Intel N150 box: host CPU numbers are for this notebook",
+    "os": "Windows-10-10.0.19045-SP0",
+    "python": "3.10.11",
+    "hailort_python": "5.3.2",
+    "hailortcli_version": "HailoRT-CLI version 5.3.2",
+    "firmware_version": "5.3.2 (release,app)",
+    "identify_exit_code": 0,
+    "usb_power_warning_verbatim": [
+      "[HailoRT] [warning] USB-C source electrical current advertised: 1.5A. The module may run in reduced-performance mode. For full performance, use a USB-C port that advertises 3.0A."
+    ],
+    "usb_bridge_fw_update_log": "[20:31:05] Device: name=UGen300 USB AI Accelerator (Hailo-10H) ID=USB\\VID_0B05&PID_1D6F\\HRT-USB-001 current_fw=1.11.11 available_fw=1.11.11"
+  },
+  "settings": {
+    "ROBINSAVE_CHIP_PROCESS": "1",
+    "ROBINSAVE_CHIP_FAKE": null,
+    "ROBINSAVE_CHIP_MAX_RESTARTS": "50"
+  },
+  "kill_after_s": 1.2,
+  "errors": [],
+  "start": {
+    "load_backend_s": 37.4,
+    "child": {
+      "pid": 18944,
+      "start_s": 37.4,
+      "llm_model": "Qwen2.5-1.5B · host CPU (failed its self-test on the chip)",
+      "stt_model": "Whisper-Small · HEF",
+      "camera": true,
+      "camera_error": null
+    },
+    "spare_ready_after_s": 33.1,
+    "first_count": {
+      "served_by": "YOLOX-Tiny (UGen300, Hailo-10H, child process)",
+      "s": 0.07
+    }
+  },
+  "manual_unplug": [
+    {
+      "run": 1,
+      "time": "22:35:47",
+      "waited_for_chip_s": 0.0,
+      "unplug_seen_after_ask_s": 18.0,
+      "turn_in_flight_at_unplug": {
+        "answered_by": "cpu",
+        "stt_engine": "paraformer",
+        "text": "你不要再打來了我要掛電話",
+        "intent": null,
+        "turn_s": 0.65,
+        "clip": "H004",
+        "start_vs_unplug_s": -0.6
+      },
+      "turns_around_unplug": [
+        {
+          "answered_by": "hailo",
+          "stt_engine": "hailo",
+          "text": "我沒錢了不要找",
+          "intent": null,
+          "turn_s": 1.2,
+          "clip": "H010",
+          "start_vs_unplug_s": -5.63
+        },
+        {
+          "answered_by": "hailo",
+          "stt_engine": "hailo",
+          "text": "我才不要花錢給你",
+          "intent": null,
+          "turn_s": 1.04,
+          "clip": "H001",
+          "start_vs_unplug_s": -4.43
+        },
+        {
+          "answered_by": "hailo",
+          "stt_engine": "hailo",
+          "text": "不用了 謝謝 我沒興趣",
+          "intent": null,
+          "turn_s": 1.13,
+          "clip": "H002",
+          "start_vs_unplug_s": -3.38
+        },
+        {
+          "answered_by": "cpu",
+          "stt_engine": "paraformer",
+          "text": "驗證碼我是不會給你的",
+          "intent": null,
+          "turn_s": 1.66,
+          "clip": "H003",
+          "start_vs_unplug_s": -2.26
+        },
+        {
+          "answered_by": "cpu",
+          "stt_engine": "paraformer",
+          "text": "你不要再打來了我要掛電話",
+          "intent": null,
+          "turn_s": 0.65,
+          "clip": "H004",
+          "start_vs_unplug_s": -0.6
+        },
+        {
+          "answered_by": "cpu",
+          "stt_engine": "paraformer",
+          "text": "我沒有要投資拜託不要再講了",
+          "intent": null,
+          "turn_s": 0.49,
+          "clip": "H005",
+          "start_vs_unplug_s": 0.05
+        },
+        {
+          "answered_by": "cpu",
+          "stt_engine": "paraformer",
+          "text": "不行我不會去 atm",
+          "intent": null,
+          "turn_s": 0.32,
+          "clip": "H006",
+          "start_vs_unplug_s": 0.54
+        }
+      ],
+      "count_while_unplugged": {
+        "served_by": "YOLOX-Tiny (CPU, onnxruntime) (UGen300 busy)",
+        "s": 0.1
+      },
+      "off_s": 30.6,
+      "station_noticed_after_unplug_s": 0.0,
+      "back_on_chip_after_plug_s": 40.6,
+      "fallback": {
+        "primary_failed": false,
+        "recoveries": 1,
+        "last_recovery_s": 71.5,
+        "last_failure": [
+          "22:36:04",
+          "ChipCallError('HailoRTException: libhailort failed with error: 98 (HAILO_LIBUSB_FAILURE)')"
+        ],
+        "hedged": {},
+        "gave_up": false,
+        "restarting": false
+      },
+      "count_after": {
+        "served_by": "YOLOX-Tiny (UGen300, Hailo-10H, child process)",
+        "s": 0.08
+      },
+      "camera_back_on_chip": true,
+      "device": {
+        "status": "OK",
+        "name": "UGen300 USB AI Accelerator (Hailo-10H)",
+        "id": "USB\\VID_0B05&PID_1D6F\\HRT-USB-001"
+      }
+    },
+    {
+      "run": 2,
+      "time": "22:37:17",
+      "waited_for_chip_s": 0.0,
+      "unplug_seen_after_ask_s": 12.9,
+      "turn_in_flight_at_unplug": {
+        "answered_by": "cpu",
+        "stt_engine": "paraformer",
+        "text": "我沒有要投資拜託不要再講了",
+        "intent": null,
+        "turn_s": 0.46,
+        "clip": "H005",
+        "start_vs_unplug_s": -0.03
+      },
+      "turns_around_unplug": [
+        {
+          "answered_by": "hailo",
+          "stt_engine": "hailo",
+          "text": "不行 我不會去ATM",
+          "intent": null,
+          "turn_s": 1.04,
+          "clip": "H006",
+          "start_vs_unplug_s": -5.51
+        },
+        {
+          "answered_by": "hailo",
+          "stt_engine": "hailo",
+          "text": "我拒我拒� 。你這個聽起來很奇怪",
+          "intent": null,
+          "turn_s": 1.69,
+          "clip": "H007",
+          "start_vs_unplug_s": -4.47
+        },
+        {
+          "answered_by": "cpu",
+          "stt_engine": "paraformer",
+          "text": "賬戶的事我不想跟你犟",
+          "intent": null,
+          "turn_s": 0.41,
+          "clip": "H008",
+          "start_vs_unplug_s": -2.78
+        },
+        {
+          "answered_by": "cpu",
+          "stt_engine": "paraformer",
+          "text": "我不會加你的群主",
+          "intent": null,
+          "turn_s": 0.34,
+          "clip": "H009",
+          "start_vs_unplug_s": -2.36
+        },
+        {
+          "answered_by": "cpu",
+          "stt_engine": "paraformer",
+          "text": "我沒錢啦不要找我",
+          "intent": null,
+          "turn_s": 0.39,
+          "clip": "H010",
+          "start_vs_unplug_s": -2.02
+        },
+        {
+          "answered_by": "cpu",
+          "stt_engine": "paraformer",
+          "text": "我才不要匯錢給你",
+          "intent": null,
+          "turn_s": 0.39,
+          "clip": "H001",
+          "start_vs_unplug_s": -1.64
+        },
+        {
+          "answered_by": "cpu",
+          "stt_engine": "paraformer",
+          "text": "不用了謝謝我沒興趣",
+          "intent": null,
+          "turn_s": 0.43,
+          "clip": "H002",
+          "start_vs_unplug_s": -1.25
+        },
+        {
+          "answered_by": "cpu",
+          "stt_engine": "paraformer",
+          "text": "驗證碼我是不會給你的",
+          "intent": null,
+          "turn_s": 0.43,
+          "clip": "H003",
+          "start_vs_unplug_s": -0.82
+        },
+        {
+          "answered_by": "cpu",
+          "stt_engine": "paraformer",
+          "text": "你不要再打來了我要掛電話",
+          "intent": null,
+          "turn_s": 0.36,
+          "clip": "H004",
+          "start_vs_unplug_s": -0.39
+        },
+        {
+          "answered_by": "cpu",
+          "stt_engine": "paraformer",
+          "text": "我沒有要投資拜託不要再講了",
+          "intent": null,
+          "turn_s": 0.46,
+          "clip": "H005",
+          "start_vs_unplug_s": -0.03
+        },
+        {
+          "answered_by": "cpu",
+          "stt_engine": "paraformer",
+          "text": "不行我不會去 atm",
+          "intent": null,
+          "turn_s": 0.32,
+          "clip": "H006",
+          "start_vs_unplug_s": 0.42
+        },
+        {
+          "answered_by": "cpu",
+          "stt_engine": "paraformer",
+          "text": "我拒絕你這個聽起來很奇怪",
+          "intent": null,
+          "turn_s": 0.38,
+          "clip": "H007",
+          "start_vs_unplug_s": 0.74
+        }
+      ],
+      "count_while_unplugged": {
+        "served_by": "YOLOX-Tiny (CPU, onnxruntime) (UGen300 busy)",
+        "s": 0.14
+      },
+      "off_s": 29.5,
+      "station_noticed_after_unplug_s": 0.0,
+      "back_on_chip_after_plug_s": 42.4,
+      "fallback": {
+        "primary_failed": false,
+        "recoveries": 2,
+        "last_recovery_s": 74.1,
+        "last_failure": [
+          "22:37:28",
+          "ChipCallError('HailoRTException: libhailort failed with error: 98 (HAILO_LIBUSB_FAILURE)')"
+        ],
+        "hedged": {},
+        "gave_up": false,
+        "restarting": false
+      },
+      "count_after": {
+        "served_by": "YOLOX-Tiny (UGen300, Hailo-10H, child process)",
+        "s": 0.1
+      },
+      "camera_back_on_chip": true,
+      "device": {
+        "status": "OK",
+        "name": "UGen300 USB AI Accelerator (Hailo-10H)",
+        "id": "USB\\VID_0B05&PID_1D6F\\HRT-USB-001"
+      }
+    },
+    {
+      "run": 3,
+      "time": "22:38:43",
+      "waited_for_chip_s": 0.0,
+      "unplug_seen_after_ask_s": 8.1,
+      "turn_in_flight_at_unplug": {
+        "answered_by": "cpu",
+        "stt_engine": "paraformer",
+        "text": "我拒絕你這個聽起來很奇怪",
+        "intent": null,
+        "turn_s": 0.56,
+        "clip": "H007",
+        "start_vs_unplug_s": -0.04
+      },
+      "turns_around_unplug": [
+        {
+          "answered_by": "hailo",
+          "stt_engine": "hailo",
+          "text": "�駟證碼我是不會給你的",
+          "intent": null,
+          "turn_s": 1.37,
+          "clip": "H003",
+          "start_vs_unplug_s": -5.83
+        },
+        {
+          "answered_by": "hailo",
+          "stt_engine": "hailo",
+          "text": "你不要再打來了我要������������",
+          "intent": null,
+          "turn_s": 2.17,
+          "clip": "H004",
+          "start_vs_unplug_s": -4.46
+        },
+        {
+          "answered_by": "cpu",
+          "stt_engine": "paraformer",
+          "text": "我沒有要投資拜託不要再講了",
+          "intent": null,
+          "turn_s": 1.54,
+          "clip": "H005",
+          "start_vs_unplug_s": -2.29
+        },
+        {
+          "answered_by": "cpu",
+          "stt_engine": "paraformer",
+          "text": "不行我不會去 atm",
+          "intent": null,
+          "turn_s": 0.71,
+          "clip": "H006",
+          "start_vs_unplug_s": -0.75
+        },
+        {
+          "answered_by": "cpu",
+          "stt_engine": "paraformer",
+          "text": "我拒絕你這個聽起來很奇怪",
+          "intent": null,
+          "turn_s": 0.56,
+          "clip": "H007",
+          "start_vs_unplug_s": -0.04
+        },
+        {
+          "answered_by": "cpu",
+          "stt_engine": "paraformer",
+          "text": "賬戶的事我不想跟你犟",
+          "intent": null,
+          "turn_s": 0.39,
+          "clip": "H008",
+          "start_vs_unplug_s": 0.53
+        },
+        {
+          "answered_by": "cpu",
+          "stt_engine": "paraformer",
+          "text": "我不會加你的群主",
+          "intent": null,
+          "turn_s": 0.3,
+          "clip": "H009",
+          "start_vs_unplug_s": 0.92
+        }
+      ],
+      "count_while_unplugged": {
+        "served_by": "YOLOX-Tiny (CPU, onnxruntime) (UGen300 busy)",
+        "s": 0.11
+      },
+      "off_s": 34.6,
+      "station_noticed_after_unplug_s": 0.0,
+      "back_on_chip_after_plug_s": 49.6,
+      "fallback": {
+        "primary_failed": false,
+        "recoveries": 3,
+        "last_recovery_s": 84.8,
+        "last_failure": [
+          "22:38:50",
+          "ChipCallError('HailoRTException: libhailort failed with error: 98 (HAILO_LIBUSB_FAILURE)')"
+        ],
+        "hedged": {},
+        "gave_up": false,
+        "restarting": false
+      },
+      "count_after": {
+        "served_by": "YOLOX-Tiny (UGen300, Hailo-10H, child process)",
+        "s": 0.07
+      },
+      "camera_back_on_chip": true,
+      "device": {
+        "status": "OK",
+        "name": "UGen300 USB AI Accelerator (Hailo-10H)",
+        "id": "USB\\VID_0B05&PID_1D6F\\HRT-USB-001"
+      }
+    }
+  ],
+  "watch": {
+    "readings": 3,
+    "now_c": null,
+    "max_c": null,
+    "hot_now": false,
+    "hot_c": 75.0,
+    "throttled_readings": 0,
+    "heartbeat_found_dead": 0,
+    "last_error": null
+  },
+  "watch_log_tail": [
+    {
+      "at": "2026-11-29 22:35:23",
+      "temperature_error": "HailoRTInvalidOperationException(\"The device in use has been released. This can happen if 'device.release()' has been called, or one-liner usage of control 'Device().control.XX()'\")",
+      "throttling_error": "HailoRTInvalidOperationException(\"The device in use has been released. This can happen if 'device.release()' has been called, or one-liner usage of control 'Device().control.XX()'\")"
+    },
+    {
+      "at": "2026-11-29 22:35:33",
+      "temperature_error": "HailoRTInvalidOperationException(\"The device in use has been released. This can happen if 'device.release()' has been called, or one-liner usage of control 'Device().control.XX()'\")",
+      "throttling_error": "HailoRTInvalidOperationException(\"The device in use has been released. This can happen if 'device.release()' has been called, or one-liner usage of control 'Device().control.XX()'\")"
+    },
+    {
+      "at": "2026-11-29 22:35:43",
+      "temperature_error": "HailoRTInvalidOperationException(\"The device in use has been released. This can happen if 'device.release()' has been called, or one-liner usage of control 'Device().control.XX()'\")",
+      "throttling_error": "HailoRTInvalidOperationException(\"The device in use has been released. This can happen if 'device.release()' has been called, or one-liner usage of control 'Device().control.XX()'\")"
+    }
+  ],
+  "fallback_end": {
+    "primary_failed": false,
+    "recoveries": 3,
+    "last_recovery_s": 84.8,
+    "last_failure": [
+      "22:38:50",
+      "ChipCallError('HailoRTException: libhailort failed with error: 98 (HAILO_LIBUSB_FAILURE)')"
+    ],
+    "hedged": {},
+    "gave_up": false,
+    "restarting": false
+  },
+  "release_s": 3.4,
+  "device_end": {
+    "status": "OK",
+    "name": "UGen300 USB AI Accelerator (Hailo-10H)",
+    "id": "USB\\VID_0B05&PID_1D6F\\HRT-USB-001"
+  },
+  "kernel_pnp_1010": [],
+  "kernel_pnp_all_for_stick": []
+}
