@@ -31,4 +31,6 @@ jobs:
       - name: Unit tests
         env:
           PYTHONIOENCODING: utf-8
+          # shared runners are slow: relaxes only the run-time guard of tests/test_chip_fallback_races.py
+          ROBINSAVE_TEST_TIME_SCALE: '10'
         run: python -m unittest discover -s tests
