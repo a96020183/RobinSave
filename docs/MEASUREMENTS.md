@@ -35,6 +35,13 @@ The scripts are in `tools/`; each writes its JSON into `evaluation/results/`. Th
 
 Some result files name PowerShell scripts that are not in this repository: `tools\run_host_compare.ps1` (in `host_tufa16_log.txt`, `host_tufa16_dolphin_log.txt` and the two `host_info_tufa16*.json` files), `tools\run_dolphin_q2.ps1` (`hailo_dolphin_q2_log.txt`), `tools\run_dolphin_q2_elders.ps1` (`hailo_dolphin_q2_elders_log.txt`) and `tools\run_tonight_1202b.ps1` (`tonight_1202b_log.txt`). The script that `tonight_1202_log.txt` names, `tools\run_tonight_1202.ps1`, is here. On the notebooks the missing ones called the Python tools above one after another, copied our unpublished model packs and recordings there, and sent the result files back. They are left out for that reason. Every measurement was made by a Python tool that is here. In the `host_info` files the script's name is inside `hailortcli_identify`: Windows PowerShell 5.1 wraps the USB power warning that `hailortcli` prints in an error record, and that record quotes the calling script. The files are as the host wrote them, except that user and folder names in paths were replaced in the public copy.
 
+**Tests** (moved here from the README word for word on 2026-12-08):
+
+| Without hardware | With the UGen300 |
+|---|---|
+| `python -m unittest discover -s tests`: rules and guards, the chip child process and watchdog against a fake chip, the Hailo adapter against stubs, the room camera, the FACTS check. Run it in either environment (`requirements-ai.txt` or `requirements-hailo.txt`), from PowerShell or Git Bash. No stick, no model files. A test that needs something the PC lacks is skipped with the reason, not failed: numpy, OpenCV or PyAV; `kaldi-native-fbank`, which only `requirements-hailo.txt` installs, for one test in the CPU-only environment; Node.js on the PATH for the tests that run the page's scenario engine (`prototype/engine.js`); the `sh` of Git for Windows for the one test that parses the kit's shell scripts. One more is always skipped: it compares with a backup folder that is not in the repository. | Measurement scripts in `tools/` (table in this page): 10-minute arms, 3 h and 8 h station runs, kill and unplug tests, per-model benchmarks. Each writes a JSON file; the station-run and arm scripts put a `meta` block in it, the bench scripts do not ([which files](#files-without-a-meta-block)). |
+| Browser checks with Playwright (`requirements-dev.txt`, then `python -m playwright install chromium`). `python tools/test_judge.py` starts its own station; a full run takes about 15 minutes (the replay keeps the measured clock of the pull), prints each check as it passes, and ends with exit code 0, or non-zero as soon as a check fails. `python tools/test_prototype.py` needs one already running on port 8873: start `python server.py` in another window first. | `tools/rehearsal_log.py`: records the chip's state while someone pulls and replugs the stick. |
+
 ## Measured on the UGen300
 
 Main host: ASUS UX310UQ notebook, Intel i7-7500U (2 cores, 4 threads), Windows 10, UGen300 on its USB-C port. Second host, for the card detector and the Taiwanese ear: ASUS TUF A16, Ryzen 7 7445HS, with a Radeon 740M and an RTX 4050 Laptop GPU ([`host_info_tufa16_dolphin.json`](../evaluation/results/host_info_tufa16_dolphin.json)). Both USB-C ports advertise only 1.5 A, and HailoRT warns the module may run in reduced-performance mode. So every chip number here is at 1.5 A, the conservative case. We have no 3 A numbers. An Intel N150 kit in our plan was never built; files that mention it in `host_note` are stale ([docs/FACTS.md](FACTS.md#stale-host_note-text)).
@@ -53,6 +60,8 @@ Main host: ASUS UX310UQ notebook, Intel i7-7500U (2 cores, 4 threads), Windows 1
 | Machine CPU, mean | 49.1% | 50.1% | **17.3%** |
 
 Without the chip the drill still runs. What the room loses is the camera. With speech running, the CPU counts the cards about once every 3 s. With the chip, counting nearly keeps the page's pace and the CPU stays free to listen. The camera saw public photos, not our own cards in a live room.
+
+**How to read the three columns.** The first column is what `--backend cpu-kit` runs, and what the station runs while the stick is out: it drops the Taiwanese second ear, so it labels a little faster than the middle column and counts cards no faster. The middle column does the product's work all on the CPU (`tools/tw_second_ear_arms.py --arm cpu-tw`); the product never runs that way.
 
 Thread settings were the same in all three arms and tuned for none of them (`threads` in each arm of the result file): the classifier on 4 threads, the person detector on 2, and in the middle arm the Taiwanese ear on 2, on a CPU with 2 cores and 4 threads. The 4 is set by the arms tool (`tools/tw_second_ear_arms.py`), not by the station: `server.py` starts the classifier with 6 threads (`--threads`, the default), and the station runs below used 6 (`health_at_start/threads` in `burnin_1203.json` and `burnin_1204_dolphin_chip.json`). The arms were not repeated with 6. Paraformer, Dolphin and the CPU card detector run on 2 threads each in the tool and in the station (the defaults in `backends/`). In the two arms without the chip the card detector ran on onnxruntime (`card_finder` in the file), not OpenVINO. Dolphin was Dolphin-small on the CPU in all three arms (from the tool's code; not written in the result file); Dolphin-base on the chip came the next day (the A/B further down).
 
@@ -158,7 +167,7 @@ The first four rows ran before the Taiwanese second ear, the card detector and D
 
 ![The same call after the stick was plugged back](judge_screen_back_on_ugen300.jpg)
 
-Both are captures of the running station. The operator's line along the bottom edge (the next key to press, the step, the clock) is cropped off.
+Two captures of the running stage screen on the UX310UQ, 2026-12-05: the live values of that one call, not the 10-minute medians, so they carry no "Replay, not live" label. Three dots mark a reading that had not finished yet. The operator's line along the bottom edge (the next key to press, the step, the clock) is cropped off.
 
 **Why the classifier is not on the chip.** On held-out set #4 (100 replies by a writer who never saw our prompts, scored once), Qwen2.5-1.5B on the host CPU with the guards got 72/100 and 16/25 money moments; the best HEF configuration got 59/100 and 8/25, at 1.94 s a call against 0.81 s ([`hailo_holdout4.json`](../evaluation/results/hailo_holdout4.json)). On the chip we get neither logits nor constrained output, and every call first restores a saved context.
 
@@ -211,3 +220,34 @@ Speech (110 synthetic-voice clips, desktop): Mandarin CER 7.5% with our domain p
 Checks: browser checks (`tools/test_prototype.py`), a microphone → intent check (`tools/test_voice.py`) and the unit tests (`python -m unittest discover -s tests`), which include the FACTS check.
 
 Limits: sets #1–#3 were written by the team (AI-assisted), #4, #5 and #6 by a separate AI model instance that saw only the label spec, never the prompts, rules or earlier sets (no person wrote them); the test speech is synthetic. No participant outcome is claimed. See `validation_protocol.txt`.
+
+<a id="what-we-claim-and-what-we-do-not"></a>
+## What we claim, and what we do not
+
+Moved here from the README word for word on 2026-12-08. The README keeps a short form: "Said before you ask".
+
+We claim:
+
+* The station ran on a real UGen300 for 3 hours and for 8 hours (1,687 turns) with no unanswered turn and no turn over 4 s.
+* With the stick, the same notebook counts cards about twice as fast and uses about a third of the CPU for the same work (the measurement table at the top of the [README](../README.md)).
+* When the stick is pulled, the drill goes on, and the stick is used again after it is plugged back.
+* On 158 phone photos of our own printed cards, in five sets, the card detector counted 190 of 210 held cards and got 137 of 158 photos exactly right; today's colour rules counted 56 of 210. Three people side by side outdoors against a bright sky, as on the stage: 111 of 111 cards, 55 of 55 photos, no card counted that nobody held (colour rules: 2 of 111). The weakest set, one person with the phone hand-held from far to very near: 18 of 36 cards. The detector does not know a card design we tried with four round marks in the corners, and a card held below the middle of the body is not counted as raised. Every set, and the rule for what counts as a vote: above.
+
+We do not claim:
+
+* That the stick is faster at everything. See "Take the chip away" and the Taiwanese ear table above, and "Said before you ask" in the [README](../README.md#said-before-you-ask).
+* Any effect on older adults. No drill session with older adults has run on the UGen300 station. Seven older adults, family members of the team, each read six fixed sentences so that we could test the ears; each was asked first ([PRIVACY.md](PRIVACY.md)). An earlier phone version was tried online with 9 older adults, one fake investment call each. That version used cloud speech recognition and a cloud language model, so what they said went to those third-party services; the participants knew this beforehand and agreed. They are family members of the team who were told beforehand what the results are for and agreed. All 9 hung up (one went along at the money ask first; the practice rewound the call and that person then refused). 6 of 9 had told the caller they were alone or when they are home, 8 of 9 stayed on the line until the money ask, and 0 of 9 said during the call that they would check with anyone. Two AI raters agreed on 54 of 54 checklist marks (an overall score they also gave agreed too little, weighted kappa 0.40 against the 0.60 we had set, and is not used); the counts and the method are in [`online_tryout_9_aggregate.json`](../evaluation/results/online_tryout_9_aggregate.json). It is a small sample with no control group: it shows how older adults act on a scam call, not what the drill changes.
+* Good Taiwanese recognition. Combining the labels we measured, the product's rule gets 11 of 36 recorded Taiwanese replies right (Paraformer and Dolphin-small labels from the desktop, Dolphin-base labels from the chip, which heard the clips again on 12-06). It caught 7 of 7 "I will pay" replies. With the chip's labels of 12-04 it was 13 of 36: two replies that a written rule read as a refusal or an own check, and that the chip heard as agreement, are now asked about ([docs/MODELS.md](MODELS.md)). That is why a person confirms at the money moment.
+* Good card counting in large halls. On held-out public photos of other people's cards the detector got 57.2% of cards right (majority right in 20 of 23 photos). The volunteer confirms every vote.
+* 3 A numbers. Both notebooks give the stick 1.5 A.
+* A blind result on speech or from people. Held-out set #6 is blind for the written rules: they were frozen at commit 4c2e2bb, then a separate AI model wrote 120 typed replies it had never seen our rules for, and the set was run once (2026-12-08): 87/120 right, and 0 of 35 agreements to pay went on with nobody asked. With 35 agreements the true miss rate could still be up to 1 in 10 (95% upper bound). The replies are typed text by an AI, not speech and not older adults. Set #5 scores 71/120 under rules written after we saw it. Details: "Measured results on the CPU" above, `evaluation/results/holdout6_cpu_blind.json`.
+
+## Known limits, and what we tried and dropped
+
+* **The classifier on the stick.** 59/100 against 72/100 on the CPU, and slower. Dropped.
+* **Hailo's Whisper HEFs as the main ear.** More character errors than Paraformer on the CPU. Whisper-Base.hef stays only as the second ear when our Taiwanese pack is missing.
+* **Letting the stick's ear trigger a rewind.** Fewer volunteer checks, but wrong rewinds. Turned off; its label is shown, not acted on.
+* **The first Dolphin-base build.** It returned almost no text because Hailo's parser mistranslated one attention term. We rewrote that term and rebuilt.
+* **Colour rules for cards.** They missed most yellow cards in our own photos. Still the fallback when the card pack is missing.
+* **An Intel N150 kit (`kit/`).** Planned, never built. The station is a 2017 notebook plus the stick.
+* Test speech is synthetic except the older adults' recordings. One run per arm in the 10-minute comparisons. The card detector also reports cards that are not there on some photos.

@@ -1,66 +1,162 @@
 # RobinSave 知更守護
 
-Scam-call practice for older adults at community care points, on the **ASUS UGen300** (Hailo-10H) and a notebook. ASUS UGen AI League 2026, onsite final.
+<!-- VIDEO --> <!-- DECK --> <!-- TEAM -->
 
-One person answers a fake scam call on a handset, in Mandarin or Taiwanese. The room votes with red, yellow and green cards. If the person agrees to pay, the call rewinds to that moment. No network, nothing stored.
+**The problem.** In 2025, 12.07% of Taiwan's fraud victims aged 65 and over fell to a caller posing as an official body; across all ages, 2.62% (`PUBLISHED`: [police figures](docs/BUSINESS.md#sources)). A talk tells people to hang up. It does not let them try.
 
-![The UGen300 on a notebook running the station, "UGen300 ✓" at the top right](docs/photo_ugen300_station.jpg)
+**The drill.** One older adult answers a fake scam call on a handset, in Mandarin or Taiwanese. The room votes with red, yellow and green cards. If the person agrees to pay, the call rewinds to that moment. No network, nothing stored.
 
-*The station on the UGen300, ASUS UX310UQ notebook, 2026-12-06. Background replaced with plain grey; the device and screen are the original photo.*
+**The claim.** An old notebook falls behind when it must hear a reply and count the room's cards at once: every count is late. One **ASUS UGen300** (Hailo-10H) takes the counting and Taiwanese listening. [Three of its four models are HEFs we compiled ourselves](#three-hefs-we-compiled-ourselves).
 
-**On the UGen300:** our Taiwanese Whisper encoder, Dolphin-base, a person detector and our card detector. **On the host CPU:** Paraformer (the main ear) and the Qwen2.5-1.5B classifier. Pull the stick and the CPU answers; plug it back and the stick takes over, 7.1–15.3 s after the station sees it (17 hand pulls, 12-06).
+| Group mode on the room's TV (screenshot; counts from a UI test) | Pulled and plugged back by hand |
+|---|---|
+| ![Group mode](docs/group_tv_room_count.jpg) | ![Pull and replug](docs/pull_replug.gif) |
 
-**Measured on the stick:** device `UGen300 USB AI Accelerator (Hailo-10H)`, firmware `5.3.2 (release,app)`. A 3-hour station run on synthetic replies and still photos: 981 turns, none unanswered, none over 4 s ([result file](evaluation/results/burnin_1204_dolphin_chip.json)).
+`MEASURED · UX310UQ (2017, 2 cores) + UGen300 · USB-C 1.5 A · 2026-12-03 · one run per arm`
 
-`MEASURED · UX310UQ + UGen300 · USB-C 1.5 A · 2026-12-03 · one run per arm`
-
-| 10-minute arms | Product, stick not used | Same work, all on the CPU | With the UGen300 |
+| Hearing replies and counting cards, 10 minutes | Product, stick not used | Same work, all on the CPU | With the UGen300 |
 |---|---|---|---|
 | One card count, median | 2.74 s | 2.71 s | **1.29 s** |
+| Counts over the page's 1.5 s | 203 of 203 | 200 of 200 | **29 of 377** |
 | Machine CPU, mean | 49.1% | 50.1% | **17.3%** |
-| End of speech → label, median | 1.69 s | 2.27 s | **1.42 s** |
 
-Synthetic replies, photos as camera frames, stick plugged in throughout. Without the stick the product drops its Taiwanese second ear (first column). [Result file](evaluation/results/tw_second_ear_arms_cardv2_ux310uq.json) · [threads, Dolphin](#take-the-stick-away-what-is-lost)
+So a 2017 notebook can listen and count at once. Synthetic replies, photos as camera frames, stick plugged in throughout ([result file](evaluation/results/tw_second_ear_arms_cardv2_ux310uq.json)). On battery it drew 9.3 W with the stick, 16.9 W with it unused (`DERIVED`, 12-04): about half the drain. Not faster on a fast CPU: [said before you ask](#said-before-you-ask).
 
 ```
-python server.py                                                       # no hardware, no downloads: http://127.0.0.1:8873/?group=1
-.\.venv-hailo\Scripts\python.exe server.py --backend auto --camera 0   # with the UGen300
+python server.py     # no hardware, no downloads; then http://127.0.0.1:8873/?judge=1&mock=1
 ```
 
-[Setup](docs/SETUP_UGEN300_WINDOWS.md) · [Every number](docs/FACTS.md) · [Measurements](docs/MEASUREMENTS.md) · [Models](docs/MODELS.md) · [Proof, photos](#proof-that-it-runs-on-the-stick) · [Tests](#tests)
+[Business](docs/BUSINESS.md) · [Setup](docs/SETUP_UGEN300_WINDOWS.md) · [Every number](docs/FACTS.md)
+
+## What you see in 30 seconds
+
+1. Run `python server.py` and open `http://127.0.0.1:8873/?judge=1&mock=1`. Python 3.9 or later, nothing to install, no stick.
+2. Press Space: the phone rings on the stage screen. Press `N` to step on: the UGen300 is pulled out, the CPU takes over, the stick comes back. The screen says "Replay, not live". Its seconds come from the runs named in [`prototype/judge_mock.json`](prototype/judge_mock.json).
+3. `/?group=1` is the page a care point uses (in Chinese; `/?group=1&lang=en` for English). With a UGen300, follow [the six steps](#run-it) and drop `&mock=1`: the same screen shows live values.
+
+Every number on this page has a tag. `MEASURED`: we measured it, and [docs/FACTS.md](docs/FACTS.md) names its result file. `DERIVED`: computed from measured values. `VENDOR` or `PUBLISHED`: someone else's figure, with its source. `NOT TESTED`: not run. A number in running text with no tag is `MEASURED`.
+
+## What runs where, and why
+
+The work is split on purpose. Each model sits where it measured better.
+
+`MEASURED · UX310UQ + UGen300 · USB-C 1.5 A · result files in docs/FACTS.md`
+
+| Model | Runs on | Why there | What the room gets |
+|---|---|---|---|
+| Taiwanese Whisper-Base v5, encoder (our HEF) | **UGen300** | The encoder is the heavy part: 88 ms on the stick, 191 ms on the CPU. | A second opinion on Taiwanese replies, and the CPU stays free for the main ear. |
+| Its decoder | host CPU | It writes token by token. Version 3 decoded on the stick: 1.22 s a reply. Version 5 decodes on the CPU: 0.252 s a reply (other clips). | The second opinion takes about a quarter of a second. |
+| Dolphin-base, the Taiwanese fallback ear (our HEF) | **UGen300** | A CTC model: one pass, no token-by-token decoding. 0.381 s a reply on the stick. | Replies come back sooner: median turn 1.21 s, against 1.44 s with Dolphin-small on the CPU. Machine CPU stayed the same (18.3%, 18.1%). |
+| Card detector v2 (our HEF) | **UGen300** | One frame: 161 ms on the stick, 1,243 ms on the CPU. | A count while the cards are still up: 1.29 s against 2.74 s. |
+| YOLOX-Tiny person detector (Hailo's HEF) | **UGen300** | One detection: 11.2 ms on the stick, 61.1 ms on the CPU. | A card counts only when a person holds it up. |
+| Paraformer-zh, the main ear | host CPU | 6.7% character errors. Hailo's Whisper-Base HEF made 14.0% on the same clips. | Fewer misheard Mandarin replies. |
+| Qwen2.5-1.5B, the classifier | host CPU | As a HEF on the stick: 59/100, 1.94 s a call. On the CPU: 72/100, 0.81 s. | More replies labelled right, and sooner. |
+| Rules, scenario graph, vote rule, page | host CPU | Safety must not depend on a model or a USB device. | The drill goes on when the stick is pulled. |
+
+Together: machine CPU 17.3% with the stick, 50.1% with the same work on the CPU. Nothing runs in the cloud. The station listens on 127.0.0.1 only.
+
+`VENDOR` · Hailo's answer to a UGen300 user on its community forum (posted by Michael, 2026-05-27, [thread](https://community.hailo.ai/t/yolov8m-fps-lower-than-model-zoo-on-ugen300-hailo-10h/19320)): "The accelerator is strongest in workloads that are compute-heavy up front, not workloads dominated by token-by-token (TBT) generation." The reply lists fast encoders and multi-stage pipelines, for when "you need the CPU available and responsive". It was written about generative AI. Our split follows the same line: two speech encoders and two detectors on the stick, the token-by-token decoder and the classifier on the CPU.
+
+| The station on the UGen300 | The stick's own answer: `hailortcli fw-control identify` |
+|---|---|
+| ![The UGen300 on a notebook running the station, "UGen300 ✓" at the top right](docs/photo_ugen300_station.jpg) | ![PowerShell on the notebook: Firmware Version 5.3.2 (release,app), Device Architecture HAILO10H, the 1.5 A USB-C warning; the stick beside it](docs/photo_hailortcli_identify.jpg) |
+
+Photos of 2026-12-06, ASUS UX310UQ, HailoRT 5.3.2. Right: firmware `5.3.2 (release,app)`, architecture `HAILO10H`, and the warning that the port advertises 1.5 A, not 3 A; the original photo, cropped. So every chip number here is at 1.5 A, the conservative case. Left: background replaced with plain grey; the device and screen are the original photo.
+
+![architecture](docs/architecture.svg)
+
+## Three HEFs we compiled ourselves
+
+Hailo ships only Whisper for speech, and we found no ready detector for vote cards. So we built what the drill needs.
+
+`MEASURED · UX310UQ + UGen300 · USB-C 1.5 A · 2026-12-02 and 12-03 · build facts from the build logs`
+
+| HEF on the UGen300 | What it took | Compiled with | Measured on the stick |
+|---|---|---|---|
+| **Taiwanese Whisper-Base v5, encoder** | We distilled Breeze-ASR-26 into Whisper-Base on public recordings only, with the chip's 10 s window. We calibrated on 2,048 Taiwanese clips, not the default English set. Version 3 decoded on the chip and took 1.22 s a reply, so the decoder moved to the CPU. | DFC 5.3.0, 11 contexts ([build log](docs/TW_EAR_BUILD.md)) | Encoder alone 88 ms, against 191 ms on the CPU. Character errors 10.7%, against 11.1% on the CPU. |
+| **Dolphin-base** | The first build ran but returned almost no text: 98.7% character errors. We compared every layer with the original. Hailo's parser had mistranslated the attention's relative-position term. We rewrote it as block-diagonal 1×1 convolutions, and the parsed model matched the original. | DFC 5.3.0, 31 contexts ([how](docs/MODELS.md)) | 0.381 s a reply. Character errors 19.2%, against 18.0% for the float model. |
+| **Card detector v2** (YOLOX-Tiny; red, yellow, green) | Colour rules missed most yellow cards in our own photos. We trained a detector on 65 openly licensed photos: 21 of people raising voting cards, 44 backgrounds with our own card pasted next to people. | Hailo DFC ([data](docs/MODELS.md#card-detector-v2-where-its-training-data-came-from)) | One 1080p frame in 161 ms, against 1,243 ms on the notebook's CPU. 61.0% of cards right on 14 held-out photos, against 57.3% for the float model. |
+
+The fourth model on the stick is Hailo's own YOLOX-Tiny person detector. The packs are release downloads with a SHA-256 for every file: [docs/RELEASE_ASSETS.md](docs/RELEASE_ASSETS.md).
+
+## Who would use it, and what it costs
+
+`PUBLISHED` and `DERIVED` · sources and sums in [docs/BUSINESS.md](docs/BUSINESS.md#sources) · opened 2026-12-08
+
+* **Who.** Taiwan has 5,291 community care points (September 2026). One volunteer hosts; the page gives the next line at every step. Nobody in the room needs a smartphone.
+* **One site.** A Windows notebook, plus NT$8,579 at shop prices (6,390 + 1,290 + 899): one UGen300, a webcam and a headset. The vote cards print from [`kit/vote_cards_A5.pdf`](kit/vote_cards_A5.pdf).
+* **A budget line exists.** A care point's operating grant lists lecture fees. The public ceiling for an outside speaker is NT$2,000 for a 50-minute session.
+* **Not done.** No care point, bank or agency has been asked. No pilot.
+
+A session plan, three routes to a payer, and the drill against a talk or a poster: [docs/BUSINESS.md](docs/BUSINESS.md).
+
+## What it does
+
+* **Group session on the room's TV** (the main format), and a one-to-one mode.
+* **Seven calls:** six scam calls and one real clinic reminder, which shows whether the room now suspects everything. The caller escalates over three levels, and every caller line is tagged with its tactics.
+* **Rewind at the money moment.** A rewind needs a written rule match or a raised card. If only the language model hears agreement, the volunteer confirms first.
+* **Call-back and debrief.** After the call the room chooses whom to call back; the caller's own number reaches the same scammer. The debrief is scored from actions (Listen · Hang up · Verify). The volunteer gets an anonymous tally.
+* **Room camera (optional).** It counts raised cards while a vote is open. The volunteer presses the majority: the camera never votes alone. No image is kept. No face is detected.
+
+The language model only labels the reply with one of seven intents. Reviewed lines decide what the caller says next. The model never writes scam scripts. Every step in full: [docs/DRILL.md](docs/DRILL.md).
+
+## Proof that it runs on the stick
+
+`MEASURED · UX310UQ + UGen300 · USB-C 1.5 A · one run each`
+
+1. **Device string.** `UGen300 USB AI Accelerator (Hailo-10H)`, firmware `5.3.2 (release,app)`. The station-run and 10-minute-arm files carry it in a `meta` block written at run time, with the host model, the OS and the USB power warning word for word. Example: [`burnin_1204_dolphin_chip.json`](evaluation/results/burnin_1204_dolphin_chip.json), `meta` and `device_end`. The bench tools did not write one: [which files, and what names their host](docs/MEASUREMENTS.md#files-without-a-meta-block).
+2. **Long runs.** 3 hours: 981 turns, none unanswered, none over 4 s. 8 hours: 1,687 turns, the same, with one chip process and 0 restarts. So the station can stay on through a day of sessions. Both ran on synthetic replies and still photos. In the 3-hour run the stick made 97.7% of the card counts; the rest ran on the CPU while the stick was busy with speech.
+3. **17 hand pulls** (12-06, today's build): while idle, while replies and card counts ran, on the stage screen, and plugged straight back. Each time the chip served again, 7.1–15.3 s after the station saw the stick back, median 8.6 s ([result file](evaluation/results/rehearsal_unplug_ux310uq_1206_pooled.json)). So a knocked cable does not end a session. Every reply around a pull was answered, but not always as fast as we had set ourselves. The reply running at the moment of the pull took 4.6–4.9 s against our 4 s (3 pulls). One replug took 15.3 s against 15 s ([result file](evaluation/results/hailo_server_c_1205c_unplug.json)).
+4. **No silent CPU run.** The stage screen and `/api/health` show, from live data, whether the UGen300 or the CPU ran the last ear, fallback ear and card count. If a pack is missing or the stick is out, `/api/health` and the start-up log name the engine that took over (`chip.speech_on_chip`, `ears.on_chip`, `room_cards.fallback`).
+5. **Raw result files.** Over 150 JSON files, with run logs, in [`evaluation/results/`](evaluation/results/). [docs/FACTS.md](docs/FACTS.md) lists each headline number with its file and JSON key, and `tests/test_facts.py` checks them.
+
+| The stick | A hand pull |
+|---|---|
+| ![The ASUS UGen300 with its USB-C cable](docs/photo_ugen300_closeup.jpg) | ![A hand pulls the UGen300's cable; the stage screen reads "UGen300 pulled out. The CPU took over" and "UGen300 ✗ · CPU 25%" at the top right](docs/photo_pull_cpu_took_over.jpg) |
+
+Photos of 2026-12-06, ASUS UX310UQ, HailoRT 5.3.2. Right: a frame of the team lead's phone video of a hand pull: the cable is in the hand, and the stage screen has already switched to the CPU. Left: background replaced with plain grey; the stick is the original photo. Every pull test, with Windows' own USB times and the earlier builds: [docs/MEASUREMENTS.md](docs/MEASUREMENTS.md).
+
+## Said before you ask
+
+* **The notebook alone can run the whole drill.** It hears, labels and counts cards. Without the stick the product drops its Taiwanese second ear. What the UGen300 adds is a card count that keeps up with the vote, and a CPU left free to listen.
+* **On a fast CPU the stick is not faster.** On the TUF A16 the CPU alone, through OpenVINO, ran the Taiwanese ear as fast as the stick: 0.243 s a reply against 0.25 s. It used 50.1% of that machine's CPU to do it, against 17.0% with the stick. A strong graphics card beats the stick at the card detector. The built-in Intel HD 620 matches it on the Taiwanese encoder. The stick helps most on the old computers a care point is likely to have.
+* **The classifier and the main ear are not on the stick.** The classifier scored 59/100 as a HEF against 72/100 on the CPU, and was slower. Hailo's Whisper HEFs made more character errors than Paraformer on the CPU.
+* **Taiwanese recognition is not good.** Combining the labels we measured, the product's rule gets 11 of 36 recorded Taiwanese replies right. It caught 7 of 7 "I will pay" replies. That is why the cards are the main input and a person confirms at the money moment.
+* **No older adult has used this station.** No drill session with older adults has run on it, and no run used a full call in an older adult's own voice. The station runs used synthetic speech and photos. The only real voices are 42 clips: seven older adults, family members of the team, each read six fixed sentences so that we could test the ears.
+* **Nine older adults tried an earlier version, not this one.** It was a phone page with cloud speech recognition and a cloud language model, one fake investment call each; they knew this beforehand and agreed. All 9 hung up (one went along at the money ask first; the practice rewound the call and that person then refused). 0 of 9 said during the call that they would check with anyone. They are family members of the team. It is a small sample with no control group: it shows how older adults act on a scam call, not what the drill changes.
+* **The blind test is typed text.** Held-out set #6 is 120 replies typed by a separate AI model, not speech and not older adults. The rules were frozen before the set existed and it was run once: 87/120 right, and 0 of 35 agreements to pay went on with nobody asked. With 35 agreements the true miss rate could still be up to 1 in 10 (95% upper bound). Set #5 scores 71/120 under rules written after we saw it.
+* **Card counting is not good in large halls.** On held-out public photos of other people's cards the detector got 57.2% of cards right (majority right in 20 of 23 photos). On 158 photos of our own printed cards it counted 190 of 210; the weakest set, 18 of 36. The volunteer confirms every vote.
+* **Not tested:** a 3 A port (both notebooks give the stick 1.5 A), Linux, macOS, HailoRT 5.4 or later. One run per arm in the 10-minute comparisons.
+
+The full lists, word for word as they stood here until 12-08: [what we claim and what we do not](docs/MEASUREMENTS.md#what-we-claim-and-what-we-do-not), with the known limits and what we tried and dropped. Hosts and versions: [tested combinations](#tested-combinations).
+
+## Stage I plan against what we measured
+
+The Stage I plan of 21 October ([docs/NPU_PORT.md](docs/NPU_PORT.md)) was written before we had a stick. Most of it did not survive the measurements.
+
+| Stage I plan | What we measured | Now |
+|---|---|---|
+| No number from the stick: "Nothing has run on UGen300 hardware yet" | Two notebooks with the stick, both at 1.5 A | Every chip number is ours, with its result file. |
+| Whisper-Small on the stick is the ear | On our 71 synthetic Mandarin clips Hailo's Whisper-Small HEF made 17.2% character errors, its Whisper-Base HEF 14.0%, Paraformer on the CPU 6.7% | The main ear is Paraformer on the CPU. The stick runs our Taiwanese encoder and Dolphin-base. |
+| Qwen2.5-1.5B on the stick labels the reply | 59/100 as a HEF against 72/100 on the CPU; 1.94 s a call against 0.81 s | The classifier is on the CPU. |
+| YOLOX-Tiny on the stick finds people | 11.2 ms a detection on the stick; 61.1 ms and 68.5 ms on the CPU | Kept. Our card detector joined it. |
+| The host is an Intel N150 kit on Linux | Never built. Nothing was measured on an N150 or on Linux. | A 2017 notebook on Windows 10. |
+| "The chip frees the host ... it is not faster" | True on a fast CPU. On the 2-core notebook it is also faster at the card count: 2.74 s against 1.29 s. | Both are said at the top. |
+| Keep the stick only if it saves host CPU against OpenVINO on the same machine | The first split did not meet it (note at the top of the plan). Today's split uses 17.3% of the CPU against 50.1%; that CPU arm counted cards with onnxruntime, not OpenVINO. | Split C, as above. |
 
 ## What runs with what
 
-| You have | What runs | Needs |
-|---|---|---|
-| Python only | The whole drill in rules mode: seven calls, votes by button, rewind, call-back, debrief. The stage screen as a replay (`?judge=1&mock=1`). | nothing else (checked in an empty Python 3.9 environment). The unit tests run there too. The ones that need the AI packages are skipped, and without Node.js so are the ones that run the page's scenario engine |
-| + CPU models | The product's CPU side (`--backend cpu-kit`): speech in and the classifier on the CPU. Card counting from a webcam (`--camera 0`) or still images (`--room-image a.jpg,b.jpg`), with colour rules: the card detector's CPU file is in our card pack (last row), and the CPU figures on this page were measured with it. | Python 3.10, 64-bit, with the `py` launcher of python.org's installer. A new environment (`py -3.10 -m venv .venv`), then `.\.venv\Scripts\python.exe -m pip install -r requirements-ai.txt --extra-index-url https://abetlen.github.io/llama-cpp-python/whl/cpu` and `.\.venv\Scripts\python.exe tools\prepare_models.py` (about 2.5 GB to download, about 1.8 GB kept on disk); step by step: [CPU only](docs/SETUP_UGEN300_WINDOWS.md#cpu-only-no-ugen300) |
-| + UGen300, public files only | Split C with Hailo's own HEFs: the person detector and a second ear run on the stick. Cards are read with colour rules. | HailoRT 5.3.2 from ASUS, `.\.venv-hailo\Scripts\python.exe tools\prepare_hailo_models.py --hailort 5.3.0` (about 139 MB, the two HEFs split C uses; `--all` adds two more, 3.0 GB in all; the 5.3.0 files are the ones we measured, they load under HailoRT 5.3.2, and they are the script's default) |
-| + our three compiled packs | Split C as measured: Taiwanese Whisper encoder, Dolphin-base, person detector and card detector on the stick. | `planb_hef/tw_v5_hybrid/`, `dolphin_base_q2/`, `card_v2/` |
+<a id="run-it"></a>
+From the repository folder, in PowerShell. Each step adds to the one before. Stop where you like.
 
-The three packs are compiled binaries, so they are not in the repository tree. Download `robinsave_tw_v5_hybrid.zip`, `robinsave_dolphin_base_q2.zip` and `robinsave_card_v2.zip` from the repository's Releases page, release v1.0 (`https://github.com/a96020183/RobinSave/releases`), and unzip each into `planb_hef\`: that gives `planb_hef\tw_v5_hybrid\`, `planb_hef\dolphin_base_q2\` and `planb_hef\card_v2\`. Commands, the SHA-256 of every file and the licence of each pack: [docs/RELEASE_ASSETS.md](docs/RELEASE_ASSETS.md). How each was built: [docs/TW_EAR_BUILD.md](docs/TW_EAR_BUILD.md) and [docs/MODELS.md](docs/MODELS.md). Without a pack the station uses the row above for that part and says so at start-up.
+1. **Python only.** `python server.py`, then open a page from the table below. You get the whole drill in rules mode: seven calls, votes by button, rewind, call-back, debrief. Also the stage screen as a replay, and the unit tests. Python 3.9 or later, nothing else (checked in an empty Python 3.9 environment).
+2. **+ CPU models.** `py -3.10 -m venv .venv`, install `requirements-ai.txt`, run `tools\prepare_models.py` (about 2.5 GB to download, about 1.8 GB kept on disk; [CPU only](docs/SETUP_UGEN300_WINDOWS.md#cpu-only-no-ugen300)). Start with `.\.venv\Scripts\python.exe server.py --backend cpu-kit --camera 0`. You get the product's CPU side: speech in and the classifier on the CPU, card counting from a webcam or from still images (`--room-image a.jpg,b.jpg`).
+3. **+ UGen300, public files only.** Install HailoRT 5.3.2 from ASUS, build `.venv-hailo`, run `tools\prepare_hailo_models.py --hailort 5.3.0` (about 139 MB; [setup](docs/SETUP_UGEN300_WINDOWS.md)). You get split C with Hailo's own HEFs: the person detector and a second ear run on the stick. Cards are read with colour rules.
+4. **+ our three compiled packs.** Download `robinsave_tw_v5_hybrid.zip`, `robinsave_dolphin_base_q2.zip` and `robinsave_card_v2.zip` from release v1.0 (`https://github.com/a96020183/RobinSave/releases`) and unzip each into `planb_hef\` ([docs/RELEASE_ASSETS.md](docs/RELEASE_ASSETS.md)). You get split C as measured: Taiwanese Whisper encoder, Dolphin-base, person detector and card detector on the stick. Without a pack the station uses step 3 for that part and says so at start-up.
+5. **Check.** `.\.venv-hailo\Scripts\python.exe tools\check_setup.py` compares each pack file's SHA-256 with the file that ran in the measurements, and says whether HailoRT finds the stick.
+6. **Start.** `.\.venv-hailo\Scripts\python.exe server.py --backend auto --camera 0`, or `powershell -ExecutionPolicy Bypass -File .\Start-Demo.ps1 -Judge -Camera`.
 
-## Run it
-
-From the repository folder, after cloning it or unpacking its ZIP:
-
-```
-python server.py                                                           # rules mode, no AI dependencies, Python 3.9 or later
-.\.venv\Scripts\python.exe server.py --backend cpu-kit --camera 0          # the product without the stick: speech, classifier and card count on the CPU
-.\.venv-hailo\Scripts\python.exe server.py --backend auto --camera 0       # split C: the UGen300 child process, CPU spare, webcam 0
-```
-
-The last two lines name the Python of the environment each one needs (PowerShell; the setup page builds `.venv` for CPU only and `.venv-hailo` for the UGen300, and never activates them). A plain `python` that lacks the packages does not fail. With `--backend auto` and no HailoRT in that Python it prints `Running on the CPU backend (no HailoRT installed)` at once, then, as the CPU packages are missing too, a block that starts with `RULES MODE` and gives the reason, and stays in rules mode; `/api/health` says `engine: rules` with a `load_error`. The search for the stick, about 30 s, happens only when HailoRT is installed and no stick is found.
-
-`--backend auto` is the product. It uses the stick when it is there and the CPU when it is not. `--backend cpu-kit` is the product's CPU side alone and never looks for a stick: Paraformer hears, Dolphin-small is the fallback ear, Qwen2.5-1.5B labels, the CPU counts the cards. It is what the station does while the stick is out. `--backend cpu` is the older Stage I station (Whisper-Base and Qwen), kept so the Stage I results can be run again.
-
-On Windows, `Start-Demo.ps1` picks the backend by itself: `-Chip` insists on the UGen300, `-Cpu` starts `cpu-kit`, `-Judge` and `-Group` choose the page, `-Camera` turns the card count on, `-Kiosk` opens Edge full-screen. Windows blocks downloaded scripts by default, so start it like this:
-
-```
-powershell -ExecutionPolicy Bypass -File .\Start-Demo.ps1 -Judge -Camera
-```
-
-Settings and environment variables, in PowerShell syntax: [docs/SETUP_UGEN300_WINDOWS.md](docs/SETUP_UGEN300_WINDOWS.md).
+`--backend auto` is the product. It uses the stick when it is there and the CPU when it is not. `--backend cpu-kit` is the product's CPU side alone, and what the station does while the stick is out. `--backend cpu` is the older Stage I station. A Python that lacks the packages does not fail: the station stays in rules mode and prints the reason. The switches of `Start-Demo.ps1`, the settings and what went wrong for us: [docs/SETUP_UGEN300_WINDOWS.md](docs/SETUP_UGEN300_WINDOWS.md).
 
 | Page | What it is |
 |---|---|
@@ -69,70 +165,6 @@ Settings and environment variables, in PowerShell syntax: [docs/SETUP_UGEN300_WI
 | `/?judge=1` | stage screen for the final: one call, the stick's state at the top right, what changed when it was pulled |
 | `/?judge=1&mock=1` | the stage screen replayed from `prototype/judge_mock.json`, with no station AI and no stick |
 | `/?hud=1`, `/?group=1&hud=1` | adds a panel that shows which engine answered each turn (the stage screen has its own line for that and hides the panel) |
-
-## What it does
-
-* **Group session on the venue TV** (main format): one older adult holds the handset, the room votes with red / yellow / green cards, and a HOST box gives the volunteer the next question at every step. One-to-one mode for events.
-* **Seven calls**: six scam calls (a fake investment club arriving as a LINE voice call after an online ad, a fake shopping refund at an ATM, a fake health-insurance refund at an ATM, a fake bank fraud alert asking for a one-time code, a "guess who" family emergency, fake police and prosecutor) and one real clinic reminder, which shows whether the room has become suspicious of everything. Every call is written in Mandarin and English (the page switches); spoken replies are heard in Mandarin, Taiwanese or English.
-* **Adaptive pressure.** The caller escalates over three levels depending on what the participant says.
-* **Red-flag X-ray.** Every caller line is tagged with its tactics (urgency, impersonation, threats, secrecy, money/codes, their own channel, too good to be true).
-* **Rewind at the money moment.** Agreeing to pay freezes the call before anything happens. A rewind needs an authored rule match or a raised card. If only the language model hears agreement, the volunteer confirms first. An unclear reply to the money ask also goes to the volunteer, and so does every refusal there that is not the whole reply: a short "No thanks", "I'm hanging up" or "I'll call 165 myself", or word for word one of the six lines the station teaches at the end of a call, ends the money ask with no question; anything longer is confirmed first ("Did that mean yes?"), and "no" keeps the refusal and its praise. A bare "OK" before any money or code is requested is coached, not treated as paying.
-* **Call-back verification.** After the call the room chooses whom to call back. The number the caller supplied reaches the same scammer; the one independent choice of each call gets the truth: the 165 hotline in the investment, police and health-insurance calls, the number on your own card in the shopping and card-code calls, the grandson's saved number, and the clinic's appointment card.
-* **Room camera (optional).** While a vote is open, the page asks for one count every 1.5 s. YOLOX-Tiny finds people; a card counts when it is held up, above about the middle of that person's body (its centre in the top 42% of the person's box); a baseline taken after the call is answered ignores posters and red jackets. Our trained card detector reads the cards (the default since 5 December; `ROBINSAVE_CARD_MODEL=v1` goes back to colour rules). The majority is ringed and the volunteer presses it: the camera never votes alone. No image is kept and no face is detected or recognised.
-* **Debrief** scored from actions (Listen · Hang up · Verify), printable call-back card, anonymous facilitator console. Printable vote cards: `kit/vote_cards_A5.pdf`.
-* **For older adults:** speak, vote with a card, tap a quick reply or type; larger text; slower caller voice; polite 您 throughout; content note before the police call.
-
-**Generative understanding, authored speech:** the language model only labels the participant's reply with one of seven intents; reviewed lines and authored guards decide what the caller says next. The model never writes scam scripts.
-
-## Who runs what
-
-![architecture](docs/architecture.svg)
-
-| Model | Runs on | When | Why there |
-|---|---|---|---|
-| Taiwanese Whisper-Base v5, encoder (our HEF) | UGen300 | every reply | Second opinion on Taiwanese. 0.252 s a reply with the encoder on the stick, 0.352 s on the CPU through OpenVINO (0.382 s with onnxruntime); it leaves more of the CPU free. Its decoder runs on the host CPU. |
-| Dolphin-base (our HEF) | UGen300 | every reply, at the same time as Paraformer | The Taiwanese fallback ear. Its text is used only when Paraformer's is empty or gets the label OTHER: 95 of 981 replies in the 3-hour run. 0.41 s a reply on the stick (median of the last 200 replies of that run; 0.381 s in the bench, with nothing else running). Dolphin-small on the CPU is its spare. |
-| YOLOX-Tiny person detector (Hailo's HEF) | UGen300 | each card count while a vote is open | Finds people so a card counts only when it is held up, above about the middle of someone's body. |
-| Card detector v2 (our HEF) | UGen300 | each card count | 161 ms a frame on the stick against 1,243 ms on the notebook's CPU (i7-7500U, onnxruntime, 2 threads); bench, no speech running. |
-| Paraformer-zh int8 | host CPU | every reply | The main ear. 6.7% character errors on our synthetic Mandarin clips; Hailo's Whisper-Base HEF made 14.0%. |
-| Qwen2.5-1.5B-Instruct, GGUF Q4_K_M | host CPU | every reply | The classifier scored 72/100 on the CPU and 59/100 as a HEF on the stick, so it stays on the CPU. |
-| Rules, scenario graph, vote rule, page | host CPU | always | Safety must not depend on a model or a USB device. |
-
-Nothing runs in the cloud. The station listens on 127.0.0.1 only.
-
-## Take the stick away: what is lost
-
-The notebook alone can run the whole drill: it hears, labels and counts cards. With the UGen300 the room gets a card count that keeps up with the vote, and the CPU stays free to listen. The classifier is not better on the stick, so it stays on the CPU.
-
-The three 10-minute arms are the table at the top, run with the stick plugged in throughout. The first column is what `--backend cpu-kit` runs, and what the station runs while the stick is out: it drops the Taiwanese second ear, so it labels a little faster than the middle column and counts cards no faster. The middle column does the product's work all on the CPU (`tools/tw_second_ear_arms.py --arm cpu-tw`); the product never runs that way. Threads were the same in all three arms and tuned for none of them, and Dolphin was Dolphin-small on the CPU in all three ([MEASUREMENTS.md](docs/MEASUREMENTS.md) has both). Dolphin-base moved onto the stick the next day (the default since 12-04). In a 10-minute A/B with Dolphin-base on the stick the median turn went from 1.44 s to 1.21 s; machine CPU did not drop (18.1% before, 18.3% after).
-
-Power comes from a separate run on battery, 2026-12-04, with Dolphin-base also on the stick: the product against the CPU doing the same work, 10 minutes each, the stick plugged in but unused in the CPU arm. The whole notebook drew 9.3 W with the stick working and 16.9 W with the CPU doing it all (`DERIVED (battery capacity drop) · UX310UQ + UGen300 · on battery · 2026-12-04 · one run per arm`). The arithmetic is in [docs/FACTS.md](docs/FACTS.md) ([`power_battery_ux310uq.json`](evaluation/results/power_battery_ux310uq.json)).
-
-Where the stick does not win, we say so. A strong graphics card beats it at the card detector. The built-in Intel HD 620 matches it on the Taiwanese encoder. On the faster notebook (TUF A16) the CPU alone, through OpenVINO, ran the Taiwanese ear as fast as the stick: 0.243 s a reply against 0.25 s. It used 50.1% of that machine's CPU to do it, against 17.0% with the stick. So on a fast CPU the stick does not shorten the wait; what it gives is CPU left free for the rest of the station. Details and every table: [docs/MEASUREMENTS.md](docs/MEASUREMENTS.md).
-
-## Proof that it runs on the stick
-
-1. **Device string.** The station-run and 10-minute-arm files carry a `meta` block written at run time: host model, OS, `hailortcli` version, firmware, and the USB power warning word for word. Example: [`burnin_1204_dolphin_chip.json`](evaluation/results/burnin_1204_dolphin_chip.json), `meta` and `device_end`. About a quarter of the JSON result files in `evaluation/results/` have one; the bench tools did not write it. For each headline file without it, [MEASUREMENTS.md](docs/MEASUREMENTS.md#files-without-a-meta-block) names the host, OS, HailoRT and firmware and says where that is recorded, or "not recorded".
-
-   | The stick | `hailortcli fw-control identify` on it |
-   |---|---|
-   | ![The ASUS UGen300 with its USB-C cable](docs/photo_ugen300_closeup.jpg) | ![PowerShell on the notebook: Firmware Version 5.3.2 (release,app), Device Architecture HAILO10H, the 1.5 A USB-C warning; the stick beside it](docs/photo_hailortcli_identify.jpg) |
-
-   Photos of 2026-12-06, ASUS UX310UQ, HailoRT 5.3.2. Right: the stick's own answer, firmware `5.3.2 (release,app)`, architecture `HAILO10H`, and the warning that the port advertises 1.5 A, not 3 A; the original photo, cropped. Left: background replaced with plain grey; the stick is the original photo.
-2. **Who answered this turn.** The stage screen and `/api/health` show, from live data, whether the UGen300 or the CPU ran the last ear, fallback ear and card count. In the 3-hour run the stick made 97.7% of the card counts; the rest ran on the CPU while the stick was busy with speech.
-3. **Raw result files.** Over 150 JSON files, with run logs, in [`evaluation/results/`](evaluation/results/). [docs/FACTS.md](docs/FACTS.md) lists each headline number with its file and JSON key, and `tests/test_facts.py` checks them.
-4. **Pull it out.** On 12-06, with today's build, the team pulled the stick by hand 17 times: while idle, while replies and card counts ran, on the judge screen, and plugged straight back. Each time the chip served again, 7.1–15.3 s after the station saw the stick back, median 8.6 s ([`rehearsal_unplug_ux310uq_1206_pooled.json`](evaluation/results/rehearsal_unplug_ux310uq_1206_pooled.json)). Every reply around a pull was answered, but not always as fast as we had set ourselves: the reply running at the moment of the pull took 4.6–4.9 s against our 4 s (3 pulls), and one replug took 15.3 s against 15 s ([`hailo_server_c_1205c_unplug.json`](evaluation/results/hailo_server_c_1205c_unplug.json)). Every pull test, with Windows' own USB times and the earlier builds: [MEASUREMENTS.md](docs/MEASUREMENTS.md).
-
-   ![A hand pulls the UGen300's cable; the stage screen reads "UGen300 pulled out. The CPU took over" and "UGen300 ✗ · CPU 25%" at the top right](docs/photo_pull_cpu_took_over.jpg)
-
-   A frame of the team lead's phone video of a hand pull, 2026-12-06, ASUS UX310UQ, HailoRT 5.3.2: the cable is in the hand, and the stage screen has already switched to the CPU.
-5. **No silent CPU run.** If a pack is missing or the stick is out, `/api/health` and the start-up log name the engine that took over (`chip.speech_on_chip`, `ears.on_chip`, `room_cards.fallback`).
-
-| Just after the UGen300 was pulled out by hand | The same call, after it was plugged back |
-|---|---|
-| ![The stage screen just after the pull: a red cross next to UGen300, the CPU took over](docs/judge_screen_ugen300_pulled_out.jpg) | ![The stage screen of the same call after the replug: one card count on the CPU against one back on the UGen300](docs/judge_screen_back_on_ugen300.jpg) |
-
-Two captures of the running stage screen on the UX310UQ, 2026-12-05: the live values of that one call, not the 10-minute medians, so they carry no "Replay, not live" label. Three dots mark a reading that had not finished yet. The operator's line at the bottom is cropped off.
 
 ## Tested combinations
 
@@ -147,6 +179,10 @@ Two captures of the running stage screen on the UX310UQ, 2026-12-05: the live va
 | HailoRT 5.4 or later | | | | | | NOT TESTED |
 
 The Windows driver for the stick is the one the HailoRT 5.3.2 installer from ASUS puts in; its own version number was not recorded. Graphics drivers matter only for the two comparisons that used the built-in graphics: Intel HD 620 driver 27.20.100.8682 on the UX310UQ ([`igpu_yolox_bench_hd620_ov2023.json`](evaluation/results/igpu_yolox_bench_hd620_ov2023.json), [`run_notes_1203_ux310uq.md`](evaluation/results/run_notes_1203_ux310uq.md)); Radeon 740M driver 32.0.13058.2 and RTX 4050 driver 32.0.15.7305 on the TUF ([`host_info_tufa16.json`](evaluation/results/host_info_tufa16.json)).
+
+## Tests
+
+`python -m unittest discover -s tests` needs no stick and no model files. It covers the rules and guards, the chip child process and watchdog against a fake chip, the Hailo adapter against stubs, the room camera, and the FACTS check. A test that needs something the PC lacks is skipped with the reason, not failed. `.github/workflows/tests.yml` runs the same command on Ubuntu and Windows. Browser checks: `python tools/test_judge.py` (Playwright, about 15 minutes). With the UGen300: the measurement scripts in `tools/`; each writes a JSON file. What is skipped and why, and every script: [docs/MEASUREMENTS.md](docs/MEASUREMENTS.md#how-to-run-them-again).
 
 ## Models
 
@@ -163,64 +199,31 @@ The Windows driver for the stick is the one the HailoRT 5.3.2 installer from ASU
 
 SHA-256: Qwen and Whisper-Base in [`model_manifest.json`](evaluation/results/model_manifest.json); Paraformer-zh, Dolphin-small and YOLOX-Tiny are checked by `tools/prepare_models.py`; our three packs in [docs/MODELS.md](docs/MODELS.md#file-hashes). Why each model sits where it does, and what the Taiwanese ear and Dolphin-base cost to build: [docs/MODELS.md](docs/MODELS.md).
 
-## What we claim, and what we do not
-
-We claim:
-
-* The station ran on a real UGen300 for 3 hours and for 8 hours (1,687 turns) with no unanswered turn and no turn over 4 s.
-* With the stick, the same notebook counts cards about twice as fast and uses about a third of the CPU for the same work (table at the top).
-* When the stick is pulled, the drill goes on, and the stick is used again after it is plugged back.
-* On 158 phone photos of our own printed cards, in five sets, the card detector counted 190 of 210 held cards and got 137 of 158 photos exactly right; today's colour rules counted 56 of 210. Three people side by side outdoors against a bright sky, as on the stage: 111 of 111 cards, 55 of 55 photos, no card counted that nobody held (colour rules: 2 of 111). The weakest set, one person with the phone hand-held from far to very near: 18 of 36 cards. The detector does not know a card design we tried with four round marks in the corners, and a card held below the middle of the body is not counted as raised. Every set, and the rule for what counts as a vote: [MEASUREMENTS.md](docs/MEASUREMENTS.md).
-
-We do not claim:
-
-* That the stick is faster at everything. See "Take the stick away".
-* Any effect on older adults. No drill session with older adults has run on the UGen300 station. Seven older adults, family members of the team, each read six fixed sentences so that we could test the ears; each was asked first (see Privacy and safety). An earlier phone version was tried online with 9 older adults, one fake investment call each. That version used cloud speech recognition and a cloud language model, so what they said went to those third-party services; the participants knew this beforehand and agreed. They are family members of the team who were told beforehand what the results are for and agreed. All 9 hung up (one went along at the money ask first; the practice rewound the call and that person then refused). 6 of 9 had told the caller they were alone or when they are home, 8 of 9 stayed on the line until the money ask, and 0 of 9 said during the call that they would check with anyone. Two AI raters agreed on 54 of 54 checklist marks (an overall score they also gave agreed too little, weighted kappa 0.40 against the 0.60 we had set, and is not used); the counts and the method are in [`online_tryout_9_aggregate.json`](evaluation/results/online_tryout_9_aggregate.json). It is a small sample with no control group: it shows how older adults act on a scam call, not what the drill changes.
-* Good Taiwanese recognition. Combining the labels we measured, the product's rule gets 11 of 36 recorded Taiwanese replies right (Paraformer and Dolphin-small labels from the desktop, Dolphin-base labels from the chip, which heard the clips again on 12-06). It caught 7 of 7 "I will pay" replies. With the chip's labels of 12-04 it was 13 of 36: two replies that a written rule read as a refusal or an own check, and that the chip heard as agreement, are now asked about ([docs/MODELS.md](docs/MODELS.md)). That is why a person confirms at the money moment.
-* Good card counting in large halls. On held-out public photos of other people's cards the detector got 57.2% of cards right (majority right in 20 of 23 photos). The volunteer confirms every vote.
-* 3 A numbers. Both notebooks give the stick 1.5 A.
-* A blind result on speech or from people. Held-out set #6 is blind for the written rules: they were frozen at commit 4c2e2bb, then a separate AI model wrote 120 typed replies it had never seen our rules for, and the set was run once (2026-12-08): 87/120 right, and 0 of 35 agreements to pay went on with nobody asked. With 35 agreements the true miss rate could still be up to 1 in 10 (95% upper bound). The replies are typed text by an AI, not speech and not older adults. Set #5 scores 71/120 under rules written after we saw it. Details: [docs/MEASUREMENTS.md](docs/MEASUREMENTS.md), `evaluation/results/holdout6_cpu_blind.json`.
-
-## Known limits, and what we tried and dropped
-
-* **The classifier on the stick.** 59/100 against 72/100 on the CPU, and slower. Dropped.
-* **Hailo's Whisper HEFs as the main ear.** More character errors than Paraformer on the CPU. Whisper-Base.hef stays only as the second ear when our Taiwanese pack is missing.
-* **Letting the stick's ear trigger a rewind.** Fewer volunteer checks, but wrong rewinds. Turned off; its label is shown, not acted on.
-* **The first Dolphin-base build.** It returned almost no text because Hailo's parser mistranslated one attention term. We rewrote that term and rebuilt.
-* **Colour rules for cards.** They missed most yellow cards in our own photos. Still the fallback when the card pack is missing.
-* **An Intel N150 kit (`kit/`).** Planned, never built. The station is a 2017 notebook plus the stick.
-* Test speech is synthetic except the older adults' recordings. One run per arm in the 10-minute comparisons. The card detector also reports cards that are not there on some photos.
-
-## Tests
-
-| Without hardware | With the UGen300 |
-|---|---|
-| `python -m unittest discover -s tests`: rules and guards, the chip child process and watchdog against a fake chip, the Hailo adapter against stubs, the room camera, the FACTS check. Run it in either environment (`requirements-ai.txt` or `requirements-hailo.txt`), from PowerShell or Git Bash. No stick, no model files. A test that needs something the PC lacks is skipped with the reason, not failed: numpy, OpenCV or PyAV; `kaldi-native-fbank`, which only `requirements-hailo.txt` installs, for one test in the CPU-only environment; Node.js on the PATH for the tests that run the page's scenario engine (`prototype/engine.js`); the `sh` of Git for Windows for the one test that parses the kit's shell scripts. One more is always skipped: it compares with a backup folder that is not in the repository. | Measurement scripts in `tools/` (table in [docs/MEASUREMENTS.md](docs/MEASUREMENTS.md)): 10-minute arms, 3 h and 8 h station runs, kill and unplug tests, per-model benchmarks. Each writes a JSON file; the station-run and arm scripts put a `meta` block in it, the bench scripts do not ([which files](docs/MEASUREMENTS.md#files-without-a-meta-block)). |
-| Browser checks with Playwright (`requirements-dev.txt`, then `python -m playwright install chromium`). `python tools/test_judge.py` starts its own station; a full run takes about 15 minutes (the replay keeps the measured clock of the pull), prints each check as it passes, and ends with exit code 0, or non-zero as soon as a check fails. `python tools/test_prototype.py` needs one already running on port 8873: start `python server.py` in another window first. | `tools/rehearsal_log.py`: records the chip's state while someone pulls and replugs the stick. |
-
 ## Repository
 
 ```
-prototype/     station page (index.html, app.js), scenario engine (engine.js), caller clips, judge_mock.json
-backends/      common.py (prompt, guards), cpu.py, hailo.py, chip_process.py (child process, watchdog),
-               tw_ear.py (Taiwanese ear), dolphin_hef.py, room.py and card_v2.py (camera)
-server.py      loopback-only station server
-evaluation/    intent sets (dev + 5 held-out), benchmark.py, results/ (every number), photo source lists
-tests/         unit tests, including the FACTS check
-tools/         measurement scripts, model downloads, audio rendering, tw_ear_build/ (how the Taiwanese HEF was built)
-docs/          FACTS.md, MEASUREMENTS.md, MODELS.md, RELEASE_ASSETS.md, SETUP_UGEN300_WINDOWS.md, TW_EAR_BUILD.md,
-               architecture.svg, NPU_PORT.md (the Stage I plan, superseded)
-kit/           printable vote cards; the Linux kit plan (never built)
-planb_hef/     60 public Taiwanese check clips (TaigiSpeech), and the pack.json of three earlier packs the product no
-               longer loads (first Dolphin-base build, Hailo's Whisper-Base, our Taiwanese Whisper v3); no model binaries
+prototype/   station page (index.html, app.js), scenario engine (engine.js), caller clips, judge_mock.json
+backends/    common.py (prompt, guards), cpu.py, hailo.py, chip_process.py (child process, watchdog),
+             tw_ear.py (Taiwanese ear), dolphin_hef.py, room.py and card_v2.py (camera)
+server.py    loopback-only station server
+evaluation/  intent sets (dev + 6 held-out), benchmark.py, results/ (every number), photo source lists
+tests/       unit tests, including the FACTS check
+tools/       measurement scripts, model downloads, audio rendering, check_setup.py, tw_ear_build/ (how the Taiwanese HEF was built)
+docs/        FACTS, MEASUREMENTS, MODELS, BUSINESS, DRILL, PRIVACY, RELEASE_ASSETS, SETUP_UGEN300_WINDOWS, TW_EAR_BUILD,
+             NPU_PORT (the Stage I plan, superseded), architecture.svg
+kit/         printable vote cards; the Linux kit plan (never built)
+planb_hef/   60 public Taiwanese check clips (TaigiSpeech), and the pack.json of three earlier packs the product no
+             longer loads (first Dolphin-base build, Hailo's Whisper-Base, our Taiwanese Whisper v3); no model binaries
 ```
 
 ## Privacy and safety
 
-Loopback only; no accounts, analytics, cloud calls or browser storage. The drill records nothing. Saving to disk happens only when the station is started with `server.py --save-dir <folder>`, which is off by default and which no start script in this repository turns on. Then two pages write into that folder: the voice check page (`/voice-check.html`, which we used to collect the older adults' recordings) saves a speaker's clips if the second consent box is ticked, and its result table (CSV); and the facilitator console's room-camera check saves `room_check_*.csv` when the volunteer presses its CSV button: per check, the camera's red, yellow and green counts and people count, the counts the volunteer typed, and the farthest distance, no image (`prototype/app.js`, `rcCsv()`). Without `--save-dir` that button downloads the same CSV through the browser. Audio is decoded in memory; the optional camera is open only while a vote is counted (closed 3 s after the last count) and only counts leave memory. Identifiers (phone, ID, email patterns) are refused before inference. Stop clears the session at any time. The recordings we made of older adults never enter this repository; result files hold only clip ids, labels and scores. The 60 Taiwanese clips in `planb_hef/taigi_check/` are not ours: they come from the public TaigiSpeech dataset and are passed on under its licence, CC BY 4.0 ([NOTICE.txt](NOTICE.txt)).
+The station listens on 127.0.0.1 only. No accounts, no analytics, no cloud calls, no browser storage. The drill records nothing; saving to disk needs `--save-dir`, which is off by default. The camera keeps no image and detects no face.
 
-Those recordings were made to test speech recognition: seven older adults each read six fixed sentences. All seven are family members of the team. Each was told beforehand what the recordings are for and agreed. The voice check page (in Chinese) opens with a script read aloud to the speaker. It does not start until the first box is ticked (the speaker agrees to try), and it records only when the second one is ticked too (the speaker also agrees that the six sentences are recorded). The script also offers the speaker one practice call after the reading; the station records nothing from such a call. The script tells the speaker that the recordings carry no name, are kept only on the recording computer and by our team lead, and are deleted when the competition ends in December. Copies went only to the team lead's own measuring machines, for the runs that scored the ears, and were deleted there after each run, and to a private, access-limited backup under the team lead's account; no teammate's computer ever held them. All copies are deleted after the December competition. The recordings are used only to measure the speech recognisers. We did not ask an ethics committee to review this and claim no review or exemption. No study of the drill's effect on people has been run: the online trial named under "What we do not claim" was a tryout of an earlier version with 9 older adults, not such a study. That version sent their speech to cloud speech recognition and a cloud language model; the participants knew this beforehand and agreed. Only its counts are in this repository; its call records stay with the team. The tryout page told them the call would not be recorded, but a few of the calls were; the team told those older adults afterwards and they agreed, and those recordings, like the seven older adults' recordings, stay private and are deleted after the December competition. No ethics committee was asked to review the tryout either. A deploying venue completes its own privacy notice, and a venue that studies the effect on people completes its own ethics process first. `validation_protocol.txt` is our plan for such a study; it has not started, and the tryout was not part of it.
+We did record people twice, and the full account is in [docs/PRIVACY.md](docs/PRIVACY.md). Seven older adults read six sentences each, with consent, so that we could test the ears. The earlier online tryout sent nine older adults' speech to cloud services; they knew beforehand and agreed. Its page said the call would not be recorded, but a few of the calls were; the team told those older adults afterwards and they agreed. All of these recordings stay out of this repository and are deleted after the December competition. No ethics committee was asked to review either.
 
 ## Licence and credits
 
-Code, scripts and documents: Apache-2.0, see [LICENSE](LICENSE). Third-party models, data and libraries keep their own licences, listed in [NOTICE.txt](NOTICE.txt). Our three release packs ([docs/RELEASE_ASSETS.md](docs/RELEASE_ASSETS.md#licences)): the card detector v2 weights are CC BY-SA 4.0, because 21 of their 65 training photos are CC BY-SA (attribution list: [`card_v2_training_sources.csv`](evaluation/card_v2_training_sources.csv)); the Taiwanese ear and Dolphin-base packs are Apache-2.0. The HEFs were compiled with Hailo's Dataflow Compiler, whose licence terms are behind Hailo's developer login and were not reviewed by us; Hailo itself publishes compiled HEFs of its Model Zoo for download. The Mandarin caller clips in `prototype/assets/audio/` are the ones the station plays at the final: ElevenLabs text-to-speech from our own scripts, generated before 24 November 2026 and not since. One voice is a team member's consented clone. In the caller clips it is used only for the 165 anti-fraud hotline lines; the Stage I demo video narration also used it. She agreed to its use and to publishing the clips. All scam roles are ElevenLabs stock voices (per the team's casting; the voice of each line was not recorded). `tools/make_audio.py` renders every line again with offline Windows and Piper voices if you prefer no cloud-made audio ([NOTICE.txt](NOTICE.txt), section 5). Development was substantially AI-assisted: [AI_Assistance_Disclosure_EN.txt](AI_Assistance_Disclosure_EN.txt). We are a small team, mostly students.
+Code, scripts and documents: Apache-2.0, see [LICENSE](LICENSE). Third-party models, data and libraries keep their own licences, listed in [NOTICE.txt](NOTICE.txt). Our three release packs ([docs/RELEASE_ASSETS.md](docs/RELEASE_ASSETS.md#licences)): the card detector v2 weights are CC BY-SA 4.0, because 21 of their 65 training photos are CC BY-SA (attribution list: [`card_v2_training_sources.csv`](evaluation/card_v2_training_sources.csv)); the Taiwanese ear and Dolphin-base packs are Apache-2.0. The HEFs were compiled with Hailo's Dataflow Compiler, whose licence terms are behind Hailo's developer login and were not reviewed by us; Hailo itself publishes compiled HEFs of its Model Zoo for download.
+
+The Mandarin caller clips in `prototype/assets/audio/` are the ones the station plays at the final: ElevenLabs text-to-speech from our own scripts, generated before 24 November 2026 and not since. One voice is a team member's consented clone. In the caller clips it is used only for the 165 anti-fraud hotline lines; the Stage I demo video narration also used it. She agreed to its use and to publishing the clips. All scam roles are ElevenLabs stock voices (per the team's casting; the voice of each line was not recorded). `tools/make_audio.py` renders every line again with offline Windows and Piper voices if you prefer no cloud-made audio ([NOTICE.txt](NOTICE.txt), section 5). Development was substantially AI-assisted: [AI_Assistance_Disclosure_EN.txt](AI_Assistance_Disclosure_EN.txt). We are a small team, mostly students. Built for the ASUS UGen AI League 2026, onsite final.

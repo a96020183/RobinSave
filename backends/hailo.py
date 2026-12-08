@@ -21,29 +21,30 @@ This class is used in two ways.
 Requires HailoRT 5.x and Python 3.10 in a separate environment (docs/SETUP_UGEN300_WINDOWS.md; what runs where and
 why: docs/MODELS.md. docs/NPU_PORT.md is the Stage I plan, superseded).
 
-Design of the GenAI path (speech and classifier HEFs):
+Design of the single-process GenAI path (classifier=True; kept for the measurement tools, not the product's split C):
 * One shared VDevice (round-robin scheduler, as hailo-apps sets it) keeps all three models resident
   in the accelerator's 8 GB: the zoo HEFs (v5.4.0 sizes; the kit uses the release matching ASUS's HailoRT) are 2.46 GB (Qwen2.5-1.5B), 0.41 GB (Whisper-Small) and 9 MB
   (YOLOX-Tiny). Hailo's GenAI USAGE notes allow one LLM at a time next to Whisper or a vision pipeline.
 * Prompts go to the text-only LLM as plain strings, as Hailo's message formatter does for LLMs (lists are
-  for VLMs). ROBINSAVE_HAILO_LIST_CONTENT=1 switches to the list form; the day-1 script compares both.
+  for VLMs). ROBINSAVE_HAILO_LIST_CONTENT=1 switches to the list form (tools/hailo_day1.py compares both).
 * Two "classifier personas" are prefilled once and snapshotted with LLM.save_context(),
   as Hailo's own agent example does (the snapshot is bytes held on the host): the intent
   labeller and the YES/NO money-moment check. Each turn restores a snapshot
-  (load_context) and sends only the participant's reply. Whether restoring beats
-  re-prefilling the ~650-token prefix is a Stage II measurement. Start-up runs an
+  (load_context) and sends only the participant's reply. Restore against
+  re-prefill of the ~650-token prefix was not timed: the classifier left the chip first. Start-up runs an
   exact-label self-test; if it fails, only the classifier moves to the host CPU (Whisper and YOLOX stay).
 * Decoding uses llm.generate() as a streaming context, as hailo-apps' streaming.py does,
   with the arguments used there (prompt, temperature, seed, max_generated_tokens) plus do_sample=False; a runtime
   that rejects do_sample gets the call again without it.
-  A host-side deadline breaks out of the token loop. Python exposes no abort, so whether leaving
-  the generator stops decoding on the device is a day-1 measurement; until it returns, the device
+  A host-side deadline breaks out of the token loop. Python exposes no abort, so leaving
+  the generator may not stop decoding on the device; until it returns, the device
   is quarantined (_wait_idle refuses new calls), and no call ever overlaps one that is still running.
 * The host trims silence and cuts speech at pauses into windows for the HEF (6 s in Mandarin, whose
   dense output takes longest to decode; 10 s in English), replacing the Silero VAD of the CPU path.
 * Mandarin check at run time: a zh request that comes back with no Chinese characters is a speech
   error. Two in a row move speech to the next engine: Whisper-Small HEF -> Whisper-Base HEF -> the host's ear
-  (Paraformer-zh if installed, else Whisper-Base). Qwen and YOLOX stay on the UGen300 in every branch.
+  (Paraformer-zh if installed, else Whisper-Base). On this path Qwen and YOLOX stay on the UGen300 in every branch;
+  in the product (split C) the classifier is on the host CPU, as said at the top.
 * A self-test or prefill that times out is a self-test failure: only the classifier moves to the host, after the
   device has finished; Whisper and YOLOX keep the chip.
 * Start-up self-test on 9 replies the prompt has never shown (from the dev set), not on a few-shot example a
@@ -368,7 +369,7 @@ class HailoBackend:
                     continue
                 out.append(str(token))
                 if self.abort.is_set():
-                    break  # whether leaving the context stops decoding on the device is a day-1 measurement
+                    break  # leaving the context may not stop decoding on the device: _wait_idle guards the next call
         return ''.join(out)
 
     def _generate(self, prompt, max_tokens, timeout_s, restore=None, fresh=False):

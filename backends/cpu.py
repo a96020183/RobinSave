@@ -177,7 +177,7 @@ class SherpaEar:
     """A sherpa-onnx ear for Mandarin AND Taiwanese Hokkien (12-01, real elders reading 6 sentences, 6 of 7 in Taiwanese):
       qwen3  Qwen3-ASR-0.6B int8: Mandarin CER 5.5% (Paraformer 7.1%) on our 71 clips; intent right 57/71 (Paraformer 55);
              Taiwanese intent 18/36 (Paraformer 10/36). TaigiSpeech (elderly Taiwanese) reports 63.65% vs Whisper-Base 15%.
-             About 1.5 s a reply on a desktop i5: speed on the N150 decides whether it is the main ear.
+             About 1.5 s a reply on a desktop i5 (the N150 kit of the Stage I plan was never bought).
       dolphin Dolphin small CTC int8: Taiwanese intent 19/36, Mandarin 10.5% / 53 of 71, 0.24 s a reply.
     Output may be Simplified or Taiwanese Han characters (家己、阮囝、唔免); normalize_transcript makes it zh-TW."""
 

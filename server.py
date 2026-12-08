@@ -234,7 +234,9 @@ class Handler(SimpleHTTPRequestHandler):
             except Exception as exc:  # 12-06: said in the answer (it was swallowed and the page saw a healthy station)
                 inner = {'health_error': f'{type(exc).__name__}: {exc}'[:200]}
         out = {'engine': 'local-ai' if ai else 'rules', 'llm': bool(ai), 'stt': bool(ai),
-               'device': getattr(ai, 'device', None), 'stt_model': getattr(ai, 'stt_model', None),
+               'device': getattr(ai, 'device', None),
+               'device_means': 'where the classifier runs; what runs on the UGen300: split, room_detector, room_cards, dolphin, job_where',
+               'stt_model': getattr(ai, 'stt_model', None),
                'llm_model': getattr(ai, 'llm_model', None), 'fell_back_to_cpu': fell_back_to_cpu(ai),
                'loading': Handler.loading, 'load_error': Handler.load_error, 'stt_compare': Handler.small is not None, 'stt_compare_paraformer': Handler.paraformer is not None,
                'room': Handler.room is not None, 'room_detector': getattr(getattr(Handler.room, 'detector', None), 'name', None),
