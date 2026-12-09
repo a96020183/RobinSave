@@ -6,9 +6,9 @@ An offline scam-call drill for older adults at Taiwan's community care points.
 
 **The problem.** In 2025, 12.07% of Taiwan's fraud victims aged 65 and over fell to a caller posing as an official body; across all ages, 2.62% (`PUBLISHED`: [police figures](docs/BUSINESS.md#sources)). A talk tells people to hang up. It does not let them try.
 
-**The drill.** One older adult answers a fake scam call on a handset, in Mandarin or Taiwanese. The room votes with red, yellow and green cards. If the person agrees to pay, the call rewinds to that moment. No network, nothing stored.
+**The drill.** One older adult answers a fake scam call in Mandarin and may reply in Taiwanese. The room votes with red, yellow and green cards. Agree to pay, and the call rewinds to that moment. No network, nothing stored.
 
-**The claim.** An old notebook falls behind hearing a reply and counting the room's cards at once: every count comes late. One **ASUS UGen300** (Hailo-10H) takes the counting and Taiwanese listening. [Three of its four models are HEFs we compiled ourselves](#three-hefs-we-compiled-ourselves).
+**The claim.** An old notebook falls behind hearing a reply and counting the room's cards at once: every count comes late. One **ASUS UGen300** (Hailo-10H) runs the card counting and both Taiwanese-trained ears. [Three of its four models are HEFs we compiled ourselves](#three-hefs-we-compiled-ourselves).
 
 | Group mode on the room's TV (screenshot; counts from a UI test) | Pulled and plugged back by hand |
 |---|---|
@@ -22,7 +22,7 @@ An offline scam-call drill for older adults at Taiwan's community care points.
 | Counts over the page's 1.5 s | 203 of 203 | 200 of 200 | **29 of 377** |
 | Machine CPU, mean | 49.1% | 50.1% | **17.3%** |
 
-Repeated three times on 12-09, today's build: 1.30 s against 2.82 s ([three runs](docs/MEASUREMENTS.md#repeated-three-times-2026-12-09)). Synthetic replies, photos as camera frames, stick plugged in throughout ([result file](evaluation/results/tw_second_ear_arms_cardv2_ux310uq.json)). On battery it drew 9.3 W with the stick, 16.9 W on CPU only (`DERIVED`, 12-04). On a fast CPU it frees the CPU instead: [limits](#limits-and-what-the-design-does-about-them).
+Three runs on 12-09, today's build: 1.30 s against 2.82 s ([three runs](docs/MEASUREMENTS.md#repeated-three-times-2026-12-09)). Synthetic replies, photos as camera frames, stick plugged in throughout ([result file](evaluation/results/tw_second_ear_arms_cardv2_ux310uq.json)). On battery it drew 9.3 W with the stick, 16.9 W all on the CPU (`DERIVED`, 12-04). On a fast CPU it frees the CPU instead: [limits](#limits-and-what-the-design-does-about-them).
 
 ```
 python server.py     # no hardware, no downloads; then http://127.0.0.1:8873/?judge=1&mock=1
@@ -78,7 +78,7 @@ The language model only labels the reply with one of seven intents. Reviewed lin
 * **Practice is already bought.** In April 2026 the police awarded NT$9.4 million to build one immersive VR anti-fraud hall. At NT$8,579 a site, that sum would buy the stick, webcam and headset for about 1,095 sites (`DERIVED`: 9,400,000 ÷ 8,579).
 * **The channel is already there.** One bank reports 150 anti-fraud classes for nearly 5,000 older adults at 63 care points since September 2025, taught by 47 of its staff. The station's anonymous tally adds what people did on the practice call: held firm, hung up, checked on their own.
 * **Monthly updates (plan).** Each month the police's 165 dashboard publishes the month's cases and losses by scam method; each month we ship one new drill call, paid by a bank or a county, free for the care point. The drill stays offline.
-* **What ASUS gets.** A worked example for old Windows notebooks: the headline numbers come from a 2017, 2-core ASUS notebook. The ASUS Foundation refurbishes donated PCs for digital education. Our ask: RobinSave as one 2027 volunteer topic, and one UGen300 beside the refurbished PCs ([more](docs/BUSINESS.md#what-asus-gets)).
+* **What ASUS gets.** A worked example for old Windows notebooks: the headline numbers come from a 2017, 2-core ASUS notebook. The ASUS Foundation refurbishes donated PCs for digital education. Our ask: RobinSave as one 2027 domestic volunteer topic, and one UGen300 beside the refurbished PCs ([more](docs/BUSINESS.md#what-asus-gets)).
 
 A session plan, the routes to a payer, the monthly plan and the drill against a talk or a poster: [docs/BUSINESS.md](docs/BUSINESS.md).
 

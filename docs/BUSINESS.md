@@ -122,7 +122,7 @@ A mobile anti-fraud "experience vehicle" is sometimes named as current practice.
 
 ## What ASUS gets
 
-* `PUBLISHED` (S12): the ASUS Foundation refurbishes donated used PCs and gives them for digital education (再生電腦數位培育計畫). Its 2027 call for student volunteer teams is for international teams that teach at digital opportunity centres overseas; it also has a domestic volunteer stream. Our ask: RobinSave as one 2027 volunteer topic, and one UGen300 beside the refurbished PCs.
+* `PUBLISHED` (S12): the ASUS Foundation refurbishes donated used PCs and gives them for digital education (再生電腦數位培育計畫). Its 2027 call for student volunteer teams is for international teams that teach at digital opportunity centres overseas; it also has a domestic volunteer stream. Our ask: RobinSave as one 2027 domestic volunteer topic, and one UGen300 beside the refurbished PCs.
 * A worked example for old Windows notebooks: three HEFs we compiled, the build steps ([TW_EAR_BUILD.md](TW_EAR_BUILD.md), [MODELS.md](MODELS.md)), the measurements and the failures ([MEASUREMENTS.md](MEASUREMENTS.md)).
 * `PUBLISHED` (S8): ASUS's launch release says the UGen300 "is ideal for developers, educators, and embedded-solutions providers". A volunteer running a drill is the educator case.
 * `PUBLISHED` (S11): at Computex 2026 ASUS Co-CEO S.Y. Hsu said "ASUS is focused on making AI practical, secure, and accessible". The drill is a working example of each: practical (a TV and paper cards), secure (it runs with the network unplugged), accessible (no smartphone needed).
