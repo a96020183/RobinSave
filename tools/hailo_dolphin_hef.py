@@ -5,7 +5,8 @@
 Why: Hailo ships only Whisper for speech. Dolphin-small already understands Minnan (19/36 Taiwanese replies on the
 host CPU, against 10 for Paraformer). Its attention uses a relative-position shift the Hailo compiler rejects, so the
 desktop rewrote it into dense layers + a constant matmul (sin/cos identities; output identical on 42 elder clips) and
-compiled it with DFC 5.3.0. One pass, no autoregressive decoder: fbank on the host, one HEF call, greedy CTC on the host.
+compiled it with DFC 5.3.0. That first rewrite parsed 14.5% off the original; the v3 rewrite (12-03, block-diagonal
+position term) parses exactly (docs/MODELS.md). One pass, no autoregressive decoder: fbank on the host, one HEF call, greedy CTC on the host.
 
 A pack folder holds: dolphin.hef (or dolphin.hef.part00, part01, ... joined on first run), tokens.txt, pack.json
 (frames, mean/invstd, silence feature row, output order). Runs the 71 Mandarin clips, then the wav folder (refs.json

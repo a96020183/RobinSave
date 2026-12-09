@@ -204,7 +204,7 @@ The notebook's USB bridge firmware, 1.11.11, comes from one "Hailo USB FW Update
 
 ## Measured results on the CPU
 
-`MEASURED · classifier on the host CPU · sets #1 to #3 and #5 on the development PC (i5-12400), #4 on the UX310UQ · rows "#5 again": DERIVED from the model labels stored on 2026-12-01`
+`MEASURED · classifier on the host CPU · sets #1 to #3, #5 and #6 on the development PC (i5-12400), #4 on the UX310UQ · rows "#5 again": DERIVED from the model labels stored on 2026-12-01`
 
 Intent accuracy, each held-out set written before the version it tests and **scored once**:
 
@@ -259,7 +259,7 @@ We do not claim:
 * **The classifier on the stick.** 59/100 against 72/100 on the CPU, and slower. Dropped.
 * **Hailo's Whisper HEFs as the main ear.** More character errors than Paraformer on the CPU. Whisper-Base.hef stays only as the second ear when our Taiwanese pack is missing.
 * **Letting the stick's ear trigger a rewind.** Fewer volunteer checks, but wrong rewinds. Turned off; its label is shown, not acted on.
-* **The first Dolphin-base build.** It returned almost no text because Hailo's parser mistranslated one attention term. We rewrote that term and rebuilt.
+* **The first Dolphin-base build.** A quick speed-only build (optimisation level 0, 16 calibration clips) whose position term did not yet parse exactly. It returned almost no text. We rewrote that term until the parse matched the original and quantised properly.
 * **Colour rules for cards.** They missed most yellow cards in our own photos. Still the fallback when the card pack is missing.
 * **An Intel N150 kit (`kit/`).** Planned, never built. The station is a 2017 notebook plus the stick.
 * Test speech is synthetic except the older adults' recordings. One run per arm in the 10-minute comparisons, except the two stage arms ([three runs](#repeated-three-times-2026-12-09)). The card detector also reports cards that are not there on some photos.

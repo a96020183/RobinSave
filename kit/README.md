@@ -1,10 +1,10 @@
 # RobinSave kit: one box, any venue TV
 
-> **The final station is a 2017 ASUS notebook (UX310UQ, i7-7500U) plus the UGen300, a webcam and a headset: NT$8,579 a site.** The N150 / NUC box below is the Stage I plan, never built (`docs/MEASUREMENTS.md`). The list is kept as the plan it was. Current figures are in [`docs/BUSINESS.md`](../docs/BUSINESS.md): NT$8,579 a site on a notebook the site has or a volunteer brings (UGen300 NT$6,390), a 50-minute session, 25 to 50 care points per station (our assumption). The prices, session length and venue counts below are the old plan's.
+> **The final station is a 2017 ASUS notebook (UX310UQ, i7-7500U) plus the UGen300, a webcam and a headset: NT$8,579 a site.** The N150 / NUC box below is the Stage I plan, never built (`docs/MEASUREMENTS.md`). The list is kept as the plan it was. Current figures are in [`docs/BUSINESS.md`](../docs/BUSINESS.md): NT$8,579 a site on a notebook the site has or a volunteer brings (UGen300 NT$6,390), a 50-minute session, 25 to 50 care points per station (our assumption). Everything below, including the room-camera section, is the Stage I text; the prices, session length and venue counts are the old plan's.
 
 
 Status: **Stage I plan, kept as history.** The files here were written for it and never run on kit hardware.
-The station software itself is built and tested on Windows (CPU backend); `Start-Demo.ps1 -Group -Kiosk` already opens it full-screen in group mode.
+The station software itself now runs on Windows with the UGen300 (see the main README); `Start-Demo.ps1 -Group -Kiosk` already opens it full-screen in group mode.
 
 ## Why a kit
 

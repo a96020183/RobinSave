@@ -8,7 +8,7 @@ An offline scam-call drill for older adults at Taiwan's community care points.
 
 **The drill.** One older adult answers a fake scam call on a handset, in Mandarin or Taiwanese. The room votes with red, yellow and green cards. If the person agrees to pay, the call rewinds to that moment. No network, nothing stored.
 
-**The claim.** An old notebook cannot hear a reply and count the room's cards at once: every count comes late. One **ASUS UGen300** (Hailo-10H) takes the counting and Taiwanese listening. [Three of its four models are HEFs we compiled ourselves](#three-hefs-we-compiled-ourselves).
+**The claim.** An old notebook falls behind hearing a reply and counting the room's cards at once: every count comes late. One **ASUS UGen300** (Hailo-10H) takes the counting and Taiwanese listening. [Three of its four models are HEFs we compiled ourselves](#three-hefs-we-compiled-ourselves).
 
 | Group mode on the room's TV (screenshot; counts from a UI test) | Pulled and plugged back by hand |
 |---|---|
@@ -22,7 +22,7 @@ An offline scam-call drill for older adults at Taiwan's community care points.
 | Counts over the page's 1.5 s | 203 of 203 | 200 of 200 | **29 of 377** |
 | Machine CPU, mean | 49.1% | 50.1% | **17.3%** |
 
-Repeated three times on 12-09, today's build: 1.30 s against 2.82 s ([three runs](docs/MEASUREMENTS.md#repeated-three-times-2026-12-09)). Synthetic replies, photos as camera frames, stick plugged in throughout ([result file](evaluation/results/tw_second_ear_arms_cardv2_ux310uq.json)). On battery it drew 9.3 W with the stick, 16.9 W with it unused (`DERIVED`, 12-04). On a fast CPU it frees the CPU instead: [limits](#limits-and-what-the-design-does-about-them).
+Repeated three times on 12-09, today's build: 1.30 s against 2.82 s ([three runs](docs/MEASUREMENTS.md#repeated-three-times-2026-12-09)). Synthetic replies, photos as camera frames, stick plugged in throughout ([result file](evaluation/results/tw_second_ear_arms_cardv2_ux310uq.json)). On battery it drew 9.3 W with the stick, 16.9 W on CPU only (`DERIVED`, 12-04). On a fast CPU it frees the CPU instead: [limits](#limits-and-what-the-design-does-about-them).
 
 ```
 python server.py     # no hardware, no downloads; then http://127.0.0.1:8873/?judge=1&mock=1
@@ -120,7 +120,7 @@ Hailo ships only Whisper for speech, and we found no ready detector for vote car
 | HEF on the UGen300 | What it took | Compiled with | Measured on the stick |
 |---|---|---|---|
 | **Taiwanese Whisper-Base v5, encoder** | We distilled Breeze-ASR-26 into Whisper-Base on public recordings only, with the chip's 10 s window. We calibrated on 2,048 Taiwanese clips, not the default English set. Version 3 decoded on the chip and took 1.22 s a reply, so the decoder moved to the CPU. | DFC 5.3.0, 11 contexts ([build log](docs/TW_EAR_BUILD.md)) | Encoder alone 88 ms, against 191 ms on the CPU. Quantising cost no accuracy: on 71 synthetic Mandarin clips, 10.7% character errors against 11.1% on the CPU. |
-| **Dolphin-base** | We compared every layer with the original. Hailo's parser had mistranslated the attention's relative-position term: the parsed model was 14.5% off the original. We rewrote it as block-diagonal 1×1 convolutions: 0.1% off (desktop check, build notes). A first quick build, 16 calibration clips, returned almost no text; quantised properly, it works. | DFC 5.3.0, 31 contexts ([how](docs/MODELS.md)) | 0.381 s a reply. On 71 synthetic Mandarin clips: 19.2% character errors, against 18.0% for the float model. |
+| **Dolphin-base** | Hailo's tools do not take its relative-position attention as written. Our first rewrite parsed 14.5% off the original (layer by layer); rewritten again as block-diagonal 1×1 convolutions, 0.1% off (desktop check, build notes). A first quick build, 16 calibration clips, returned almost no text; quantised properly, it works. | DFC 5.3.0, 31 contexts ([how](docs/MODELS.md)) | 0.381 s a reply. On 71 synthetic Mandarin clips: 19.2% character errors, against 18.0% for the float model. |
 | **Card detector v2** (YOLOX-Tiny; red, yellow, green) | Colour rules missed most yellow cards in our own photos. We trained a detector on 65 openly licensed photos: 21 of people raising voting cards, 44 backgrounds with our own card pasted next to people. | Hailo DFC ([data](docs/MODELS.md#card-detector-v2-where-its-training-data-came-from)) | One 1080p frame in 161 ms, against 1,243 ms on the notebook's CPU. 61.0% of cards right on 14 held-out photos, against 57.3% for the float model. |
 
 The fourth model on the stick is Hailo's own YOLOX-Tiny person detector. The packs are release downloads with a SHA-256 for every file: [docs/RELEASE_ASSETS.md](docs/RELEASE_ASSETS.md).
