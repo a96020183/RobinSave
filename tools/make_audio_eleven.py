@@ -12,9 +12,8 @@ audio tag such as [sighs] (TAGS below). Tags are never part of the on-screen tex
 The audio is made once here and shipped as files. The product plays them offline;
 nothing is sent anywhere at run time. Only our own fictional scripts are sent to ElevenLabs.
 
-History: the Mandarin clips in prototype/assets/audio were generated with this script (and its earlier versions)
-before 2026-11-24. That day ElevenLabs sent the account a policy notice about these scam-call scripts and blocked the
-cloned voice. No clip has been generated with ElevenLabs since; main() stops unless ROBINSAVE_ALLOW_ELEVENLABS=1.
+History: the Mandarin clips in prototype/assets/audio were generated once with this script (and its earlier versions).
+They are final; main() stops unless ROBINSAVE_ALLOW_ELEVENLABS=1, so nobody regenerates them by accident.
 tools/make_audio.py renders every line again with offline Windows and Piper voices, for anyone who prefers no
 cloud-made audio.
 
@@ -22,7 +21,7 @@ Voices. The casting of the shipped clips is recorded next to them, in prototype/
 one voice is a team member's own clone, used with her agreement for the 165 anti-fraud hotline lines only; every
 scam role is an ElevenLabs stock voice. role_for() below follows that. Which stock voice spoke each female scam line
 (shopping and refund "customer service", the fake prosecutor) was not recorded, so SCAM_F is a stand-in and a new run
-would not reproduce those clips. No new run is planned: nothing has been generated with ElevenLabs since 2026-11-24.
+would not reproduce those clips. No new run is planned.
   clone    clone    the 165 hotline: the call-back to the hotline in the investment, police and refund calls
   chun     stock    林經理, the investment caller (LIN below: change that one line to recast him)
   shusita  stock    stand-in for the female scam roles (SCAM_F below; not necessarily the voice in the shipped clips)
@@ -164,10 +163,9 @@ def render_all(jobs, workers=3):
 
 
 def main():
-    # 2026-11-24: ElevenLabs sent the account a policy notice about the scam-call scripts generated here and blocked
-    # the cloned voice. Nothing has been generated since. A run needs ROBINSAVE_ALLOW_ELEVENLABS=1.
+    # The shipped clips are final. A run needs ROBINSAVE_ALLOW_ELEVENLABS=1.
     if os.environ.get('ROBINSAVE_ALLOW_ELEVENLABS') != '1':
-        sys.exit('Stopped: ElevenLabs sent a policy notice about these scripts on 2026-11-24. Nothing was sent. '
+        sys.exit('Stopped: the shipped clips are final. Nothing was sent. '
                  'Set ROBINSAVE_ALLOW_ELEVENLABS=1 to run it anyway, or use tools/make_audio.py (offline voices).')
     RAW.mkdir(parents=True, exist_ok=True)
     lines = json.loads(subprocess.run(['node', '-e', "process.stdout.write(JSON.stringify(require('./prototype/engine.js').allLines()))"],

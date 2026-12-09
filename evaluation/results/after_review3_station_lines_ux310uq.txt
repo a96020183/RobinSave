@@ -1,4 +1,4 @@
-# Station window lines, hand-off 39 steps 2-4 and the step-9 first try (UX310UQ, 12-06, 9db97b6).
+# Station window lines,  2-4 and the step-9 first try (UX310UQ, 12-06, 9db97b6).
 # Taken from the laptop's station log (work/station_39.log, not pushed). Times are the laptop clock (HH:MM:SS.ss).
 # Left out because they repeat on every pull: 155 'USB-C source electrical current advertised: 1.5A' warnings,
 # 340 'CHECK_SUCCESS failed with status=HAILO_OUT_OF_PHYSICAL_DEVICES(74)' and 68 'not enough free devices' lines (each comes with a 'start-up failed ... 74' line kept below).

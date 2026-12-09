@@ -78,7 +78,7 @@ replies); the ninth, a true own check, is confirmed by a person. On the 71 Manda
 (Dolphin-small) more are confirmed by a person (the label was right for 8 of the 9 and for 8 of the 8). Both result files
 came out with the numbers of the _1206_ ones, so no _1206d_ result file was kept.
 
-12-07: the notebook heard the 42 clips again on the UGen300 on 12-06 (hand-off 38 step 4, rules of 12-06c in the station
+12-07: the notebook heard the 42 clips again on the UGen300 on 12-06 ( 4, rules of 12-06c in the station
 it ran): hailo_dolphin_hef_dolphin_base_q2_rule_elders_1205b.json, labels only (the file name carries the hand-off's tag,
 1205b; its elders/rules_date says 2026-12-06c). With fusion_sim_1206e.json (desktop labels under 12-06e):
   python tools/elder_fallback_offline.py <private>/fusion_sim_1206e.json 1206e evaluation/results/hailo_dolphin_hef_dolphin_base_q2_rule_elders_1205b.json

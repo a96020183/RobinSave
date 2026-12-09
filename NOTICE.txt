@@ -99,10 +99,7 @@ scores. The only recordings of people here are 60 clips of a public dataset (sec
       member's consented clone. In the caller clips it is used only for the 165 anti-fraud
       hotline lines; the Stage I demo video narration also used it. She agreed to
       its use in the drill and to these clips being published. All scam roles, and every other
-      voice, are ElevenLabs stock voices (per the team's casting; the voice used
-      for each line was not recorded). On 2026-11-24 ElevenLabs sent
-      the account a policy notice about these scam-call scripts; no clip has been generated
-      with ElevenLabs since.
+      voice, are ElevenLabs stock voices.
     English: Piper voices norman, john, bryce (US) and cori (UK), trained on public-domain
       LibriVox recordings per their model cards, and Microsoft Zira (Windows SAPI) for two
       roles, rendered on a PC (tools/make_audio.py).

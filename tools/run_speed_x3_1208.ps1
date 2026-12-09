@@ -11,8 +11,8 @@
 param([int]$ArmMinutes = 10, [int]$Scenes = 8, [string]$Tag = 'ux310uq')
 $ErrorActionPreference = 'Continue'
 Set-Location (Split-Path $PSScriptRoot -Parent)
-$R = 'evaluation/results'
-$log = "$R/speed_x3_1208_log_$Tag.txt"
+$Res = 'evaluation/results'
+$log = "$Res/speed_x3_1208_log_$Tag.txt"
 $py = $(if (Test-Path '.venv-hailo\Scripts\python.exe') { (Resolve-Path '.venv-hailo\Scripts\python.exe').Path } else { (Get-Command python).Source })
 
 function Write-Log($text) { "$(Get-Date -Format 'MM-dd HH:mm:ss') $text" | Out-File -Append -Encoding utf8 $log }
@@ -46,9 +46,9 @@ for ($r = 1; $r -le 3; $r++) {
         Write-Log "round $r, arm $arm ($ArmMinutes min, cards v2)"
         & $py tools/tw_second_ear_arms.py --arm $arm --minutes $ArmMinutes --cards v2 --scenes $Scenes --elders no-elder-audio --out $file 2>&1 |
             Select-String -NotMatch 'llama|warn' | Select-Object -Last 4 | ForEach-Object { Write-Log "  $_" }
-        Push-Result @("$R/$file", $log) "Run 30 ($Tag): Slide 4 three times, round $r, $arm"
+        Push-Result @("$Res/$file", $log) "Run 30 ($Tag): Slide 4 three times, round $r, $arm"
     }
 }
 & $py tools/summarize_speed_x3.py --tag $Tag 2>&1 | ForEach-Object { Write-Log "summary: $_" }
-Push-Result @("$R/speed_x3_1208_$Tag.json", $log) "Run 30 ($Tag): Slide 4 three times, medians"
+Push-Result @("$Res/speed_x3_1208_$Tag.json", $log) "Run 30 ($Tag): Slide 4 three times, medians"
 Write-Log "done"

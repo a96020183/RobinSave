@@ -5,7 +5,7 @@ replug), the station's own last_recovery_s, and who served the ear, Dolphin and 
   python tools/rehearsal_log.py --tag ux310uq          (Ctrl+C or --minutes to stop; result is written on every change)
 Output: evaluation/results/rehearsal_unplug_<tag>.json. Nothing is changed in the station.
 
-12-05c (hand-off 39): the chip fallback changed what /api/health says while the chip is down, tested with a stand-in
+12-05c: the chip fallback changed what /api/health says while the chip is down, tested with a stand-in
 chip only. So each change now also records what the station says about itself (restarting, gave_up, process.alive,
 process.loading, speech_on_chip, ears.on_chip, room_cards.on_chip_now, heartbeat_found_dead, usb_scan_found_pulled),
 and every poll is checked for one answer contradicting another:
@@ -23,7 +23,7 @@ rehearsal_unplug_ux310uq_v6_median.json:
   python tools/rehearsal_log.py --median-of evaluation/results/rehearsal_unplug_ux310uq_v6.json
 
 12-07: --median-of takes several files and --out names the pooled file: the hand pulls of 12-06 on the notebook are in
-five files (one per step of hand-off 39 and the filmed t3), and the README quotes their pooled median:
+five files (one per step of the test and the filmed t3), and the README quotes their pooled median:
   python tools/rehearsal_log.py --out rehearsal_unplug_ux310uq_1206_pooled.json --median-of
       evaluation/results/rehearsal_unplug_ux310uq_v8_idle_pull.json evaluation/results/rehearsal_unplug_ux310uq_v8_turns.json
       evaluation/results/rehearsal_unplug_ux310uq_v8_stage.json evaluation/results/rehearsal_unplug_ux310uq_v9_quick_replug.json

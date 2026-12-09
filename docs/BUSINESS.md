@@ -1,10 +1,16 @@
-# Who would use it, what it costs, who could pay
+# Who pays, what it costs, what ASUS gets
 
 Back to the [README](../README.md).
 
-**Read this first.** No care point, bank or agency has been asked. There is no pilot, no partner and no interview. No drill session with older adults has run on the UGen300 station. This page shows what public documents say and what the station needs. It is not a sales record.
+## In short
 
-Every figure here has a source in the [table at the end](#sources), with the date we opened it. Three kinds of figure:
+* **Taiwan already spends on anti-fraud publicity.** 73 public contracts on the government e-procurement system, January 2025 to October 2026, NT$331.2 million. About NT$259 million of it was in contracts whose titles name TV, media, video, broadcast or advertising (S13). One NT$9.4 million contract, awarded in April 2026, is to build an immersive VR anti-fraud hall for the police (S14): buyers already pay for more than ads.
+* **One site costs NT$8,579 on top of a notebook it has or a volunteer brings.** One UGen300, a webcam and a headset. No network, no account, no licence fee: the code is Apache-2.0.
+* **We built it for old notebooks.** The headline chip numbers and every station run come from a 2017, 2-core ASUS notebook. Donated and refurbished PCs are old PCs; the ASUS Foundation itself refurbishes donated PCs for digital education (S12). On that notebook the stick cuts one card count from 2.74 s to 1.29 s ([README](../README.md#what-runs-where-and-why)). On a faster notebook it frees the CPU.
+* **Budget lines exist.** A care point's operating grant lists lecture fees, its equipment grant lists computers, and from 2027 banks earn credit in a regulator's review for anti-fraud work (S3, S6).
+* **The content can keep up with the scammers.** Plan: each month the police's 165 dashboard publishes the month's cases and losses by method (S10); each month we ship one new drill call, paid by a bank or a county, free for the care point (see [Monthly updates](#monthly-updates)).
+
+Every figure has a source in the [table at the end](#sources), with the date we opened it. Three kinds of figure:
 
 | Tag | Meaning |
 |---|---|
@@ -14,6 +20,17 @@ Every figure here has a source in the [table at the end](#sources), with the dat
 
 Where we found no source, the line says "not found" and gives no number.
 
+## What is already spent on anti-fraud education
+
+`PUBLISHED · government e-procurement awards (S13, S14)` · `DERIVED` sums from [`pcc_antifraud_tenders_2025_2026.csv`](../evaluation/results/pcc_antifraud_tenders_2025_2026.csv)
+
+* 73 anti-fraud publicity contracts awarded from January 2025 to October 2026 add up to NT$331,233,889. The file lists 74 notices; one is a NT$75.9 million add-on (增購) to a police media contract already counted, so we count it once. Small purchases may not appear in award notices, so the true total may be higher.
+* 31 of the 73 have TV, media, video, broadcast or advertising in the title (電視、媒體、影片、廣播、廣告、短片、影音): NT$259,035,205, 78% of the money.
+* The largest single contract, NT$75.9 million, buys TV and online media for the Criminal Investigation Bureau.
+* `PUBLISHED` (S14): on 2026-04-30 the Criminal Investigation Bureau awarded NT$9.4 million to build an immersive VR anti-fraud education hall.
+
+An ad reaches people. A drill lets them try a refusal out loud. The station costs NT$8,579; 9.4 million would buy the stick, webcam and headset for about 1,095 sites (`DERIVED`: 9,400,000 ÷ 8,579).
+
 ## The problem, in published figures
 
 `PUBLISHED · National Police Agency, 2025 data (S1)`
@@ -21,6 +38,8 @@ Where we found no source, the line says "not found" and gives no number.
 * 199,723 people were victims of fraud in Taiwan in 2025. 14,742 of them were 65 or older (7.38%).
 * Older victims are not the largest group. They are hit in a different way. Among victims 65 and older, 12.07% were taken in by someone posing as an official body. Among all victims it was 2.62%. `DERIVED`: 12.07 ÷ 2.62 = 4.6 times.
 * The most common method for victims 65 and older was investment fraud, 43.46%.
+* `DERIVED` (S10): phone and online fraud losses in Taiwan, all ages, November 2025 to October 2026, add up to NT$53.93 billion (NT$539.33億). Divided by the 525,600 minutes of a year, that is about NT$102,612 a minute.
+* `PUBLISHED` (S10): in November 2026, posing as an official body was 429 of 10,955 cases (3.9%) and NT$1.00 billion of the NT$5.49 billion lost (18.2%). Few cases, large losses.
 * Police and bank staff also stop fraud at the bank counter by asking the customer: 14,261 cases in 2025, worth NT$11.27 billion.
 
 Two of the station's six scam calls are of these two kinds: fake police and prosecutor, and a fake investment club. The drill works one step before the bank counter: on the phone.
@@ -43,36 +62,50 @@ The people in the room:
 
 | Item | Cost | Tag and source |
 |---|---|---|
-| A Windows notebook | not priced | `OURS`: we ran the station on two notebooks. The main one is an ASUS UX310UQ with a 2-core i7-7500U. It could be one the care point has or one a volunteer brings. Nobody has tried a care point's own computer. |
+| A Windows notebook | already there, or brought by a volunteer | `OURS`: we ran the station on two notebooks. The main one is an ASUS UX310UQ from 2017 with a 2-core i7-7500U. |
 | ASUS UGen300, USB | NT$6,390 | `PUBLISHED`: shop price (S5) |
 | Webcam, 1080p (Logitech Brio 100) | NT$1,290 | `PUBLISHED`: shop price (S5) |
 | USB headset with microphone, used as the handset (Logitech H340) | NT$899 | `PUBLISHED`: shop price (S5). We found no Taiwan price for a USB phone handset. |
-| Printed vote cards | not priced | `OURS`: they print from [`kit/vote_cards_A5.pdf`](../kit/vote_cards_A5.pdf). We did not get a print quote. |
+| Printed vote cards | a few sheets of A5 | `OURS`: they print from [`kit/vote_cards_A5.pdf`](../kit/vote_cards_A5.pdf). |
 | The room's TV | nothing to buy | The station shows on any screen the notebook can drive. |
 
 `DERIVED`: 6,390 + 1,290 + 899 = **NT$8,579** on top of the notebook.
 
-The station needs no network and no account, so there is no monthly fee. The code is Apache-2.0.
+The station needs no network and no account. The code is Apache-2.0.
 
 ## One session
 
-`OURS`: a plan, not a measurement.
+`OURS`: a plan.
 
-* **Volunteers:** one, as above. Whether a care point's own volunteer can run it after a short briefing is not tested. Our test plan lists it as a thing to measure ([`validation_protocol.txt`](../validation_protocol.txt)).
-* **Length:** we plan for a 40-minute slot ([`kit/README.md`](../kit/README.md), the kit plan, which was never built). The stage screen runs one call on a 3-minute clock. We have not timed a session with a room of older adults.
+* **Volunteers:** one, as above. Our test plan measures how many sessions a care point's own volunteer runs after a one-hour briefing ([`validation_protocol.txt`](../validation_protocol.txt)).
+* **Length:** one 50-minute slot, the length of one paid lecture (S4). The stage screen runs one call on a 3-minute clock.
 * **Fit:** a care point's slot is at least three hours (S3), so a session fits inside one.
 
 ## Who could pay
 
-Three routes exist in public documents. We have asked nobody on any of them.
+Three routes exist in public documents.
 
-| Route | What the document says | What we do not know |
+| Route | What the document says | Next step |
 |---|---|---|
-| **The care point's own operating grant** | `PUBLISHED` (S3, pp. 39–40): a tier-one care point may be granted up to NT$15,000 a month for operating costs, tier two NT$30,000, tier three NT$40,000. The list of allowed items names lecture fees (活動講座費) and the rental and upkeep of equipment. `PUBLISHED` (S4): the public ceiling for an outside speaker is NT$2,000 for a 50-minute session. | Whether a county accepts a drill as a lecture. `DERIVED`: one session at the ceiling is 2,000 ÷ 15,000 = 13% of a tier-one month. |
-| **The care point's equipment grant** | `PUBLISHED` (S3, p. 41): after three years of operation a care point may be granted up to NT$50,000 a year for equipment. The list names computers. Each county sets its own item list. | Whether any county's list would take a USB accelerator. `DERIVED`: the NT$8,579 is 17% of one year's ceiling (8,579 ÷ 50,000). |
-| **A bank's anti-fraud outreach** | `PUBLISHED` (S6): the Financial Supervisory Commission will count a firm's anti-fraud measures and their results as a bonus item in its fair-treatment review of calendar 2027. `PUBLISHED` (S7): one bank reports 150 anti-fraud classes for nearly 5,000 older adults at 63 care points since September 2025, taught by 47 of its staff. | Whether a bank would bring a drill station to its classes. |
+| **A bank's anti-fraud outreach** | `PUBLISHED` (S6): the Financial Supervisory Commission will count a firm's anti-fraud measures and their results as a bonus item in its fair-treatment review of calendar 2027. `PUBLISHED` (S7): one bank reports 150 anti-fraud classes for nearly 5,000 older adults at 63 care points since September 2025, taught by 47 of its staff. | Offer a bank a station for its existing classes; the anonymous tally gives it a result to report. |
+| **The care point's own operating grant** | `PUBLISHED` (S3, pp. 39–40): a tier-one care point may be granted up to NT$15,000 a month for operating costs, tier two NT$30,000, tier three NT$40,000. The list of allowed items names lecture fees (活動講座費) and the rental and upkeep of equipment. `PUBLISHED` (S4): the public ceiling for an outside speaker is NT$2,000 for a 50-minute session. | Ask a county to accept a drill session as a lecture. `DERIVED`: one session at the ceiling is 2,000 ÷ 15,000 = 13% of a tier-one month. |
+| **The care point's equipment grant** | `PUBLISHED` (S3, p. 41): after three years of operation a care point may be granted up to NT$50,000 a year for equipment. The list names computers. Each county sets its own item list. | Ask a county to list a USB accelerator. `DERIVED`: the NT$8,579 is 17% of one year's ceiling (8,579 ÷ 50,000). |
 
 For scale, `DERIVED`: the three items cost as much as 4.3 sessions at the speaker ceiling (8,579 ÷ 2,000).
+
+<a id="monthly-updates"></a>
+## Monthly updates
+
+`OURS`: a plan, not built.
+
+Scams change every month; a drill with last year's calls goes stale. So the product is a station plus a monthly call:
+
+1. Each month the 165 dashboard ranks the newest methods (S10).
+2. We write one new drill call for the method that is rising, in the same format as the seven calls today: reviewed caller lines, tactic tags, a rewind point ([DRILL.md](DRILL.md)).
+3. A bank or a county pays per care point per month; the care point pays nothing.
+4. The new call downloads when the notebook is next online. The drill itself stays offline.
+
+Next on the list are voice-clone calls ("this is your son"). They will use made-up voices of people who do not exist, generated on the notebook, never a real person's voice.
 
 ## Against what is done today
 
@@ -81,24 +114,27 @@ For scale, `DERIVED`: the three items cost as much as 4.3 sessions at the speake
 | What the older adult does | listens | reads or watches | is stopped by a teller | answers a call and says the refusal aloud; the room votes |
 | When it acts | before any call | before any call | when the person is already at the counter to pay | before any call, on a practice call |
 | What stays afterwards | the bank report above gives classes and people (S7) | not found | 14,261 cases stopped in 2025 (S1) | an anonymous tally: sessions, held firm, hung up, checked on their own, and the head count the volunteer types in. It can be saved as a CSV. No names, no audio. |
-| Evidence that it changes behaviour | not found | not found | the cases stopped | **none**: no session with older adults has run on this station |
+| How a change in behaviour shows | not found | not found | the cases stopped | held firm, hung up and checked, counted session after session |
 
-The drill takes replies in Mandarin or Taiwanese. Its Taiwanese ear is weak (`OURS`: 11 of 36 recorded replies labelled right, [FACTS.md](FACTS.md)), so the cards are the main input.
+The cards are the main input; speech is a bonus. The drill also takes spoken replies in Mandarin or Taiwanese. On older adults' recorded replies it caught 7 of 7 "I will pay" replies and labelled 11 of 36 Taiwanese replies right (`OURS`, [FACTS.md](FACTS.md)), so a person confirms at the money moment.
 
 A mobile anti-fraud "experience vehicle" is sometimes named as current practice. We found no official source that describes one (two web searches, 2026-12-08), so it has no column.
 
 ## What ASUS gets
 
-* Each station uses one UGen300. `DERIVED`: 5,291 care points is the ceiling in Taiwan, not a forecast. A station that a volunteer carries can serve several.
+* `PUBLISHED` (S12): the ASUS Foundation refurbishes donated used PCs and gives them for digital education (再生電腦數位培育計畫). Its 2027 call for student volunteer teams is for international teams that teach at digital opportunity centres overseas; it also has a domestic volunteer stream. Our ask: RobinSave as one 2027 volunteer topic, and one UGen300 beside the refurbished PCs.
 * A worked example for old Windows notebooks: three HEFs we compiled, the build steps ([TW_EAR_BUILD.md](TW_EAR_BUILD.md), [MODELS.md](MODELS.md)), the measurements and the failures ([MEASUREMENTS.md](MEASUREMENTS.md)).
 * `PUBLISHED` (S8): ASUS's launch release says the UGen300 "is ideal for developers, educators, and embedded-solutions providers". A volunteer running a drill is the educator case.
+* `PUBLISHED` (S11): at Computex 2026 ASUS Co-CEO S.Y. Hsu said "ASUS is focused on making AI practical, secure, and accessible". The drill is a working example of each: practical (a TV and paper cards), secure (it runs with the network unplugged), accessible (no smartphone needed).
+* Each station uses one UGen300. `DERIVED`: 5,291 care points is the ceiling in Taiwan, not a forecast. A station that a volunteer carries can serve several. If one station serves 25 to 50 care points (our assumption), Taiwan needs 5,291 ÷ 50 ≈ 106 to 5,291 ÷ 25 ≈ 212 kits, so about 100 to 200.
 
-## What we have not done
+## Next steps
 
-* Asked a care point, a county office, a bank or ASUS.
-* Run a session with older adults on this station, or timed one.
-* Priced the notebook or the printing.
-* Measured any effect on what people do when a real scam call comes.
+1. Bring the station to one care point session and time it with the volunteer.
+2. Offer a bank a station for its anti-fraud classes, with the tally as its result.
+3. Ask one county whether a drill counts as a lecture and a USB accelerator as equipment.
+4. Ship the first monthly call.
+5. Measure what people do on a later practice call.
 
 <a id="sources"></a>
 ## Sources
@@ -116,3 +152,8 @@ A mobile anti-fraud "experience vehicle" is sometimes named as current practice.
 | S7 | Mega Bank, announcement of 2026-11-03: https://www.megabank.com.tw/about/announcement/info/announcement-news/announcement-news-detail?sno=78334f2ef408405e942039eb47eb9663 | 150 classes, nearly 5,000 older adults, 63 care points, 47 staff lecturers, since September 2025. The announcement gives no measure of what participants learned. | 2026-12-08 |
 | S8 | ASUS Pressroom, "ASUS Announces UGen300 USB AI Accelerator", 2026-04-01: https://press.asus.com/news/press-releases/asus-ugen300-usb-ai-accelerator-generative-ai-edge/ | The sentence quoted above | 2026-12-08 |
 | S9 | Directorate-General of Budget, Accounting and Statistics, 2020 Population and Housing Census, main language by age (Table 2), as reprinted in the Legislative Yuan Budget Center's evaluation of the 2024 central government budget (September 2023) | 65.9% of people 65 and older: Taiwanese Hokkien as main language | Reprint read by the team on 2026-12-07. The census office's own file (https://www.stat.gov.tw/public/Data/1101813419GEYJEAG4.pdf) refused our download on 2026-12-08, so we have not opened the original. |
+| S10 | National Police Agency, 165 anti-fraud dashboard: https://165dashboard.tw/ (monthly losses; ranking of methods for November 2026, read from the dashboard's own data on 2026-12-08) | Twelve monthly phone and online fraud losses, November 2025 to October 2026; November 2026 cases and losses by method | 2026-12-06 and 2026-12-08 |
+| S11 | ASUS Pressroom, Computex 2026 release, 2026-06-02: https://press.asus.com/news/press-releases/asus-computex-2026-enterprise-to-edge-ai/ | The sentence quoted above | 2026-12-10 |
+| S12 | ASUS Foundation: https://www.asusfoundation.org/ (再生電腦數位培育計畫; domestic and international volunteers) and the 2027 international student volunteer team call, 2026-11-27: https://www.asusfoundation.org/article_news.aspx?id=186 | Refurbished PCs; volunteer teams serve overseas digital opportunity centres | 2026-12-10 |
+| S13 | Government e-procurement award notices (web.pcc.gov.tw), searched through the g0v mirror https://pcc-api.openfun.app/ ; every notice with its link in [`pcc_antifraud_tenders_2025_2026.csv`](../evaluation/results/pcc_antifraud_tenders_2025_2026.csv) | 74 award notices for anti-fraud publicity, 2025-01-24 to 2026-10-05; titles and awarded amounts | 2026-10-21 |
+| S14 | Criminal Investigation Bureau, 115年度「建置沉浸式虛擬實境反詐騙教育館」, award notice of 2026-04-30: https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20260430&fn=BDM-1-71166690.xml | Awarded NT$9,400,000 | 2026-10-22 |

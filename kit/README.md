@@ -1,15 +1,15 @@
 # RobinSave kit: one box, any venue TV
 
-> **12-02: the N150 / NUC kit below was planned and never built.** The final station is a 2017 ASUS laptop (UX310UQ, i7-7500U) plus the UGen300, a webcam and a headset (`docs/MEASUREMENTS.md`). The list is kept as the plan it was.
+> **The final station is a 2017 ASUS notebook (UX310UQ, i7-7500U) plus the UGen300, a webcam and a headset: NT$8,579 a site.** The N150 / NUC box below is the Stage I plan, never built (`docs/MEASUREMENTS.md`). The list is kept as the plan it was. Current figures are in [`docs/BUSINESS.md`](../docs/BUSINESS.md): NT$8,579 a site on a notebook the site has or a volunteer brings (UGen300 NT$6,390), a 50-minute session, 25 to 50 care points per station (our assumption). The prices, session length and venue counts below are the old plan's.
 
 
-Status: **planned for Stage II.** The files here are written but have not yet been run on kit hardware.
+Status: **Stage I plan, kept as history.** The files here were written for it and never run on kit hardware.
 The station software itself is built and tested on Windows (CPU backend); `Start-Demo.ps1 -Group -Kiosk` already opens it full-screen in group mode.
 
 ## Why a kit
 
-Care points and district centres rarely have a PC we could install drivers on: admin laptops are locked down, and nobody on site maintains software.
-So RobinSave does not use the venue's computer. A volunteer or outreach officer carries the kit in, plugs it into the TV, and takes it away again.
+The Stage I plan assumed care points and district centres rarely have a PC we could install drivers on: admin laptops are locked down, and nobody on site maintains software.
+So that plan did not use the venue's computer. A volunteer or outreach officer carries the kit in, plugs it into the TV, and takes it away again.
 One kit is shared by 25–35 venues, each visited 3–4 times a year.
 
 ## What the venue provides

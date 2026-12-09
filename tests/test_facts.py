@@ -156,9 +156,10 @@ class FactsTest(unittest.TestCase):
     def test_readme_first_screen_is_short(self):
         # a judge reads the top in half a minute: what it is, what runs on the stick, the proof, how to run it.
         # 330 since 12-05 (it was 300): the table got the column of what the product runs without the stick, a
-        # MEASURED tag, and a line under the screenshot saying its figures are one call's, not the table's
+        # MEASURED tag, and a line under the screenshot saying its figures are one call's, not the table's.
+        # 340 since 12-10: a one-line description under the title, so the first line says what it is and for whom
         top = self.readme.split('\n## ')[0]
-        self.assertLessEqual(len(top.split()), 330, 'the README first screen grew past about 330 words (markup included)')
+        self.assertLessEqual(len(top.split()), 340, 'the README first screen grew past about 340 words (markup included)')
         self.assertIn('MEASURED', top)
         self.assertIn('UGen300', top)
         self.assertIn('python server.py', top)

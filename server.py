@@ -381,7 +381,7 @@ def main():
     parser.add_argument('--wait', action='store_true', help='load models before serving (benchmarks, tests)')
     parser.add_argument('--compare-small', action='store_true', help='also load Whisper-Small (and Paraformer, if installed) for the older-adult voice check')
     parser.add_argument('--ear', choices=('whisper', 'paraformer'), default='whisper',
-                        help='Mandarin speech: Whisper on the backend, or Paraformer on the host CPU (English stays on Whisper)')
+                        help='paraformer: every Mandarin reply goes to Paraformer on the host CPU only, with no second ear on the chip (older trial setting). Default: the backend decides (split C: Paraformer first, Dolphin as the fallback ear)')
     parser.add_argument('--camera', type=int, default=None, help='webcam index for counting raised vote cards (opened only while counting)')
     parser.add_argument('--room-image', default=None, help='count cards in still images instead of a camera, comma-separated, used in turn (demo, tests)')
     parser.add_argument('--room-image-frames', type=int, default=1,

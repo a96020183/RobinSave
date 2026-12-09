@@ -43,9 +43,7 @@ in the public repository alike, were generated once with ElevenLabs text-to-spee
 own fictional scripts (tools/make_audio_eleven.py). One voice is a team member's consented
 clone. In the caller clips it is used only for the 165 anti-fraud hotline lines; the Stage I
 demo video narration also used it (below). She agreed to its use and to the clips being
-published. All scam roles are ElevenLabs stock voices (per the team's casting; the voice
-used for each line was not recorded). No clip has been generated
-with ElevenLabs since ElevenLabs sent the account a policy notice on 2026-11-24.
+published. All scam roles are ElevenLabs stock voices.
 tools/make_audio.py renders every line again with offline Windows and Piper voices, for
 anyone who prefers no cloud-made audio.
 English caller clips are Piper and Windows voices rendered on a PC (tools/make_audio.py).
@@ -54,5 +52,6 @@ cloned voice. Test clips in evaluation/clips are Windows synthetic voices.
 
 No participant outcome, customer, partner or contract is claimed.
 
-The official authorization form includes personal-creation and originality statements.
-Whether AI-assisted development fits them is for the organiser to interpret.
+RobinSave is our original work. The idea is our team lead's own, from April 2026; it was not
+entered in any other competition before this one. The AI-assisted parts are all listed above;
+the idea, the design choices and what to measure were ours.

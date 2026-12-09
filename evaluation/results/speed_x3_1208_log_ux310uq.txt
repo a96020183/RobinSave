@@ -1,0 +1,38 @@
+﻿12-09 22:08:06 start; commit ee4883d; power: True
+12-09 22:08:07 hailortcli scan: Hailo Devices:
+[-] Device: usb/001:003
+12-09 22:08:07 python processes that may hold the chip: 0 
+12-09 22:08:07 round 1, arm cpu0 (10 min, cards v2)
+12-09 22:19:22   cpu0 label {'n': 30, 'median': 3.182, 'p95': 5.569, 'max': 10.328} cpu {'mean_pct': 77.5, 'peak_pct': 100.0, 'speaking_mean_pct': 69.9, 'working_mean_pct': 93.3, 'idle_mean_pct': 75.9} cam 0.246 second in time None
+12-09 22:19:22   Wrote <repo>\evaluation\results\tw_second_ear_arms_cardv2_x3r1_ux310uq.json cpu0
+12-09 22:19:30 pushed: Run 30 (ux310uq): Slide 4 three times, round 1, cpu0
+12-09 22:19:30 round 1, arm chip-tw (10 min, cards v2)
+12-09 22:30:31   [*** LOG ERROR #0003 ***] [2026-12-09 22:26:03] [HailoRT] rotating_file_sink: failed renaming C:\Users\<user>\AppData\Local\Hailo\HailoRT\hailort.log to C:\Users\<user>\AppData\Local\Hailo\HailoRT\hailort.1.log: permission denied [C:\Users\hailo\platform-sw\hailort\libhailort\src\hef\hef.cpp(1974)]
+12-09 22:30:31   [*** LOG ERROR #0004 ***] [2026-12-09 22:29:48] [HailoRT] rotating_file_sink: failed renaming .\hailort.log to .\hailort.1.log: permission denied [C:\Users\hailo\platform-sw\hailort\libhailort\src\hef\hef.cpp(1974)]
+12-09 22:30:31   chip-tw label {'n': 30, 'median': 1.474, 'p95': 3.549, 'max': 4.689} cpu {'mean_pct': 30.4, 'peak_pct': 100.0, 'speaking_mean_pct': 23.8, 'working_mean_pct': 87.2, 'idle_mean_pct': 25.5} cam 0.618 second in time 30/30
+12-09 22:30:31   Wrote <repo>\evaluation\results\tw_second_ear_arms_cardv2_x3r1_ux310uq.json chip-tw
+12-09 22:30:35 pushed: Run 30 (ux310uq): Slide 4 three times, round 1, chip-tw
+12-09 22:30:35 round 2, arm chip-tw (10 min, cards v2)
+12-09 22:41:08   [*** LOG ERROR #0004 ***] [2026-12-09 22:40:03] [HailoRT] rotating_file_sink: failed renaming .\hailort.log to .\hailort.1.log: permission denied [C:\Users\hailo\platform-sw\hailort\libhailort\src\hef\hef.cpp(1974)]
+12-09 22:41:08   [*** LOG ERROR #0005 ***] [2026-12-09 22:40:30] [HailoRT] rotating_file_sink: failed renaming C:\Users\<user>\AppData\Local\Hailo\HailoRT\hailort.log to C:\Users\<user>\AppData\Local\Hailo\HailoRT\hailort.1.log: permission denied [C:\Users\hailo\platform-sw\hailort\libhailort\src\hef\hef.cpp(1974)]
+12-09 22:41:08   chip-tw label {'n': 30, 'median': 1.411, 'p95': 2.455, 'max': 2.77} cpu {'mean_pct': 16.2, 'peak_pct': 100.0, 'speaking_mean_pct': 7.7, 'working_mean_pct': 81.5, 'idle_mean_pct': 12.2} cam 0.623 second in time 30/30
+12-09 22:41:08   Wrote <repo>\evaluation\results\tw_second_ear_arms_cardv2_x3r2_ux310uq.json chip-tw
+12-09 22:41:12 pushed: Run 30 (ux310uq): Slide 4 three times, round 2, chip-tw
+12-09 22:41:12 round 2, arm cpu0 (10 min, cards v2)
+12-09 22:51:40   cpu0 label {'n': 30, 'median': 1.704, 'p95': 2.369, 'max': 2.519} cpu {'mean_pct': 47.3, 'peak_pct': 100.0, 'speaking_mean_pct': 42.4, 'working_mean_pct': 92.8, 'idle_mean_pct': 43.8} cam 0.335 second in time None
+12-09 22:51:40   Wrote <repo>\evaluation\results\tw_second_ear_arms_cardv2_x3r2_ux310uq.json cpu0
+12-09 22:51:43 pushed: Run 30 (ux310uq): Slide 4 three times, round 2, cpu0
+12-09 22:51:43 round 3, arm cpu0 (10 min, cards v2)
+12-09 23:02:15   cpu0 label {'n': 30, 'median': 1.87, 'p95': 2.411, 'max': 2.702} cpu {'mean_pct': 47.8, 'peak_pct': 100.0, 'speaking_mean_pct': 42.6, 'working_mean_pct': 93.4, 'idle_mean_pct': 43.7} cam 0.33 second in time None
+12-09 23:02:15   Wrote <repo>\evaluation\results\tw_second_ear_arms_cardv2_x3r3_ux310uq.json cpu0
+12-09 23:02:20 pushed: Run 30 (ux310uq): Slide 4 three times, round 3, cpu0
+12-09 23:02:20 round 3, arm chip-tw (10 min, cards v2)
+12-09 23:12:54   [*** LOG ERROR #0003 ***] [2026-12-09 23:11:10] [HailoRT] rotating_file_sink: failed renaming .\hailort.log to .\hailort.1.log: permission denied [C:\Users\hailo\platform-sw\hailort\libhailort\src\hef\hef.cpp(1974)]
+12-09 23:12:54   [*** LOG ERROR #0004 ***] [2026-12-09 23:11:24] [HailoRT] rotating_file_sink: failed renaming C:\Users\<user>\AppData\Local\Hailo\HailoRT\hailort.log to C:\Users\<user>\AppData\Local\Hailo\HailoRT\hailort.1.log: permission denied [C:\Users\hailo\platform-sw\hailort\libhailort\src\hef\hef.cpp(1974)]
+12-09 23:12:54   chip-tw label {'n': 30, 'median': 1.355, 'p95': 2.596, 'max': 2.89} cpu {'mean_pct': 16.5, 'peak_pct': 100.0, 'speaking_mean_pct': 8.6, 'working_mean_pct': 80.0, 'idle_mean_pct': 12.4} cam 0.631 second in time 30/30
+12-09 23:12:54   Wrote <repo>\evaluation\results\tw_second_ear_arms_cardv2_x3r3_ux310uq.json chip-tw
+12-09 23:12:57 pushed: Run 30 (ux310uq): Slide 4 three times, round 3, chip-tw
+12-09 23:12:58 summary: cpu0 {'count_s_median': 2.819, 'counts_per_s': 0.33, 'host_cpu_mean_pct': 47.8, 'label_after_speech_median_s': 1.87, 'rounds_over_4_s': 0, 'errors': 0}
+12-09 23:12:58 summary: chip-tw {'count_s_median': 1.298, 'counts_per_s': 0.623, 'host_cpu_mean_pct': 16.5, 'label_after_speech_median_s': 1.411, 'rounds_over_4_s': 0, 'errors': 0}
+12-09 23:13:02 pushed: Run 30 (ux310uq): Slide 4 three times, medians
+12-09 23:13:02 done

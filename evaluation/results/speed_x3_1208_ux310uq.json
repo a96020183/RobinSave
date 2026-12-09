@@ -1,0 +1,111 @@
+{
+ "runs": 3,
+ "what": "Slide 5 (speed), three 10-minute runs per arm in alternating order; median of the three",
+ "source": [
+  "tw_second_ear_arms_cardv2_x3r1_ux310uq.json",
+  "tw_second_ear_arms_cardv2_x3r2_ux310uq.json",
+  "tw_second_ear_arms_cardv2_x3r3_ux310uq.json"
+ ],
+ "arms": {
+  "cpu0": {
+   "count_s_median": {
+    "runs": [
+     3.821,
+     2.789,
+     2.819
+    ],
+    "median": 2.819
+   },
+   "counts_per_s": {
+    "runs": [
+     0.246,
+     0.335,
+     0.33
+    ],
+    "median": 0.33
+   },
+   "host_cpu_mean_pct": {
+    "runs": [
+     77.5,
+     47.3,
+     47.8
+    ],
+    "median": 47.8
+   },
+   "label_after_speech_median_s": {
+    "runs": [
+     3.182,
+     1.704,
+     1.87
+    ],
+    "median": 1.87
+   },
+   "rounds_over_4_s": {
+    "runs": [
+     7,
+     0,
+     0
+    ],
+    "median": 0
+   },
+   "errors": {
+    "runs": [
+     0,
+     0,
+     0
+    ],
+    "median": 0
+   }
+  },
+  "chip-tw": {
+   "count_s_median": {
+    "runs": [
+     1.301,
+     1.297,
+     1.298
+    ],
+    "median": 1.298
+   },
+   "counts_per_s": {
+    "runs": [
+     0.618,
+     0.623,
+     0.631
+    ],
+    "median": 0.623
+   },
+   "host_cpu_mean_pct": {
+    "runs": [
+     30.4,
+     16.2,
+     16.5
+    ],
+    "median": 16.5
+   },
+   "label_after_speech_median_s": {
+    "runs": [
+     1.474,
+     1.411,
+     1.355
+    ],
+    "median": 1.411
+   },
+   "rounds_over_4_s": {
+    "runs": [
+     1,
+     0,
+     0
+    ],
+    "median": 0
+   },
+   "errors": {
+    "runs": [
+     0,
+     0,
+     0
+    ],
+    "median": 0
+   }
+  }
+ }
+}

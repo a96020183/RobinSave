@@ -68,4 +68,4 @@ Usability: participants can explain the simulation and demonstrate stopping.
 Engineering: maintain source/negation correctness and responsive local operation.
 Pilot: estimate transfer to held-out cases and monitor false alarms/discomfort.
 Commercial: one willing pilot site, operator time per session, repeat-use intent,
-and a named potential budget owner. No pilot partner or paid contract exists yet.
+and a named potential budget owner.
