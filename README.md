@@ -2,7 +2,7 @@
 
 An offline scam-call drill for older adults at Taiwan's community care points.
 
-<!-- VIDEO --> <!-- DECK --> <!-- TEAM -->
+**Final video (7 min):** https://youtu.be/R7-3QOWVhZM <!-- DECK --> <!-- TEAM -->
 
 **The problem.** In 2025, 12.07% of Taiwan's fraud victims aged 65 and over fell to a caller posing as an official body; across all ages, 2.62% (`PUBLISHED`: [police figures](docs/BUSINESS.md#sources)). A talk tells people to hang up. It does not let them try.
 
