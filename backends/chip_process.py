@@ -779,7 +779,7 @@ class ChipWatch:
 
     def probe(self, fb):
         """Known-answer check, about once a minute on an idle chip: the chip's ear hears one bundled clip of our own
-        (prototype/assets/audio/zh_clinic_opening.mp3, a caller line rendered locally) and must write what this chip
+        (prototype/assets/audio/zh_clinic_opening.mp3, a synthetic caller line read from disk) and must write what this chip
         process wrote the first time. A real sentence, so the right answer is never empty: a device that returns wrong
         data without raising is caught, which the old probe (a noise frame through the person detector, [] == [])
         could not do. "The same" allows a fifth of the characters to differ (backends.text_gap). Two wrong or failed

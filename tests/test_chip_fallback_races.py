@@ -153,7 +153,7 @@ class HandOverRace(Base):
         self.assertEqual(wrong, [], f'{len(wrong)} of {rounds} hand-overs left the station on the spare')
         self.assertEqual(errors, [])
         self.assertEqual((fb.recoveries, len(made)), (rounds, rounds))
-        # a guard on the test's own run time, not on the product. GitHub's shared Windows runner took 31.8 s here
+        # a guard on the test's own run time, not on the product. GitHub's shared Windows runner took 31.8 s here, once 78.6 s
         # (thread switches every 10 us); the workflow sets ROBINSAVE_TEST_TIME_SCALE so only this guard is relaxed there
         limit = 5.0 * float(os.environ.get('ROBINSAVE_TEST_TIME_SCALE', '1'))
         self.assertLess(time.monotonic() - t0, limit, 'the hammer must stay a quick test')

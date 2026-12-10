@@ -30,6 +30,48 @@ python server.py     # no hardware, no downloads; then http://127.0.0.1:8873/?ju
 
 [Business](docs/BUSINESS.md) · [Setup](docs/SETUP_UGEN300_WINDOWS.md) · [Every number](docs/FACTS.md)
 
+## For judges: a 10-minute tour
+
+1. **What it is.** An offline scam-call drill for a room of older adults: one person answers a fake scam call, the room votes with coloured cards, and one ASUS UGen300 on a 2017 notebook counts the cards and hears Taiwanese replies.
+2. **What runs where**, as measured ([why](#what-runs-where-and-why)):
+
+   | On the UGen300 (Hailo-10H) | On the host CPU |
+   |---|---|
+   | Taiwanese Whisper-Base v5 encoder, Dolphin-base and card detector v2 (three HEFs we compiled); YOLOX-Tiny person detector (Hailo's HEF) | Paraformer-zh (the main ear), Qwen2.5-1.5B (the classifier), the Taiwanese Whisper decoder, the written rules |
+
+   Limits: the classifier stays on the CPU (as a HEF it scored 59/100 against 72/100), and so does the main ear (Hailo's Whisper HEFs made more character errors than Paraformer on the CPU). Our three HEFs are release downloads, not files in the tree: without a pack the station runs that part as in step 3 of [Run it](#run-it) and says so at start-up. Every chip number is at 1.5 A.
+3. **CPU against UGen300, the same work.** The same notebook, the same 10 minutes: 30 synthetic Mandarin replies, one every 20 s, and a card count asked every 1.5 s. Three runs per arm on 2026-12-09, median of the three. Each number links to its raw result file; the ids are rows of [docs/FACTS.md](docs/FACTS.md).
+
+   | | Stick plugged in but not used: the CPU does the work | With the UGen300 | FACTS ids |
+   |---|---|---|---|
+   | One card count | [2.82 s](evaluation/results/speed_x3_1208_ux310uq.json) | [**1.30 s**](evaluation/results/speed_x3_1208_ux310uq.json) | `x3.cpu0.count`, `x3.chiptw.count` |
+   | End of speech to label | [1.87 s](evaluation/results/speed_x3_1208_ux310uq.json) | [**1.41 s**](evaluation/results/speed_x3_1208_ux310uq.json) | `x3.cpu0.label`, `x3.chiptw.label` |
+   | Machine CPU, mean | [47.8%](evaluation/results/speed_x3_1208_ux310uq.json) | [**16.5%**](evaluation/results/speed_x3_1208_ux310uq.json) | `x3.cpu0.cpu`, `x3.chiptw.cpu` |
+
+   The arm with the stick also runs the Taiwanese second ear; the other arm does not. Pulled out and plugged back by hand, 17 times: the chip served again [7.1–15.3 s](evaluation/results/rehearsal_unplug_ux310uq_1206_pooled.json) after the stick was back, median [8.6 s](evaluation/results/rehearsal_unplug_ux310uq_1206_pooled.json) (`replug6.min`, `replug6.max`, `replug6.median`). Dolphin-base on the stick: [0.381 s](evaluation/results/hailo_dolphin_hef_dolphin_base_q2.json) a reply (`dq2.chip_s`).
+4. **No hardware.** `python server.py`, then open `http://127.0.0.1:8873/?judge=1&mock=1` (Python 3.9 or later, nothing to install). The tests: `python -m unittest discover -s tests`.
+5. **With a UGen300, from plugging it in to a running station.** Windows, PowerShell, from the repository folder. Each step in full, with what went wrong for us: [docs/SETUP_UGEN300_WINDOWS.md](docs/SETUP_UGEN300_WINDOWS.md).
+
+   ```powershell
+   # 1. Install HailoRT 5.3.2 from ASUS's UGen300 support page, plug the stick straight into a USB-C port, then:
+   hailortcli fw-control identify     # expect: Firmware Version: 5.3.2 (release,app), Device Architecture: HAILO10H
+   # 2. Python 3.10 environment; the HailoRT wheel comes with the installer, not from PyPI
+   py -3.10 -m venv .venv-hailo
+   $whl = Get-ChildItem "C:\Program Files\HailoRT" -Recurse -Filter "hailort-*-cp310-*.whl" | Select-Object -First 1
+   .\.venv-hailo\Scripts\python.exe -m pip install $whl.FullName
+   .\.venv-hailo\Scripts\python.exe -m pip install -r requirements-hailo.txt --extra-index-url https://abetlen.github.io/llama-cpp-python/whl/cpu
+   # 3. CPU models (about 2.5 GB to download)
+   .\.venv-hailo\Scripts\python.exe tools\prepare_models.py
+   # 4. Hailo's own HEFs (about 139 MB)
+   .\.venv-hailo\Scripts\python.exe tools\prepare_hailo_models.py --hailort 5.3.0
+   # 5. Our three compiled packs: download the zips of release v1.0 and unzip each into planb_hef\ (docs/RELEASE_ASSETS.md)
+   # 6. Check the packs' SHA-256 and that HailoRT finds the stick
+   .\.venv-hailo\Scripts\python.exe tools\check_setup.py
+   # 7. Start, then open http://127.0.0.1:8873/?judge=1
+   .\.venv-hailo\Scripts\python.exe server.py --backend auto --camera 0
+   ```
+6. **Raw records from the chip**, written by the measurement tools on the notebook, in [`evaluation/results/`](evaluation/results/): [`speed_x3_1208_ux310uq.json`](evaluation/results/speed_x3_1208_ux310uq.json) with its log [`speed_x3_1208_log_ux310uq.txt`](evaluation/results/speed_x3_1208_log_ux310uq.txt), [`rehearsal_unplug_ux310uq_1206_pooled.json`](evaluation/results/rehearsal_unplug_ux310uq_1206_pooled.json), [`hailo_dolphin_hef_dolphin_base_q2.json`](evaluation/results/hailo_dolphin_hef_dolphin_base_q2.json), and [`burnin_1204_dolphin_chip.json`](evaluation/results/burnin_1204_dolphin_chip.json), whose `meta` block holds the device string, the firmware and the USB power warning.
+
 ## What you see in 30 seconds
 
 1. Run `python server.py` and open `http://127.0.0.1:8873/?judge=1&mock=1`. Python 3.9 or later, nothing to install, no stick.
@@ -64,7 +106,7 @@ The language model only labels the reply with one of seven intents. Reviewed lin
 | Does it stay up through a day of sessions? | 8 hours on the 12-03 build: 1,687 turns, none unanswered, none over 4 s, one chip process, 0 restarts. Then 3 hours as on stage, Dolphin on the chip too: 981 turns, the same ([proof](#proof-that-it-runs-on-the-stick)). |
 | What if the stick is knocked out? | 17 hand pulls: every reply around a pull was answered, on the CPU while the stick was out, and the chip served again 7.1–15.3 s after it was back, median 8.6 s. |
 | Does the chip give what we claim? | Yes, and it repeats. Three runs per arm on 12-09: with the stick one card count took 1.30 s in every run; with the stick not used, 2.82 s (median of three). Machine CPU 16.5% against 47.8%, and the arm with the stick also runs the Taiwanese second ear ([three runs](docs/MEASUREMENTS.md#repeated-three-times-2026-12-09)). |
-| What does a site pay, and is there a budget? | NT$8,579 at shop prices, on a notebook the site has or a volunteer brings. Public anti-fraud publicity contracts came to NT$331.2 million from January 2025 to October 2026, and a care point's grants list lecture fees and computers ([who pays](#who-would-use-it-who-pays-what-it-costs)). |
+| What does a site pay, and is there a budget? | NT$9,079 at list prices, on a notebook the site has or a volunteer brings. Public anti-fraud publicity contracts came to NT$331.2 million from January 2025 to October 2026, and a care point's grants list lecture fees and computers ([who pays](#who-would-use-it-who-pays-what-it-costs)). |
 | Can someone else check it? | 441 unit tests on Ubuntu and Windows, no stick needed ([tests](#tests)). Over 150 result files; [docs/FACTS.md](docs/FACTS.md) ties each headline number to its file and JSON key, and a test checks them. |
 | What comes next? | One care point session, timed with its volunteer, then a bank's anti-fraud class ([next steps](docs/BUSINESS.md#next-steps)). The study plan is written: 6 to 8 users, then about 30 adults aged 60 and over, then 30 care points ([validation_protocol.txt](validation_protocol.txt)). |
 
@@ -73,9 +115,9 @@ The language model only labels the reply with one of seven intents. Reviewed lin
 `PUBLISHED` and `DERIVED` · sources and sums in [docs/BUSINESS.md](docs/BUSINESS.md#sources)
 
 * **Who.** Taiwan has 5,291 community care points (September 2026). One volunteer hosts; the page gives the next line at every step. Nobody in the room needs a smartphone.
-* **One site.** A notebook the site has or a volunteer brings, plus NT$8,579 at shop prices (6,390 + 1,290 + 899): one UGen300, a webcam and a headset. The vote cards print from [`kit/vote_cards_A5.pdf`](kit/vote_cards_A5.pdf).
+* **One site.** A notebook the site has or a volunteer brings, plus NT$9,079 (6,890 at the ASUS Store + 1,290 + 899): one UGen300, a webcam and a headset. The vote cards print from [`kit/vote_cards_A5.pdf`](kit/vote_cards_A5.pdf).
 * **Anti-fraud publicity already has a budget.** From January 2025 to October 2026, 73 anti-fraud publicity contracts on the government e-procurement system came to NT$331.2 million, 78% of it in contracts whose titles name TV, media, video, broadcast or advertising. A care point's operating grant lists lecture fees (public ceiling NT$2,000 for a 50-minute session), and from 2027 banks earn credit in the regulator's review for anti-fraud work.
-* **Practice is already bought.** In April 2026 the police awarded NT$9.4 million to build one immersive VR anti-fraud hall. At NT$8,579 a site, that sum would buy the stick, webcam and headset for about 1,095 sites (`DERIVED`: 9,400,000 ÷ 8,579).
+* **Practice is already bought.** In April 2026 the police awarded NT$9.4 million to build one immersive VR anti-fraud hall. At NT$9,079 a site, that sum would buy the stick, webcam and headset for about 1,035 sites (`DERIVED`: 9,400,000 ÷ 9,079).
 * **The channel is already there.** One bank reports 150 anti-fraud classes for nearly 5,000 older adults at 63 care points since September 2025, taught by 47 of its staff. The station's anonymous tally adds what people did on the practice call: held firm, hung up, checked on their own.
 * **Monthly updates (plan).** Each month the police's 165 dashboard publishes the month's cases and losses by scam method; each month we ship one new drill call, paid by a bank or a county, free for the care point. The drill stays offline.
 * **What ASUS gets.** A worked example for old Windows notebooks: the headline numbers come from a 2017, 2-core ASUS notebook. The ASUS Foundation refurbishes donated PCs for digital education. Our ask: RobinSave as one 2027 domestic volunteer topic, and one UGen300 beside the refurbished PCs ([more](docs/BUSINESS.md#what-asus-gets)).
@@ -211,7 +253,7 @@ The Windows driver for the stick is the one the HailoRT 5.3.2 installer from ASU
 
 [![tests](https://github.com/a96020183/RobinSave/actions/workflows/tests.yml/badge.svg)](https://github.com/a96020183/RobinSave/actions/workflows/tests.yml)
 
-`python -m unittest discover -s tests` needs no stick and no model files. It covers the rules and guards, the chip child process and watchdog against a fake chip, the Hailo adapter against stubs, the room camera, and the FACTS check. A test that needs something the PC lacks is skipped with the reason, not failed. `.github/workflows/tests.yml` runs the same command on Ubuntu and Windows. Browser checks: `python tools/test_judge.py` (Playwright, about 15 minutes). With the UGen300: the measurement scripts in `tools/`; each writes a JSON file. What is skipped and why, and every script: [docs/MEASUREMENTS.md](docs/MEASUREMENTS.md#how-to-run-them-again).
+`python -m unittest discover -s tests` needs no stick and no model files. It covers the rules and guards, the chip child process and watchdog against a fake chip, the Hailo adapter against stubs, the room camera, and the FACTS check. A test that needs something the PC lacks is skipped with the reason, not failed: with Python alone, the test files that need numpy, OpenCV or PyAV are skipped, and so are the tests that run `prototype/engine.js` in Node.js. The full run is 441 tests; `.github/workflows/tests.yml` installs what it needs in one `pip install` line and runs the same command on Ubuntu and Windows. Browser checks: `python tools/test_judge.py` (Playwright, about 15 minutes). With the UGen300: the measurement scripts in `tools/`; each writes a JSON file. What is skipped and why, and every script: [docs/MEASUREMENTS.md](docs/MEASUREMENTS.md#how-to-run-them-again).
 
 ## Models
 
@@ -246,6 +288,16 @@ kit/         printable vote cards; the Linux kit plan (never built)
 planb_hef/   60 public Taiwanese check clips (TaigiSpeech), and the pack.json of three earlier packs the product no
              longer loads (first Dolphin-base build, Hailo's Whisper-Base, our Taiwanese Whisper v3); no model binaries
 ```
+
+Where to start reading the code:
+
+| Question | Code | Its tests |
+|---|---|---|
+| How does a turn move between the UGen300 and the CPU? | [`backends/__init__.py`](backends/__init__.py): `FallbackBackend` (`_call`, `primary_down`) and `SplitBackend`; `load_backend` picks the backend | [`test_chip_fallback_races.py`](tests/test_chip_fallback_races.py), [`test_backend_robustness.py`](tests/test_backend_robustness.py) |
+| What happens when the stick is pulled and plugged back? | [`backends/chip_process.py`](backends/chip_process.py): `ChipProcess._ask` kills a chip process that gives no answer in time, `ChipWatch` is the heartbeat and the USB scan; `FallbackBackend._remake` starts a new chip process | [`test_chip_process.py`](tests/test_chip_process.py), [`test_chip_restart_backoff.py`](tests/test_chip_restart_backoff.py), against the stand-in chip [`fake_chip.py`](tests/fake_chip.py) |
+| How are raised cards counted? | [`backends/room.py`](backends/room.py): `RoomCounter.count`, `assign`, `median_counts`; [`backends/card_v2.py`](backends/card_v2.py): the trained card detector | [`test_room.py`](tests/test_room.py), [`test_card_v2.py`](tests/test_card_v2.py), [`test_chip_cards.py`](tests/test_chip_cards.py) |
+| What do the written rules decide? | [`backends/common.py`](backends/common.py) and its copy in the page, [`prototype/engine.js`](prototype/engine.js) | [`test_rules_parity.py`](tests/test_rules_parity.py), [`test_money_action.py`](tests/test_money_action.py) |
+| Where does a number on this page come from? | [`docs/FACTS.md`](docs/FACTS.md): value, result file, JSON key | [`test_facts.py`](tests/test_facts.py) |
 
 ## Privacy and safety
 

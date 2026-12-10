@@ -5,7 +5,7 @@ Back to the [README](../README.md).
 ## In short
 
 * **Taiwan already spends on anti-fraud publicity.** 73 public contracts on the government e-procurement system, January 2025 to October 2026, NT$331.2 million. About NT$259 million of it was in contracts whose titles name TV, media, video, broadcast or advertising (S13). One NT$9.4 million contract, awarded in April 2026, is to build an immersive VR anti-fraud hall for the police (S14): buyers already pay for more than ads.
-* **One site costs NT$8,579 on top of a notebook it has or a volunteer brings.** One UGen300, a webcam and a headset. No network, no account, no licence fee: the code is Apache-2.0.
+* **One site costs NT$9,079 on top of a notebook it has or a volunteer brings.** One UGen300, a webcam and a headset. No network, no account, no licence fee: the code is Apache-2.0.
 * **We built it for old notebooks.** The headline chip numbers and every station run come from a 2017, 2-core ASUS notebook. Donated and refurbished PCs are old PCs; the ASUS Foundation itself refurbishes donated PCs for digital education (S12). On that notebook the stick cuts one card count from 2.74 s to 1.29 s ([README](../README.md#what-runs-where-and-why)). On a faster notebook it frees the CPU.
 * **Budget lines exist.** A care point's operating grant lists lecture fees, its equipment grant lists computers, and from 2027 banks earn credit in a regulator's review for anti-fraud work (S3, S6).
 * **The content can keep up with the scammers.** Plan: each month the police's 165 dashboard publishes the month's cases and losses by method (S10); each month we ship one new drill call, paid by a bank or a county, free for the care point (see [Monthly updates](#monthly-updates)).
@@ -29,7 +29,7 @@ Where we found no source, the line says "not found" and gives no number.
 * The largest single contract, NT$75.9 million, buys TV and online media for the Criminal Investigation Bureau.
 * `PUBLISHED` (S14): on 2026-04-30 the Criminal Investigation Bureau awarded NT$9.4 million to build an immersive VR anti-fraud education hall.
 
-An ad reaches people. A drill lets them try a refusal out loud. The station costs NT$8,579; 9.4 million would buy the stick, webcam and headset for about 1,095 sites (`DERIVED`: 9,400,000 ÷ 8,579).
+An ad reaches people. A drill lets them try a refusal out loud. The station costs NT$9,079; 9.4 million would buy the stick, webcam and headset for about 1,035 sites (`DERIVED`: 9,400,000 ÷ 9,079).
 
 ## The problem, in published figures
 
@@ -63,13 +63,13 @@ The people in the room:
 | Item | Cost | Tag and source |
 |---|---|---|
 | A Windows notebook | already there, or brought by a volunteer | `OURS`: we ran the station on two notebooks. The main one is an ASUS UX310UQ from 2017 with a 2-core i7-7500U. |
-| ASUS UGen300, USB | NT$6,390 | `PUBLISHED`: shop price (S5) |
+| ASUS UGen300, USB | NT$6,890 | `PUBLISHED`: ASUS Store Taiwan price (S11). A computer shop listed it at NT$6,390 (S5). |
 | Webcam, 1080p (Logitech Brio 100) | NT$1,290 | `PUBLISHED`: shop price (S5) |
 | USB headset with microphone, used as the handset (Logitech H340) | NT$899 | `PUBLISHED`: shop price (S5). We found no Taiwan price for a USB phone handset. |
 | Printed vote cards | a few sheets of A5 | `OURS`: they print from [`kit/vote_cards_A5.pdf`](../kit/vote_cards_A5.pdf). |
 | The room's TV | nothing to buy | The station shows on any screen the notebook can drive. |
 
-`DERIVED`: 6,390 + 1,290 + 899 = **NT$8,579** on top of the notebook.
+`DERIVED`: 6,890 + 1,290 + 899 = **NT$9,079** on top of the notebook.
 
 The station needs no network and no account. The code is Apache-2.0.
 
@@ -89,9 +89,9 @@ Three routes exist in public documents.
 |---|---|---|
 | **A bank's anti-fraud outreach** | `PUBLISHED` (S6): the Financial Supervisory Commission will count a firm's anti-fraud measures and their results as a bonus item in its fair-treatment review of calendar 2027. `PUBLISHED` (S7): one bank reports 150 anti-fraud classes for nearly 5,000 older adults at 63 care points since September 2025, taught by 47 of its staff. | Offer a bank a station for its existing classes; the anonymous tally gives it a result to report. |
 | **The care point's own operating grant** | `PUBLISHED` (S3, pp. 39–40): a tier-one care point may be granted up to NT$15,000 a month for operating costs, tier two NT$30,000, tier three NT$40,000. The list of allowed items names lecture fees (活動講座費) and the rental and upkeep of equipment. `PUBLISHED` (S4): the public ceiling for an outside speaker is NT$2,000 for a 50-minute session. | Ask a county to accept a drill session as a lecture. `DERIVED`: one session at the ceiling is 2,000 ÷ 15,000 = 13% of a tier-one month. |
-| **The care point's equipment grant** | `PUBLISHED` (S3, p. 41): after three years of operation a care point may be granted up to NT$50,000 a year for equipment. The list names computers. Each county sets its own item list. | Ask a county to list a USB accelerator. `DERIVED`: the NT$8,579 is 17% of one year's ceiling (8,579 ÷ 50,000). |
+| **The care point's equipment grant** | `PUBLISHED` (S3, p. 41): after three years of operation a care point may be granted up to NT$50,000 a year for equipment. The list names computers. Each county sets its own item list. | Ask a county to list a USB accelerator. `DERIVED`: the NT$9,079 is 18% of one year's ceiling (9,079 ÷ 50,000). |
 
-For scale, `DERIVED`: the three items cost as much as 4.3 sessions at the speaker ceiling (8,579 ÷ 2,000).
+For scale, `DERIVED`: the three items cost as much as 4.5 sessions at the speaker ceiling (9,079 ÷ 2,000).
 
 <a id="monthly-updates"></a>
 ## Monthly updates
@@ -153,6 +153,7 @@ A mobile anti-fraud "experience vehicle" is sometimes named as current practice.
 | S8 | ASUS Pressroom, "ASUS Announces UGen300 USB AI Accelerator", 2026-04-01: https://press.asus.com/news/press-releases/asus-ugen300-usb-ai-accelerator-generative-ai-edge/ | The sentence quoted above | 2026-12-08 |
 | S9 | Directorate-General of Budget, Accounting and Statistics, 2020 Population and Housing Census, main language by age (Table 2), as reprinted in the Legislative Yuan Budget Center's evaluation of the 2024 central government budget (September 2023) | 65.9% of people 65 and older: Taiwanese Hokkien as main language | Reprint read by the team on 2026-12-07. The census office's own file (https://www.stat.gov.tw/public/Data/1101813419GEYJEAG4.pdf) refused our download on 2026-12-08, so we have not opened the original. |
 | S10 | National Police Agency, 165 anti-fraud dashboard: https://165dashboard.tw/ (monthly losses; ranking of methods for November 2026, read from the dashboard's own data on 2026-12-08) | Twelve monthly phone and online fraud losses, November 2025 to October 2026; November 2026 cases and losses by method | 2026-12-06 and 2026-12-08 |
+| S11 | ASUS Store Taiwan, UGen300 product page: https://shop.asus.com/tw/90yt00a0-m0ta00-asus-ugen300-usb-ai.html | ASUS UGen300 USB NT$6,890 | 2026-12-10 |
 | S11 | ASUS Pressroom, Computex 2026 release, 2026-06-02: https://press.asus.com/news/press-releases/asus-computex-2026-enterprise-to-edge-ai/ | The sentence quoted above | 2026-12-10 |
 | S12 | ASUS Foundation: https://www.asusfoundation.org/ (再生電腦數位培育計畫; domestic and international volunteers) and the 2027 international student volunteer team call, 2026-11-27: https://www.asusfoundation.org/article_news.aspx?id=186 | Refurbished PCs; volunteer teams serve overseas digital opportunity centres | 2026-12-10 |
 | S13 | Government e-procurement award notices (web.pcc.gov.tw), searched through the g0v mirror https://pcc-api.openfun.app/ ; every notice with its link in [`pcc_antifraud_tenders_2025_2026.csv`](../evaluation/results/pcc_antifraud_tenders_2025_2026.csv) | 74 award notices for anti-fraud publicity, 2025-01-24 to 2026-10-05; titles and awarded amounts | 2026-10-21 |
